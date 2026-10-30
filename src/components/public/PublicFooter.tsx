@@ -13,7 +13,7 @@ export function PublicFooter() {
           {/* Brand & Mission */}
           <div className="lg:col-span-2 space-y-4">
             <Link href="/" className="flex items-center gap-2.5">
-              <div className="h-9 w-9 rounded-xl bg-primary flex items-center justify-center text-primary-foreground shadow-xs">
+              <div className="h-9 w-9 rounded-xl bg-gradient-to-br from-indigo-500 via-primary to-violet-600 flex items-center justify-center text-primary-foreground shadow-lg shadow-primary/20">
                 <GraduationCap className="h-5 w-5" />
               </div>
               <div className="flex flex-col">

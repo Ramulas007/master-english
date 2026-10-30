@@ -25,7 +25,7 @@ export function PublicNavbar() {
       <div className="max-w-7xl mx-auto flex h-17 items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Brand Logo */}
         <Link href="/" className="flex items-center gap-2.5 group">
-          <div className="h-10 w-10 rounded-xl bg-primary flex items-center justify-center text-primary-foreground shadow-sm group-hover:scale-105 transition-transform">
+          <div className="h-10 w-10 rounded-xl bg-gradient-to-br from-indigo-500 via-primary to-violet-600 flex items-center justify-center text-primary-foreground shadow-lg shadow-primary/20 group-hover:scale-105 transition-transform">
             <GraduationCap className="h-6 w-6" />
           </div>
           <div className="flex flex-col">
@@ -53,8 +53,8 @@ export function PublicNavbar() {
                 href={link.href}
                 className={`px-3.5 py-2 rounded-lg text-sm font-semibold transition-colors ${
                   isActive
-                    ? 'text-primary font-bold'
-                    : 'text-muted-foreground hover:text-foreground hover:bg-secondary/60'
+                    ? 'bg-primary/10 text-primary font-bold'
+                    : 'text-muted-foreground hover:text-foreground hover:bg-primary/5'
                 }`}
               >
                 {link.label}

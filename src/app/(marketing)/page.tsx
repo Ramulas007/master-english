@@ -21,16 +21,18 @@ export default function MarketingHomePage() {
   return (
     <div className="flex flex-col">
       {/* 1. HERO SECTION */}
-      <section className="relative overflow-hidden pt-16 pb-20 sm:pt-24 sm:pb-28 border-b border-border/60 bg-radial-[at_top_center] from-primary/5 via-background to-background">
+      <section className="relative overflow-hidden pt-16 pb-20 sm:pt-24 sm:pb-28 border-b border-border/60 bg-radial-[at_top_center] from-indigo-500/15 via-background to-background">
+        <div className="absolute -left-24 top-8 h-64 w-64 rounded-full bg-indigo-500/10 blur-3xl" aria-hidden="true" />
+        <div className="absolute -right-24 bottom-0 h-72 w-72 rounded-full bg-violet-500/10 blur-3xl" aria-hidden="true" />
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-primary/20 bg-primary/5 text-primary text-xs font-bold tracking-wide">
             <Sparkles className="h-3.5 w-3.5" />
             <span>Pedagogy Grounded in the Heritage of Master English</span>
           </div>
 
-          <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-foreground leading-[1.1]">
+          <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-foreground leading-[1.1] relative">
             Master English with <br className="hidden sm:inline" />
-            <span className="text-primary">Adaptive Exam Precision</span>
+            <span className="bg-gradient-to-r from-indigo-500 via-primary to-violet-500 bg-clip-text text-transparent">Adaptive Exam Precision</span>
           </h1>
 
           <p className="text-base sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
@@ -88,7 +90,7 @@ export default function MarketingHomePage() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {EXAM_CATALOG.map((exam) => (
-            <Card key={exam.id} className="p-6 space-y-4 bg-card border-border hover:border-primary/50 transition-all shadow-xs flex flex-col justify-between">
+            <Card key={exam.id} className="p-6 space-y-4 bg-card border-border flex flex-col justify-between interactive-lift hover:border-primary/50">
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <Badge variant={exam.category === 'admission' ? 'default' : 'secondary'} className="text-[10px] font-bold">
@@ -143,7 +145,7 @@ export default function MarketingHomePage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <Card className="p-7 space-y-4 bg-card border-border">
+            <Card className="p-7 space-y-4 bg-card border-border interactive-lift">
               <div className="h-12 w-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center font-bold">
                 <Layers className="h-6 w-6" />
               </div>
@@ -159,7 +161,7 @@ export default function MarketingHomePage() {
               </div>
             </Card>
 
-            <Card className="p-7 space-y-4 bg-card border-border">
+            <Card className="p-7 space-y-4 bg-card border-border interactive-lift">
               <div className="h-12 w-12 rounded-xl bg-rose-500/10 text-rose-600 flex items-center justify-center font-bold">
                 <RotateCcw className="h-6 w-6" />
               </div>
@@ -175,7 +177,7 @@ export default function MarketingHomePage() {
               </div>
             </Card>
 
-            <Card className="p-7 space-y-4 bg-card border-border">
+            <Card className="p-7 space-y-4 bg-card border-border interactive-lift">
               <div className="h-12 w-12 rounded-xl bg-amber-500/10 text-amber-600 flex items-center justify-center font-bold">
                 <Zap className="h-6 w-6" />
               </div>
@@ -191,7 +193,7 @@ export default function MarketingHomePage() {
               </div>
             </Card>
 
-            <Card className="p-7 space-y-4 bg-card border-border">
+            <Card className="p-7 space-y-4 bg-card border-border interactive-lift">
               <div className="h-12 w-12 rounded-xl bg-emerald-500/10 text-emerald-600 flex items-center justify-center font-bold">
                 <BarChart3 className="h-6 w-6" />
               </div>
