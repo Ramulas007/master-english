@@ -1,0 +1,292 @@
+'use client';
+
+import * as React from 'react';
+import { useRouter, useSearchParams } from 'next/navigation';
+import {
+  ArrowRight,
+  ArrowLeft,
+  CheckCircle2,
+  Sparkles,
+} from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Card } from '@/components/ui/card';
+import { Badge } from '@/components/ui/badge';
+import { EXAM_CATALOG } from '@/lib/exam-catalog';
+import { getAuthenticatedUser, completeStudentOnboarding } from '@/lib/auth';
+
+function OnboardingContent() {
+  const router = useRouter();
+  const searchParams = useSearchParams();
+  const initialExamParam = searchParams.get('targetExam');
+
+  const [user] = React.useState(getAuthenticatedUser);
+  const [step, setStep] = React.useState<1 | 2 | 3>(1);
+  const [selectedExamId, setSelectedExamId] = React.useState(
+    initialExamParam || 'du_admission_kha'
+  );
+  const [dailyMinutes, setDailyMinutes] = React.useState(30);
+  const [targetDate, setTargetDate] = React.useState('2026-12-15');
+  const [grammarLevel, setGrammarLevel] = React.useState<'beginner' | 'intermediate' | 'advanced'>('intermediate');
+  const [loading, setLoading] = React.useState(false);
+
+  React.useEffect(() => {
+    const currentUser = getAuthenticatedUser();
+    if (!currentUser) {
+      router.push('/login?next=/onboarding');
+    }
+  }, [router]);
+
+  const handleFinishOnboarding = async () => {
+    if (!user) return;
+    setLoading(true);
+
+    try {
+      await completeStudentOnboarding(user.id, {
+        primaryExamGoalId: selectedExamId,
+        dailyMinutes,
+        targetExamDate: targetDate,
+        selfReportedLevel: grammarLevel,
+      });
+
+      router.push('/dashboard');
+    } catch {
+      setLoading(false);
+    }
+  };
+
+  return (
+    <Card className="p-6 sm:p-8 bg-card border-border shadow-sm space-y-6 max-w-lg mx-auto">
+      {/* Step Indicator */}
+      <div className="space-y-2">
+        <div className="flex items-center justify-between text-xs font-semibold text-muted-foreground">
+          <span>Step {step} of 3</span>
+          <span className="text-primary font-bold">
+            {step === 1 ? 'Exam Goal' : step === 2 ? 'Study Routine' : 'Diagnostic Level'}
+          </span>
+        </div>
+        <div className="w-full bg-secondary h-1.5 rounded-full overflow-hidden">
+          <div
+            className="bg-primary h-full transition-all duration-300"
+            style={{ width: `${(step / 3) * 100}%` }}
+          />
+        </div>
+      </div>
+
+      {/* STEP 1: Select Target Exam */}
+      {step === 1 && (
+        <div className="space-y-5 animate-in fade-in">
+          <div className="space-y-1">
+            <h2 className="text-xl font-black text-foreground">
+              What is your primary target exam?
+            </h2>
+            <p className="text-xs text-muted-foreground">
+              We calibrate your mock timer, negative penalty, and question syllabus to this specification.
+            </p>
+          </div>
+
+          <div className="space-y-2.5 max-h-72 overflow-y-auto pr-1">
+            {EXAM_CATALOG.map((exam) => {
+              const isSelected = selectedExamId === exam.id;
+              return (
+                <div
+                  key={exam.id}
+                  onClick={() => setSelectedExamId(exam.id)}
+                  className={`p-3.5 rounded-xl border transition-all cursor-pointer flex items-center justify-between ${
+                    isSelected
+                      ? 'border-primary bg-primary/5 shadow-xs'
+                      : 'border-border hover:border-primary/40 bg-card'
+                  }`}
+                >
+                  <div className="space-y-0.5">
+                    <div className="flex items-center gap-2">
+                      <span className="text-sm font-bold text-foreground">
+                        {exam.name}
+                      </span>
+                      <Badge variant="outline" className="text-[9px] py-0 px-1 font-semibold">
+                        {exam.category.toUpperCase()}
+                      </Badge>
+                    </div>
+                    <p className="text-[11px] text-muted-foreground">
+                      Penalty: -{exam.negativeMarking}/err • {exam.durationMinutes} mins • {exam.totalQuestions} questions
+                    </p>
+                  </div>
+                  <div
+                    className={`h-5 w-5 rounded-full border flex items-center justify-center ${
+                      isSelected ? 'border-primary bg-primary text-primary-foreground' : 'border-muted-foreground/40'
+                    }`}
+                  >
+                    {isSelected && <CheckCircle2 className="h-3.5 w-3.5" />}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          <Button
+            type="button"
+            onClick={() => setStep(2)}
+            className="w-full font-bold bg-primary hover:bg-primary/90 text-primary-foreground gap-1.5 shadow-xs"
+          >
+            <span>Next: Set Study Commitment</span>
+            <ArrowRight className="h-4 w-4" />
+          </Button>
+        </div>
+      )}
+
+      {/* STEP 2: Study Routine & Exam Date */}
+      {step === 2 && (
+        <div className="space-y-5 animate-in fade-in">
+          <div className="space-y-1">
+            <h2 className="text-xl font-black text-foreground">
+              Your Daily Study Commitment
+            </h2>
+            <p className="text-xs text-muted-foreground">
+              How many minutes per day can you dedicate to retrieval practice?
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 gap-3">
+            {[
+              { min: 15, label: 'Light Pace', desc: '10 Qs / day' },
+              { min: 30, label: 'Recommended', desc: '20 Qs + 1 Concept' },
+              { min: 45, label: 'Intensive', desc: '30 Qs + Mocks' },
+              { min: 60, label: 'Sprint Mode', desc: 'All modules' },
+            ].map((option) => (
+              <div
+                key={option.min}
+                onClick={() => setDailyMinutes(option.min)}
+                className={`p-3.5 rounded-xl border text-center transition-all cursor-pointer ${
+                  dailyMinutes === option.min
+                    ? 'border-primary bg-primary/5 font-bold shadow-xs'
+                    : 'border-border hover:border-primary/40 bg-card'
+                }`}
+              >
+                <div className="text-lg font-black text-foreground">
+                  {option.min} <span className="text-xs font-normal text-muted-foreground">mins</span>
+                </div>
+                <div className="text-xs font-bold text-foreground mt-0.5">{option.label}</div>
+                <div className="text-[10px] text-muted-foreground">{option.desc}</div>
+              </div>
+            ))}
+          </div>
+
+          <div className="space-y-1.5 pt-2">
+            <label className="text-xs font-bold text-foreground">
+              Approximate Target Exam Date
+            </label>
+            <input
+              type="date"
+              value={targetDate}
+              onChange={(e) => setTargetDate(e.target.value)}
+              className="w-full h-10 px-3 rounded-lg border border-input bg-background text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-primary/20"
+            />
+          </div>
+
+          <div className="flex gap-2">
+            <Button
+              type="button"
+              variant="outline"
+              onClick={() => setStep(1)}
+              className="font-semibold"
+            >
+              <ArrowLeft className="h-4 w-4 mr-1" /> Back
+            </Button>
+            <Button
+              type="button"
+              onClick={() => setStep(3)}
+              className="flex-1 font-bold bg-primary hover:bg-primary/90 text-primary-foreground gap-1.5 shadow-xs"
+            >
+              <span>Next: Self Diagnostic</span>
+              <ArrowRight className="h-4 w-4" />
+            </Button>
+          </div>
+        </div>
+      )}
+
+      {/* STEP 3: Self-Reported Diagnostic Level */}
+      {step === 3 && (
+        <div className="space-y-5 animate-in fade-in">
+          <div className="space-y-1">
+            <h2 className="text-xl font-black text-foreground">
+              Grammar & Vocabulary Baseline
+            </h2>
+            <p className="text-xs text-muted-foreground">
+              Where do you feel your competitive English baseline currently stands?
+            </p>
+          </div>
+
+          <div className="space-y-3">
+            {[
+              {
+                id: 'beginner',
+                title: 'Building Fundamentals',
+                desc: 'Need systematic review of parts of speech, tense harmony, and basic prepositions before tackling complex tests.',
+              },
+              {
+                id: 'intermediate',
+                title: 'Know Rules, Struggle with Traps',
+                desc: 'Score around 50–65%. Lose critical marks to negative marking, inversion traps, and tricky vocabulary distractors.',
+              },
+              {
+                id: 'advanced',
+                title: 'Aiming for Top Percentile Rank',
+                desc: 'Comfortable with standard grammar. Need full-length timed endurance mocks, rare idiom mastery, and high pace.',
+              },
+            ].map((lvl) => {
+              const isSelected = grammarLevel === lvl.id;
+              return (
+                <div
+                  key={lvl.id}
+                  onClick={() => setGrammarLevel(lvl.id as 'beginner' | 'intermediate' | 'advanced')}
+                  className={`p-3.5 rounded-xl border transition-all cursor-pointer ${
+                    isSelected
+                      ? 'border-primary bg-primary/5 shadow-xs'
+                      : 'border-border hover:border-primary/40 bg-card'
+                  }`}
+                >
+                  <div className="flex items-center justify-between">
+                    <span className="text-sm font-bold text-foreground">
+                      {lvl.title}
+                    </span>
+                    {isSelected && <CheckCircle2 className="h-4 w-4 text-primary" />}
+                  </div>
+                  <p className="text-xs text-muted-foreground mt-1 leading-relaxed">
+                    {lvl.desc}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+
+          <div className="flex gap-2 pt-2">
+            <Button
+              type="button"
+              variant="outline"
+              onClick={() => setStep(2)}
+              className="font-semibold"
+            >
+              <ArrowLeft className="h-4 w-4 mr-1" /> Back
+            </Button>
+            <Button
+              type="button"
+              onClick={handleFinishOnboarding}
+              disabled={loading}
+              className="flex-1 font-black bg-primary hover:bg-primary/90 text-primary-foreground gap-1.5 shadow-xs"
+            >
+              <Sparkles className="h-4 w-4" />
+              <span>{loading ? 'Initializing Syllabus...' : 'Launch Academy Dashboard'}</span>
+            </Button>
+          </div>
+        </div>
+      )}
+    </Card>
+  );
+}
+
+export default function OnboardingPage() {
+  return (
+    <React.Suspense fallback={<div className="p-8 text-center text-sm text-muted-foreground">Loading onboarding...</div>}>
+      <OnboardingContent />
+    </React.Suspense>
+  );
+}
