@@ -47,7 +47,7 @@ export default function MarketingHomePage() {
               </Link>
             </Button>
 
-            <Button size="lg" variant="outline" asChild className="w-full sm:w-auto font-bold h-13 px-6 text-base">
+            <Button size="lg" variant="outline" asChild className="w-full sm:w-auto font-bold h-13 px-6 text-base button-gradient-hover">
               <Link href="/pricing">View Plans & Syllabus</Link>
             </Button>
           </div>
@@ -118,7 +118,7 @@ export default function MarketingHomePage() {
               </div>
 
               <div className="pt-3">
-                <Button size="sm" variant="outline" asChild className="w-full font-bold">
+                <Button size="sm" variant="outline" asChild className="w-full font-bold button-gradient-hover">
                   <Link href={`/signup?targetExam=${exam.id}`}>
                     Prepare for {exam.shortName}
                   </Link>

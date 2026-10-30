@@ -131,7 +131,7 @@ export function PublicNavbar() {
                     Start Learning Free
                   </Link>
                 </Button>
-                <Button variant="outline" asChild className="w-full font-semibold">
+                <Button variant="outline" asChild className="w-full font-semibold button-gradient-hover">
                   <Link href="/login" onClick={() => setMobileMenuOpen(false)}>
                     Log In
                   </Link>
