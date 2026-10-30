@@ -22,7 +22,7 @@ export function VocabularyCard({ item, isSavedInitial = false }: VocabularyCardP
   };
 
   return (
-    <Card className="rounded-2xl border border-border p-5 sm:p-6 shadow-xs hover:shadow-sm transition-all bg-card">
+    <Card className="rounded-2xl border border-border p-5 sm:p-6 shadow-xs bg-card interactive-lift">
       {/* Header with Part of speech, IPA and Bookmark */}
       <div className="flex items-center justify-between pb-3 mb-3 border-b border-border/70">
         <div className="flex items-center gap-2">
@@ -48,7 +48,8 @@ export function VocabularyCard({ item, isSavedInitial = false }: VocabularyCardP
 
           <button
             onClick={handleToggleSave}
-            className="p-1.5 rounded-lg text-muted-foreground hover:text-foreground hover:bg-secondary transition-colors cursor-pointer"
+            className="h-10 w-10 flex items-center justify-center rounded-lg text-muted-foreground hover:text-foreground hover:bg-secondary transition-colors cursor-pointer"
+            aria-label={isSaved ? `Remove ${item.word} from saved words` : `Save ${item.word}`}
             title={isSaved ? 'Remove from Saved Words' : 'Save Word'}
           >
             {isSaved ? (

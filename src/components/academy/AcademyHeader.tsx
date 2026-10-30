@@ -26,6 +26,22 @@ export function AcademyHeader() {
   const [profile] = React.useState(getStoredProfile);
   const [user] = React.useState(getAuthenticatedUser);
 
+  React.useEffect(() => {
+    const handleShortcut = (event: KeyboardEvent) => {
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault();
+        setSearchOpen(true);
+      }
+
+      if (event.key === 'Escape') {
+        setUserMenuOpen(false);
+      }
+    };
+
+    window.addEventListener('keydown', handleShortcut);
+    return () => window.removeEventListener('keydown', handleShortcut);
+  }, []);
+
   // Suppress header during live timed mock tests for zero distraction
   const isLiveExam = pathname.includes('/exams/') && pathname.split('/').length > 2 && !pathname.endsWith('/exams');
   if (isLiveExam) return null;
@@ -37,7 +53,7 @@ export function AcademyHeader() {
           {/* Brand Logo & Goal Indicator */}
           <div className="flex items-center gap-4 lg:gap-6">
             <Link href="/dashboard" className="flex items-center gap-2.5 group">
-              <div className="h-10 w-10 rounded-xl bg-primary flex items-center justify-center text-primary-foreground shadow-sm group-hover:scale-105 transition-transform">
+              <div className="h-10 w-10 rounded-xl bg-gradient-to-br from-indigo-500 via-primary to-violet-600 flex items-center justify-center text-primary-foreground shadow-lg shadow-primary/20 group-hover:scale-105 transition-transform">
                 <GraduationCap className="h-6 w-6" />
               </div>
               <div className="flex flex-col">
@@ -63,7 +79,7 @@ export function AcademyHeader() {
             {/* Search Trigger Button */}
             <button
               onClick={() => setSearchOpen(true)}
-              className="flex items-center gap-2 h-9 px-3 rounded-lg border border-border bg-secondary/50 hover:bg-secondary text-muted-foreground hover:text-foreground text-xs font-medium transition-colors cursor-pointer"
+              className="flex items-center gap-2 h-9 px-3 rounded-lg border border-primary/15 bg-primary/5 hover:bg-primary/10 text-muted-foreground hover:text-foreground text-xs font-medium transition-colors cursor-pointer"
               title="Search grammar, vocabulary, rules (⌘K)"
             >
               <Search className="h-3.5 w-3.5" />
@@ -92,9 +108,9 @@ export function AcademyHeader() {
             <div className="relative">
               <button
                 onClick={() => setUserMenuOpen((prev) => !prev)}
-                className="flex items-center gap-2 h-9 px-2.5 sm:px-3 rounded-lg border border-border bg-card hover:bg-secondary text-foreground text-xs font-bold transition-colors cursor-pointer"
+                  className="flex items-center gap-2 h-9 px-2.5 sm:px-3 rounded-lg border border-border bg-card hover:border-primary/30 hover:bg-primary/5 text-foreground text-xs font-bold transition-colors cursor-pointer"
               >
-                <div className="h-6 w-6 rounded-full bg-primary/20 text-primary flex items-center justify-center font-black text-[11px]">
+                <div className="h-6 w-6 rounded-full bg-gradient-to-br from-indigo-100 to-violet-200 dark:from-indigo-500/30 dark:to-violet-500/30 text-primary flex items-center justify-center font-black text-[11px]">
                   {user?.name?.[0] || profile.name[0] || 'S'}
                 </div>
                 <span className="hidden md:inline max-w-[110px] truncate font-semibold">

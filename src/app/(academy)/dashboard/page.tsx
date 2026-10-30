@@ -41,7 +41,9 @@ export default function DashboardPage() {
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6">
       {/* 1. Student Greeting & Goal Banner with 5-Pillar Multidimensional Readiness */}
-      <Card className="p-5 sm:p-7 bg-gradient-to-br from-primary/10 via-card to-card border-primary/25 relative overflow-hidden shadow-xs">
+      <Card className="p-5 sm:p-7 bg-gradient-to-br from-indigo-500/15 via-card to-violet-500/10 border-primary/25 relative overflow-hidden shadow-xs interactive-lift">
+        <div className="absolute -right-16 -top-20 h-52 w-52 rounded-full bg-violet-500/10 blur-2xl" aria-hidden="true" />
+        <div className="absolute -bottom-24 left-1/3 h-44 w-44 rounded-full bg-cyan-400/10 blur-2xl" aria-hidden="true" />
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 relative z-10">
           <div className="space-y-2">
             <div className="flex items-center gap-2 flex-wrap">
@@ -72,27 +74,27 @@ export default function DashboardPage() {
                   5-Pillar Exam Readiness Profile
                 </span>
                 <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
-                  <div className="p-2.5 rounded-xl bg-background/90 border border-border/70 text-center">
+                  <div className="p-2.5 rounded-xl bg-background/90 border border-border/70 text-center interactive-lift">
                     <span className="text-[10px] font-bold text-muted-foreground uppercase block">Knowledge</span>
                     <p className="text-base font-black text-foreground mt-0.5">{readiness.knowledgeDepth || readiness.knowledgeCoverage}%</p>
                     <span className="text-[9px] text-muted-foreground block">{readiness.syllabusCoverage || 82}% Syllabus Covered</span>
                   </div>
-                  <div className="p-2.5 rounded-xl bg-background/90 border border-border/70 text-center">
+                  <div className="p-2.5 rounded-xl bg-background/90 border border-border/70 text-center interactive-lift">
                     <span className="text-[10px] font-bold text-muted-foreground uppercase block">Retention</span>
                     <p className="text-base font-black text-foreground mt-0.5">{readiness.memoryRetention}%</p>
                     <span className="text-[9px] text-muted-foreground block">Memory Decay</span>
                   </div>
-                  <div className="p-2.5 rounded-xl bg-background/90 border border-border/70 text-center">
+                  <div className="p-2.5 rounded-xl bg-background/90 border border-border/70 text-center interactive-lift">
                     <span className="text-[10px] font-bold text-muted-foreground uppercase block">Speed</span>
                     <p className="text-base font-black text-foreground mt-0.5">{readiness.speedPacing}%</p>
                     <span className="text-[9px] text-muted-foreground block">Timed Pace</span>
                   </div>
-                  <div className="p-2.5 rounded-xl bg-background/90 border border-border/70 text-center">
+                  <div className="p-2.5 rounded-xl bg-background/90 border border-border/70 text-center interactive-lift">
                     <span className="text-[10px] font-bold text-muted-foreground uppercase block">Accuracy</span>
                     <p className="text-base font-black text-foreground mt-0.5">{readiness.accuracyRate}%</p>
                     <span className="text-[9px] text-muted-foreground block">Observed Hit Rate</span>
                   </div>
-                  <div className="p-2.5 rounded-xl bg-background/90 border border-border/70 text-center col-span-2 sm:col-span-1">
+                  <div className="p-2.5 rounded-xl bg-background/90 border border-border/70 text-center col-span-2 sm:col-span-1 interactive-lift">
                     <span className="text-[10px] font-bold text-muted-foreground uppercase block">Risk Control</span>
                     <p className="text-base font-black text-foreground mt-0.5">{readiness.riskControl}%</p>
                     <span className="text-[9px] text-muted-foreground block">Negative Mark Filter</span>
@@ -103,7 +105,7 @@ export default function DashboardPage() {
           </div>
 
           {/* Readiness Composite Gauge */}
-          <div className="flex flex-col items-center justify-center p-5 rounded-2xl bg-card border border-border min-w-[210px] text-center shadow-xs">
+          <div className="flex flex-col items-center justify-center p-5 rounded-2xl bg-card border border-border min-w-[210px] text-center shadow-xs interactive-lift">
             <span className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground mb-1">
               Composite Readiness
             </span>
@@ -118,7 +120,7 @@ export default function DashboardPage() {
 
       {/* Primary Study Metrics Strip */}
       <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4">
-        <Card className="p-4 flex items-center gap-3">
+        <Card className="p-4 flex items-center gap-3 interactive-lift">
           <div className="h-10 w-10 rounded-xl bg-amber-500/10 flex items-center justify-center text-amber-500 shrink-0">
             <Flame className="h-5 w-5 fill-amber-500" />
           </div>
@@ -128,7 +130,7 @@ export default function DashboardPage() {
           </div>
         </Card>
 
-        <Card className="p-4 flex items-center gap-3">
+        <Card className="p-4 flex items-center gap-3 interactive-lift">
           <div className="h-10 w-10 rounded-xl bg-blue-500/10 flex items-center justify-center text-blue-500 shrink-0">
             <Zap className="h-5 w-5 fill-blue-500" />
           </div>
@@ -138,7 +140,7 @@ export default function DashboardPage() {
           </div>
         </Card>
 
-        <Card className="p-4 col-span-2 sm:col-span-1 flex items-center justify-between">
+        <Card className="p-4 col-span-2 sm:col-span-1 flex items-center justify-between interactive-lift">
           <div className="flex items-center gap-3">
             <div className="h-10 w-10 rounded-xl bg-rose-500/10 flex items-center justify-center text-rose-500 shrink-0">
               <RotateCcw className="h-5 w-5" />
@@ -177,7 +179,7 @@ export default function DashboardPage() {
             return (
               <Card
                 key={item.id}
-                className="p-4 sm:p-5 hover:border-primary/50 transition-all border-border bg-card flex flex-col justify-between gap-3"
+                className="p-4 sm:p-5 hover:border-primary/50 transition-all border-border bg-card flex flex-col justify-between gap-3 interactive-lift"
               >
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div className="space-y-1.5 max-w-xl">
@@ -251,7 +253,7 @@ export default function DashboardPage() {
 
 
       {/* 3. YOUR WEAK AREAS TO IMPROVE */}
-      <Card className="p-5 sm:p-6 bg-card border-border">
+      <Card className="p-5 sm:p-6 bg-card border-border interactive-lift">
         <div className="flex items-center justify-between mb-4">
           <div className="flex items-center gap-2">
             <AlertTriangle className="h-4 w-4 text-amber-500" />
@@ -319,4 +321,3 @@ export default function DashboardPage() {
     </div>
   );
 }
-

@@ -8,7 +8,7 @@ export default function AcademyLayout({ children }: { children: React.ReactNode 
     <div className="min-h-screen flex flex-col bg-background text-foreground">
       <AcademyHeader />
       <AcademySidebar />
-      <main className="flex-1 pb-20 lg:pb-10">{children}</main>
+      <main className="flex-1 pb-20 lg:pb-10 animate-in">{children}</main>
       <AcademyBottomNav />
     </div>
   );

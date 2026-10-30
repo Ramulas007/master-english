@@ -101,7 +101,7 @@ export function InteractiveQuestionCard({
   const correctOption = question.options.find((o) => o.id === question.correctOptionId);
 
   return (
-    <div className="w-full max-w-2xl mx-auto rounded-2xl border border-border bg-card p-5 sm:p-7 shadow-sm transition-all">
+    <div className="w-full max-w-2xl mx-auto rounded-2xl border border-border bg-card p-5 sm:p-7 shadow-sm interactive-lift">
       {/* Header with counter, difficulty, and IRT stats */}
       <div className="flex items-center justify-between pb-4 mb-4 border-b border-border/70">
         <div className="flex items-center gap-2 flex-wrap">
@@ -531,4 +531,3 @@ export function InteractiveQuestionCard({
     </div>
   );
 }
-

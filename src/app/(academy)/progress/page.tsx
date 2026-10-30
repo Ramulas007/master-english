@@ -39,7 +39,7 @@ export default function ProgressPage() {
       </div>
 
       {/* Hero Stats Card (Section 17) */}
-      <Card className="p-6 sm:p-7 bg-gradient-to-br from-card via-card to-primary/5 border-border">
+      <Card className="p-6 sm:p-7 bg-gradient-to-br from-indigo-500/10 via-card to-cyan-500/10 border-border interactive-lift">
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center divide-y sm:divide-y-0 sm:divide-x divide-border/70">
           <div className="space-y-1">
             <span className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">

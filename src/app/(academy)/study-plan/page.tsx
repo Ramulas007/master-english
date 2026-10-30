@@ -95,7 +95,7 @@ export default function StudyPlanPage() {
 
       {/* Goal Summary Card */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-        <Card className="p-5 bg-card border-border flex items-center gap-4">
+        <Card className="p-5 bg-card border-border flex items-center gap-4 interactive-lift">
           <div className="h-12 w-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
             <Target className="h-6 w-6" />
           </div>
@@ -108,7 +108,7 @@ export default function StudyPlanPage() {
           </div>
         </Card>
 
-        <Card className="p-5 bg-card border-border flex items-center gap-4">
+        <Card className="p-5 bg-card border-border flex items-center gap-4 interactive-lift">
           <div className="h-12 w-12 rounded-2xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
             <Clock className="h-6 w-6" />
           </div>
@@ -121,7 +121,7 @@ export default function StudyPlanPage() {
           </div>
         </Card>
 
-        <Card className="p-5 bg-card border-border flex items-center gap-4">
+        <Card className="p-5 bg-card border-border flex items-center gap-4 interactive-lift">
           <div className="h-12 w-12 rounded-2xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
             <Flame className="h-6 w-6" />
           </div>
@@ -136,7 +136,7 @@ export default function StudyPlanPage() {
       </div>
 
       {/* Daily Study Routine Recommendation */}
-      <Card className="p-5 sm:p-6 bg-card border-border space-y-4">
+      <Card className="p-5 sm:p-6 bg-card border-border space-y-4 interactive-lift">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
             <Calendar className="h-5 w-5 text-primary" />

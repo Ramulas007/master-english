@@ -52,8 +52,8 @@ export function AcademySidebar() {
                 className={cn(
                   'flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold transition-all shrink-0',
                   isActive
-                    ? 'bg-primary text-primary-foreground shadow-xs'
-                    : 'text-muted-foreground hover:text-foreground hover:bg-secondary/70'
+                    ? 'bg-gradient-to-r from-indigo-500 to-violet-600 text-white shadow-md shadow-primary/20'
+                    : 'text-muted-foreground hover:text-foreground hover:bg-primary/5'
                 )}
               >
                 <Icon className="h-3.5 w-3.5" />

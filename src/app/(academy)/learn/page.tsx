@@ -63,7 +63,7 @@ export default function LearnIndexPage() {
             <Link key={topic.id} href={`/learn/${topic.slug}`}>
               <Card
                 className={cn(
-                  'p-5 sm:p-6 hover:shadow-md transition-all hover:border-primary/50 group flex flex-col justify-between h-full bg-card',
+                  'p-5 sm:p-6 transition-all hover:border-primary/50 group flex flex-col justify-between h-full bg-card interactive-lift',
                   isWeak && 'border-rose-200/70 dark:border-rose-900/40'
                 )}
               >
