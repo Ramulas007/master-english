@@ -1,13 +1,13 @@
 'use client';
 
 import * as React from 'react';
-import { CheckCircle2, ChevronLeft, FileText, RotateCcw, Save, XCircle } from 'lucide-react';
+import { CheckCircle2, ChevronLeft, FileText, Loader2, RotateCcw, Save, XCircle } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
-import { getReviewRecords, ReviewRecord, ReviewStatus, saveReviewRecords } from '@/lib/content-review';
+import { ReviewRecord, ReviewStatus } from '@/lib/content-review';
 import Link from 'next/link';
 
 const SUBJECTS = ['tenses', 'voice', 'narration', 'prepositions', 'parts-of-speech', 'vocabulary', 'correction'];
@@ -18,18 +18,42 @@ export default function ContentReviewPage() {
   const [selectedId, setSelectedId] = React.useState('');
   const [filter, setFilter] = React.useState<ReviewStatus | 'all'>('needs-review');
   const [saved, setSaved] = React.useState(false);
+  const [page, setPage] = React.useState(1);
+  const [total, setTotal] = React.useState(0);
+  const [totalPages, setTotalPages] = React.useState(1);
+  const [loading, setLoading] = React.useState(true);
+  const [error, setError] = React.useState('');
+
+  const loadRecords = React.useCallback(async (nextPage: number, status: ReviewStatus | 'all') => {
+    setLoading(true);
+    setError('');
+    try {
+      const response = await fetch(`/api/admin/review?page=${nextPage}&pageSize=25&status=${status}`);
+      if (!response.ok) throw new Error('Unable to load the review queue.');
+      const payload = (await response.json()) as {
+        records: ReviewRecord[];
+        total: number;
+        totalPages: number;
+      };
+      setRecords(payload.records);
+      setTotal(payload.total);
+      setTotalPages(payload.totalPages);
+      setSelectedId(payload.records[0]?.id || '');
+    } catch (loadError) {
+      setError(loadError instanceof Error ? loadError.message : 'Unable to load the review queue.');
+    } finally {
+      setLoading(false);
+    }
+  }, []);
 
   React.useEffect(() => {
     const timer = window.setTimeout(() => {
-      const initial = getReviewRecords();
-      setRecords(initial);
-      setSelectedId(initial.find((record) => record.status === 'needs-review')?.id || initial[0]?.id || '');
+      void loadRecords(page, filter);
     }, 0);
     return () => window.clearTimeout(timer);
-  }, []);
+  }, [filter, loadRecords, page]);
 
-  const visibleRecords = records.filter((record) => filter === 'all' || record.status === filter);
-  const selected = records.find((record) => record.id === selectedId) || visibleRecords[0];
+  const selected = records.find((record) => record.id === selectedId) || records[0];
 
   const updateSelected = (updates: Partial<ReviewRecord>) => {
     if (!selected) return;
@@ -51,9 +75,20 @@ export default function ContentReviewPage() {
   const setStatus = (status: ReviewStatus) => updateSelected({ status });
 
   const handleSave = () => {
-    saveReviewRecords(records);
-    setSaved(true);
-    window.setTimeout(() => setSaved(false), 2500);
+    if (!selected) return;
+    void (async () => {
+      const response = await fetch('/api/admin/review', {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(selected),
+      });
+      if (!response.ok) {
+        setError('Unable to save this review record.');
+        return;
+      }
+      setSaved(true);
+      window.setTimeout(() => setSaved(false), 2500);
+    })();
   };
 
   return (
@@ -68,7 +103,7 @@ export default function ContentReviewPage() {
           <h1 className="mt-1 text-2xl font-black tracking-tight">OCR Content Review</h1>
           <p className="mt-1 text-sm text-muted-foreground">Verify the question before it becomes available to students.</p>
         </div>
-        <Button onClick={handleSave} className="gap-2 font-bold">
+        <Button onClick={handleSave} disabled={!selected || loading} className="gap-2 font-bold">
           <Save className="h-4 w-4" />
           Save Review State
         </Button>
@@ -79,6 +114,11 @@ export default function ContentReviewPage() {
           <CheckCircle2 className="h-4 w-4" /> Review state saved locally.
         </div>
       )}
+      {error && (
+        <div className="rounded-xl border border-rose-300 bg-rose-50 p-3 text-sm font-semibold text-rose-800 dark:border-rose-800 dark:bg-rose-950/30 dark:text-rose-200">
+          {error}
+        </div>
+      )}
 
       <div className="grid gap-5 lg:grid-cols-[280px_minmax(0,1fr)]">
         <Card className="h-fit overflow-hidden">
@@ -87,7 +127,10 @@ export default function ContentReviewPage() {
             <select
               id="review-filter"
               value={filter}
-              onChange={(event) => setFilter(event.target.value as ReviewStatus | 'all')}
+              onChange={(event) => {
+                setFilter(event.target.value as ReviewStatus | 'all');
+                setPage(1);
+              }}
               className="mt-2 h-10 w-full rounded-lg border border-input bg-card px-3 text-sm text-foreground"
             >
               <option value="needs-review">Needs review</option>
@@ -97,9 +140,11 @@ export default function ContentReviewPage() {
             </select>
           </div>
           <div className="max-h-[65vh] overflow-y-auto p-2">
-            {visibleRecords.length === 0 ? (
+            {loading ? (
+              <div className="flex items-center gap-2 p-4 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" /> Loading queue...</div>
+            ) : records.length === 0 ? (
               <p className="p-4 text-sm text-muted-foreground">No records in this queue.</p>
-            ) : visibleRecords.map((record) => (
+            ) : records.map((record) => (
               <button
                 key={record.id}
                 type="button"
@@ -116,6 +161,14 @@ export default function ContentReviewPage() {
                 <span className="mt-1 block text-[10px] text-muted-foreground">Page {record.source.page}</span>
               </button>
             ))}
+          </div>
+          <div className="flex items-center justify-between border-t border-border p-3 text-xs text-muted-foreground">
+            <span>{total.toLocaleString()} records</span>
+            <div className="flex items-center gap-2">
+              <Button size="sm" variant="outline" disabled={page <= 1 || loading} onClick={() => setPage((current) => current - 1)}>Prev</Button>
+              <span>{page}/{totalPages}</span>
+              <Button size="sm" variant="outline" disabled={page >= totalPages || loading} onClick={() => setPage((current) => current + 1)}>Next</Button>
+            </div>
           </div>
         </Card>
 
