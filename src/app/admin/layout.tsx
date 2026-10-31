@@ -37,7 +37,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
             </Link>
 
             <Link
-              href="/admin#review"
+              href="/admin/review"
               className="flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-semibold text-foreground hover:bg-secondary transition-colors"
             >
               <CheckSquare className="h-4 w-4 text-amber-500" />

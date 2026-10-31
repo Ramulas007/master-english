@@ -86,6 +86,9 @@ export default function AdminDashboardPage() {
               OCR-extracted questions verified against syllabus before publishing to CDN.
             </p>
           </div>
+          <Button variant="outline" size="sm" asChild className="text-xs font-bold">
+            <Link href="/admin/review">Open review workspace</Link>
+          </Button>
         </CardHeader>
         <CardContent className="space-y-3">
           {[
