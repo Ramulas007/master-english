@@ -11,12 +11,22 @@ export interface SessionClaims {
   expiresAt: number;
 }
 
+export class SessionConfigurationError extends Error {
+  constructor() {
+    super('Server authentication is not configured. Please contact the site administrator.');
+  }
+}
+
 function getSessionSecret(): string {
   const secret = process.env.SESSION_SECRET;
   if (!secret || Buffer.byteLength(secret) < 32) {
-    throw new Error('SESSION_SECRET must contain at least 32 bytes.');
+    throw new SessionConfigurationError();
   }
   return secret;
+}
+
+export function assertSessionSecretConfigured(): void {
+  getSessionSecret();
 }
 
 function encode(value: string): string {

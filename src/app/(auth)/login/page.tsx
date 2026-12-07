@@ -52,8 +52,8 @@ function LoginFormContent() {
     try {
       await loginDemoStudent();
       router.push(nextUrl);
-    } catch {
-      setError('Failed to login demo student.');
+    } catch (loginError) {
+      setError(loginError instanceof Error ? loginError.message : 'Failed to login demo student.');
       setLoading(false);
     }
   };
@@ -64,8 +64,8 @@ function LoginFormContent() {
     try {
       await loginDemoAdmin();
       router.push('/admin');
-    } catch {
-      setError('Failed to login demo admin.');
+    } catch (loginError) {
+      setError(loginError instanceof Error ? loginError.message : 'Failed to login demo admin.');
       setLoading(false);
     }
   };
@@ -92,13 +92,13 @@ function LoginFormContent() {
         <div className="flex items-center justify-between text-[11px] font-bold text-muted-foreground">
           <span className="flex items-center gap-1.5">
             <Sparkles className="h-3.5 w-3.5 text-primary" />
-            Prototype 1-Click Access
+            Student demo access
           </span>
           <Badge variant="secondary" className="text-[9px] py-0 px-1 font-semibold">
             Demo Mode
           </Badge>
         </div>
-        <div className="grid grid-cols-2 gap-2">
+        <div className={`grid gap-2 ${process.env.NODE_ENV === 'production' ? 'grid-cols-1' : 'grid-cols-2'}`}>
           <Button
             type="button"
             variant="outline"
@@ -109,17 +109,22 @@ function LoginFormContent() {
           >
             Demo Student
           </Button>
-          <Button
-            type="button"
-            variant="outline"
-            size="sm"
-            onClick={handleDemoAdminLogin}
-            disabled={loading}
-            className="text-xs font-bold justify-center hover:border-primary/50"
-          >
-            Demo Admin
-          </Button>
+          {process.env.NODE_ENV !== 'production' && (
+            <Button
+              type="button"
+              variant="outline"
+              size="sm"
+              onClick={handleDemoAdminLogin}
+              disabled={loading}
+              className="text-xs font-bold justify-center hover:border-primary/50"
+            >
+              Demo Admin
+            </Button>
+          )}
         </div>
+        <p className="text-[11px] text-muted-foreground">
+          Demo student credentials: student@masterenglish.com / password123
+        </p>
       </div>
 
       <div className="relative flex items-center justify-center">

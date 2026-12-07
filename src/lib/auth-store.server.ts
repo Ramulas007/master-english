@@ -30,11 +30,49 @@ const storePath = path.join(process.cwd(), 'data', 'auth', 'users.json');
 const passwordIterations = 310_000;
 let writeQueue: Promise<void> = Promise.resolve();
 
+interface AuthUserDatabaseRow extends Record<string, unknown> {
+  user_data: UserAccount;
+  password_hash: string | null;
+}
+
+interface AuthTransactionDatabaseRow extends Record<string, unknown> {
+  transaction_data: PaymentTransaction;
+}
+
 function isNodeError(error: unknown, code: string): boolean {
   return error instanceof Error && 'code' in error && error.code === code;
 }
 
+function usesNetlifyDatabase(): boolean {
+  return Boolean(process.env.NETLIFY_DB_URL);
+}
+
+async function getNetlifyDatabase() {
+  const { getDatabase } = await import('@netlify/database');
+  return getDatabase();
+}
+
+function mapDatabaseStore(
+  users: AuthUserDatabaseRow[],
+  transactions: AuthTransactionDatabaseRow[],
+): AuthStore {
+  return {
+    users: users.map((row) => ({ user: row.user_data, passwordHash: row.password_hash })),
+    transactions: transactions.map((row) => row.transaction_data),
+  };
+}
+
+async function readNetlifyStore(): Promise<AuthStore> {
+  const database = await getNetlifyDatabase();
+  const [users, transactions] = await Promise.all([
+    database.sql<AuthUserDatabaseRow>`SELECT user_data, password_hash FROM academy_auth_users`,
+    database.sql<AuthTransactionDatabaseRow>`SELECT transaction_data FROM academy_auth_transactions`,
+  ]);
+  return mapDatabaseStore(users, transactions);
+}
+
 async function readStore(): Promise<AuthStore> {
+  if (usesNetlifyDatabase()) return readNetlifyStore();
   try {
     const contents = await readFile(storePath, 'utf8');
     const data = JSON.parse(contents) as Partial<AuthStore>;
@@ -49,6 +87,9 @@ async function readStore(): Promise<AuthStore> {
 }
 
 async function writeStore(store: AuthStore): Promise<void> {
+  if (usesNetlifyDatabase()) {
+    throw new Error('Netlify account data must be written within a database transaction.');
+  }
   const directory = path.dirname(storePath);
   await mkdir(directory, { recursive: true });
   const temporaryPath = `${storePath}.${randomUUID()}.tmp`;
@@ -56,7 +97,53 @@ async function writeStore(store: AuthStore): Promise<void> {
   await rename(temporaryPath, storePath);
 }
 
+async function updateNetlifyStore<T>(update: (store: AuthStore) => T | Promise<T>): Promise<T> {
+  const database = await getNetlifyDatabase();
+  const client = await database.pool.connect();
+  try {
+    await client.query('BEGIN');
+    await client.query("SELECT pg_advisory_xact_lock(hashtext('master-english-auth-store')::bigint)");
+    const [users, transactions] = await Promise.all([
+      client.query<AuthUserDatabaseRow>('SELECT user_data, password_hash FROM academy_auth_users'),
+      client.query<AuthTransactionDatabaseRow>('SELECT transaction_data FROM academy_auth_transactions'),
+    ]);
+    const store = mapDatabaseStore(users.rows, transactions.rows);
+    const result = await update(store);
+
+    await client.query('DELETE FROM academy_auth_transactions');
+    await client.query('DELETE FROM academy_auth_users');
+    for (const account of store.users) {
+      await client.query(
+        `INSERT INTO academy_auth_users (id, email_normalized, phone_normalized, password_hash, user_data)
+         VALUES ($1, $2, $3, $4, $5::jsonb)`,
+        [
+          account.user.id,
+          normalizeIdentifier(account.user.email),
+          account.user.phone ? normalizeIdentifier(account.user.phone) : null,
+          account.passwordHash,
+          JSON.stringify(account.user),
+        ],
+      );
+    }
+    for (const transaction of store.transactions) {
+      await client.query(
+        `INSERT INTO academy_auth_transactions (id, user_id, transaction_data)
+         VALUES ($1, $2, $3::jsonb)`,
+        [transaction.id, transaction.userId, JSON.stringify(transaction)],
+      );
+    }
+    await client.query('COMMIT');
+    return result;
+  } catch (error) {
+    await client.query('ROLLBACK');
+    throw error;
+  } finally {
+    client.release();
+  }
+}
+
 async function updateStore<T>(update: (store: AuthStore) => T | Promise<T>): Promise<T> {
+  if (usesNetlifyDatabase()) return updateNetlifyStore(update);
   const previous = writeQueue;
   let release: () => void = () => {};
   writeQueue = new Promise<void>((resolve) => {
@@ -143,6 +230,9 @@ function validateIdentity(identifier: string): { email: string; phone?: string }
 }
 
 function ensureUniqueIdentity(store: AuthStore, identity: { email: string; phone?: string }): void {
+  if (identity.email === 'student@masterenglish.com' || identity.email === 'admin@masterenglish.com') {
+    throw new AuthError('This email address is reserved for demo access.', 409);
+  }
   const duplicate = store.users.some(
     ({ user }) =>
       user.email.toLowerCase() === identity.email.toLowerCase() ||
@@ -219,20 +309,24 @@ export async function getStoredUser(userId: string): Promise<UserAccount | null>
 }
 
 export async function getOrCreateDemoUser(role: 'student' | 'admin'): Promise<UserAccount> {
-  if (process.env.NODE_ENV === 'production') {
-    throw new AuthError('Demo sign-in is disabled in production.', 404);
+  if (process.env.NODE_ENV === 'production' && role === 'admin') {
+    throw new AuthError('Demo admin sign-in is disabled in production.', 404);
   }
   const id = role === 'admin' ? 'usr_demo_admin' : 'usr_demo_student';
-  return updateStore((store) => {
+  return updateStore(async (store) => {
     const existing = store.users.find(({ user }) => user.id === id);
-    if (existing) return publicUser(existing);
+    if (existing) {
+      if (!existing.passwordHash) {
+        existing.passwordHash = await hashPassword(role === 'student' ? 'password123' : 'admin123');
+      }
+      return publicUser(existing);
+    }
     const now = new Date().toISOString();
     const user: UserAccount = role === 'admin'
       ? {
         id,
         name: 'Editorial Admin',
         email: 'admin@masterenglish.com',
-        phone: '+8801800000000',
         role: 'admin',
         accountStatus: 'active',
         subscriptionPlan: 'pro',
@@ -246,7 +340,6 @@ export async function getOrCreateDemoUser(role: 'student' | 'admin'): Promise<Us
         id,
         name: 'Rahim Ahmed',
         email: 'student@masterenglish.com',
-        phone: '+8801700000000',
         role: 'student',
         accountStatus: 'active',
         subscriptionPlan: 'academy',
@@ -259,7 +352,10 @@ export async function getOrCreateDemoUser(role: 'student' | 'admin'): Promise<Us
         createdAt: now,
         updatedAt: now,
       };
-    store.users.push({ user, passwordHash: null });
+    store.users.push({
+      user,
+      passwordHash: await hashPassword(role === 'student' ? 'password123' : 'admin123'),
+    });
     return user;
   });
 }

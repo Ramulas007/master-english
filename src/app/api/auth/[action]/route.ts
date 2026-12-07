@@ -9,8 +9,10 @@ import {
   processDemoPayment,
 } from '@/lib/auth-store.server';
 import {
+  assertSessionSecretConfigured,
   clearSessionCookie,
   getSessionFromRequest,
+  SessionConfigurationError,
   setSessionCookie,
 } from '@/lib/session.server';
 
@@ -28,6 +30,9 @@ async function readBody(request: Request): Promise<Record<string, unknown>> {
 }
 
 function authError(error: unknown): NextResponse {
+  if (error instanceof SessionConfigurationError) {
+    return NextResponse.json({ error: error.message }, { status: 503 });
+  }
   if (error instanceof AuthError) {
     return NextResponse.json({ error: error.message, code: error.code }, { status: error.status });
   }
@@ -74,6 +79,9 @@ export async function POST(
       clearSessionCookie(response);
       return response;
     }
+    if (['login', 'signup', 'legacy-migrate', 'demo', 'payment'].includes(action)) {
+      assertSessionSecretConfigured();
+    }
 
     const body = await readBody(request);
     if (action === 'login') {
@@ -108,11 +116,11 @@ export async function POST(
     }
 
     if (action === 'demo') {
-      if (process.env.NODE_ENV === 'production') {
-        return NextResponse.json({ error: 'Demo sign-in is disabled in production.' }, { status: 404 });
-      }
       if (body.role !== 'student' && body.role !== 'admin') {
         throw new AuthError('Select a valid demo role.', 400);
+      }
+      if (process.env.NODE_ENV === 'production' && body.role === 'admin') {
+        return NextResponse.json({ error: 'Demo admin sign-in is disabled in production.' }, { status: 404 });
       }
       const user = await getOrCreateDemoUser(body.role);
       return authenticatedResponse(user, { user });
