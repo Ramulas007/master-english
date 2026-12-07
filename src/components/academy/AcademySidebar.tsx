@@ -15,6 +15,7 @@ import {
   User,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import { isLiveExamRoute } from '@/lib/exam-routes';
 
 export function AcademySidebar() {
   const pathname = usePathname();
@@ -31,12 +32,10 @@ export function AcademySidebar() {
     { label: 'Profile', href: '/profile', icon: User },
   ];
 
-  // Suppress navigation on live exam screen for zero distraction
-  const isLiveExam = pathname.includes('/exams/') && pathname.split('/').length > 2 && !pathname.endsWith('/exams');
-  if (isLiveExam) return null;
+  if (isLiveExamRoute(pathname)) return null;
 
   return (
-    <nav className="hidden lg:block w-full border-b border-border bg-card/60 backdrop-blur-xs">
+    <nav aria-label="Academy navigation" className="hidden lg:block w-full border-b border-border bg-card/60 backdrop-blur-xs">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center gap-1 overflow-x-auto py-2 scrollbar-none">
           {navLinks.map((item) => {
@@ -49,6 +48,7 @@ export function AcademySidebar() {
               <Link
                 key={item.href}
                 href={item.href}
+                aria-current={isActive ? 'page' : undefined}
                 className={cn(
                   'flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold transition-all shrink-0',
                   isActive

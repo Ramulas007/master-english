@@ -5,21 +5,62 @@ import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { ChevronLeft, BookOpen, ArrowRight, Dumbbell } from 'lucide-react';
 import { TOPICS, SAMPLE_LESSONS, QUESTIONS } from '@/lib/mock-data';
+import type { Lesson } from '@/lib/types';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Progress } from '@/components/ui/progress';
 import { InteractiveQuestionCard } from '@/components/quiz/InteractiveQuestionCard';
+import { getStoredMastery } from '@/lib/store';
 
 export default function LessonPlayerPage() {
   const params = useParams();
   const topicId = params.topicId as string;
 
-  const topic = TOPICS.find((t) => t.slug === topicId || t.id === topicId) || TOPICS[0];
-  const lesson = SAMPLE_LESSONS[topic.id] || SAMPLE_LESSONS['subject-verb-agreement'];
+  const topic = TOPICS.find((t) => t.slug === topicId || t.id === topicId);
+  const topicQuestions = topic ? QUESTIONS.filter((q) => q.topicId === topic.id) : [];
+  const authoredLesson = topic ? SAMPLE_LESSONS[topic.id] : undefined;
+  const lesson: Lesson | undefined = topic
+    ? authoredLesson ?? {
+      id: `topic-overview-${topic.id}`,
+      topicId: topic.id,
+      title: `${topic.title} Overview`,
+      bengaliTitle: topic.bengaliTitle,
+      sequence: 1,
+      estMinutes: 3,
+      sections: [
+        {
+          id: 'topic-overview',
+          type: 'rule',
+          title: 'Topic overview',
+          content: topic.description,
+        },
+        ...(topicQuestions[0]
+          ? [{
+            id: 'topic-quick-check',
+            type: 'quick-check' as const,
+            title: 'Quick Check',
+            checkQuestion: topicQuestions[0],
+          }]
+          : []),
+      ],
+    }
+    : undefined;
+  const [mastery] = React.useState<Record<string, number>>(getStoredMastery);
 
-  // Topic questions for quick check
-  const topicQuestions = QUESTIONS.filter((q) => q.topicId === topic.id);
-  const sampleQuestion = topicQuestions[0] || QUESTIONS[0];
+  if (!topic || !lesson) {
+    return (
+      <div className="mx-auto max-w-2xl px-4 py-10">
+        <Card className="space-y-3 p-6 text-center">
+          <h1 className="text-xl font-bold text-foreground">Lesson not found</h1>
+          <p className="text-sm text-muted-foreground">This topic is unavailable. Choose a lesson from the topic list.</p>
+          <Button asChild className="mx-auto">
+            <Link href="/learn">Browse all topics</Link>
+          </Button>
+        </Card>
+      </div>
+    );
+  }
+
+  const topicMastery = mastery[topic.id];
 
   return (
     <div className="max-w-3xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
@@ -52,13 +93,16 @@ export default function LessonPlayerPage() {
         {lesson.bengaliTitle && (
           <p className="text-sm text-primary font-serif">{lesson.bengaliTitle}</p>
         )}
-        <div className="pt-2">
-          <div className="flex justify-between text-xs font-semibold text-muted-foreground mb-1">
-            <span>Lesson Progress</span>
-            <span>72%</span>
-          </div>
-          <Progress value={72} indicatorColor="bg-primary" />
-        </div>
+        {!authoredLesson && (
+          <p role="status" className="rounded-lg border border-amber-500/20 bg-amber-500/10 p-3 text-xs font-medium text-amber-800 dark:text-amber-300">
+            A full lesson is being prepared. Start with this topic overview and quick check.
+          </p>
+        )}
+        <p className="pt-2 text-xs text-muted-foreground">
+          {topicMastery === undefined
+            ? 'Practice mastery is not measured yet. Try the topic practice after this lesson.'
+            : `Current practice mastery: ${topicMastery}%`}
+        </p>
       </div>
 
       {/* Content Units: Atomic Rules & Interactive Checks (Section 9 & 10) */}
@@ -109,7 +153,7 @@ export default function LessonPlayerPage() {
             );
           }
 
-          if (section.type === 'quick-check') {
+          if (section.type === 'quick-check' && section.checkQuestion) {
             return (
               <div key={section.id} className="space-y-3 pt-2">
                 <div className="flex items-center gap-2">
@@ -119,7 +163,7 @@ export default function LessonPlayerPage() {
                   </h3>
                 </div>
                 <InteractiveQuestionCard
-                  question={section.checkQuestion || sampleQuestion}
+                  question={section.checkQuestion}
                   showNextButton={false}
                 />
               </div>

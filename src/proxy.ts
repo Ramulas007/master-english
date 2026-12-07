@@ -1,7 +1,6 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
-
-const SESSION_COOKIE_NAME = 'master_english_session';
+import { SESSION_COOKIE_NAME, verifySessionToken } from '@/lib/session.server';
 
 // Protected Academy Route Prefixes
 const ACADEMY_ROUTES = [
@@ -19,27 +18,9 @@ const ACADEMY_ROUTES = [
 // Guest-Only Auth Routes
 const AUTH_ROUTES = ['/login', '/signup'];
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
-  const sessionCookie = request.cookies.get(SESSION_COOKIE_NAME)?.value;
-
-  // Parse compact session cookie payload: userId:role:onboardingStatus
-  let session: { userId: string; role: string; onboardingStatus: string } | null = null;
-  if (sessionCookie) {
-    try {
-      const decoded = decodeURIComponent(sessionCookie);
-      const parts = decoded.split(':');
-      if (parts.length >= 3) {
-        session = {
-          userId: parts[0],
-          role: parts[1],
-          onboardingStatus: parts[2],
-        };
-      }
-    } catch {
-      session = null;
-    }
-  }
+  const session = verifySessionToken(request.cookies.get(SESSION_COOKIE_NAME)?.value);
 
   // 1. Admin CMS Route Authorization Gate
   if (pathname.startsWith('/admin')) {
@@ -60,13 +41,15 @@ export function middleware(request: NextRequest) {
     if (!session) {
       // Unauthenticated visitor attempting to access Academy -> redirect to login with restore path
       const loginUrl = new URL('/login', request.url);
-      loginUrl.searchParams.set('next', pathname);
+      loginUrl.searchParams.set('next', `${pathname}${request.nextUrl.search}`);
       return NextResponse.redirect(loginUrl);
     }
 
     // Authenticated user with incomplete onboarding -> redirect to onboarding wizard
-    if (session.onboardingStatus === 'not_started' && pathname !== '/onboarding') {
-      return NextResponse.redirect(new URL('/onboarding', request.url));
+    if (session.onboardingStatus !== 'completed' && pathname !== '/onboarding') {
+      const onboardingUrl = new URL('/onboarding', request.url);
+      onboardingUrl.searchParams.set('returnTo', `${pathname}${request.nextUrl.search}`);
+      return NextResponse.redirect(onboardingUrl);
     }
 
     return NextResponse.next();
@@ -83,7 +66,7 @@ export function middleware(request: NextRequest) {
   // 4. Guest-Only Auth Routes (Login / Signup)
   const isAuthRoute = AUTH_ROUTES.some((route) => pathname === route || pathname.startsWith(`${route}/`));
   if (isAuthRoute && session) {
-    if (session.onboardingStatus === 'not_started') {
+    if (session.onboardingStatus !== 'completed') {
       return NextResponse.redirect(new URL('/onboarding', request.url));
     }
     return NextResponse.redirect(new URL('/dashboard', request.url));

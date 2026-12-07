@@ -1,0 +1,340 @@
+[
+  {
+    "id": 6767,
+    "serial": "DANGLING-0001",
+    "topicSerial": 1,
+    "topic": "Dangling Modifier",
+    "question": "——, a deer leapt out in front of me.",
+    "options": [
+      "While driving down the road",
+      "While I was driving down the road",
+      "I was driving down the road",
+      "Driving down the road"
+    ]
+  },
+  {
+    "id": 6768,
+    "serial": "DANGLING-0002",
+    "topicSerial": 2,
+    "topic": "Dangling Modifier",
+    "question": "According to the conditions of my scholarship, after finishing my degree, --.",
+    "options": [
+      "my education will be employed by the university",
+      "the university will give me employment",
+      "employment will be given by to me by the university",
+      "the university will employ me"
+    ]
+  },
+  {
+    "id": 6769,
+    "serial": "DANGLING-0003",
+    "topicSerial": 3,
+    "topic": "Dangling Modifier",
+    "question": "After seeing the movie, ——. After watching the movie ‘Centennial’, ——.",
+    "options": [
+      "the book was read by many people",
+      "the book made many people want to read it",
+      "many people wanted to read the book",
+      "the reading of the book interested many people"
+    ]
+  },
+  {
+    "id": 6770,
+    "serial": "DANGLING-0004",
+    "topicSerial": 4,
+    "topic": "Dangling Modifier",
+    "question": "Worn out by a long walk, she painted. Here ‘worn out’ is a —",
+    "options": [
+      "dangling participle",
+      "present participle",
+      "adjective complement",
+      "adverb"
+    ]
+  },
+  {
+    "id": 6771,
+    "serial": "DANGLING-0005",
+    "topicSerial": 5,
+    "topic": "Dangling Modifier",
+    "question": "‘Climbing up a tree, 1 saw a grey monkey.’ — who was climbing up the tree?",
+    "options": [
+      "a monkey",
+      "the speaker",
+      "somebody else",
+      "none"
+    ]
+  },
+  {
+    "id": 6772,
+    "serial": "DANGLING-0006",
+    "topicSerial": 6,
+    "topic": "Dangling Modifier",
+    "question": "While going to class, -------.",
+    "options": [
+      "the dog bit me",
+      "dog bit me",
+      "a dog bit me",
+      "I was bitten by a dog"
+    ]
+  },
+  {
+    "id": 6773,
+    "serial": "DANGLING-0007",
+    "topicSerial": 7,
+    "topic": "Dangling Modifier",
+    "question": "-—-, the passer-by took a nap.",
+    "options": [
+      "Be tired and exhausted",
+      "Having tired and exhausted",
+      "After having tired and exhausted",
+      "Tired and exhausted"
+    ]
+  },
+  {
+    "id": 6774,
+    "serial": "DANGLING-0008",
+    "topicSerial": 8,
+    "topic": "Dangling Modifier",
+    "question": "While biking home before the storm, ---------------.",
+    "options": [
+      "the bicycle of Jahan broke down",
+      "Jahan had an accident",
+      "it happened that Jahan’s bike broke down",
+      "the storm caught Jahan"
+    ]
+  },
+  {
+    "id": 6775,
+    "serial": "DANGLING-0009",
+    "topicSerial": 9,
+    "topic": "Dangling Modifier",
+    "question": "——, the seeds of the Kentucky coffee plant are poisonous. মূল বইয়ে Unless আছে",
+    "options": [
+      "Until they have been cooked",
+      "Cooking them",
+      "Cooked until",
+      "Being cooked"
+    ]
+  },
+  {
+    "id": 6776,
+    "serial": "DANGLING-0010",
+    "topicSerial": 10,
+    "topic": "Dangling Modifier",
+    "question": "Hanging on the wall, ————",
+    "options": [
+      "was there a photograph of my mother",
+      "was a photograph of my mother",
+      "a photograph of my mother was",
+      "a photograph of my mother I saw"
+    ]
+  },
+  {
+    "id": 6777,
+    "serial": "DANGLING-0011",
+    "topicSerial": 11,
+    "topic": "Dangling Modifier",
+    "question": "Plunging into water, ++",
+    "options": [
+      "the drowning child was rescued",
+      "the drowning child will be rescued",
+      "the child has been rescued",
+      "he rescued the drowning child"
+    ]
+  },
+  {
+    "id": 6778,
+    "serial": "DANGLING-0012",
+    "topicSerial": 12,
+    "topic": "Dangling Modifier",
+    "question": "Which one is correct?",
+    "options": [
+      "Having finished the assignment, the TV was turned on",
+      "After reading the original study, the article remains unconvincing",
+      "Relieved of your responsibilities at work, your home should be a place to relax",
+      "Having finished the assignment, I turned on the TV"
+    ]
+  },
+  {
+    "id": 6779,
+    "serial": "DANGLING-0013",
+    "topicSerial": 13,
+    "topic": "Dangling Modifier",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Walking in the park, he was bitten by a snake",
+      "Walking in the park, a snake bit him",
+      "Walking in the park, he bit a snake",
+      "Walking in the park, a snake was bit him"
+    ]
+  },
+  {
+    "id": 6780,
+    "serial": "DANGLING-0014",
+    "topicSerial": 14,
+    "topic": "Dangling Modifier",
+    "question": "Choose the correct sentence. লোকটা নৌকা থেকে লাফ দেয়ার পর হাঙ্গরের কামড় খেল of এর স্থলে out of হবে",
+    "options": [
+      "After jumping of a boat, the shark bit the man",
+      "After jumping of a boat, the shark bite the man",
+      "After jumping of a boat, the man was bitten by a shark",
+      "After jumping of a boat, the man bite the shark"
+    ]
+  },
+  {
+    "id": 6781,
+    "serial": "DANGLING-0015",
+    "topicSerial": 15,
+    "topic": "Dangling Modifier",
+    "question": "No confusion of the grammatical subject occurs in. তরুণ ও অনভিজ্ঞ হওয়ায় আমি কাজটা সহজ ভেবে ছিলাম",
+    "options": [
+      "Young and inexperienced, the task seemed easy to me",
+      "Young and inexperienced, it seemed to be an easy task",
+      "Young and inexperienced, I thought the task easy",
+      "Young and inexperienced, it was an easy task for me"
+    ]
+  },
+  {
+    "id": 6782,
+    "serial": "DANGLING-0016",
+    "topicSerial": 16,
+    "topic": "Dangling Modifier",
+    "question": "Which of the following sentence is correct? সংবাদটি শুনে আমি খুশি হয়েছিলাম",
+    "options": [
+      "Hearing the good news, I was happy",
+      "Hearing the good news, happiness was mine",
+      "Hearing the good news, happy I was",
+      "Hearing the good news, mine was happiness"
+    ]
+  },
+  {
+    "id": 6783,
+    "serial": "DANGLING-0017",
+    "topicSerial": 17,
+    "topic": "Dangling Modifier",
+    "question": "Walking through the forest, ————. পথিকটি বনের মধ্য দিয়ে হাঁটতে গাছের উপরে চাঁদ দেখতে পেল",
+    "options": [
+      "the path of the traveller was moonlit",
+      "the traveller saw the moon above the trees",
+      "the moon lit up the leaves of the trees",
+      "the moon appeared like a luminous ball"
+    ]
+  },
+  {
+    "id": 6784,
+    "serial": "DANGLING-0018",
+    "topicSerial": 18,
+    "topic": "Dangling Modifier",
+    "question": "Choose the correct sentence —",
+    "options": [
+      "Having arrived late for practice, a written excuse was needed",
+      "Having arrived late for practice, the team captain needed a written excuse",
+      "Having arrived late for practice, need the excuse the captain",
+      "Having arrived later for practice, an application was needed"
+    ]
+  },
+  {
+    "id": 6785,
+    "serial": "DANGLING-0019",
+    "topicSerial": 19,
+    "topic": "Dangling Modifier",
+    "question": "Find out the correct sentence.",
+    "options": [
+      "Crossing the street, a car almost struck us",
+      "As we crossed the street, a car almost struck us",
+      "A car almost struck us, crossing the street",
+      "Having crossed the street, a car almost struck us"
+    ]
+  },
+  {
+    "id": 6786,
+    "serial": "DANGLING-0020",
+    "topicSerial": 20,
+    "topic": "Dangling Modifier",
+    "question": "Which is the correct sentence?",
+    "options": [
+      "He was bitten by a snake when walking in the garden",
+      "Walking in the garden, a snake bite him",
+      "He was bitten by a snake while walking in the garden",
+      "While he was walking in the garden, a snake had bitten him"
+    ]
+  },
+  {
+    "id": 6787,
+    "serial": "DANGLING-0021",
+    "topicSerial": 21,
+    "topic": "Dangling Modifier",
+    "question": "Having been served lunch — The sentence is incomplete. Choose on which best completes the sentence.",
+    "options": [
+      "the problem was discussed by the members of the committee",
+      "the committee members discussed the problem",
+      "it was discussed the committee members the problem",
+      "a discussion of the problem was made by the members of the committee"
+    ]
+  },
+  {
+    "id": 6788,
+    "serial": "DANGLING-0022",
+    "topicSerial": 22,
+    "topic": "Dangling Modifier",
+    "question": "Which sentence is correct?",
+    "options": [
+      "Not looking where he was going, a car hit him",
+      "Not looking where he was going, a car had hit him",
+      "Not looking where he was going, he was hitted by a car",
+      "Not looking where he was going, he was hit by a car"
+    ]
+  },
+  {
+    "id": 6789,
+    "serial": "DANGLING-0023",
+    "topicSerial": 23,
+    "topic": "Dangling Modifier",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Flying outside the window, he grabbed the papers",
+      "Flying out of the window, he grabbed the papers",
+      "Flying out the window, the papers were grabbed by him",
+      "Flying out the window, the papers grabbed by him"
+    ]
+  },
+  {
+    "id": 6790,
+    "serial": "DANGLING-0024",
+    "topicSerial": 24,
+    "topic": "Dangling Modifier",
+    "question": "Find out the correct sentence.",
+    "options": [
+      "Knowing little algebra, it was difficult to solve the problem",
+      "Knowing little algebra, the problem was difficult to solve",
+      "Knowing little algebra, I found it difficult to solve the problem",
+      "Knowing little algebra, solving the problem was difficult"
+    ]
+  },
+  {
+    "id": 6791,
+    "serial": "DANGLING-0025",
+    "topicSerial": 25,
+    "topic": "Dangling Modifier",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Being in haste, the door was left",
+      "Being in haste, she left the door open",
+      "Being in haste, the door was left open",
+      "Being in haste, the door was opened"
+    ]
+  },
+  {
+    "id": 6792,
+    "serial": "DANGLING-0027",
+    "topicSerial": 27,
+    "topic": "Dangling Modifier",
+    "question": "Smaller and flatter than an orange, ————.",
+    "options": [
+      "a tangerine is easy to peel and its sections separate readily",
+      "the peel of a tangerine is easily removed and its sections are readily separated",
+      "it’s easy to peel a tangerine and to separate its sections",
+      "to peel a tangerine is easy, and it sections can be readily separated"
+    ]
+  }
+]

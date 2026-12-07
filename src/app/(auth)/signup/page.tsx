@@ -8,11 +8,13 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Card } from '@/components/ui/card';
 import { registerUser } from '@/lib/auth';
+import { getSafeInternalPath } from '@/lib/navigation';
 
 function SignupFormContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const targetExamParam = searchParams.get('targetExam') || '';
+  const returnTo = getSafeInternalPath(searchParams.get('next'));
 
   const [name, setName] = React.useState('');
   const [identifier, setIdentifier] = React.useState('');
@@ -25,8 +27,8 @@ function SignupFormContent() {
     e.preventDefault();
     setError(null);
 
-    if (password.length < 6) {
-      setError('Password must be at least 6 characters.');
+    if (password.length < 8) {
+      setError('Password must be at least 8 characters.');
       return;
     }
 
@@ -46,8 +48,11 @@ function SignupFormContent() {
       }
 
       // Automatically route to Onboarding wizard
-      const query = targetExamParam ? `?targetExam=${targetExamParam}` : '';
-      router.push(`/onboarding${query}`);
+      const onboardingParams = new URLSearchParams();
+      if (targetExamParam) onboardingParams.set('targetExam', targetExamParam);
+      if (returnTo !== '/dashboard') onboardingParams.set('returnTo', returnTo);
+      const query = onboardingParams.toString();
+      router.push(`/onboarding${query ? `?${query}` : ''}`);
     } catch {
       setError('An error occurred during registration. Please try again.');
       setLoading(false);
@@ -153,7 +158,10 @@ function SignupFormContent() {
 
       <div className="pt-2 text-center text-xs text-muted-foreground border-t border-border/60">
         Already have an account?{' '}
-        <Link href="/login" className="font-bold text-primary hover:underline">
+        <Link
+          href={searchParams.get('next') ? `/login?next=${encodeURIComponent(searchParams.get('next') || '')}` : '/login'}
+          className="font-bold text-primary hover:underline"
+        >
           Sign In
         </Link>
       </div>

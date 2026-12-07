@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "serial": "POS-0001",
+    "topicSerial": 1,
+    "topic": "Parts of Speech",
+    "question": "He is a man of —.",
+    "options": [
+      "parts",
+      "parting",
+      "parted",
+      "part"
+    ]
+  },
+  {
+    "id": 2,
+    "serial": "POS-0002",
+    "topicSerial": 2,
+    "topic": "Parts of Speech",
+    "question": "‘Man of parts’ means —",
+    "options": [
+      "honest",
+      "sincere",
+      "talented",
+      "worthless"
+    ]
+  },
+  {
+    "id": 3,
+    "serial": "POS-0003",
+    "topicSerial": 3,
+    "topic": "Parts of Speech",
+    "question": "There are — parts of speech in English. The number of parts of speech in English Grammar is —",
+    "options": [
+      "five",
+      "eight",
+      "seven",
+      "six"
+    ]
+  },
+  {
+    "id": 4,
+    "serial": "POS-0004",
+    "topicSerial": 4,
+    "topic": "Parts of Speech",
+    "question": "Parts of speech কত প্রকার?",
+    "options": [
+      "two",
+      "eight",
+      "three",
+      "five"
+    ]
+  },
+  {
+    "id": 5,
+    "serial": "POS-0005",
+    "topicSerial": 5,
+    "topic": "Parts of Speech",
+    "question": "ইংরেজি ব্যাকরণে Adverb কে বাংলায় কী বলে-",
+    "options": [
+      "নাম বিশেষণ",
+      "ভাব বিশেষণ",
+      "সমুচ্চয়ী অব্যয়",
+      "নামপদ"
+    ]
+  }
+]

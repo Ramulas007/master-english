@@ -1,0 +1,4097 @@
+[
+  {
+    "id": 6,
+    "serial": "NOUN-0001",
+    "topicSerial": 1,
+    "topic": "Noun",
+    "question": "The word ‘Adjective’ is a/an — The word ‘noun’ is a —",
+    "options": [
+      "Pronoun",
+      "Noun",
+      "Verb",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 7,
+    "serial": "NOUN-0002",
+    "topicSerial": 2,
+    "topic": "Noun",
+    "question": "An antonym of ‘Abstract’ is-",
+    "options": [
+      "Abuse",
+      "Concrete",
+      "Abstruse",
+      "Refrain"
+    ]
+  },
+  {
+    "id": 8,
+    "serial": "NOUN-0003",
+    "topicSerial": 3,
+    "topic": "Noun",
+    "question": "Noun কত প্রকার?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ]
+  },
+  {
+    "id": 9,
+    "serial": "NOUN-0004",
+    "topicSerial": 4,
+    "topic": "Noun",
+    "question": "কোনটি parts of speech নয়?",
+    "options": [
+      "noun",
+      "pronoun",
+      "gerund",
+      "verb"
+    ]
+  },
+  {
+    "id": 10,
+    "serial": "NOUN-0005",
+    "topicSerial": 5,
+    "topic": "Noun",
+    "question": "The name of one particular person, thing or place is called:",
+    "options": [
+      "A collective noun",
+      "A material noun",
+      "A proper noun",
+      "A common noun"
+    ]
+  },
+  {
+    "id": 11,
+    "serial": "NOUN-0006",
+    "topicSerial": 6,
+    "topic": "Noun",
+    "question": "What kind of noun is ‘Dhaka’?",
+    "options": [
+      "Proper",
+      "Common",
+      "Collective",
+      "Material"
+    ]
+  },
+  {
+    "id": 12,
+    "serial": "NOUN-0007",
+    "topicSerial": 7,
+    "topic": "Noun",
+    "question": "Which of the following is proper noun?",
+    "options": [
+      "Rabindranath",
+      "Car",
+      "Rain",
+      "Fast"
+    ]
+  },
+  {
+    "id": 13,
+    "serial": "NOUN-0008",
+    "topicSerial": 8,
+    "topic": "Noun",
+    "question": "The Padma is a river. Choose the correct parts of speech of the underlined word.",
+    "options": [
+      "Collective noun",
+      "Pronoun",
+      "Abstract noun",
+      "Proper noun"
+    ]
+  },
+  {
+    "id": 14,
+    "serial": "NOUN-0009",
+    "topicSerial": 9,
+    "topic": "Noun",
+    "question": "A noun that names a general class of person, place or things is a—",
+    "options": [
+      "proper noun",
+      "general noun",
+      "perfect noun",
+      "common noun"
+    ]
+  },
+  {
+    "id": 15,
+    "serial": "NOUN-0010",
+    "topicSerial": 10,
+    "topic": "Noun",
+    "question": "What kind of noun is ‘river’?",
+    "options": [
+      "Material",
+      "Collective",
+      "Proper",
+      "Common"
+    ]
+  },
+  {
+    "id": 16,
+    "serial": "NOUN-0011",
+    "topicSerial": 11,
+    "topic": "Noun",
+    "question": "What kind of noun is ‘man’?",
+    "options": [
+      "Proper",
+      "Common",
+      "Collective",
+      "Material"
+    ]
+  },
+  {
+    "id": 17,
+    "serial": "NOUN-0012",
+    "topicSerial": 12,
+    "topic": "Noun",
+    "question": "What kind of noun is 'Girl'? [10th BCS, HSTU (B) 08-09, SUST (B) 08-09, COU (B) 09-10, RU (F1) 11-12, IU (G) 12-13, BRUR (D) 14-15] 'Anita is a good girl.' বাক্য 'girl' শব্দটি-",
+    "options": [
+      "Proper noun",
+      "Common noun",
+      "Material noun",
+      "Collective noun"
+    ]
+  },
+  {
+    "id": 18,
+    "serial": "NOUN-0013",
+    "topicSerial": 13,
+    "topic": "Noun",
+    "question": "What kind of noun is ‘boy’? [NSI]",
+    "options": [
+      "Proper",
+      "Common",
+      "Abstract",
+      "Material"
+    ]
+  },
+  {
+    "id": 19,
+    "serial": "NOUN-0014",
+    "topicSerial": 14,
+    "topic": "Noun",
+    "question": "The elephant has great strength. এখানে elephant শব্দটি-",
+    "options": [
+      "proper noun",
+      "common noun",
+      "collective noun",
+      "material noun"
+    ]
+  },
+  {
+    "id": 20,
+    "serial": "NOUN-0015",
+    "topicSerial": 15,
+    "topic": "Noun",
+    "question": "I recognized your voice at once.",
+    "options": [
+      "Common",
+      "Proper",
+      "Collective",
+      "Abstract"
+    ]
+  },
+  {
+    "id": 21,
+    "serial": "NOUN-0016",
+    "topicSerial": 16,
+    "topic": "Noun",
+    "question": "Dhaka is a big city. এখানে Dhaka শব্দটি কোন প্রকারের noun?",
+    "options": [
+      "proper",
+      "common",
+      "collective",
+      "material"
+    ]
+  },
+  {
+    "id": 22,
+    "serial": "NOUN-0017",
+    "topicSerial": 17,
+    "topic": "Noun",
+    "question": "Dhaka is a big city. এখানে City শব্দটি কোন প্রকারের Noun?",
+    "options": [
+      "Proper",
+      "Common",
+      "Collective",
+      "Material"
+    ]
+  },
+  {
+    "id": 23,
+    "serial": "NOUN-0018",
+    "topicSerial": 18,
+    "topic": "Noun",
+    "question": "The poor are always unhappy. ‘The poor’ is — noun.",
+    "options": [
+      "Plural common",
+      "Plural proper",
+      "Collective",
+      "Material"
+    ]
+  },
+  {
+    "id": 24,
+    "serial": "NOUN-0019",
+    "topicSerial": 19,
+    "topic": "Noun",
+    "question": "I think – should pay more taxes. – should pay more taxes.",
+    "options": [
+      "the rich",
+      "the riches",
+      "rich",
+      "riches"
+    ]
+  },
+  {
+    "id": 25,
+    "serial": "NOUN-0020",
+    "topicSerial": 20,
+    "topic": "Noun",
+    "question": "The poor always honour the rich.",
+    "options": [
+      "noun",
+      "adjective",
+      "adverb",
+      "pronoun"
+    ]
+  },
+  {
+    "id": 26,
+    "serial": "NOUN-0021",
+    "topicSerial": 21,
+    "topic": "Noun",
+    "question": "What kind of noun is 'Cattle'? [10th BCS, RU 08-09, 09-10, 10-11, IU (B) 10-11, (H) 13-14, JnU (C) 10-11, COU (B) 13-14, JUST (F) 16-17]",
+    "options": [
+      "Proper",
+      "Common",
+      "Collective",
+      "Material"
+    ]
+  },
+  {
+    "id": 27,
+    "serial": "NOUN-0022",
+    "topicSerial": 22,
+    "topic": "Noun",
+    "question": "A herd of cattle is passing. The underlined word here is-",
+    "options": [
+      "adjective",
+      "common noun",
+      "collective noun",
+      "abstract noun"
+    ]
+  },
+  {
+    "id": 28,
+    "serial": "NOUN-0023",
+    "topicSerial": 23,
+    "topic": "Noun",
+    "question": "The word 'army' is a- Kamal did not join the army. Here the word 'Army' is",
+    "options": [
+      "abstract noun",
+      "common noun",
+      "collective noun",
+      "material noun"
+    ]
+  },
+  {
+    "id": 29,
+    "serial": "NOUN-0024",
+    "topicSerial": 24,
+    "topic": "Noun",
+    "question": "You must watch the fleet. Here 'fleet' is -",
+    "options": [
+      "an abstract noun",
+      "a proper noun",
+      "a collective noun",
+      "a material noun"
+    ]
+  },
+  {
+    "id": 30,
+    "serial": "NOUN-0025",
+    "topicSerial": 25,
+    "topic": "Noun",
+    "question": "‘Ali saw a flock of sheep.\" বাক্যে 'flock' শব্দটি কোন noun?",
+    "options": [
+      "Proper",
+      "Common",
+      "Collective",
+      "Abstract"
+    ]
+  },
+  {
+    "id": 31,
+    "serial": "NOUN-0026",
+    "topicSerial": 26,
+    "topic": "Noun",
+    "question": "What kind of noun is ‘family’?",
+    "options": [
+      "proper",
+      "common",
+      "collective",
+      "material"
+    ]
+  },
+  {
+    "id": 32,
+    "serial": "NOUN-0027",
+    "topicSerial": 27,
+    "topic": "Noun",
+    "question": "The crowd was very big. Which form of noun the underlined word is- The police dispersed the crowd. এখানে crowd শব্দটি কোন প্রকারের noun?",
+    "options": [
+      "Proper",
+      "Common",
+      "Collective",
+      "Abstract"
+    ]
+  },
+  {
+    "id": 33,
+    "serial": "NOUN-0028",
+    "topicSerial": 28,
+    "topic": "Noun",
+    "question": "I saw a — of cows in the field.",
+    "options": [
+      "group",
+      "herd",
+      "swarm",
+      "flock"
+    ]
+  },
+  {
+    "id": 34,
+    "serial": "NOUN-0029",
+    "topicSerial": 29,
+    "topic": "Noun",
+    "question": "A group of lions is called-",
+    "options": [
+      "a pack of lions",
+      "a pride of lions",
+      "a flock of lions",
+      "a colony of lions"
+    ]
+  },
+  {
+    "id": 35,
+    "serial": "NOUN-0030",
+    "topicSerial": 30,
+    "topic": "Noun",
+    "question": "Which collective noun is used to describe a number of sheep? What do you call a group of sheep?",
+    "options": [
+      "herd",
+      "gang",
+      "flock",
+      "pack"
+    ]
+  },
+  {
+    "id": 36,
+    "serial": "NOUN-0031",
+    "topicSerial": 31,
+    "topic": "Noun",
+    "question": "I saw a—of monkeys in the forest.",
+    "options": [
+      "group",
+      "herd",
+      "swarm",
+      "troop"
+    ]
+  },
+  {
+    "id": 37,
+    "serial": "NOUN-0032",
+    "topicSerial": 32,
+    "topic": "Noun",
+    "question": "Questions will be answered by a — of experts.",
+    "options": [
+      "panel",
+      "staff",
+      "bunch",
+      "band"
+    ]
+  },
+  {
+    "id": 38,
+    "serial": "NOUN-0033",
+    "topicSerial": 33,
+    "topic": "Noun",
+    "question": "What is the collective noun for a group of young partridges?",
+    "options": [
+      "gaggle",
+      "covey",
+      "flock",
+      "school"
+    ]
+  },
+  {
+    "id": 39,
+    "serial": "NOUN-0034",
+    "topicSerial": 34,
+    "topic": "Noun",
+    "question": "What is the collective noun for knives, forks, spoons, and other eating utensils?",
+    "options": [
+      "crockery",
+      "cutlery",
+      "weaponry",
+      "eatery"
+    ]
+  },
+  {
+    "id": 40,
+    "serial": "NOUN-0035",
+    "topicSerial": 35,
+    "topic": "Noun",
+    "question": "The committee — unable to agree on this question.",
+    "options": [
+      "is",
+      "was",
+      "were",
+      "none of those"
+    ]
+  },
+  {
+    "id": 41,
+    "serial": "NOUN-0036",
+    "topicSerial": 36,
+    "topic": "Noun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The jury are arguing among themselves",
+      "The jury is arguing among themselves",
+      "The jury has argued among themselves",
+      "The jury has been arguing among themselves"
+    ]
+  },
+  {
+    "id": 42,
+    "serial": "NOUN-0037",
+    "topicSerial": 37,
+    "topic": "Noun",
+    "question": "The jury were divided in their opinions. Here 'jury' is a — The audience remains seated during the intermission.",
+    "options": [
+      "Proper noun",
+      "Collective noun",
+      "Common noun",
+      "Abstract noun"
+    ]
+  },
+  {
+    "id": 43,
+    "serial": "NOUN-0038",
+    "topicSerial": 38,
+    "topic": "Noun",
+    "question": "'Water' is a — noun. The word 'Gold' is a — noun.",
+    "options": [
+      "proper",
+      "common",
+      "material",
+      "abstract"
+    ]
+  },
+  {
+    "id": 44,
+    "serial": "NOUN-0039",
+    "topicSerial": 39,
+    "topic": "Noun",
+    "question": "What type of the noun the word 'Rice' is? 'Salt' কোন noun?",
+    "options": [
+      "Proper noun",
+      "Common noun",
+      "Abstract noun",
+      "Material noun"
+    ]
+  },
+  {
+    "id": 45,
+    "serial": "NOUN-0040",
+    "topicSerial": 40,
+    "topic": "Noun",
+    "question": "This necklace is made of gold' বাক্য 'gold' শব্দটি - 'This ring is made of gold.' বাক্য gold শব্দটি কোন প্রকারের Noun?",
+    "options": [
+      "Collective noun",
+      "Common noun",
+      "Material noun",
+      "Abstract noun"
+    ]
+  },
+  {
+    "id": 46,
+    "serial": "NOUN-0041",
+    "topicSerial": 41,
+    "topic": "Noun",
+    "question": "'Mutton' is a/an",
+    "options": [
+      "Common noun",
+      "Abstract Noun",
+      "Material noun",
+      "Proper noun"
+    ]
+  },
+  {
+    "id": 47,
+    "serial": "NOUN-0042",
+    "topicSerial": 42,
+    "topic": "Noun",
+    "question": "What type of noun the word ‘Chemistry’ is?",
+    "options": [
+      "abstract",
+      "material",
+      "proper",
+      "common"
+    ]
+  },
+  {
+    "id": 48,
+    "serial": "NOUN-0043",
+    "topicSerial": 43,
+    "topic": "Noun",
+    "question": "'Slave' শব্দটির Abstract Noun হবে -",
+    "options": [
+      "Slavery",
+      "Slave",
+      "Slaverer",
+      "Slaves"
+    ]
+  },
+  {
+    "id": 49,
+    "serial": "NOUN-0044",
+    "topicSerial": 44,
+    "topic": "Noun",
+    "question": "What kind of noun is ‘honesty’?",
+    "options": [
+      "Proper",
+      "Common",
+      "Abstract",
+      "Collective"
+    ]
+  },
+  {
+    "id": 50,
+    "serial": "NOUN-0045",
+    "topicSerial": 45,
+    "topic": "Noun",
+    "question": "Honesty is the best policy. এখানে honesty কোন noun?",
+    "options": [
+      "Proper noun",
+      "Common noun",
+      "Collective noun",
+      "Abstract noun"
+    ]
+  },
+  {
+    "id": 51,
+    "serial": "NOUN-0046",
+    "topicSerial": 46,
+    "topic": "Noun",
+    "question": "Which type of noun 'beauty' is- 'Beauty is truth' Here 'beauty' is — noun",
+    "options": [
+      "Common",
+      "Proper",
+      "Collective",
+      "Abstract"
+    ]
+  },
+  {
+    "id": 52,
+    "serial": "NOUN-0047",
+    "topicSerial": 47,
+    "topic": "Noun",
+    "question": "Wisdom is better than strength. এখানে strength শব্দটি",
+    "options": [
+      "Proper noun",
+      "Common noun",
+      "Collective noun",
+      "Abstract noun"
+    ]
+  },
+  {
+    "id": 53,
+    "serial": "NOUN-0048",
+    "topicSerial": 48,
+    "topic": "Noun",
+    "question": "Without health there is no happiness. এখানে happiness শব্দটি-",
+    "options": [
+      "Proper noun",
+      "Common noun",
+      "Collective noun",
+      "Abstract noun"
+    ]
+  },
+  {
+    "id": 54,
+    "serial": "NOUN-0049",
+    "topicSerial": 49,
+    "topic": "Noun",
+    "question": "What kind of noun is ‘Discipline’?",
+    "options": [
+      "Abstract noun",
+      "Collective noun",
+      "Proper noun",
+      "Common noun"
+    ]
+  },
+  {
+    "id": 55,
+    "serial": "NOUN-0050",
+    "topicSerial": 50,
+    "topic": "Noun",
+    "question": "‘Forgiveness is a great virtue.' বাক্যে forgiveness শব্দটি কোন প্রকারের noun?",
+    "options": [
+      "Proper Noun",
+      "Common Noun",
+      "Abstract Noun",
+      "Collective Noun"
+    ]
+  },
+  {
+    "id": 56,
+    "serial": "NOUN-0051",
+    "topicSerial": 51,
+    "topic": "Noun",
+    "question": "The word 'Agency ' is a/an -",
+    "options": [
+      "Common noun",
+      "Collective noun",
+      "Proper noun",
+      "Abstract noun"
+    ]
+  },
+  {
+    "id": 57,
+    "serial": "NOUN-0052",
+    "topicSerial": 52,
+    "topic": "Noun",
+    "question": "‘Truth must prevail in the long run.' বাক্যে 'Truth' শব্দটি কোন প্রকারের noun?",
+    "options": [
+      "Common noun",
+      "Proper noun",
+      "Abstract noun",
+      "Collective noun"
+    ]
+  },
+  {
+    "id": 58,
+    "serial": "NOUN-0053",
+    "topicSerial": 53,
+    "topic": "Noun",
+    "question": "The soldiers were rewarded for their bravery. Which class of noun ‘bravery? belongs to?",
+    "options": [
+      "Collective noun",
+      "Common noun",
+      "Material noun",
+      "Abstract noun"
+    ]
+  },
+  {
+    "id": 59,
+    "serial": "NOUN-0054",
+    "topicSerial": 54,
+    "topic": "Noun",
+    "question": "What type of noun the word 'infancy' is?",
+    "options": [
+      "Common",
+      "Abstract",
+      "Material",
+      "Collective"
+    ]
+  },
+  {
+    "id": 60,
+    "serial": "NOUN-0055",
+    "topicSerial": 55,
+    "topic": "Noun",
+    "question": "Nelson is famous for his victory at Trafalgar.",
+    "options": [
+      "Proper noun",
+      "Common noun",
+      "Collective noun",
+      "Abstract noun"
+    ]
+  },
+  {
+    "id": 61,
+    "serial": "NOUN-0056",
+    "topicSerial": 56,
+    "topic": "Noun",
+    "question": "He is a man of sound judgement. Here 'judgement' is",
+    "options": [
+      "common noun",
+      "abstract noun",
+      "collective noun",
+      "material noun"
+    ]
+  },
+  {
+    "id": 62,
+    "serial": "NOUN-0057",
+    "topicSerial": 57,
+    "topic": "Noun",
+    "question": "\"Beggar\" শব্দটির Abstract Form হবে -",
+    "options": [
+      "Beggarhood",
+      "Beggary",
+      "Beggarship",
+      "Beggarness"
+    ]
+  },
+  {
+    "id": 63,
+    "serial": "NOUN-0058",
+    "topicSerial": 58,
+    "topic": "Noun",
+    "question": "'Broad' শব্দটির Abstract Form হবে -",
+    "options": [
+      "Breadth",
+      "Broadness",
+      "Broader",
+      "Broad ship"
+    ]
+  },
+  {
+    "id": 64,
+    "serial": "NOUN-0059",
+    "topicSerial": 59,
+    "topic": "Noun",
+    "question": "What is the abstract noun form of 'Hero'?",
+    "options": [
+      "Heroism",
+      "Heroic",
+      "Heroine",
+      "Hero-like"
+    ]
+  },
+  {
+    "id": 65,
+    "serial": "NOUN-0060",
+    "topicSerial": 60,
+    "topic": "Noun",
+    "question": "'King' শব্দটির abstract noun হচ্ছে -",
+    "options": [
+      "Kingship",
+      "King",
+      "Kinghood",
+      "Kingly"
+    ]
+  },
+  {
+    "id": 66,
+    "serial": "NOUN-0061",
+    "topicSerial": 61,
+    "topic": "Noun",
+    "question": "Which one is an abstract noun?",
+    "options": [
+      "Class",
+      "Rice",
+      "Intelligence",
+      "Team"
+    ]
+  },
+  {
+    "id": 67,
+    "serial": "NOUN-0062",
+    "topicSerial": 62,
+    "topic": "Noun",
+    "question": "Which one is a material noun?",
+    "options": [
+      "Group",
+      "Meat",
+      "Seriousness",
+      "Party"
+    ]
+  },
+  {
+    "id": 68,
+    "serial": "NOUN-0063",
+    "topicSerial": 63,
+    "topic": "Noun",
+    "question": "What kind of noun is the word ‘kindness’? [JU (H) 14-15, RU (E) 17-18]",
+    "options": [
+      "Proper",
+      "Common",
+      "Abstract",
+      "Material"
+    ]
+  },
+  {
+    "id": 69,
+    "serial": "NOUN-0064",
+    "topicSerial": 64,
+    "topic": "Noun",
+    "question": "Which of the following is not a collective noun?",
+    "options": [
+      "Navy",
+      "Public",
+      "Love",
+      "Orchestra"
+    ]
+  },
+  {
+    "id": 70,
+    "serial": "NOUN-0065",
+    "topicSerial": 65,
+    "topic": "Noun",
+    "question": "Which of the following is not a collective noun?",
+    "options": [
+      "Class",
+      "Audience",
+      "Peer",
+      "Public"
+    ]
+  },
+  {
+    "id": 71,
+    "serial": "NOUN-0066",
+    "topicSerial": 66,
+    "topic": "Noun",
+    "question": "কোনটি Abstract noun?",
+    "options": [
+      "Long",
+      "Height (2&6)",
+      "Man",
+      "Jury"
+    ]
+  },
+  {
+    "id": 72,
+    "serial": "NOUN-0067",
+    "topicSerial": 67,
+    "topic": "Noun",
+    "question": "কোনটি Collective Noun নয়?",
+    "options": [
+      "Cattle",
+      "Police",
+      "Audience",
+      "City"
+    ]
+  },
+  {
+    "id": 73,
+    "serial": "NOUN-0068",
+    "topicSerial": 68,
+    "topic": "Noun",
+    "question": "Which of the following is abstract noun?",
+    "options": [
+      "Childhood",
+      "Child",
+      "Boy",
+      "Family"
+    ]
+  },
+  {
+    "id": 74,
+    "serial": "NOUN-0069",
+    "topicSerial": 69,
+    "topic": "Noun",
+    "question": "Which one of the following is not a collective noun?",
+    "options": [
+      "basis",
+      "fleet",
+      "shoal",
+      "crew"
+    ]
+  },
+  {
+    "id": 75,
+    "serial": "NOUN-0070",
+    "topicSerial": 70,
+    "topic": "Noun",
+    "question": "কোনটি Collective Noun?",
+    "options": [
+      "Books",
+      "Girl",
+      "Library",
+      "Soldiers"
+    ]
+  },
+  {
+    "id": 76,
+    "serial": "NOUN-0071",
+    "topicSerial": 71,
+    "topic": "Noun",
+    "question": "কোনটি Common Noun?",
+    "options": [
+      "March",
+      "Class",
+      "Jute",
+      "Mouth"
+    ]
+  },
+  {
+    "id": 77,
+    "serial": "NOUN-0072",
+    "topicSerial": 72,
+    "topic": "Noun",
+    "question": "কোনটি Common Noun?",
+    "options": [
+      "February",
+      "Jute",
+      "Month",
+      "Class"
+    ]
+  },
+  {
+    "id": 78,
+    "serial": "NOUN-0073",
+    "topicSerial": 73,
+    "topic": "Noun",
+    "question": "কোনটি Abstract Noun?",
+    "options": [
+      "City",
+      "Boy",
+      "Obey",
+      "Humility"
+    ]
+  },
+  {
+    "id": 79,
+    "serial": "NOUN-0074",
+    "topicSerial": 74,
+    "topic": "Noun",
+    "question": "Which one is a common noun?",
+    "options": [
+      "Salt",
+      "Army",
+      "Studentship",
+      "Infant"
+    ]
+  },
+  {
+    "id": 80,
+    "serial": "NOUN-0075",
+    "topicSerial": 75,
+    "topic": "Noun",
+    "question": "কোনটি Material Noun?",
+    "options": [
+      "Wood",
+      "Mouth",
+      "Team",
+      "Knife নাইফি)"
+    ]
+  },
+  {
+    "id": 81,
+    "serial": "NOUN-0076",
+    "topicSerial": 76,
+    "topic": "Noun",
+    "question": "কোনটি Collective Noun?",
+    "options": [
+      "June",
+      "Team",
+      "Month",
+      "Envelope"
+    ]
+  },
+  {
+    "id": 82,
+    "serial": "NOUN-0077",
+    "topicSerial": 77,
+    "topic": "Noun",
+    "question": "কোনটি Collective Noun?",
+    "options": [
+      "Truth",
+      "Harbour",
+      "Bank",
+      "Committee"
+    ]
+  },
+  {
+    "id": 83,
+    "serial": "NOUN-0078",
+    "topicSerial": 78,
+    "topic": "Noun",
+    "question": "কোনটি Common Noun?",
+    "options": [
+      "Pupils",
+      "Shamim",
+      "Class",
+      "Team"
+    ]
+  },
+  {
+    "id": 84,
+    "serial": "NOUN-0079",
+    "topicSerial": 79,
+    "topic": "Noun",
+    "question": "Which one is abstract noun?",
+    "options": [
+      "Manhood",
+      "Friend",
+      "Fleet",
+      "Anwar"
+    ]
+  },
+  {
+    "id": 85,
+    "serial": "NOUN-0080",
+    "topicSerial": 80,
+    "topic": "Noun",
+    "question": "কোনটি Common Noun?",
+    "options": [
+      "Truth",
+      "Bank",
+      "Victory",
+      "Length"
+    ]
+  },
+  {
+    "id": 86,
+    "serial": "NOUN-0081",
+    "topicSerial": 81,
+    "topic": "Noun",
+    "question": "Which one is a collective noun?",
+    "options": [
+      "friendship",
+      "gang",
+      "doctor",
+      "honesty"
+    ]
+  },
+  {
+    "id": 87,
+    "serial": "NOUN-0082",
+    "topicSerial": 82,
+    "topic": "Noun",
+    "question": "কোনটি Collective Noun?",
+    "options": [
+      "Bashar",
+      "Class",
+      "Youth",
+      "Island"
+    ]
+  },
+  {
+    "id": 88,
+    "serial": "NOUN-0083",
+    "topicSerial": 83,
+    "topic": "Noun",
+    "question": "কোনটি Material Noun?",
+    "options": [
+      "Book",
+      "Ring",
+      "River",
+      "Paper"
+    ]
+  },
+  {
+    "id": 89,
+    "serial": "NOUN-0084",
+    "topicSerial": 84,
+    "topic": "Noun",
+    "question": "Which one is an abstract noun?",
+    "options": [
+      "Children",
+      "Honesty",
+      "Flock",
+      "Cattle"
+    ]
+  },
+  {
+    "id": 90,
+    "serial": "NOUN-0085",
+    "topicSerial": 85,
+    "topic": "Noun",
+    "question": "Which one is abstract noun?",
+    "options": [
+      "boy",
+      "child",
+      "Childhood",
+      "family"
+    ]
+  },
+  {
+    "id": 91,
+    "serial": "NOUN-0086",
+    "topicSerial": 86,
+    "topic": "Noun",
+    "question": "Which one of the following is a proper noun?",
+    "options": [
+      "Man",
+      "Group",
+      "Run",
+      "Dhaka"
+    ]
+  },
+  {
+    "id": 92,
+    "serial": "NOUN-0087",
+    "topicSerial": 87,
+    "topic": "Noun",
+    "question": "The jury found the prisoner guilty. এখানে jury শব্দটি কোন প্রকারের Noun?",
+    "options": [
+      "Proper",
+      "Collective",
+      "Common",
+      "Abstract"
+    ]
+  },
+  {
+    "id": 93,
+    "serial": "NOUN-0088",
+    "topicSerial": 88,
+    "topic": "Noun",
+    "question": "What class of noun 'bravery ' belongs to-",
+    "options": [
+      "collective",
+      "common",
+      "material",
+      "abstract"
+    ]
+  },
+  {
+    "id": 94,
+    "serial": "NOUN-0089",
+    "topicSerial": 89,
+    "topic": "Noun",
+    "question": "Which of the following is not a common noun?",
+    "options": [
+      "man",
+      "village",
+      "Chittagong",
+      "river"
+    ]
+  },
+  {
+    "id": 95,
+    "serial": "NOUN-0090",
+    "topicSerial": 90,
+    "topic": "Noun",
+    "question": "Which one is in abstract sense?",
+    "options": [
+      "Monument",
+      "Tower",
+      "Brat",
+      "Passion"
+    ]
+  },
+  {
+    "id": 96,
+    "serial": "NOUN-0091",
+    "topicSerial": 91,
+    "topic": "Noun",
+    "question": "Which of the following is NOT an abstract noun?",
+    "options": [
+      "Goodness",
+      "Family",
+      "Bravery",
+      "Childhood"
+    ]
+  },
+  {
+    "id": 97,
+    "serial": "NOUN-0092",
+    "topicSerial": 92,
+    "topic": "Noun",
+    "question": "What type of noun 'freedom ' is?",
+    "options": [
+      "proper",
+      "abstract",
+      "collective",
+      "common"
+    ]
+  },
+  {
+    "id": 98,
+    "serial": "NOUN-0093",
+    "topicSerial": 93,
+    "topic": "Noun",
+    "question": "What kind of noun is ‘An army’?",
+    "options": [
+      "Proper",
+      "Common",
+      "Collective",
+      "Material"
+    ]
+  },
+  {
+    "id": 99,
+    "serial": "NOUN-0094",
+    "topicSerial": 94,
+    "topic": "Noun",
+    "question": "Find out the common noun.",
+    "options": [
+      "Flock",
+      "Bunch",
+      "City",
+      "Dhaka"
+    ]
+  },
+  {
+    "id": 100,
+    "serial": "NOUN-0095",
+    "topicSerial": 95,
+    "topic": "Noun",
+    "question": "Which group of words are collective nouns?",
+    "options": [
+      "Unity, Poverty",
+      "Cattle, Army",
+      "Team, Steel",
+      "Milk, Water"
+    ]
+  },
+  {
+    "id": 101,
+    "serial": "NOUN-0096",
+    "topicSerial": 96,
+    "topic": "Noun",
+    "question": "Which one is correct?",
+    "options": [
+      "Kazi Nazrul Islam is the Shelley of Bangladesh",
+      "Kazi Nazrul Islam is the Shelley of the Bangladesh",
+      "Kazi Nazrul Islam is a Shelley of Bangladesh",
+      "Kazi Nazrul Islam is a Shelley of the Bangladesh"
+    ]
+  },
+  {
+    "id": 102,
+    "serial": "NOUN-0097",
+    "topicSerial": 97,
+    "topic": "Noun",
+    "question": "Nazrul is the Byron of Bangladesh. The underlined word is used as - _",
+    "options": [
+      "Proper Noun",
+      "Common Noun",
+      "Material Noun",
+      "Abstract Noun"
+    ]
+  },
+  {
+    "id": 103,
+    "serial": "NOUN-0098",
+    "topicSerial": 98,
+    "topic": "Noun",
+    "question": "The charity of Hatem Tai is known to all. The underlined word is- The charity of Hatem Tai is known to all. The word 'charity' is-",
+    "options": [
+      "material noun",
+      "common noun",
+      "abstract noun",
+      "collective noun"
+    ]
+  },
+  {
+    "id": 104,
+    "serial": "NOUN-0099",
+    "topicSerial": 99,
+    "topic": "Noun",
+    "question": "They praised the honesty of the girl. Here the underlined word is a/an-",
+    "options": [
+      "material noun",
+      "abstract noun",
+      "common noun",
+      "proper noun"
+    ]
+  },
+  {
+    "id": 105,
+    "serial": "NOUN-0100",
+    "topicSerial": 100,
+    "topic": "Noun",
+    "question": "He is a justice of the High Court. Here ‘justice’ is a/an- noun.",
+    "options": [
+      "abstract",
+      "material",
+      "proper",
+      "common"
+    ]
+  },
+  {
+    "id": 106,
+    "serial": "NOUN-0101",
+    "topicSerial": 101,
+    "topic": "Noun",
+    "question": "Drive the nail into the table. এখানে nail শব্দটি কোন প্রকারের noun?",
+    "options": [
+      "Proper",
+      "Common",
+      "Collective",
+      "Material"
+    ]
+  },
+  {
+    "id": 107,
+    "serial": "NOUN-0102",
+    "topicSerial": 102,
+    "topic": "Noun",
+    "question": "The rice of Dinajpur is fine. The underlined ‘rice’ in the sentence is a",
+    "options": [
+      "ay proper noun",
+      "common noun",
+      "collective noun",
+      "abstract noun"
+    ]
+  },
+  {
+    "id": 108,
+    "serial": "NOUN-0103",
+    "topicSerial": 103,
+    "topic": "Noun",
+    "question": "Our class consists of twenty public. Here ‘public’ is an example of — (JU 09-10]",
+    "options": [
+      "Common noun",
+      "Proper noun",
+      "Collective noun",
+      "Abstract noun"
+    ]
+  },
+  {
+    "id": 109,
+    "serial": "NOUN-0104",
+    "topicSerial": 104,
+    "topic": "Noun",
+    "question": "There are ten classes in our school. What kind of noun is the word 'class'",
+    "options": [
+      "abstract noun",
+      "common noun",
+      "collective noun",
+      "noun of multitude"
+    ]
+  },
+  {
+    "id": 110,
+    "serial": "NOUN-0105",
+    "topicSerial": 105,
+    "topic": "Noun",
+    "question": "Which one of the following is an example of proper noun?",
+    "options": [
+      "The police",
+      "Car",
+      "Bangladesh",
+      "Family"
+    ]
+  },
+  {
+    "id": 111,
+    "serial": "NOUN-0106",
+    "topicSerial": 106,
+    "topic": "Noun",
+    "question": "Which of the following nouns 15 not a proper noun?",
+    "options": [
+      "Team",
+      "Dhaka",
+      "Sunday",
+      "Kabir"
+    ]
+  },
+  {
+    "id": 112,
+    "serial": "NOUN-0108",
+    "topicSerial": 108,
+    "topic": "Noun",
+    "question": "Which of the following is close to ‘archipelago’ in meaning",
+    "options": [
+      "A group of archives",
+      "Archeological sites",
+      "archipelago = দ্বীপপুঞ্জ",
+      "A group of islands"
+    ]
+  },
+  {
+    "id": 113,
+    "serial": "NOUN-0109",
+    "topicSerial": 109,
+    "topic": "Noun",
+    "question": "What kind of noun is ‘committee’?",
+    "options": [
+      "abstract",
+      "proper",
+      "collective",
+      "common"
+    ]
+  },
+  {
+    "id": 114,
+    "serial": "NOUN-0111",
+    "topicSerial": 111,
+    "topic": "Noun",
+    "question": "নিচের কোনটি Abstract Noun এর উদাহরণ? Which of the following is abstract noun?",
+    "options": [
+      "Child",
+      "Boy",
+      "Family",
+      "Childhood"
+    ]
+  },
+  {
+    "id": 115,
+    "serial": "NOUN-0112",
+    "topicSerial": 112,
+    "topic": "Noun",
+    "question": "Would you like to have _ tea?",
+    "options": [
+      "a little",
+      "any",
+      "some",
+      "a cup of"
+    ]
+  },
+  {
+    "id": 116,
+    "serial": "NOUN-0113",
+    "topicSerial": 113,
+    "topic": "Noun",
+    "question": "Iron is a useful metal. এখানে ‘Iron’ শব্দটি কোন প্রকারের Noun?",
+    "options": [
+      "Proper Noun",
+      "Material Noun",
+      "Collective Noun",
+      "Common Noun"
+    ]
+  },
+  {
+    "id": 117,
+    "serial": "NOUN-0114",
+    "topicSerial": 114,
+    "topic": "Noun",
+    "question": "‘I saw a flock of sheep.’ বাক্যে ‘flock’ শব্দটি কোন প্রকারের noun?",
+    "options": [
+      "Proper noun",
+      "Common noun",
+      "Collective noun",
+      "Material noun"
+    ]
+  },
+  {
+    "id": 118,
+    "serial": "NOUN-0115",
+    "topicSerial": 115,
+    "topic": "Noun",
+    "question": "Which group of words are Collective nouns?",
+    "options": [
+      "Sajib, America",
+      "Water, Milk, Steel",
+      "Cattle, Army, Class",
+      "Unity, Health, Poverty"
+    ]
+  },
+  {
+    "id": 119,
+    "serial": "NOUN-0116",
+    "topicSerial": 116,
+    "topic": "Noun",
+    "question": "‘Flock’ is a —",
+    "options": [
+      "Proper noun",
+      "Common noun",
+      "A flock of birds/sheep",
+      "Collective noun"
+    ]
+  },
+  {
+    "id": 120,
+    "serial": "NOUN-0117",
+    "topicSerial": 117,
+    "topic": "Noun",
+    "question": "কোনটি Abstract Noun? -",
+    "options": [
+      "Elephant",
+      "Harbour _",
+      "Strength",
+      "Dhaka"
+    ]
+  },
+  {
+    "id": 121,
+    "serial": "NOUN-0118",
+    "topicSerial": 118,
+    "topic": "Noun",
+    "question": "কোনটি Abstract Noun?",
+    "options": [
+      "Agency",
+      "Infant",
+      "Anxious",
+      "Grand"
+    ]
+  },
+  {
+    "id": 122,
+    "serial": "NOUN-0119",
+    "topicSerial": 119,
+    "topic": "Noun",
+    "question": "কোনটি Collective Noun? -;",
+    "options": [
+      "Boy",
+      "Books",
+      "Library",
+      "Mouth"
+    ]
+  },
+  {
+    "id": 123,
+    "serial": "NOUN-0120",
+    "topicSerial": 120,
+    "topic": "Noun",
+    "question": "Abstract noun of the word ‘Long? is -—-.",
+    "options": [
+      "Length",
+      "Longer",
+      "Lengthier",
+      "Lengthen"
+    ]
+  },
+  {
+    "id": 124,
+    "serial": "NOUN-0121",
+    "topicSerial": 121,
+    "topic": "Noun",
+    "question": "The best word stands for Abstract noun is- _",
+    "options": [
+      "Beauty",
+      "Boat",
+      "Sail",
+      "Bird"
+    ]
+  },
+  {
+    "id": 125,
+    "serial": "NOUN-0122",
+    "topicSerial": 122,
+    "topic": "Noun",
+    "question": "What kind of noun is ‘journey’?.",
+    "options": [
+      "common",
+      "collective",
+      "proper",
+      "abstract"
+    ]
+  },
+  {
+    "id": 126,
+    "serial": "NOUN-0123",
+    "topicSerial": 123,
+    "topic": "Noun",
+    "question": "Find the collective noun from the following:",
+    "options": [
+      "Water",
+      "Cow",
+      "Kindness",
+      "Army"
+    ]
+  },
+  {
+    "id": 127,
+    "serial": "NOUN-0124",
+    "topicSerial": 124,
+    "topic": "Noun",
+    "question": "Which of the following words is not similar to ‘school’?",
+    "options": [
+      "flock",
+      "herd",
+      "hard",
+      "college"
+    ]
+  },
+  {
+    "id": 128,
+    "serial": "NOUN-0125",
+    "topicSerial": 125,
+    "topic": "Noun",
+    "question": "Which one of the following is a common noun?",
+    "options": [
+      "pirate",
+      "humility",
+      "roguery",
+      "straw"
+    ]
+  },
+  {
+    "id": 129,
+    "serial": "NOUN-0126",
+    "topicSerial": 126,
+    "topic": "Noun",
+    "question": "Water has no colour of its own. What type of noun the underlined word is? Diamond is a precious metal. Which class of noun ‘Diamond’ belongs to’?",
+    "options": [
+      "Common",
+      "Abstract",
+      "Proper",
+      "Material"
+    ]
+  },
+  {
+    "id": 130,
+    "serial": "NOUN-0127",
+    "topicSerial": 127,
+    "topic": "Noun",
+    "question": "What kind of noun is ‘Infant’?",
+    "options": [
+      "Proper",
+      "Common",
+      "Material",
+      "Collective"
+    ]
+  },
+  {
+    "id": 131,
+    "serial": "NOUN-0128",
+    "topicSerial": 128,
+    "topic": "Noun",
+    "question": "The word ‘hatred is — noun.",
+    "options": [
+      "an abstract",
+      "a proper",
+      "a collective",
+      "a material"
+    ]
+  },
+  {
+    "id": 132,
+    "serial": "NOUN-0129",
+    "topicSerial": 129,
+    "topic": "Noun",
+    "question": "‘Love’, ‘courage’ and ‘childhood’ are examples of-",
+    "options": [
+      "proper nouns",
+      "abstract nouns",
+      "countable nouns",
+      "common nouns"
+    ]
+  },
+  {
+    "id": 133,
+    "serial": "NOUN-0130",
+    "topicSerial": 130,
+    "topic": "Noun",
+    "question": "Which noun below is a collective noun?",
+    "options": [
+      "men",
+      "duck",
+      "family",
+      "children"
+    ]
+  },
+  {
+    "id": 134,
+    "serial": "NOUN-0131",
+    "topicSerial": 131,
+    "topic": "Noun",
+    "question": "An enormous — of locusts ate all of the crops.",
+    "options": [
+      "swarm",
+      "bunch বানচ)",
+      "herd (ae)",
+      "bevy"
+    ]
+  },
+  {
+    "id": 135,
+    "serial": "NOUN-0132",
+    "topicSerial": 132,
+    "topic": "Noun",
+    "question": "A— of banknotes.",
+    "options": [
+      "bunch বানচ)",
+      "wad",
+      "batch",
+      "group"
+    ]
+  },
+  {
+    "id": 136,
+    "serial": "NOUN-0133",
+    "topicSerial": 133,
+    "topic": "Noun",
+    "question": "A — of fish.",
+    "options": [
+      "flock",
+      "group",
+      "school",
+      "fleet"
+    ]
+  },
+  {
+    "id": 137,
+    "serial": "NOUN-0134",
+    "topicSerial": 134,
+    "topic": "Noun",
+    "question": "Which is not proper noun? _",
+    "options": [
+      "Sun",
+      "Karim",
+      "River",
+      "Padma"
+    ]
+  },
+  {
+    "id": 138,
+    "serial": "NOUN-0135",
+    "topicSerial": 135,
+    "topic": "Noun",
+    "question": "Paper, water, iron, gold and milk are —",
+    "options": [
+      "Abstract nouns",
+      "Common nouns",
+      "Collective nouns",
+      "Material nouns"
+    ]
+  },
+  {
+    "id": 139,
+    "serial": "NOUN-0136",
+    "topicSerial": 136,
+    "topic": "Noun",
+    "question": "What kind of noun the following words belongs to ‘love, affection’?",
+    "options": [
+      "Abstract",
+      "Common",
+      "Material",
+      "Collective"
+    ]
+  },
+  {
+    "id": 140,
+    "serial": "NOUN-0137",
+    "topicSerial": 137,
+    "topic": "Noun",
+    "question": "What kind of noun is ‘money ”?",
+    "options": [
+      "collective",
+      "abstract",
+      "countable",
+      "uncountable"
+    ]
+  },
+  {
+    "id": 141,
+    "serial": "NOUN-0138",
+    "topicSerial": 138,
+    "topic": "Noun",
+    "question": "- Which of the following is an uncountable noun?",
+    "options": [
+      "Pen",
+      "shirt",
+      "Book",
+      "Food"
+    ]
+  },
+  {
+    "id": 142,
+    "serial": "NOUN-0139",
+    "topicSerial": 139,
+    "topic": "Noun",
+    "question": "What kind of noun is ‘fun’?",
+    "options": [
+      "Uncountable",
+      "Countable",
+      "Common",
+      "Material"
+    ]
+  },
+  {
+    "id": 143,
+    "serial": "NOUN-0140",
+    "topicSerial": 140,
+    "topic": "Noun",
+    "question": "Which of the following words does fall under uncountable noun?",
+    "options": [
+      "Star",
+      "Rice",
+      "Field",
+      "Foe"
+    ]
+  },
+  {
+    "id": 144,
+    "serial": "NOUN-0141",
+    "topicSerial": 141,
+    "topic": "Noun",
+    "question": "The building is built of stone. The underlined word is:",
+    "options": [
+      "Countable noun",
+      "Adjective",
+      "Proper noun",
+      "Uncountable noun"
+    ]
+  },
+  {
+    "id": 145,
+    "serial": "NOUN-0142",
+    "topicSerial": 142,
+    "topic": "Noun",
+    "question": "Which one of the following is not an uncountable noun?",
+    "options": [
+      "scenery",
+      "work",
+      "luggage",
+      "student"
+    ]
+  },
+  {
+    "id": 146,
+    "serial": "NOUN-0143",
+    "topicSerial": 143,
+    "topic": "Noun",
+    "question": "I prefer chicken to beef. Here underlined word is-",
+    "options": [
+      "countable noun",
+      "proper noun",
+      "abstract noun",
+      "uncountable noun"
+    ]
+  },
+  {
+    "id": 147,
+    "serial": "NOUN-0144",
+    "topicSerial": 144,
+    "topic": "Noun",
+    "question": "Advertising is — _",
+    "options": [
+      "Count noun",
+      "adjective",
+      "verb",
+      "Non-count noun"
+    ]
+  },
+  {
+    "id": 148,
+    "serial": "NOUN-0145",
+    "topicSerial": 145,
+    "topic": "Noun",
+    "question": "It is very difficult to find a —in this country at present.",
+    "options": [
+      "work",
+      "career",
+      "profession",
+      "job"
+    ]
+  },
+  {
+    "id": 149,
+    "serial": "NOUN-0146",
+    "topicSerial": 146,
+    "topic": "Noun",
+    "question": "I need — soap to wash my dress with.",
+    "options": [
+      "any",
+      "a piece of",
+      "a",
+      "much"
+    ]
+  },
+  {
+    "id": 150,
+    "serial": "NOUN-0147",
+    "topicSerial": 147,
+    "topic": "Noun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "He bought some soaps yesterday",
+      "He bought a bar of soap yesterday",
+      "He has bought a soap yesterday",
+      "He bought a soap yesterday"
+    ]
+  },
+  {
+    "id": 151,
+    "serial": "NOUN-0148",
+    "topicSerial": 148,
+    "topic": "Noun",
+    "question": "Find out the correct sentence.",
+    "options": [
+      "I shall buy two breads",
+      "I shall buy two loaves of breads",
+      "I shall buy two bread",
+      "I shall buy two pieces of bread"
+    ]
+  },
+  {
+    "id": 152,
+    "serial": "NOUN-0149",
+    "topicSerial": 149,
+    "topic": "Noun",
+    "question": "Hybrids have one more — per plant than the other varieties.",
+    "options": [
+      "corns",
+      "ear of corn",
+      "corears",
+      "con's ears"
+    ]
+  },
+  {
+    "id": 153,
+    "serial": "NOUN-0150",
+    "topicSerial": 150,
+    "topic": "Noun",
+    "question": "Identify the determiner in the sentence ‘Bring me that book’. 4",
+    "options": [
+      "Bring",
+      "me",
+      "that",
+      "book"
+    ]
+  },
+  {
+    "id": 154,
+    "serial": "NOUN-0151",
+    "topicSerial": 151,
+    "topic": "Noun",
+    "question": "Identify the determiner in the sentence: 'I have no-news for you.' 4",
+    "options": [
+      "have",
+      "news",
+      "no",
+      "for"
+    ]
+  },
+  {
+    "id": 155,
+    "serial": "NOUN-0152",
+    "topicSerial": 152,
+    "topic": "Noun",
+    "question": "Which word is the determiner in the sentence ‘Will it take much time?’",
+    "options": [
+      "will",
+      "take",
+      "much",
+      "time"
+    ]
+  },
+  {
+    "id": 156,
+    "serial": "NOUN-0153",
+    "topicSerial": 153,
+    "topic": "Noun",
+    "question": "My reading room displays a beautiful painting of S M Sultan. Here the word ‘my’ is a",
+    "options": [
+      "a possessive determiner",
+      "a discarding determiner",
+      "an adjective determiner",
+      "none of these"
+    ]
+  },
+  {
+    "id": 157,
+    "serial": "NOUN-0154",
+    "topicSerial": 154,
+    "topic": "Noun",
+    "question": "all, another, any, both, each, either are ---",
+    "options": [
+      "Demonstrative determiners",
+      "General determiners",
+      "Possessive determiners",
+      "adverbials"
+    ]
+  },
+  {
+    "id": 158,
+    "serial": "NOUN-0155",
+    "topicSerial": 155,
+    "topic": "Noun",
+    "question": "All the four pens are missing. Here ‘all the four’ is —",
+    "options": [
+      "Noun, adjective",
+      "Adjective",
+      "Determiners",
+      "Participle Phrase"
+    ]
+  },
+  {
+    "id": 159,
+    "serial": "NOUN-0156",
+    "topicSerial": 156,
+    "topic": "Noun",
+    "question": "— returned the library books in time.",
+    "options": [
+      "Most of boys",
+      "by Most of the boys",
+      "The many of the boys",
+      "The most boys"
+    ]
+  },
+  {
+    "id": 160,
+    "serial": "NOUN-0157",
+    "topicSerial": 157,
+    "topic": "Noun",
+    "question": "—kept in the bank.",
+    "options": [
+      "All his money are",
+      "His all money are",
+      "His all money is",
+      "All his money is"
+    ]
+  },
+  {
+    "id": 161,
+    "serial": "NOUN-0158",
+    "topicSerial": 158,
+    "topic": "Noun",
+    "question": "Fill in the blank. ‘— students from different districts have come to take part in the admission test.’",
+    "options": [
+      "A large amount",
+      "A large number",
+      "A large number of",
+      "A huge amount of"
+    ]
+  },
+  {
+    "id": 162,
+    "serial": "NOUN-0159",
+    "topicSerial": 159,
+    "topic": "Noun",
+    "question": "There are — students in class today than there were yesterday. [MBSTU C 19-20]",
+    "options": [
+      "less",
+      "a few",
+      "a little",
+      "fewer"
+    ]
+  },
+  {
+    "id": 163,
+    "serial": "NOUN-0160",
+    "topicSerial": 160,
+    "topic": "Noun",
+    "question": "— amazing song haunted me for a long time.",
+    "options": [
+      "These",
+      "Those",
+      "This",
+      "That"
+    ]
+  },
+  {
+    "id": 164,
+    "serial": "NOUN-0161",
+    "topicSerial": 161,
+    "topic": "Noun",
+    "question": "He is lazy. He never does — work.",
+    "options": [
+      "some",
+      "any",
+      "no",
+      "none"
+    ]
+  },
+  {
+    "id": 165,
+    "serial": "NOUN-0162",
+    "topicSerial": 162,
+    "topic": "Noun",
+    "question": "------ in this display is on sale.",
+    "options": [
+      "Each furnitures",
+      "Each pieces of furniture",
+      "Each piece of furniture",
+      "Each furniture"
+    ]
+  },
+  {
+    "id": 166,
+    "serial": "NOUN-0163",
+    "topicSerial": 163,
+    "topic": "Noun",
+    "question": "Before we can decide on the future use of this drug -----.",
+    "options": [
+      "many more informations must be reviewed",
+      "is necessary to review more information",
+      "we must review much more information",
+      "another information must to be reviewed"
+    ]
+  },
+  {
+    "id": 167,
+    "serial": "NOUN-0164",
+    "topicSerial": 164,
+    "topic": "Noun",
+    "question": "Choose the sentence with appropriate use of ‘some’",
+    "options": [
+      "I want to buy some new shoe",
+      "Would you like to buy some apples?",
+      "Rana has listened to some music",
+      "He has bought some piece of cheese"
+    ]
+  },
+  {
+    "id": 168,
+    "serial": "NOUN-0165",
+    "topicSerial": 165,
+    "topic": "Noun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "My friend has got brown eye",
+      "My friend is going to buy some new furniture",
+      "She has got short black hairs",
+      "He is going to buy some new chair"
+    ]
+  },
+  {
+    "id": 169,
+    "serial": "NOUN-0166",
+    "topicSerial": 166,
+    "topic": "Noun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "No fewer than fifty students were present",
+      "No lesser than fifty students were present",
+      "No smaller than fifty students were present",
+      "No less than fifty students were present"
+    ]
+  },
+  {
+    "id": 170,
+    "serial": "NOUN-0167",
+    "topicSerial": 167,
+    "topic": "Noun",
+    "question": "He gave me some good -----.",
+    "options": [
+      "advice",
+      "advises",
+      "advices",
+      "advising"
+    ]
+  },
+  {
+    "id": 171,
+    "serial": "NOUN-0168",
+    "topicSerial": 168,
+    "topic": "Noun",
+    "question": "The woman is carrying a — of clothes. ‘nu (B) 09-10]",
+    "options": [
+      "sheet",
+      "bunch",
+      "bundle",
+      "block"
+    ]
+  },
+  {
+    "id": 172,
+    "serial": "NOUN-0169",
+    "topicSerial": 169,
+    "topic": "Noun",
+    "question": "Put two — of salt in the saucepan.",
+    "options": [
+      "mouthsful",
+      "mouthful",
+      "spoonfuls",
+      "spoonful"
+    ]
+  },
+  {
+    "id": 173,
+    "serial": "NOUN-0170",
+    "topicSerial": 170,
+    "topic": "Noun",
+    "question": "The man is carrying a — of cement.",
+    "options": [
+      "sack",
+      "mouthful",
+      "reel",
+      "bunch"
+    ]
+  },
+  {
+    "id": 174,
+    "serial": "NOUN-0171",
+    "topicSerial": 171,
+    "topic": "Noun",
+    "question": "The —- of the office will be sold.",
+    "options": [
+      "furniture",
+      "the furnitures",
+      "piece of furniture",
+      "pieces of furnitures"
+    ]
+  },
+  {
+    "id": 175,
+    "serial": "NOUN-0172",
+    "topicSerial": 172,
+    "topic": "Noun",
+    "question": "Nasrin is an interior decorator, designs ------- 7",
+    "options": [
+      "furniture",
+      "the furniture",
+      "furnitutre’s",
+      "some furniture"
+    ]
+  },
+  {
+    "id": 176,
+    "serial": "NOUN-0173",
+    "topicSerial": 173,
+    "topic": "Noun",
+    "question": "It is time I had my — cut.",
+    "options": [
+      "hair",
+      "all hairs",
+      "the hairs’",
+      "hairs"
+    ]
+  },
+  {
+    "id": 177,
+    "serial": "NOUN-0175",
+    "topicSerial": 175,
+    "topic": "Noun",
+    "question": "This building is made of ----------------.",
+    "options": [
+      "bricks and cement",
+      "brick and cement",
+      "glasses and bricks",
+      "iron and glasses"
+    ]
+  },
+  {
+    "id": 178,
+    "serial": "NOUN-0176",
+    "topicSerial": 176,
+    "topic": "Noun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "We have many works to do in summer",
+      "We have much works to do in summer",
+      "We have a lot of work to do in summer",
+      "We have lot of works to do in summer"
+    ]
+  },
+  {
+    "id": 179,
+    "serial": "NOUN-0177",
+    "topicSerial": 177,
+    "topic": "Noun",
+    "question": "There is—water/milk in the glass. She wants to satisfy her thirst. But there is _ water in the glass.",
+    "options": [
+      "a little",
+      "a big amount",
+      "much",
+      "small"
+    ]
+  },
+  {
+    "id": 180,
+    "serial": "NOUN-0178",
+    "topicSerial": 178,
+    "topic": "Noun",
+    "question": "Tamara speaks very — Russian, but she knows — words.",
+    "options": [
+      "little, a little",
+      "little, a few",
+      "few, little",
+      "da few, few"
+    ]
+  },
+  {
+    "id": 181,
+    "serial": "NOUN-0179",
+    "topicSerial": 179,
+    "topic": "Noun",
+    "question": "I have got — friends, so I am not lonely.",
+    "options": [
+      "a little",
+      "little",
+      "few",
+      "a few"
+    ]
+  },
+  {
+    "id": 182,
+    "serial": "NOUN-0180",
+    "topicSerial": 180,
+    "topic": "Noun",
+    "question": "The glass on the table contains — water.",
+    "options": [
+      "a little",
+      "a few",
+      "many",
+      "several"
+    ]
+  },
+  {
+    "id": 183,
+    "serial": "NOUN-0181",
+    "topicSerial": 181,
+    "topic": "Noun",
+    "question": "I would like — salt in my vegetables.",
+    "options": [
+      "few",
+      "a few",
+      "a little",
+      "many"
+    ]
+  },
+  {
+    "id": 184,
+    "serial": "NOUN-0182",
+    "topicSerial": 182,
+    "topic": "Noun",
+    "question": "Which one of the following is the correct meaning of ‘a few’? [RU (Law) 04-05,",
+    "options": [
+      "Not many, hardly any",
+      "Not many, but all there are",
+      "Not many, but some",
+      "Some"
+    ]
+  },
+  {
+    "id": 185,
+    "serial": "NOUN-0183",
+    "topicSerial": 183,
+    "topic": "Noun",
+    "question": "Fill in the blank with the correct quantifier. I still have — money in my pocket.",
+    "options": [
+      "a little",
+      "many",
+      "few",
+      "a few"
+    ]
+  },
+  {
+    "id": 186,
+    "serial": "NOUN-0184",
+    "topicSerial": 184,
+    "topic": "Noun",
+    "question": "The word ‘little’ in the sentence ‘There is little hope in this case’ means ——",
+    "options": [
+      "there is some hope",
+      "there is ample hope",
+      "there is no hope",
+      "none of the above"
+    ]
+  },
+  {
+    "id": 187,
+    "serial": "NOUN-0185",
+    "topicSerial": 185,
+    "topic": "Noun",
+    "question": "A lot of food was prepared, but hardly any of it was eaten. Here the underlined word can be substituted with -",
+    "options": [
+      "little",
+      "a little",
+      "few",
+      "a few"
+    ]
+  },
+  {
+    "id": 188,
+    "serial": "NOUN-0186",
+    "topicSerial": 186,
+    "topic": "Noun",
+    "question": "He has hardly any money on him. Underlined word means -",
+    "options": [
+      "very little",
+      "Nothing",
+      "few",
+      "enough"
+    ]
+  },
+  {
+    "id": 189,
+    "serial": "NOUN-0187",
+    "topicSerial": 187,
+    "topic": "Noun",
+    "question": "There is — milk in the bottle.",
+    "options": [
+      "very few",
+      "any",
+      "very little",
+      "many"
+    ]
+  },
+  {
+    "id": 190,
+    "serial": "NOUN-0188",
+    "topicSerial": 188,
+    "topic": "Noun",
+    "question": "He has — friends in Chicago.",
+    "options": [
+      "few",
+      "few of",
+      "a lot",
+      "much"
+    ]
+  },
+  {
+    "id": 191,
+    "serial": "NOUN-0189",
+    "topicSerial": 189,
+    "topic": "Noun",
+    "question": "There is — hope of her recovery. There is — hope of his recovery.",
+    "options": [
+      "many",
+      "little",
+      "very",
+      "few"
+    ]
+  },
+  {
+    "id": 192,
+    "serial": "NOUN-0190",
+    "topicSerial": 190,
+    "topic": "Noun",
+    "question": "She sold — milk.",
+    "options": [
+      "little/a little",
+      "small",
+      "least",
+      "heavy"
+    ]
+  },
+  {
+    "id": 193,
+    "serial": "NOUN-0191",
+    "topicSerial": 191,
+    "topic": "Noun",
+    "question": "Few men are free from faults. Here ‘few’ means —.",
+    "options": [
+      "some",
+      "not much",
+      "hardly any",
+      "None"
+    ]
+  },
+  {
+    "id": 194,
+    "serial": "NOUN-0192",
+    "topicSerial": 192,
+    "topic": "Noun",
+    "question": "তার কোনো বন্ধু নেই বললেই চলে",
+    "options": [
+      "He has a few friends",
+      "He has no friends",
+      "He has few friends",
+      "He has the few friends"
+    ]
+  },
+  {
+    "id": 195,
+    "serial": "NOUN-0193",
+    "topicSerial": 193,
+    "topic": "Noun",
+    "question": "‘They have little money’ means-",
+    "options": [
+      "They have no money at all",
+      "They have almost no money",
+      "They have yet some money",
+      "They have quite some money"
+    ]
+  },
+  {
+    "id": 196,
+    "serial": "NOUN-0194",
+    "topicSerial": 194,
+    "topic": "Noun",
+    "question": "He has few friends means he has —",
+    "options": [
+      "no friend at all",
+      "almost no friends",
+      "some friends",
+      "a few friends"
+    ]
+  },
+  {
+    "id": 197,
+    "serial": "NOUN-0195",
+    "topicSerial": 195,
+    "topic": "Noun",
+    "question": "— milk he gave me has been spilt. Choose the correct option.",
+    "options": [
+      "few",
+      "a few",
+      "little",
+      "the little"
+    ]
+  },
+  {
+    "id": 198,
+    "serial": "NOUN-0196",
+    "topicSerial": 196,
+    "topic": "Noun",
+    "question": "We should use — time we have in our hands to complete our preparation. We should use — time we have at our disposal to settle the dispute.",
+    "options": [
+      "the little",
+      "the little of",
+      "the few",
+      "few"
+    ]
+  },
+  {
+    "id": 199,
+    "serial": "NOUN-0197",
+    "topicSerial": 197,
+    "topic": "Noun",
+    "question": "I don’t have — time today but I’ll sit with 500...",
+    "options": [
+      "some",
+      "full",
+      "long",
+      "much"
+    ]
+  },
+  {
+    "id": 200,
+    "serial": "NOUN-0198",
+    "topicSerial": 198,
+    "topic": "Noun",
+    "question": "We have to stop the car and buy some petrol because there —in the tank.",
+    "options": [
+      "aren’t many",
+      "isn’t much",
+      "aren’tany",
+      "isn’t many"
+    ]
+  },
+  {
+    "id": 201,
+    "serial": "NOUN-0199",
+    "topicSerial": 199,
+    "topic": "Noun",
+    "question": "There aren’t — people here. = (CU (1) 13-14]",
+    "options": [
+      "much",
+      "many",
+      "a lot",
+      "some"
+    ]
+  },
+  {
+    "id": 202,
+    "serial": "NOUN-0200",
+    "topicSerial": 200,
+    "topic": "Noun",
+    "question": "Do you have — to do this afternoon? If not, I’d like to take you to a movie.",
+    "options": [
+      "many works",
+      "much work",
+      "many work",
+      "much works"
+    ]
+  },
+  {
+    "id": 203,
+    "serial": "NOUN-0201",
+    "topicSerial": 201,
+    "topic": "Noun",
+    "question": "I didn’t have — luggage, just two small bags. _",
+    "options": [
+      "little",
+      "a little",
+      "much",
+      "many"
+    ]
+  },
+  {
+    "id": 204,
+    "serial": "NOUN-0202",
+    "topicSerial": 202,
+    "topic": "Noun",
+    "question": "How — money do you have in your pocket?",
+    "options": [
+      "many",
+      "few",
+      "much",
+      "some"
+    ]
+  },
+  {
+    "id": 205,
+    "serial": "NOUN-0203",
+    "topicSerial": 203,
+    "topic": "Noun",
+    "question": "I don’t have — spare time these days.",
+    "options": [
+      "many",
+      "much",
+      "some",
+      "more"
+    ]
+  },
+  {
+    "id": 206,
+    "serial": "NOUN-0204",
+    "topicSerial": 204,
+    "topic": "Noun",
+    "question": "I don’t take — tea.",
+    "options": [
+      "much",
+      "many",
+      "PS too many",
+      "more"
+    ]
+  },
+  {
+    "id": 207,
+    "serial": "NOUN-0205",
+    "topicSerial": 205,
+    "topic": "Noun",
+    "question": "— thanks go to you for your generous help. Rafiq always has — problems with his tools.",
+    "options": [
+      "Little",
+      "A little",
+      "Many",
+      "Much"
+    ]
+  },
+  {
+    "id": 208,
+    "serial": "NOUN-0206",
+    "topicSerial": 206,
+    "topic": "Noun",
+    "question": "Is there any milk in that jug? Not —",
+    "options": [
+      "none",
+      "many",
+      "much",
+      "some"
+    ]
+  },
+  {
+    "id": 209,
+    "serial": "NOUN-0207",
+    "topicSerial": 207,
+    "topic": "Noun",
+    "question": "There are too many — during television shows.,",
+    "options": [
+      "advertising",
+      "advertisement",
+      "advertisings",
+      "advertisements"
+    ]
+  },
+  {
+    "id": 210,
+    "serial": "NOUN-0208",
+    "topicSerial": 208,
+    "topic": "Noun",
+    "question": "They spent — time considering the new contract,",
+    "options": [
+      "too much",
+      "toomany",
+      "much",
+      "many"
+    ]
+  },
+  {
+    "id": 211,
+    "serial": "NOUN-0209",
+    "topicSerial": 209,
+    "topic": "Noun",
+    "question": "— people trying to get into the football stadium.",
+    "options": [
+      "There were too much",
+      "There was too many",
+      "There were too many",
+      "It was too many"
+    ]
+  },
+  {
+    "id": 212,
+    "serial": "NOUN-0210",
+    "topicSerial": 210,
+    "topic": "Noun",
+    "question": "There is —on the roads today,",
+    "options": [
+      "few traffics",
+      "very much traffic",
+      "too much traffic",
+      "too many traffic"
+    ]
+  },
+  {
+    "id": 213,
+    "serial": "NOUN-0211",
+    "topicSerial": 211,
+    "topic": "Noun",
+    "question": "I would like — information, please.",
+    "options": [
+      "an",
+      "some",
+      "few",
+      "piece"
+    ]
+  },
+  {
+    "id": 214,
+    "serial": "NOUN-0212",
+    "topicSerial": 212,
+    "topic": "Noun",
+    "question": "There’s — dust on these books. Fetch me a duster.",
+    "options": [
+      "a lot of",
+      "plenty of",
+      "lots of",
+      "a good deal of"
+    ]
+  },
+  {
+    "id": 215,
+    "serial": "NOUN-0213",
+    "topicSerial": 213,
+    "topic": "Noun",
+    "question": "I am going to buy — bread for breakfast.",
+    "options": [
+      "a",
+      "the",
+      "some",
+      "lot"
+    ]
+  },
+  {
+    "id": 216,
+    "serial": "NOUN-0214",
+    "topicSerial": 214,
+    "topic": "Noun",
+    "question": "1 have — new books at home.",
+    "options": [
+      "some",
+      "any",
+      "little",
+      "one"
+    ]
+  },
+  {
+    "id": 217,
+    "serial": "NOUN-0215",
+    "topicSerial": 215,
+    "topic": "Noun",
+    "question": "The expression 'a lot 01 means -",
+    "options": [
+      "an unexpected of",
+      "a large number or amount of",
+      "excessive",
+      "hugely"
+    ]
+  },
+  {
+    "id": 218,
+    "serial": "NOUN-0216",
+    "topicSerial": 216,
+    "topic": "Noun",
+    "question": "There are — dangerous drivers.",
+    "options": [
+      "a very lot of",
+      "a lot of",
+      "very much of",
+      "very many of"
+    ]
+  },
+  {
+    "id": 219,
+    "serial": "NOUN-0217",
+    "topicSerial": 217,
+    "topic": "Noun",
+    "question": "The determiner ‘some’ is used before- nouns.",
+    "options": [
+      "both count and non-count",
+      "pb",
+      "non-count",
+      "plural count"
+    ]
+  },
+  {
+    "id": 220,
+    "serial": "NOUN-0218",
+    "topicSerial": 218,
+    "topic": "Noun",
+    "question": "_ 224, Choose the correct sentence.",
+    "options": [
+      "I need a few furniture",
+      "I do not need many furnitures",
+      "do not need many furnitures",
+      "I need some furniture"
+    ]
+  },
+  {
+    "id": 221,
+    "serial": "NOUN-0219",
+    "topicSerial": 219,
+    "topic": "Noun",
+    "question": "The police have collected ---- about the crime. The entrepreneur has collected — about the investment opportunity.",
+    "options": [
+      "many information",
+      "many informations",
+      "a lot of information",
+      "a lot of informations"
+    ]
+  },
+  {
+    "id": 222,
+    "serial": "NOUN-0220",
+    "topicSerial": 220,
+    "topic": "Noun",
+    "question": "—can be grown on arid land.",
+    "options": [
+      "Only little crop",
+      "Only a little crops",
+      "Only few crop",
+      "Only a few crops"
+    ]
+  },
+  {
+    "id": 223,
+    "serial": "NOUN-0221",
+    "topicSerial": 221,
+    "topic": "Noun",
+    "question": "--- in the world export diamonds.",
+    "options": [
+      "Only little nations",
+      "Only few nation",
+      "Only a little nation",
+      "Only a few nations"
+    ]
+  },
+  {
+    "id": 224,
+    "serial": "NOUN-0222",
+    "topicSerial": 222,
+    "topic": "Noun",
+    "question": "We will need only — food for the picnic.",
+    "options": [
+      "a few",
+      "a little",
+      "a many",
+      "the little"
+    ]
+  },
+  {
+    "id": 225,
+    "serial": "NOUN-0223",
+    "topicSerial": 223,
+    "topic": "Noun",
+    "question": "Although southern California is densely populated, — live in the northern part of the state.",
+    "options": [
+      "a little people",
+      "only a few people",
+      "some of the people",
+      "many people"
+    ]
+  },
+  {
+    "id": 226,
+    "serial": "NOUN-0224",
+    "topicSerial": 224,
+    "topic": "Noun",
+    "question": "Only — of these are any good.",
+    "options": [
+      "few",
+      "a few",
+      "one",
+      "little"
+    ]
+  },
+  {
+    "id": 227,
+    "serial": "NOUN-0225",
+    "topicSerial": 225,
+    "topic": "Noun",
+    "question": "The newspaper reports inform that women driver have — accidents than men.",
+    "options": [
+      "less",
+      "least",
+      "lower",
+      "fewer"
+    ]
+  },
+  {
+    "id": 228,
+    "serial": "NOUN-0226",
+    "topicSerial": 226,
+    "topic": "Noun",
+    "question": "— traffic means — traffic accidents, people should use public transportation more.",
+    "options": [
+      "more, less",
+      "fewer, fewer",
+      "a few, less",
+      "less, fewer"
+    ]
+  },
+  {
+    "id": 229,
+    "serial": "NOUN-0227",
+    "topicSerial": 227,
+    "topic": "Noun",
+    "question": "There were — guests than I expected. (JU (D) 17-18, পরিবার কল্যাণ পরিদর্শিকা-১৮] There are — students in this room than in the next room.",
+    "options": [
+      "less",
+      "lesser",
+      "fewer",
+      "dj few"
+    ]
+  },
+  {
+    "id": 230,
+    "serial": "NOUN-0228",
+    "topicSerial": 228,
+    "topic": "Noun",
+    "question": "The group has had --- ten captains in just five years.",
+    "options": [
+      "few",
+      "no few then",
+      "no fewer than",
+      "not fewer than"
+    ]
+  },
+  {
+    "id": 231,
+    "serial": "NOUN-0229",
+    "topicSerial": 229,
+    "topic": "Noun",
+    "question": "I have the (little) money.",
+    "options": [
+      "slightest",
+      "little",
+      "least",
+      "less"
+    ]
+  },
+  {
+    "id": 232,
+    "serial": "NOUN-0230",
+    "topicSerial": 230,
+    "topic": "Noun",
+    "question": "--- my friends knew I was leaving.) — my friends knew that I had got the job.",
+    "options": [
+      "Not much of",
+      "Not many of",
+      "Not much",
+      "Not many"
+    ]
+  },
+  {
+    "id": 233,
+    "serial": "NOUN-0231",
+    "topicSerial": 231,
+    "topic": "Noun",
+    "question": "--- of what he said was very sensible. []] (F) 14-15, CU (E) 16-17]",
+    "options": [
+      "Many",
+      "Much",
+      "Few",
+      "A few"
+    ]
+  },
+  {
+    "id": 234,
+    "serial": "NOUN-0232",
+    "topicSerial": 232,
+    "topic": "Noun",
+    "question": "There are too many people looking for — jobs in this country.",
+    "options": [
+      "few",
+      "a few",
+      "so few",
+      "too few"
+    ]
+  },
+  {
+    "id": 235,
+    "serial": "NOUN-0233",
+    "topicSerial": 233,
+    "topic": "Noun",
+    "question": "— ten species of deer have been identified. — 100 species of fish have been identified.",
+    "options": [
+      "As many",
+      "As many as",
+      "As much as",
+      "Much as"
+    ]
+  },
+  {
+    "id": 236,
+    "serial": "NOUN-0234",
+    "topicSerial": 234,
+    "topic": "Noun",
+    "question": "We need as — people as possible.",
+    "options": [
+      "many",
+      "much",
+      "most",
+      "enough"
+    ]
+  },
+  {
+    "id": 237,
+    "serial": "NOUN-0235",
+    "topicSerial": 235,
+    "topic": "Noun",
+    "question": "It was estimated that — one lakh people would participate in the meeting.",
+    "options": [
+      "as much as",
+      "as many as",
+      "more",
+      "appropriately"
+    ]
+  },
+  {
+    "id": 238,
+    "serial": "NOUN-0236",
+    "topicSerial": 236,
+    "topic": "Noun",
+    "question": "Prices have increased by —— 300 per cent.",
+    "options": [
+      "as much as",
+      "asmanyas",
+      "asfewas",
+      "so much"
+    ]
+  },
+  {
+    "id": 239,
+    "serial": "NOUN-0237",
+    "topicSerial": 237,
+    "topic": "Noun",
+    "question": "Ihave—interest in the matter. _",
+    "options": [
+      "some",
+      "any",
+      "none",
+      "no"
+    ]
+  },
+  {
+    "id": 240,
+    "serial": "NOUN-0238",
+    "topicSerial": 238,
+    "topic": "Noun",
+    "question": "A person of — age may suffer from defects of vision.",
+    "options": [
+      "every",
+      "any",
+      "certain",
+      "some"
+    ]
+  },
+  {
+    "id": 241,
+    "serial": "NOUN-0239",
+    "topicSerial": 239,
+    "topic": "Noun",
+    "question": "They have — children. Fill in the blank. We received _ reply.",
+    "options": [
+      "no",
+      "none",
+      "not",
+      "nothing"
+    ]
+  },
+  {
+    "id": 242,
+    "serial": "NOUN-0240",
+    "topicSerial": 240,
+    "topic": "Noun",
+    "question": "Would you like — chicken?",
+    "options": [
+      "any",
+      "a",
+      "some",
+      "one"
+    ]
+  },
+  {
+    "id": 243,
+    "serial": "NOUN-0241",
+    "topicSerial": 241,
+    "topic": "Noun",
+    "question": "Can I have - milk in my coffee, please?",
+    "options": [
+      "little",
+      "any",
+      "some",
+      "much"
+    ]
+  },
+  {
+    "id": 244,
+    "serial": "NOUN-0242",
+    "topicSerial": 242,
+    "topic": "Noun",
+    "question": "There is — sugar in the house, so we have to go out and buy —. There’s — food in the house, so we'll have to go out to buy —.",
+    "options": [
+      "some, any",
+      "no, some",
+      "a, none",
+      "any, them"
+    ]
+  },
+  {
+    "id": 245,
+    "serial": "NOUN-0243",
+    "topicSerial": 243,
+    "topic": "Noun",
+    "question": "While there is — single newspaper with a large national circulation, many magazines have national circulation.",
+    "options": [
+      "not",
+      "no",
+      "no one",
+      "not any one"
+    ]
+  },
+  {
+    "id": 246,
+    "serial": "NOUN-0244",
+    "topicSerial": 244,
+    "topic": "Noun",
+    "question": "Today — people who enjoy cricket is bigger than that of thirty years ago.",
+    "options": [
+      "a great deal of",
+      "number of",
+      "many",
+      "the number of"
+    ]
+  },
+  {
+    "id": 247,
+    "serial": "NOUN-0245",
+    "topicSerial": 245,
+    "topic": "Noun",
+    "question": "—the dictionaries have information about pronunciation.",
+    "options": [
+      "Most of",
+      "The most",
+      "Most",
+      "Almost the"
+    ]
+  },
+  {
+    "id": 248,
+    "serial": "NOUN-0246",
+    "topicSerial": 246,
+    "topic": "Noun",
+    "question": "Hasan has read most of the — of Shakespeare.",
+    "options": [
+      "poem",
+      "play",
+      "drama",
+      "works"
+    ]
+  },
+  {
+    "id": 249,
+    "serial": "NOUN-0247",
+    "topicSerial": 247,
+    "topic": "Noun",
+    "question": "I need — milk.",
+    "options": [
+      "a few",
+      "a little",
+      "a hot",
+      "a lot"
+    ]
+  },
+  {
+    "id": 250,
+    "serial": "NOUN-0248",
+    "topicSerial": 248,
+    "topic": "Noun",
+    "question": "What kind of noun is ‘knowledge’?",
+    "options": [
+      "Proper",
+      "Material",
+      "Abstract",
+      "Common"
+    ]
+  },
+  {
+    "id": 251,
+    "serial": "NOUN-0249",
+    "topicSerial": 249,
+    "topic": "Noun",
+    "question": "I need some —. The correct answer is",
+    "options": [
+      "advises",
+      "advice",
+      "advices",
+      "advise"
+    ]
+  },
+  {
+    "id": 252,
+    "serial": "NOUN-0250",
+    "topicSerial": 250,
+    "topic": "Noun",
+    "question": "The countable form of ‘laughter’ is-.",
+    "options": [
+      "The laugh",
+      "a laugh",
+      "Laugh",
+      "all of these"
+    ]
+  },
+  {
+    "id": 253,
+    "serial": "NOUN-0251",
+    "topicSerial": 251,
+    "topic": "Noun",
+    "question": "There is — milk in the glass.",
+    "options": [
+      "a little",
+      "a big amount",
+      "much",
+      "small"
+    ]
+  },
+  {
+    "id": 254,
+    "serial": "NOUN-0252",
+    "topicSerial": 252,
+    "topic": "Noun",
+    "question": "We need to buy some new —.",
+    "options": [
+      "furnishers",
+      "furniture",
+      "furnisher",
+      "furniture’s"
+    ]
+  },
+  {
+    "id": 255,
+    "serial": "NOUN-0253",
+    "topicSerial": 253,
+    "topic": "Noun",
+    "question": "Manisha did the job without having — interest in it.",
+    "options": [
+      "much",
+      "all",
+      "many",
+      "little"
+    ]
+  },
+  {
+    "id": 256,
+    "serial": "NOUN-0254",
+    "topicSerial": 254,
+    "topic": "Noun",
+    "question": "I still have — money.",
+    "options": [
+      "a few",
+      "quite a few",
+      "many",
+      "a little"
+    ]
+  },
+  {
+    "id": 257,
+    "serial": "NOUN-0255",
+    "topicSerial": 255,
+    "topic": "Noun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I have many works to perform",
+      "I have many work to perform",
+      "I have much works to perform",
+      "I have much work to perform"
+    ]
+  },
+  {
+    "id": 258,
+    "serial": "NOUN-0256",
+    "topicSerial": 256,
+    "topic": "Noun",
+    "question": "I don’t have —.",
+    "options": [
+      "many furnitures",
+      "much furniture",
+      "much furnitures",
+      "many furniture"
+    ]
+  },
+  {
+    "id": 259,
+    "serial": "NOUN-0257",
+    "topicSerial": 257,
+    "topic": "Noun",
+    "question": "She wanted to serve some coffee to her guests, however ----.",
+    "options": [
+      "She had not many sugar",
+      "there was not great amount of sugar",
+      "She did not have much sugar",
+      "She was lacking in amount of sugar"
+    ]
+  },
+  {
+    "id": 260,
+    "serial": "NOUN-0258",
+    "topicSerial": 258,
+    "topic": "Noun",
+    "question": "Find the correct sentence.",
+    "options": [
+      "The intruder stood quietly for few moments",
+      "The intruder stood quietly for a few moments",
+      "The intruder stood quietly few moments",
+      "The intruder stood quietly for the few moments"
+    ]
+  },
+  {
+    "id": 261,
+    "serial": "NOUN-0259",
+    "topicSerial": 259,
+    "topic": "Noun",
+    "question": "‘A few’ is a —",
+    "options": [
+      "positive term",
+      "negative term",
+      "meaningless term",
+      "none of the above"
+    ]
+  },
+  {
+    "id": 262,
+    "serial": "NOUN-0260",
+    "topicSerial": 260,
+    "topic": "Noun",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Let me give you an advice",
+      "Let me give you one advice",
+      "Let me give you a single advice",
+      "Let me give you a piece of advice"
+    ]
+  },
+  {
+    "id": 263,
+    "serial": "NOUN-0261",
+    "topicSerial": 261,
+    "topic": "Noun",
+    "question": "— people can travel abroad.",
+    "options": [
+      "Very less",
+      "Little",
+      "Few",
+      "Least"
+    ]
+  },
+  {
+    "id": 264,
+    "serial": "NOUN-0262",
+    "topicSerial": 262,
+    "topic": "Noun",
+    "question": "Choose the countable noun.",
+    "options": [
+      "Newspaper",
+      "Water",
+      "Fine",
+      "Magic"
+    ]
+  },
+  {
+    "id": 265,
+    "serial": "NOUN-0263",
+    "topicSerial": 263,
+    "topic": "Noun",
+    "question": "Choose the countable noun from below.",
+    "options": [
+      "Love",
+      "Music",
+      "Sand",
+      "Message"
+    ]
+  },
+  {
+    "id": 266,
+    "serial": "NOUN-0264",
+    "topicSerial": 264,
+    "topic": "Noun",
+    "question": "Choose the uncountable noun from below.",
+    "options": [
+      "Dream",
+      "Salt",
+      "Thought",
+      "Table"
+    ]
+  },
+  {
+    "id": 267,
+    "serial": "NOUN-0265",
+    "topicSerial": 265,
+    "topic": "Noun",
+    "question": "I don’t have — furniture.",
+    "options": [
+      "much",
+      "more",
+      "many",
+      "too"
+    ]
+  },
+  {
+    "id": 268,
+    "serial": "NOUN-0266",
+    "topicSerial": 266,
+    "topic": "Noun",
+    "question": "Give me — milk.",
+    "options": [
+      "the little",
+      "little",
+      "a little",
+      "a few"
+    ]
+  },
+  {
+    "id": 269,
+    "serial": "NOUN-0267",
+    "topicSerial": 267,
+    "topic": "Noun",
+    "question": "The town is very quiet at night. — people go out.",
+    "options": [
+      "a little",
+      "very few",
+      "little",
+      "a few"
+    ]
+  },
+  {
+    "id": 270,
+    "serial": "NOUN-0268",
+    "topicSerial": 268,
+    "topic": "Noun",
+    "question": "For an investor who — money, silver or bonds are good options.",
+    "options": [
+      "has so a little",
+      "has very few",
+      "has so few",
+      "has very little"
+    ]
+  },
+  {
+    "id": 271,
+    "serial": "NOUN-0269",
+    "topicSerial": 269,
+    "topic": "Noun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I have many works to do",
+      "I have many work to do",
+      "I have a lot of work to do",
+      "I have great deal works to do"
+    ]
+  },
+  {
+    "id": 272,
+    "serial": "NOUN-0270",
+    "topicSerial": 270,
+    "topic": "Noun",
+    "question": "We have not been given — update on the patient’s condition.",
+    "options": [
+      "some",
+      "none",
+      "any",
+      "much"
+    ]
+  },
+  {
+    "id": 273,
+    "serial": "NOUN-0271",
+    "topicSerial": 271,
+    "topic": "Noun",
+    "question": "Choose the incorrect word for the gap. — of the film was worth watching.",
+    "options": [
+      "Several",
+      "Some",
+      "The whole",
+      "Much"
+    ]
+  },
+  {
+    "id": 274,
+    "serial": "NOUN-0272",
+    "topicSerial": 272,
+    "topic": "Noun",
+    "question": "Identify the sentence where the determiner is used properly-",
+    "options": [
+      "I have not much friends here",
+      "I have a few friends here",
+      "I have not a little friends here",
+      "I have a little friends here"
+    ]
+  },
+  {
+    "id": 275,
+    "serial": "NOUN-0273",
+    "topicSerial": 273,
+    "topic": "Noun",
+    "question": "We could barely get any information at the airport. — people seemed to have — idea about the flights.",
+    "options": [
+      "Many/ any",
+      "A lot of/ any",
+      "Only a few/ some",
+      "Few/ no"
+    ]
+  },
+  {
+    "id": 276,
+    "serial": "NOUN-0274",
+    "topicSerial": 274,
+    "topic": "Noun",
+    "question": "Heavy fines and jail sentences have made — difference in preventing elephant poaching.",
+    "options": [
+      "a few",
+      "many",
+      "little",
+      "the number of"
+    ]
+  },
+  {
+    "id": 277,
+    "serial": "NOUN-0275",
+    "topicSerial": 275,
+    "topic": "Noun",
+    "question": "Translate into English: তিনি আমাকে অনেক উপদেশ দিয়েছিলেন।",
+    "options": [
+      "He gave me a lot of advice",
+      "He gave me many advice",
+      "He gave me many advices",
+      "He gave me too much advice"
+    ]
+  },
+  {
+    "id": 278,
+    "serial": "NOUN-0276",
+    "topicSerial": 276,
+    "topic": "Noun",
+    "question": "Which of the following sentences is incorrect?",
+    "options": [
+      "I wonder whether there is any time left",
+      "Are there some roses in the garden?",
+      "The train has just arrived",
+      "I have left my purse at home"
+    ]
+  },
+  {
+    "id": 279,
+    "serial": "NOUN-0277",
+    "topicSerial": 277,
+    "topic": "Noun",
+    "question": "One and a half million people drive rickshaws for a living, plus — hundred thousand who own and repair them.",
+    "options": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+    ]
+  },
+  {
+    "id": 280,
+    "serial": "NOUN-0278",
+    "topicSerial": 278,
+    "topic": "Noun",
+    "question": "Sister gave him — water.",
+    "options": [
+      "a few",
+      "a little",
+      "a lot",
+      "many"
+    ]
+  },
+  {
+    "id": 281,
+    "serial": "NOUN-0279",
+    "topicSerial": 279,
+    "topic": "Noun",
+    "question": "Which one is used in a negative sense?",
+    "options": [
+      "the few",
+      "a few",
+      "few",
+      "very few"
+    ]
+  },
+  {
+    "id": 282,
+    "serial": "NOUN-0280",
+    "topicSerial": 280,
+    "topic": "Noun",
+    "question": "Do you mind if I ask you — questions? Excuse me, can I ask you — questions?/ Would you mind waiting — minutes?",
+    "options": [
+      "few",
+      "little",
+      "a few",
+      "a little"
+    ]
+  },
+  {
+    "id": 283,
+    "serial": "NOUN-0281",
+    "topicSerial": 281,
+    "topic": "Noun",
+    "question": "The word ‘poetry’ is ——.",
+    "options": [
+      "a countable noun",
+      "an uncountable noun",
+      "a plural noun",
+      "an abstract noun"
+    ]
+  },
+  {
+    "id": 284,
+    "serial": "NOUN-0282",
+    "topicSerial": 282,
+    "topic": "Noun",
+    "question": "Which one of the following sentence is correct?",
+    "options": [
+      "Give me a few butter, please",
+      "Give me a little butters, please",
+      "I have a little money",
+      "Both a and c"
+    ]
+  },
+  {
+    "id": 285,
+    "serial": "NOUN-0283",
+    "topicSerial": 283,
+    "topic": "Noun",
+    "question": "All we need to complete the case is a single —.",
+    "options": [
+      "information",
+      "pieces of information",
+      "items of information",
+      "item of information"
+    ]
+  },
+  {
+    "id": 286,
+    "serial": "NOUN-0284",
+    "topicSerial": 284,
+    "topic": "Noun",
+    "question": "There are four sentences. In one of them only the determiner used properly. Identify the same.",
+    "options": [
+      "I don’t want these water",
+      "He does have many money",
+      "I would take a little salt on my vegetables",
+      "There are less people here than in the other place"
+    ]
+  },
+  {
+    "id": 287,
+    "serial": "NOUN-0285",
+    "topicSerial": 285,
+    "topic": "Noun",
+    "question": "In order to improve farming methods, we need -----.",
+    "options": [
+      "machine",
+      "machinery",
+      "machineries",
+      "a machinery"
+    ]
+  },
+  {
+    "id": 288,
+    "serial": "NOUN-0286",
+    "topicSerial": 286,
+    "topic": "Noun",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "I need a few furnitures",
+      "I need a few furniture",
+      "I do not need furniture",
+      "I do need some furnitures"
+    ]
+  },
+  {
+    "id": 289,
+    "serial": "NOUN-0287",
+    "topicSerial": 287,
+    "topic": "Noun",
+    "question": "------- is currently available to researchers and physicians who study the indigenous life of Bangladesh.",
+    "options": [
+      "A little information",
+      "Few information",
+      "Little information",
+      "A few information"
+    ]
+  },
+  {
+    "id": 290,
+    "serial": "NOUN-0288",
+    "topicSerial": 288,
+    "topic": "Noun",
+    "question": "According to some studies, dolphins, whales and — other sea creatures use highly sophisticated navigation systems.",
+    "options": [
+      "any",
+      "a little",
+      "many",
+      "much"
+    ]
+  },
+  {
+    "id": 291,
+    "serial": "NOUN-0289",
+    "topicSerial": 289,
+    "topic": "Noun",
+    "question": "How many engineering ---- there in Bangladesh?",
+    "options": [
+      "university, is",
+      "universities, are",
+      "universities, is",
+      "university, are"
+    ]
+  },
+  {
+    "id": 292,
+    "serial": "NOUN-0290",
+    "topicSerial": 290,
+    "topic": "Noun",
+    "question": "In my country, — universities offer a wide range of courses,",
+    "options": [
+      "every",
+      "each",
+      "a great deal",
+      "most"
+    ]
+  },
+  {
+    "id": 293,
+    "serial": "NOUN-0291",
+    "topicSerial": 291,
+    "topic": "Noun",
+    "question": "I have — enemies, but they can do me — harm.",
+    "options": [
+      "no, little",
+      "many, many",
+      "little, much",
+      "a few, little"
+    ]
+  },
+  {
+    "id": 294,
+    "serial": "NOUN-0292",
+    "topicSerial": 292,
+    "topic": "Noun",
+    "question": "We didn’t buy — flowers.",
+    "options": [
+      "many",
+      "large",
+      "lot of",
+      "any"
+    ]
+  },
+  {
+    "id": 295,
+    "serial": "NOUN-0293",
+    "topicSerial": 293,
+    "topic": "Noun",
+    "question": "Anne is very busy these days, she has — free time.",
+    "options": [
+      "plenty of",
+      "a lot of",
+      "little",
+      "much"
+    ]
+  },
+  {
+    "id": 296,
+    "serial": "NOUN-0294",
+    "topicSerial": 294,
+    "topic": "Noun",
+    "question": "We don't have to rush. We've got — time.",
+    "options": [
+      "much",
+      "plenty of",
+      "a little",
+      "little"
+    ]
+  },
+  {
+    "id": 297,
+    "serial": "NOUN-0295",
+    "topicSerial": 295,
+    "topic": "Noun",
+    "question": "Travelers' checks are useful when one is travelling because — people get advantages by using them during travelling.",
+    "options": [
+      "some",
+      "few",
+      "many",
+      "much"
+    ]
+  },
+  {
+    "id": 298,
+    "serial": "NOUN-0296",
+    "topicSerial": 296,
+    "topic": "Noun",
+    "question": "It costs relatively — and you can save a lot.",
+    "options": [
+      "little",
+      "a little",
+      "slight",
+      "small"
+    ]
+  },
+  {
+    "id": 299,
+    "serial": "NOUN-0297",
+    "topicSerial": 297,
+    "topic": "Noun",
+    "question": "— number of people are suffering from the disease throughout the world.",
+    "options": [
+      "A greater",
+      "A heavy",
+      "A higher",
+      "A good"
+    ]
+  },
+  {
+    "id": 300,
+    "serial": "NOUN-0298",
+    "topicSerial": 298,
+    "topic": "Noun",
+    "question": "Applications have risen this year by —— 50%.",
+    "options": [
+      "so far",
+      "as much as",
+      "much as",
+      "as far as"
+    ]
+  },
+  {
+    "id": 301,
+    "serial": "NOUN-0299",
+    "topicSerial": 299,
+    "topic": "Noun",
+    "question": "We can offer him a — help which can be instrumental for his survival.",
+    "options": [
+      "some",
+      "little",
+      "few",
+      "many"
+    ]
+  },
+  {
+    "id": 302,
+    "serial": "NOUN-0300",
+    "topicSerial": 300,
+    "topic": "Noun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Give me little butter please",
+      "Give me few butter please",
+      "Give me a little butter please",
+      "Give me a few butter please"
+    ]
+  },
+  {
+    "id": 303,
+    "serial": "NOUN-0301",
+    "topicSerial": 301,
+    "topic": "Noun",
+    "question": "He did not give me -----.",
+    "options": [
+      "much advice",
+      "much advices",
+      "many advice",
+      "many advices"
+    ]
+  },
+  {
+    "id": 304,
+    "serial": "NOUN-0302",
+    "topicSerial": 302,
+    "topic": "Noun",
+    "question": "Although southern California is densely populated, --- live in the northern part of the state.",
+    "options": [
+      "a little people",
+      "a few the people",
+      "few people",
+      "a little of people"
+    ]
+  },
+  {
+    "id": 305,
+    "serial": "NOUN-0303",
+    "topicSerial": 303,
+    "topic": "Noun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "We take decisions based on some informations",
+      "We take decision based on some information",
+      "We take decisions based on some information",
+      "We take decision based on some informations"
+    ]
+  },
+  {
+    "id": 306,
+    "serial": "NOUN-0304",
+    "topicSerial": 304,
+    "topic": "Noun",
+    "question": "I bought — for my laboratory last week.",
+    "options": [
+      "two equipments",
+      "two pieces of equipments",
+      "two pieces of equipment",
+      "two equipment pieces"
+    ]
+  },
+  {
+    "id": 307,
+    "serial": "NOUN-0305",
+    "topicSerial": 305,
+    "topic": "Noun",
+    "question": "I have few books. এর অর্থ কী-",
+    "options": [
+      "আমার অল্প কিছু বই আছে",
+      "আমার বই নেই বললেই চলে",
+      "আমার কিছু বই আছে",
+      "আমার বই আছে তবে অল্প"
+    ]
+  },
+  {
+    "id": 308,
+    "serial": "NOUN-0306",
+    "topicSerial": 306,
+    "topic": "Noun",
+    "question": "The students liked that professor’s course because ----.",
+    "options": [
+      "there was few if any homework",
+      "not a lot of homework",
+      "there was little or no homework",
+      "of there wasn’t a great amount of homework"
+    ]
+  },
+  {
+    "id": 309,
+    "serial": "NOUN-0307",
+    "topicSerial": 307,
+    "topic": "Noun",
+    "question": "Emma looked for dark spots on the apples. She didn’t see — spot, hoyyever.",
+    "options": [
+      "any",
+      "some",
+      "few",
+      "much"
+    ]
+  },
+  {
+    "id": 310,
+    "serial": "NOUN-0308",
+    "topicSerial": 308,
+    "topic": "Noun",
+    "question": "—a problem in most big cities.",
+    "options": [
+      "Crimes are",
+      "The crime is",
+      "Crime is",
+      "The crimes are"
+    ]
+  },
+  {
+    "id": 311,
+    "serial": "NOUN-0309",
+    "topicSerial": 309,
+    "topic": "Noun",
+    "question": "I have — hope that he will pass.",
+    "options": [
+      "little",
+      "any",
+      "some",
+      "few"
+    ]
+  },
+  {
+    "id": 312,
+    "serial": "NOUN-0310",
+    "topicSerial": 310,
+    "topic": "Noun",
+    "question": "After the invention of computer, — publishers prefer hand-written manuscripts.",
+    "options": [
+      "many",
+      "most",
+      "almost",
+      "few"
+    ]
+  },
+  {
+    "id": 313,
+    "serial": "NOUN-0311",
+    "topicSerial": 311,
+    "topic": "Noun",
+    "question": "We didn’t spend — money.",
+    "options": [
+      "much",
+      "many",
+      "few",
+      "only a few"
+    ]
+  },
+  {
+    "id": 314,
+    "serial": "NOUN-0312",
+    "topicSerial": 312,
+    "topic": "Noun",
+    "question": "We do not know much about the red planet Mars as we have got — information of that planet.",
+    "options": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+    ]
+  },
+  {
+    "id": 315,
+    "serial": "NOUN-0313",
+    "topicSerial": 313,
+    "topic": "Noun",
+    "question": "Which sentence is correct?",
+    "options": [
+      "My headmaster gave me some good advice on choosing a career",
+      "My headmaster gave me a good advice on choosing a career",
+      "My headmaster gave me good advice on choosing a career",
+      "My headmaster good advice gave me on choosing a career"
+    ]
+  },
+  {
+    "id": 316,
+    "serial": "NOUN-0314",
+    "topicSerial": 314,
+    "topic": "Noun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I have little friends in Bangladesh",
+      "I have a little friends in Bangladesh",
+      "I have few friend in Bangladesh",
+      "I have a few friends in Bangladesh"
+    ]
+  },
+  {
+    "id": 317,
+    "serial": "NOUN-0315",
+    "topicSerial": 315,
+    "topic": "Noun",
+    "question": "Which of the following is a compound noun?",
+    "options": [
+      "Bay of Bengal",
+      "Team",
+      "Sunlight",
+      "Country"
+    ]
+  },
+  {
+    "id": 318,
+    "serial": "NOUN-0316",
+    "topicSerial": 316,
+    "topic": "Noun",
+    "question": "Which of the following nouns is made up of two nouns?",
+    "options": [
+      "Happiness",
+      "Classroom",
+      "White pen",
+      "Obscurity"
+    ]
+  },
+  {
+    "id": 319,
+    "serial": "NOUN-0317",
+    "topicSerial": 317,
+    "topic": "Noun",
+    "question": "Which one is a compound noun?",
+    "options": [
+      "Headmaster",
+      "Information",
+      "Friday",
+      "Examination"
+    ]
+  },
+  {
+    "id": 320,
+    "serial": "NOUN-0318",
+    "topicSerial": 318,
+    "topic": "Noun",
+    "question": "Which one is a compound noun?",
+    "options": [
+      "Entertainment",
+      "Hair-brush",
+      "Holiday",
+      "Comprehension"
+    ]
+  }
+]

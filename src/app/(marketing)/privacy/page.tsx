@@ -40,12 +40,12 @@ export default function PrivacyPolicyPage() {
 
         <h2 className="text-xl font-bold text-foreground">3. Cookie & Session Security</h2>
         <p className="text-xs sm:text-sm">
-          Master English Academy utilizes strictly secure, HttpOnly, SameSite session cookies for authentication. We do not store sensitive authentication credentials or access tokens inside client-side `localStorage` to guard against cross-site scripting (XSS) vectors.
+          Master English Academy uses signed, HttpOnly, SameSite session cookies for authentication, with the Secure cookie flag enabled in production. The browser may cache basic account profile fields for display. New authentication flows do not store passwords or session tokens in `localStorage`; older prototype accounts are migrated when each account next signs in, so legacy credentials may remain in browser storage until then.
         </p>
 
         <h2 className="text-xl font-bold text-foreground">4. Data Retention & Account Deletion</h2>
         <p className="text-xs sm:text-sm">
-          You retain the right to request a complete export or deletion of your student diagnostic profile at any time. Simply contact us at{' '}
+          This prototype stores account records and MCQ attempts on the application server&apos;s local filesystem. That storage is intended for a single persistent server and does not provide multi-instance synchronization or a production database backup. You retain the right to request a complete export or deletion of your student diagnostic profile at any time. Simply contact us at{' '}
           <a href="mailto:support@masterenglish.academy" className="text-primary underline">
             support@masterenglish.academy
           </a>.

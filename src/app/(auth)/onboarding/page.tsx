@@ -13,21 +13,71 @@ import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { EXAM_CATALOG } from '@/lib/exam-catalog';
 import { getAuthenticatedUser, completeStudentOnboarding } from '@/lib/auth';
+import { getSafeInternalPath } from '@/lib/navigation';
+
+interface OnboardingDraft {
+  step?: 1 | 2 | 3;
+  selectedExamId?: string;
+  dailyMinutes?: number;
+  targetDate?: string;
+  grammarLevel?: 'beginner' | 'intermediate' | 'advanced';
+}
+
+const subscribeToHydration = () => () => {};
+const getHydrationSnapshot = () => true;
+const getHydrationServerSnapshot = () => false;
 
 function OnboardingContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const initialExamParam = searchParams.get('targetExam');
+  const returnTo = getSafeInternalPath(searchParams.get('returnTo'));
 
   const [user] = React.useState(getAuthenticatedUser);
-  const [step, setStep] = React.useState<1 | 2 | 3>(1);
-  const [selectedExamId, setSelectedExamId] = React.useState(
-    initialExamParam || 'du_admission_kha'
+  const isHydrated = React.useSyncExternalStore(
+    subscribeToHydration,
+    getHydrationSnapshot,
+    getHydrationServerSnapshot
   );
-  const [dailyMinutes, setDailyMinutes] = React.useState(30);
-  const [targetDate, setTargetDate] = React.useState('2026-12-15');
-  const [grammarLevel, setGrammarLevel] = React.useState<'beginner' | 'intermediate' | 'advanced'>('intermediate');
+  const [initialDraft] = React.useState(() => {
+    const currentUser = getAuthenticatedUser();
+    if (typeof window === 'undefined' || !currentUser) return { draft: null as OnboardingDraft | null, error: null as string | null };
+    try {
+      const rawDraft = localStorage.getItem(`master_english_onboarding_draft:${currentUser.id}`);
+      return { draft: rawDraft ? JSON.parse(rawDraft) as OnboardingDraft : null, error: null };
+    } catch (draftError) {
+      console.error('Unable to restore the onboarding draft.', draftError);
+      return {
+        draft: null,
+        error: 'Your saved onboarding choices could not be restored. You can continue and save them again.',
+      };
+    }
+  });
+  const [step, setStep] = React.useState<1 | 2 | 3>(() => (
+    initialDraft.draft?.step === 2 || initialDraft.draft?.step === 3 ? initialDraft.draft.step : 1
+  ));
+  const [selectedExamId, setSelectedExamId] = React.useState(
+    EXAM_CATALOG.some((exam) => exam.id === initialDraft.draft?.selectedExamId)
+      ? initialDraft.draft!.selectedExamId!
+      : EXAM_CATALOG.some((exam) => exam.id === initialExamParam)
+      ? initialExamParam!
+      : 'du_admission_kha'
+  );
+  const [dailyMinutes, setDailyMinutes] = React.useState(
+    [15, 30, 45, 60].includes(initialDraft.draft?.dailyMinutes || 0) ? initialDraft.draft!.dailyMinutes! : 30
+  );
+  const [targetDate, setTargetDate] = React.useState(
+    /^\d{4}-\d{2}-\d{2}$/.test(initialDraft.draft?.targetDate || '') ? initialDraft.draft!.targetDate! : ''
+  );
+  const [grammarLevel, setGrammarLevel] = React.useState<'beginner' | 'intermediate' | 'advanced'>(
+    initialDraft.draft?.grammarLevel === 'beginner' || initialDraft.draft?.grammarLevel === 'advanced'
+      ? initialDraft.draft.grammarLevel
+      : 'intermediate'
+  );
   const [loading, setLoading] = React.useState(false);
+  const [error, setError] = React.useState<string | null>(initialDraft.error);
+
+  const draftKey = user ? `master_english_onboarding_draft:${user.id}` : null;
 
   React.useEffect(() => {
     const currentUser = getAuthenticatedUser();
@@ -36,23 +86,51 @@ function OnboardingContent() {
     }
   }, [router]);
 
+  React.useEffect(() => {
+    if (!draftKey || !isHydrated) return;
+    try {
+      localStorage.setItem(draftKey, JSON.stringify({
+        step,
+        selectedExamId,
+        dailyMinutes,
+        targetDate,
+        grammarLevel,
+      }));
+    } catch (draftError) {
+      console.error('Unable to save the onboarding draft.', draftError);
+    }
+  }, [draftKey, isHydrated, step, selectedExamId, dailyMinutes, targetDate, grammarLevel]);
+
   const handleFinishOnboarding = async () => {
-    if (!user) return;
+    if (!user) {
+      setError('Your session expired. Please sign in again to finish onboarding.');
+      return;
+    }
     setLoading(true);
+    setError(null);
 
     try {
-      await completeStudentOnboarding(user.id, {
+      const completedUser = await completeStudentOnboarding({
         primaryExamGoalId: selectedExamId,
         dailyMinutes,
-        targetExamDate: targetDate,
+        targetExamDate: targetDate || undefined,
         selfReportedLevel: grammarLevel,
       });
 
-      router.push('/dashboard');
-    } catch {
+      if (!completedUser) throw new Error('The student account could not be updated.');
+      if (draftKey) localStorage.removeItem(draftKey);
+      router.push(returnTo);
+    } catch (completionError) {
+      console.error('Unable to complete student onboarding.', completionError);
+      setError('We could not save your onboarding choices. Please try again.');
+    } finally {
       setLoading(false);
     }
   };
+
+  if (!isHydrated) {
+    return <Card className="mx-auto max-w-lg p-8 text-center text-sm text-muted-foreground">Preparing your onboarding choices...</Card>;
+  }
 
   return (
     <Card className="p-6 sm:p-8 bg-card border-border shadow-sm space-y-6 max-w-lg mx-auto">
@@ -64,13 +142,26 @@ function OnboardingContent() {
             {step === 1 ? 'Exam Goal' : step === 2 ? 'Study Routine' : 'Diagnostic Level'}
           </span>
         </div>
-        <div className="w-full bg-secondary h-1.5 rounded-full overflow-hidden">
+        <div
+          role="progressbar"
+          aria-label={`Onboarding step ${step} of 3`}
+          aria-valuemin={1}
+          aria-valuemax={3}
+          aria-valuenow={step}
+          className="w-full bg-secondary h-1.5 rounded-full overflow-hidden"
+        >
           <div
             className="bg-primary h-full transition-all duration-300"
             style={{ width: `${(step / 3) * 100}%` }}
           />
         </div>
       </div>
+
+      {error && (
+        <div role="alert" className="rounded-lg border border-destructive/20 bg-destructive/10 p-3 text-xs font-semibold text-destructive">
+          {error}
+        </div>
+      )}
 
       {/* STEP 1: Select Target Exam */}
       {step === 1 && (
@@ -84,14 +175,16 @@ function OnboardingContent() {
             </p>
           </div>
 
-          <div className="space-y-2.5 max-h-72 overflow-y-auto pr-1">
+          <div role="group" aria-label="Select your target exam" className="space-y-2.5 max-h-72 overflow-y-auto pr-1">
             {EXAM_CATALOG.map((exam) => {
               const isSelected = selectedExamId === exam.id;
               return (
-                <div
+                <button
+                  type="button"
                   key={exam.id}
+                  aria-pressed={isSelected}
                   onClick={() => setSelectedExamId(exam.id)}
-                  className={`p-3.5 rounded-xl border transition-all cursor-pointer flex items-center justify-between ${
+                  className={`w-full p-3.5 rounded-xl border text-left transition-all cursor-pointer flex items-center justify-between ${
                     isSelected
                       ? 'border-primary bg-primary/5 shadow-xs'
                       : 'border-border hover:border-primary/40 bg-card'
@@ -117,7 +210,7 @@ function OnboardingContent() {
                   >
                     {isSelected && <CheckCircle2 className="h-3.5 w-3.5" />}
                   </div>
-                </div>
+                </button>
               );
             })}
           </div>
@@ -145,17 +238,19 @@ function OnboardingContent() {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 gap-3">
+          <div role="group" aria-label="Select daily study time" className="grid grid-cols-2 gap-3">
             {[
               { min: 15, label: 'Light Pace', desc: '10 Qs / day' },
               { min: 30, label: 'Recommended', desc: '20 Qs + 1 Concept' },
               { min: 45, label: 'Intensive', desc: '30 Qs + Mocks' },
               { min: 60, label: 'Sprint Mode', desc: 'All modules' },
             ].map((option) => (
-              <div
+              <button
+                type="button"
                 key={option.min}
+                aria-pressed={dailyMinutes === option.min}
                 onClick={() => setDailyMinutes(option.min)}
-                className={`p-3.5 rounded-xl border text-center transition-all cursor-pointer ${
+                className={`w-full p-3.5 rounded-xl border text-center transition-all cursor-pointer ${
                   dailyMinutes === option.min
                     ? 'border-primary bg-primary/5 font-bold shadow-xs'
                     : 'border-border hover:border-primary/40 bg-card'
@@ -166,15 +261,16 @@ function OnboardingContent() {
                 </div>
                 <div className="text-xs font-bold text-foreground mt-0.5">{option.label}</div>
                 <div className="text-[10px] text-muted-foreground">{option.desc}</div>
-              </div>
+              </button>
             ))}
           </div>
 
           <div className="space-y-1.5 pt-2">
-            <label className="text-xs font-bold text-foreground">
+            <label htmlFor="target-exam-date" className="text-xs font-bold text-foreground">
               Approximate Target Exam Date
             </label>
             <input
+              id="target-exam-date"
               type="date"
               value={targetDate}
               onChange={(e) => setTargetDate(e.target.value)}
@@ -215,7 +311,7 @@ function OnboardingContent() {
             </p>
           </div>
 
-          <div className="space-y-3">
+          <div role="group" aria-label="Select your current English level" className="space-y-3">
             {[
               {
                 id: 'beginner',
@@ -235,10 +331,12 @@ function OnboardingContent() {
             ].map((lvl) => {
               const isSelected = grammarLevel === lvl.id;
               return (
-                <div
+                <button
+                  type="button"
                   key={lvl.id}
+                  aria-pressed={isSelected}
                   onClick={() => setGrammarLevel(lvl.id as 'beginner' | 'intermediate' | 'advanced')}
-                  className={`p-3.5 rounded-xl border transition-all cursor-pointer ${
+                  className={`w-full p-3.5 rounded-xl border text-left transition-all cursor-pointer ${
                     isSelected
                       ? 'border-primary bg-primary/5 shadow-xs'
                       : 'border-border hover:border-primary/40 bg-card'
@@ -253,7 +351,7 @@ function OnboardingContent() {
                   <p className="text-xs text-muted-foreground mt-1 leading-relaxed">
                     {lvl.desc}
                   </p>
-                </div>
+                </button>
               );
             })}
           </div>

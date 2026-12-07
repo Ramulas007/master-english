@@ -8,12 +8,13 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { loginUser, loginDemoStudent } from '@/lib/auth';
+import { loginUser, loginDemoStudent, loginDemoAdmin } from '@/lib/auth';
+import { getSafeInternalPath } from '@/lib/navigation';
 
 function LoginFormContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
-  const nextUrl = searchParams.get('next') || '/dashboard';
+  const nextUrl = getSafeInternalPath(searchParams.get('next'));
 
   const [identifier, setIdentifier] = React.useState('');
   const [password, setPassword] = React.useState('');
@@ -33,8 +34,9 @@ function LoginFormContent() {
         return;
       }
 
-      if (res.user?.onboardingStatus === 'not_started') {
-        router.push('/onboarding');
+      if (res.user?.onboardingStatus !== 'completed') {
+        const returnTo = nextUrl === '/onboarding' ? '/dashboard' : nextUrl;
+        router.push(`/onboarding?returnTo=${encodeURIComponent(returnTo)}`);
       } else {
         router.push(nextUrl);
       }
@@ -60,13 +62,8 @@ function LoginFormContent() {
     setLoading(true);
     setError(null);
     try {
-      const res = await loginUser('admin@masterenglish.com', 'admin123');
-      if (res.success) {
-        router.push('/admin');
-      } else {
-        setError(res.error || 'Failed to login demo admin.');
-        setLoading(false);
-      }
+      await loginDemoAdmin();
+      router.push('/admin');
     } catch {
       setError('Failed to login demo admin.');
       setLoading(false);
@@ -183,7 +180,10 @@ function LoginFormContent() {
 
       <div className="pt-2 text-center text-xs text-muted-foreground border-t border-border/60">
         Don&apos;t have an account yet?{' '}
-        <Link href="/signup" className="font-bold text-primary hover:underline">
+        <Link
+          href={searchParams.get('next') ? `/signup?next=${encodeURIComponent(searchParams.get('next') || '')}` : '/signup'}
+          className="font-bold text-primary hover:underline"
+        >
           Create Free Account
         </Link>
       </div>

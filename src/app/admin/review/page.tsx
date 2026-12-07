@@ -83,9 +83,12 @@ export default function ContentReviewPage() {
         body: JSON.stringify(selected),
       });
       if (!response.ok) {
-        setError('Unable to save this review record.');
+        const payload = (await response.json().catch(() => null)) as { error?: string } | null;
+        setError(payload?.error || 'Unable to save this review record.');
         return;
       }
+      const payload = (await response.json()) as { record: ReviewRecord };
+      setRecords((current) => current.map((record) => record.id === payload.record.id ? payload.record : record));
       setSaved(true);
       window.setTimeout(() => setSaved(false), 2500);
     })();
@@ -111,7 +114,7 @@ export default function ContentReviewPage() {
 
       {saved && (
         <div className="flex items-center gap-2 rounded-xl border border-emerald-300 bg-emerald-50 p-3 text-sm font-semibold text-emerald-800 dark:border-emerald-800 dark:bg-emerald-950/30 dark:text-emerald-200">
-          <CheckCircle2 className="h-4 w-4" /> Review state saved locally.
+          <CheckCircle2 className="h-4 w-4" /> Review state saved to the content repository.
         </div>
       )}
       {error && (

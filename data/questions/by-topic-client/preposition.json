@@ -1,0 +1,4357 @@
+[
+  {
+    "id": 2717,
+    "serial": "PREP-0001",
+    "topicSerial": 1,
+    "topic": "Preposition",
+    "question": "Preposition stands before—",
+    "options": [
+      "interjection",
+      "noun",
+      "conjunction",
+      "noun or pronoun"
+    ]
+  },
+  {
+    "id": 2718,
+    "serial": "PREP-0002",
+    "topicSerial": 2,
+    "topic": "Preposition",
+    "question": "Words that join noun or pronoun, objects to the other words in the sentence are called-",
+    "options": [
+      "conjunction",
+      "adverb",
+      "preposition",
+      "adjective"
+    ]
+  },
+  {
+    "id": 2719,
+    "serial": "PREP-0003",
+    "topicSerial": 3,
+    "topic": "Preposition",
+    "question": "‘A preposition is a ——. Choose the correct alternative for the blank.",
+    "options": [
+      "qualifying word",
+      "relating word",
+      "joining word",
+      "modifying word"
+    ]
+  },
+  {
+    "id": 2720,
+    "serial": "PREP-0004",
+    "topicSerial": 4,
+    "topic": "Preposition",
+    "question": "A preposition used with a verb is an -",
+    "options": [
+      "adjective",
+      "adverb",
+      "appositive",
+      "none"
+    ]
+  },
+  {
+    "id": 2721,
+    "serial": "PREP-0005",
+    "topicSerial": 5,
+    "topic": "Preposition",
+    "question": "The word ‘on account of’ is a —",
+    "options": [
+      "compound preposition",
+      "participle preposition",
+      "double preposition",
+      "phrasal preposition"
+    ]
+  },
+  {
+    "id": 2722,
+    "serial": "PREP-0006",
+    "topicSerial": 6,
+    "topic": "Preposition",
+    "question": "Why can’t you go — — your father?",
+    "options": [
+      "along, to",
+      "along, with",
+      "on, to",
+      "off, to"
+    ]
+  },
+  {
+    "id": 2723,
+    "serial": "PREP-0007",
+    "topicSerial": 7,
+    "topic": "Preposition",
+    "question": "What is your new job like? Here ‘like’ a/an-",
+    "options": [
+      "verb",
+      "preposition",
+      "adjective",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2724,
+    "serial": "PREP-0008",
+    "topicSerial": 8,
+    "topic": "Preposition",
+    "question": "Ariyan was stabbed — a lunatic — a dagger. He was killed — the robber — a hatchet.",
+    "options": [
+      "with, with",
+      "by, by",
+      "with, by",
+      "by, with"
+    ]
+  },
+  {
+    "id": 2725,
+    "serial": "PREP-0009",
+    "topicSerial": 9,
+    "topic": "Preposition",
+    "question": "The 32,000 word novel 'The Time Machine’ — H.G.Wells, popularized time table.",
+    "options": [
+      "into",
+      "of",
+      "by",
+      "in"
+    ]
+  },
+  {
+    "id": 2726,
+    "serial": "PREP-0010",
+    "topicSerial": 10,
+    "topic": "Preposition",
+    "question": "Life is a tale told — an idiot.",
+    "options": [
+      "before",
+      "with",
+      "to",
+      "by"
+    ]
+  },
+  {
+    "id": 2727,
+    "serial": "PREP-0011",
+    "topicSerial": 11,
+    "topic": "Preposition",
+    "question": "None — this money is mine.",
+    "options": [
+      "to",
+      "for",
+      "with",
+      "of"
+    ]
+  },
+  {
+    "id": 2728,
+    "serial": "PREP-0012",
+    "topicSerial": 12,
+    "topic": "Preposition",
+    "question": "What is the name — your father?.",
+    "options": [
+      "from",
+      "of",
+      "for",
+      "in"
+    ]
+  },
+  {
+    "id": 2729,
+    "serial": "PREP-0013",
+    "topicSerial": 13,
+    "topic": "Preposition",
+    "question": "Rahim has not yet come back — the bazaar.",
+    "options": [
+      "of",
+      "over",
+      "from",
+      "none of these"
+    ]
+  },
+  {
+    "id": 2730,
+    "serial": "PREP-0014",
+    "topicSerial": 14,
+    "topic": "Preposition",
+    "question": "I finally killed the fly — a rolled up newspaper. Kill the rat — a stick. The tiger was killed — a stick.",
+    "options": [
+      "by",
+      "with",
+      "through",
+      "from"
+    ]
+  },
+  {
+    "id": 2731,
+    "serial": "PREP-0015",
+    "topicSerial": 15,
+    "topic": "Preposition",
+    "question": "The pedestrian was killed — a falling tree.",
+    "options": [
+      "of",
+      "over",
+      "on",
+      "by"
+    ]
+  },
+  {
+    "id": 2732,
+    "serial": "PREP-0016",
+    "topicSerial": 16,
+    "topic": "Preposition",
+    "question": "This is a letter — my brother.",
+    "options": [
+      "to",
+      "from",
+      "of",
+      "for"
+    ]
+  },
+  {
+    "id": 2733,
+    "serial": "PREP-0017",
+    "topicSerial": 17,
+    "topic": "Preposition",
+    "question": "He spent most of his life — Dhaka.",
+    "options": [
+      "at",
+      "over",
+      "in",
+      "none of these"
+    ]
+  },
+  {
+    "id": 2734,
+    "serial": "PREP-0018",
+    "topicSerial": 18,
+    "topic": "Preposition",
+    "question": "He lives — Mirpur in Dhaka.",
+    "options": [
+      "by",
+      "at",
+      "for",
+      "in"
+    ]
+  },
+  {
+    "id": 2735,
+    "serial": "PREP-0019",
+    "topicSerial": 19,
+    "topic": "Preposition",
+    "question": "With a shrill roar the great jet rose — the ground.",
+    "options": [
+      "on",
+      "down",
+      "from",
+      "up"
+    ]
+  },
+  {
+    "id": 2736,
+    "serial": "PREP-0020",
+    "topicSerial": 20,
+    "topic": "Preposition",
+    "question": "He watched the mist ascending — the valley.",
+    "options": [
+      "through",
+      "from",
+      "in",
+      "within"
+    ]
+  },
+  {
+    "id": 2737,
+    "serial": "PREP-0021",
+    "topicSerial": 21,
+    "topic": "Preposition",
+    "question": "Nobody would drive — the fog.",
+    "options": [
+      "in",
+      "against",
+      "for",
+      "to"
+    ]
+  },
+  {
+    "id": 2738,
+    "serial": "PREP-0022",
+    "topicSerial": 22,
+    "topic": "Preposition",
+    "question": "The boys played football — the rain.",
+    "options": [
+      "under",
+      "in",
+      "amidst",
+      "during"
+    ]
+  },
+  {
+    "id": 2739,
+    "serial": "PREP-0023",
+    "topicSerial": 23,
+    "topic": "Preposition",
+    "question": "— all the students, Sumon is the best.",
+    "options": [
+      "Between",
+      "With",
+      "Of",
+      "none"
+    ]
+  },
+  {
+    "id": 2740,
+    "serial": "PREP-0024",
+    "topicSerial": 24,
+    "topic": "Preposition",
+    "question": "The professor — Australia amazed the students with her stories.",
+    "options": [
+      "from",
+      "of",
+      "in",
+      "at"
+    ]
+  },
+  {
+    "id": 2741,
+    "serial": "PREP-0025",
+    "topicSerial": 25,
+    "topic": "Preposition",
+    "question": "The monument — our left is a popular tourist attraction.",
+    "options": [
+      "to",
+      "in",
+      "that is",
+      "of"
+    ]
+  },
+  {
+    "id": 2742,
+    "serial": "PREP-0026",
+    "topicSerial": 26,
+    "topic": "Preposition",
+    "question": "We often go for fishing — the river.",
+    "options": [
+      "on",
+      "in",
+      "inside",
+      "around"
+    ]
+  },
+  {
+    "id": 2743,
+    "serial": "PREP-0027",
+    "topicSerial": 27,
+    "topic": "Preposition",
+    "question": "There were two people — the picture.",
+    "options": [
+      "on",
+      "at",
+      "about",
+      "in"
+    ]
+  },
+  {
+    "id": 2744,
+    "serial": "PREP-0028",
+    "topicSerial": 28,
+    "topic": "Preposition",
+    "question": "My mom was working — the garden.",
+    "options": [
+      "in",
+      "on",
+      "to",
+      "by"
+    ]
+  },
+  {
+    "id": 2745,
+    "serial": "PREP-0029",
+    "topicSerial": 29,
+    "topic": "Preposition",
+    "question": "We don't learn — mistakes.",
+    "options": [
+      "for",
+      "to",
+      "from",
+      "by"
+    ]
+  },
+  {
+    "id": 2746,
+    "serial": "PREP-0030",
+    "topicSerial": 30,
+    "topic": "Preposition",
+    "question": "The legislation is still — draft form.",
+    "options": [
+      "of",
+      "for",
+      "in",
+      "with"
+    ]
+  },
+  {
+    "id": 2747,
+    "serial": "PREP-0031",
+    "topicSerial": 31,
+    "topic": "Preposition",
+    "question": "Put some sugar — the tea.",
+    "options": [
+      "into",
+      "upon",
+      "in",
+      "by"
+    ]
+  },
+  {
+    "id": 2748,
+    "serial": "PREP-0032",
+    "topicSerial": 32,
+    "topic": "Preposition",
+    "question": "The police station is a mile — the river.",
+    "options": [
+      "from",
+      "beyond",
+      "behind",
+      "at"
+    ]
+  },
+  {
+    "id": 2749,
+    "serial": "PREP-0033",
+    "topicSerial": 33,
+    "topic": "Preposition",
+    "question": "He spent all the day — his room.",
+    "options": [
+      "under",
+      "in",
+      "amidst",
+      "during"
+    ]
+  },
+  {
+    "id": 2750,
+    "serial": "PREP-0034",
+    "topicSerial": 34,
+    "topic": "Preposition",
+    "question": "I saw the bird sitting — the branch of a tree.",
+    "options": [
+      "in",
+      "into",
+      "over",
+      "on"
+    ]
+  },
+  {
+    "id": 2751,
+    "serial": "PREP-0035",
+    "topicSerial": 35,
+    "topic": "Preposition",
+    "question": "A fair little girl sat — a tree.",
+    "options": [
+      "on",
+      "over",
+      "by",
+      "under"
+    ]
+  },
+  {
+    "id": 2752,
+    "serial": "PREP-0036",
+    "topicSerial": 36,
+    "topic": "Preposition",
+    "question": "We walked – the end of the road. They caught a train — London.",
+    "options": [
+      "in",
+      "by",
+      "to",
+      "at"
+    ]
+  },
+  {
+    "id": 2753,
+    "serial": "PREP-0037",
+    "topicSerial": 37,
+    "topic": "Preposition",
+    "question": "Sign your name — the dotted line.",
+    "options": [
+      "with",
+      "in",
+      "above",
+      "along"
+    ]
+  },
+  {
+    "id": 2754,
+    "serial": "PREP-0038",
+    "topicSerial": 38,
+    "topic": "Preposition",
+    "question": "The old road goes — the village. The river goes — the village.",
+    "options": [
+      "by",
+      "through",
+      "across",
+      "at"
+    ]
+  },
+  {
+    "id": 2755,
+    "serial": "PREP-0039",
+    "topicSerial": 39,
+    "topic": "Preposition",
+    "question": "I opened the door and went – the room.",
+    "options": [
+      "to",
+      "into",
+      "in",
+      "within"
+    ]
+  },
+  {
+    "id": 2756,
+    "serial": "PREP-0040",
+    "topicSerial": 40,
+    "topic": "Preposition",
+    "question": "She held the umbrella — her head.",
+    "options": [
+      "on",
+      "above",
+      "over",
+      "at"
+    ]
+  },
+  {
+    "id": 2757,
+    "serial": "PREP-0041",
+    "topicSerial": 41,
+    "topic": "Preposition",
+    "question": "He lives – Mirpur – Dhaka. He was born — a small village — Rajshahi. Fill in the blank. \"I live — Mohakhali — Dhaka.\"",
+    "options": [
+      "in, at",
+      "within, at",
+      "at, in",
+      "at, wthine"
+    ]
+  },
+  {
+    "id": 2758,
+    "serial": "PREP-0042",
+    "topicSerial": 42,
+    "topic": "Preposition",
+    "question": "He went there at 7 O'clock — the evening. We reached the airport – the evening. I will be free — the afternoon.",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "by"
+    ]
+  },
+  {
+    "id": 2759,
+    "serial": "PREP-0043",
+    "topicSerial": 43,
+    "topic": "Preposition",
+    "question": "At the age of seventeen, Rabindranath Tagore arrived — London — 1878.",
+    "options": [
+      "at, at",
+      "to, on",
+      "at, in",
+      "in, in"
+    ]
+  },
+  {
+    "id": 2760,
+    "serial": "PREP-0044",
+    "topicSerial": 44,
+    "topic": "Preposition",
+    "question": "I have got an admission test next week. It is — 10:30 — Friday morning.",
+    "options": [
+      "on, in",
+      "in, at",
+      "at, in",
+      "at, on"
+    ]
+  },
+  {
+    "id": 2761,
+    "serial": "PREP-0045",
+    "topicSerial": 45,
+    "topic": "Preposition",
+    "question": "These illegal goods were not sold openly but were available — the counter.",
+    "options": [
+      "at",
+      "by",
+      "from",
+      "under"
+    ]
+  },
+  {
+    "id": 2762,
+    "serial": "PREP-0046",
+    "topicSerial": 46,
+    "topic": "Preposition",
+    "question": "He came to Bangladesh — November, 1993. My birthday is — November/March.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "since"
+    ]
+  },
+  {
+    "id": 2763,
+    "serial": "PREP-0047",
+    "topicSerial": 47,
+    "topic": "Preposition",
+    "question": "Please leave your key — reception. My father forgot his umbrella — home.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "with"
+    ]
+  },
+  {
+    "id": 2764,
+    "serial": "PREP-0048",
+    "topicSerial": 48,
+    "topic": "Preposition",
+    "question": "Which is the longest river — Europe? Which is the longest river — Bangladesh?",
+    "options": [
+      "in",
+      "of",
+      "within",
+      "by"
+    ]
+  },
+  {
+    "id": 2765,
+    "serial": "PREP-0049",
+    "topicSerial": 49,
+    "topic": "Preposition",
+    "question": "He studies sociology — Oxford University. Can you meet me — Dhaka University next Sunday?",
+    "options": [
+      "into",
+      "across",
+      "for",
+      "at"
+    ]
+  },
+  {
+    "id": 2766,
+    "serial": "PREP-0050",
+    "topicSerial": 50,
+    "topic": "Preposition",
+    "question": "There was a long queue of people – the bus stop.",
+    "options": [
+      "in",
+      "at",
+      "within",
+      "of"
+    ]
+  },
+  {
+    "id": 2767,
+    "serial": "PREP-0051",
+    "topicSerial": 51,
+    "topic": "Preposition",
+    "question": "Water boils – 100 degree Celsious. Water freezes – 0° C.",
+    "options": [
+      "by",
+      "with",
+      "in",
+      "at"
+    ]
+  },
+  {
+    "id": 2768,
+    "serial": "PREP-0052",
+    "topicSerial": 52,
+    "topic": "Preposition",
+    "question": "The Dhaka bound train is due – 3:45.",
+    "options": [
+      "in",
+      "at",
+      "by",
+      "on"
+    ]
+  },
+  {
+    "id": 2769,
+    "serial": "PREP-0053",
+    "topicSerial": 53,
+    "topic": "Preposition",
+    "question": "The Bullet Train travels — 200 miles an hour. il:",
+    "options": [
+      "for",
+      "in",
+      "at",
+      "of"
+    ]
+  },
+  {
+    "id": 2770,
+    "serial": "PREP-0054",
+    "topicSerial": 54,
+    "topic": "Preposition",
+    "question": "You cannot get this book – such a price. The book has been priced – four hundred taka.",
+    "options": [
+      "for",
+      "at",
+      "with",
+      "on"
+    ]
+  },
+  {
+    "id": 2771,
+    "serial": "PREP-0055",
+    "topicSerial": 55,
+    "topic": "Preposition",
+    "question": "Bangladesh was liberated – 1971. India has been independent – 1947.",
+    "options": [
+      "on",
+      "before",
+      "at",
+      "in"
+    ]
+  },
+  {
+    "id": 2772,
+    "serial": "PREP-0056",
+    "topicSerial": 56,
+    "topic": "Preposition",
+    "question": "I went to Narshindi – Monday last.",
+    "options": [
+      "on",
+      "in",
+      "with",
+      "by"
+    ]
+  },
+  {
+    "id": 2773,
+    "serial": "PREP-0057",
+    "topicSerial": 57,
+    "topic": "Preposition",
+    "question": "The Professor will be there —.",
+    "options": [
+      "by the moment",
+      "at a moment",
+      "in momentarily",
+      "in a moment"
+    ]
+  },
+  {
+    "id": 2774,
+    "serial": "PREP-0058",
+    "topicSerial": 58,
+    "topic": "Preposition",
+    "question": "The diagram I am referring – is given – page three.",
+    "options": [
+      "to, on",
+      "to, at",
+      "at, on",
+      "at, in"
+    ]
+  },
+  {
+    "id": 2775,
+    "serial": "PREP-0059",
+    "topicSerial": 59,
+    "topic": "Preposition",
+    "question": "Please see the answer – page 10.",
+    "options": [
+      "In",
+      "On",
+      "Of",
+      "About"
+    ]
+  },
+  {
+    "id": 2776,
+    "serial": "PREP-0060",
+    "topicSerial": 60,
+    "topic": "Preposition",
+    "question": "Choose the correct one.",
+    "options": [
+      "Jamal was born in 13 April in 1992",
+      "Jamal was born on 13 April in 1992",
+      "Jamal was born on 13 April on 1992",
+      "Jamal was born in 13 April on 1992"
+    ]
+  },
+  {
+    "id": 2777,
+    "serial": "PREP-0061",
+    "topicSerial": 61,
+    "topic": "Preposition",
+    "question": "The young man was dressed — a suit. The young woman was dressed — rare silk.",
+    "options": [
+      "on",
+      "in",
+      "into",
+      "with"
+    ]
+  },
+  {
+    "id": 2778,
+    "serial": "PREP-0062",
+    "topicSerial": 62,
+    "topic": "Preposition",
+    "question": "The girl – blue is my would be wife.",
+    "options": [
+      "in",
+      "for",
+      "under",
+      "to"
+    ]
+  },
+  {
+    "id": 2779,
+    "serial": "PREP-0063",
+    "topicSerial": 63,
+    "topic": "Preposition",
+    "question": "I am writing this essay — blue ink. Write the application — black ink. The answer was written – blue ink.",
+    "options": [
+      "in",
+      "with",
+      "by",
+      "from"
+    ]
+  },
+  {
+    "id": 2780,
+    "serial": "PREP-0064",
+    "topicSerial": 64,
+    "topic": "Preposition",
+    "question": "Mr. Mamun delivered a lecture — English.",
+    "options": [
+      "a",
+      "of",
+      "in",
+      "to"
+    ]
+  },
+  {
+    "id": 2781,
+    "serial": "PREP-0065",
+    "topicSerial": 65,
+    "topic": "Preposition",
+    "question": "Rashed will come to Bangladesh – plane.",
+    "options": [
+      "with",
+      "from",
+      "by",
+      "at"
+    ]
+  },
+  {
+    "id": 2782,
+    "serial": "PREP-0066",
+    "topicSerial": 66,
+    "topic": "Preposition",
+    "question": "I normally travel – bus. He went to the market – taxi.",
+    "options": [
+      "by",
+      "in",
+      "on",
+      "with"
+    ]
+  },
+  {
+    "id": 2783,
+    "serial": "PREP-0067",
+    "topicSerial": 67,
+    "topic": "Preposition",
+    "question": "I walked to work but I came home — the taxi.",
+    "options": [
+      "on",
+      "by",
+      "in",
+      "with"
+    ]
+  },
+  {
+    "id": 2784,
+    "serial": "PREP-0068",
+    "topicSerial": 68,
+    "topic": "Preposition",
+    "question": "We travelled – 6:45 train, which arrived at 8:30.",
+    "options": [
+      "in the",
+      "on the",
+      "by",
+      "by the"
+    ]
+  },
+  {
+    "id": 2785,
+    "serial": "PREP-0069",
+    "topicSerial": 69,
+    "topic": "Preposition",
+    "question": "There are fifty passengers – the bus. There were too many people – the bus. I'll go to the university – the route-30 bus.",
+    "options": [
+      "in",
+      "inside",
+      "on",
+      "over"
+    ]
+  },
+  {
+    "id": 2786,
+    "serial": "PREP-0070",
+    "topicSerial": 70,
+    "topic": "Preposition",
+    "question": "I went there — my bike.",
+    "options": [
+      "on",
+      "upon",
+      "in",
+      "by"
+    ]
+  },
+  {
+    "id": 2787,
+    "serial": "PREP-0071",
+    "topicSerial": 71,
+    "topic": "Preposition",
+    "question": "Rabi comes to work — car but I prefer to come — foot.",
+    "options": [
+      "beside, next to",
+      "at, in",
+      "at, into",
+      "by, on"
+    ]
+  },
+  {
+    "id": 2788,
+    "serial": "PREP-0072",
+    "topicSerial": 72,
+    "topic": "Preposition",
+    "question": "Alex and I went out – the boat. They crossed the English Channel – a small boat.",
+    "options": [
+      "on",
+      "by",
+      "in",
+      "with"
+    ]
+  },
+  {
+    "id": 2789,
+    "serial": "PREP-0073",
+    "topicSerial": 73,
+    "topic": "Preposition",
+    "question": "I caught him — the ear.",
+    "options": [
+      "by",
+      "with",
+      "in",
+      "of"
+    ]
+  },
+  {
+    "id": 2790,
+    "serial": "PREP-0074",
+    "topicSerial": 74,
+    "topic": "Preposition",
+    "question": "We hid our boat in the bushes and set – a camp – the river.",
+    "options": [
+      "by, in",
+      "on, at",
+      "up, by",
+      "down, over"
+    ]
+  },
+  {
+    "id": 2791,
+    "serial": "PREP-0075",
+    "topicSerial": 75,
+    "topic": "Preposition",
+    "question": "Della stood – the window.",
+    "options": [
+      "by",
+      "on",
+      "up",
+      "for"
+    ]
+  },
+  {
+    "id": 2792,
+    "serial": "PREP-0076",
+    "topicSerial": 76,
+    "topic": "Preposition",
+    "question": "He sat — the fire — me.",
+    "options": [
+      "in, on",
+      "of, by",
+      "by, with",
+      "at, with"
+    ]
+  },
+  {
+    "id": 2793,
+    "serial": "PREP-0077",
+    "topicSerial": 77,
+    "topic": "Preposition",
+    "question": "You have to leave the shoes — the door when you enter the home.",
+    "options": [
+      "in",
+      "over",
+      "to",
+      "by"
+    ]
+  },
+  {
+    "id": 2794,
+    "serial": "PREP-0078",
+    "topicSerial": 78,
+    "topic": "Preposition",
+    "question": "A fisherman earns his livelihood — catching and selling fish.",
+    "options": [
+      "by",
+      "for",
+      "at",
+      "in"
+    ]
+  },
+  {
+    "id": 2795,
+    "serial": "PREP-0079",
+    "topicSerial": 79,
+    "topic": "Preposition",
+    "question": "What is the time – your watch? [12th BCS, ATEO-95, RU 09-10, BRDB, COU (C) 15-16, JnU (D) 17-18, JKKNIU (D) 18-19, BRUR (B) 18-19]",
+    "options": [
+      "by",
+      "in",
+      "with",
+      "at"
+    ]
+  },
+  {
+    "id": 2796,
+    "serial": "PREP-0080",
+    "topicSerial": 80,
+    "topic": "Preposition",
+    "question": "Now it is just 12 O'clock – my watch. It is exactly 5 pm – my watch. Now it is ten O'clock – my watch.",
+    "options": [
+      "from",
+      "by",
+      "at",
+      "of"
+    ]
+  },
+  {
+    "id": 2797,
+    "serial": "PREP-0081",
+    "topicSerial": 81,
+    "topic": "Preposition",
+    "question": "The new airport should be fully operational – the end of the year. He was nearly dead – the time he got back home. I'll have finished – the time you get back.",
+    "options": [
+      "since",
+      "with",
+      "by",
+      "in"
+    ]
+  },
+  {
+    "id": 2798,
+    "serial": "PREP-0082",
+    "topicSerial": 82,
+    "topic": "Preposition",
+    "question": "– Pohela Boishakh, there is a festive mood all – the country.",
+    "options": [
+      "at, over",
+      "in, across",
+      "since, across",
+      "on, over"
+    ]
+  },
+  {
+    "id": 2799,
+    "serial": "PREP-0083",
+    "topicSerial": 83,
+    "topic": "Preposition",
+    "question": "— Bangladesh, the general movement of air is from South to north.",
+    "options": [
+      "for",
+      "having",
+      "over",
+      "regarding"
+    ]
+  },
+  {
+    "id": 2800,
+    "serial": "PREP-0084",
+    "topicSerial": 84,
+    "topic": "Preposition",
+    "question": "The man jumped – the wall into the garden. The burglar jumped – the compound wall.",
+    "options": [
+      "on",
+      "at",
+      "over",
+      "in"
+    ]
+  },
+  {
+    "id": 2801,
+    "serial": "PREP-0085",
+    "topicSerial": 85,
+    "topic": "Preposition",
+    "question": "There is a bridge – the river. There is the Jamuna Bridge – the river of Jamuna.",
+    "options": [
+      "on",
+      "over",
+      "for",
+      "above"
+    ]
+  },
+  {
+    "id": 2802,
+    "serial": "PREP-0086",
+    "topicSerial": 86,
+    "topic": "Preposition",
+    "question": "Every year millions of people all _ the world die unnecessarily as a result of pollution.",
+    "options": [
+      "of",
+      "in",
+      "over",
+      "outside"
+    ]
+  },
+  {
+    "id": 2803,
+    "serial": "PREP-0087",
+    "topicSerial": 87,
+    "topic": "Preposition",
+    "question": "She put a quilt — me.",
+    "options": [
+      "on",
+      "over",
+      "upon",
+      "above"
+    ]
+  },
+  {
+    "id": 2804,
+    "serial": "PREP-0088",
+    "topicSerial": 88,
+    "topic": "Preposition",
+    "question": "— 15 August 1975, Bangabandhu was brutally killed. — 3 November 1975, four national leaders were brutally assassinated.",
+    "options": [
+      "In",
+      "At",
+      "By",
+      "On"
+    ]
+  },
+  {
+    "id": 2805,
+    "serial": "PREP-0089",
+    "topicSerial": 89,
+    "topic": "Preposition",
+    "question": "Neel lives — the 11th floor of the building. Our flat is — the second floor of the building.",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "upon"
+    ]
+  },
+  {
+    "id": 2806,
+    "serial": "PREP-0090",
+    "topicSerial": 90,
+    "topic": "Preposition",
+    "question": "Please put the vase – the table. The cup is – the table.",
+    "options": [
+      "in",
+      "for",
+      "on",
+      "over"
+    ]
+  },
+  {
+    "id": 2807,
+    "serial": "PREP-0091",
+    "topicSerial": 91,
+    "topic": "Preposition",
+    "question": "I did not know that he was – the committee. I am not – the committee.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "against by"
+    ]
+  },
+  {
+    "id": 2808,
+    "serial": "PREP-0092",
+    "topicSerial": 92,
+    "topic": "Preposition",
+    "question": "Would you please find out Bangladesh – the map? The pictures moved rapidly – the screen. I am sure you will find some information about it – the Internet.",
+    "options": [
+      "in",
+      "on",
+      "over",
+      "at"
+    ]
+  },
+  {
+    "id": 2809,
+    "serial": "PREP-0093",
+    "topicSerial": 93,
+    "topic": "Preposition",
+    "question": "The university will build a new dormitory — campus.",
+    "options": [
+      "on",
+      "in",
+      "over",
+      "with"
+    ]
+  },
+  {
+    "id": 2810,
+    "serial": "PREP-0094",
+    "topicSerial": 94,
+    "topic": "Preposition",
+    "question": "Many poor people live – the island.",
+    "options": [
+      "across",
+      "on",
+      "in",
+      "at"
+    ]
+  },
+  {
+    "id": 2811,
+    "serial": "PREP-0095",
+    "topicSerial": 95,
+    "topic": "Preposition",
+    "question": "The dog bit her — the leg. The sari – her is very expensive.",
+    "options": [
+      "in",
+      "on",
+      "with",
+      "over"
+    ]
+  },
+  {
+    "id": 2812,
+    "serial": "PREP-0096",
+    "topicSerial": 96,
+    "topic": "Preposition",
+    "question": "Our examination will start – Monday next. I shall see you — Monday. Come to my birthday party – Saturday night.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "for"
+    ]
+  },
+  {
+    "id": 2813,
+    "serial": "PREP-0097",
+    "topicSerial": 97,
+    "topic": "Preposition",
+    "question": "Do you watch the cricket game – TV last night? Is there anything good – television this evening?",
+    "options": [
+      "in",
+      "of",
+      "to",
+      "on"
+    ]
+  },
+  {
+    "id": 2814,
+    "serial": "PREP-0098",
+    "topicSerial": 98,
+    "topic": "Preposition",
+    "question": "I lent him a book – New York yesterday. I have just finished reading a book – the sub-Saharan economy.",
+    "options": [
+      "on",
+      "about",
+      "in",
+      "at"
+    ]
+  },
+  {
+    "id": 2815,
+    "serial": "PREP-0099",
+    "topicSerial": 99,
+    "topic": "Preposition",
+    "question": "কোন বাক্যটি শুদ্ধ?",
+    "options": [
+      "He is not in the committee",
+      "He is not in committee",
+      "He is not at the committee",
+      "He is not on the committee"
+    ]
+  },
+  {
+    "id": 2816,
+    "serial": "PREP-0100",
+    "topicSerial": 100,
+    "topic": "Preposition",
+    "question": "The dog was hiding – the table.",
+    "options": [
+      "down",
+      "under",
+      "over",
+      "up"
+    ]
+  },
+  {
+    "id": 2817,
+    "serial": "PREP-0101",
+    "topicSerial": 101,
+    "topic": "Preposition",
+    "question": "The mission is — United Nations control.",
+    "options": [
+      "about",
+      "under",
+      "in",
+      "of"
+    ]
+  },
+  {
+    "id": 2818,
+    "serial": "PREP-0102",
+    "topicSerial": 102,
+    "topic": "Preposition",
+    "question": "The labourers work — the guidance of the foreman.",
+    "options": [
+      "under",
+      "over",
+      "against",
+      "for"
+    ]
+  },
+  {
+    "id": 2819,
+    "serial": "PREP-0103",
+    "topicSerial": 103,
+    "topic": "Preposition",
+    "question": "She left her key – a mat by the front door.",
+    "options": [
+      "below",
+      "under",
+      "at",
+      "through"
+    ]
+  },
+  {
+    "id": 2820,
+    "serial": "PREP-0104",
+    "topicSerial": 104,
+    "topic": "Preposition",
+    "question": "A crocodile was lurking just — the surface.",
+    "options": [
+      "behind",
+      "below",
+      "in",
+      "around"
+    ]
+  },
+  {
+    "id": 2821,
+    "serial": "PREP-0105",
+    "topicSerial": 105,
+    "topic": "Preposition",
+    "question": "He is — me in the class.",
+    "options": [
+      "below",
+      "toward",
+      "over",
+      "under"
+    ]
+  },
+  {
+    "id": 2822,
+    "serial": "PREP-0106",
+    "topicSerial": 106,
+    "topic": "Preposition",
+    "question": "He is walking – a corner shop/store. They walk – the room.",
+    "options": [
+      "to",
+      "for",
+      "at",
+      "into"
+    ]
+  },
+  {
+    "id": 2823,
+    "serial": "PREP-0107",
+    "topicSerial": 107,
+    "topic": "Preposition",
+    "question": "The driver jumped _ the car.",
+    "options": [
+      "in",
+      "to",
+      "onto",
+      "into"
+    ]
+  },
+  {
+    "id": 2824,
+    "serial": "PREP-0108",
+    "topicSerial": 108,
+    "topic": "Preposition",
+    "question": "She was sliding – depression.",
+    "options": [
+      "into",
+      "of",
+      "on",
+      "at"
+    ]
+  },
+  {
+    "id": 2825,
+    "serial": "PREP-0109",
+    "topicSerial": 109,
+    "topic": "Preposition",
+    "question": "Water changes – vapour. Water is changed – vapour by heat. Water turns – vapour at 100° C. Water changes – vapour when it is heated.",
+    "options": [
+      "by",
+      "for",
+      "in",
+      "into"
+    ]
+  },
+  {
+    "id": 2826,
+    "serial": "PREP-0110",
+    "topicSerial": 110,
+    "topic": "Preposition",
+    "question": "Economists divide resources — four categories.",
+    "options": [
+      "on",
+      "into",
+      "for",
+      "with"
+    ]
+  },
+  {
+    "id": 2827,
+    "serial": "PREP-0111",
+    "topicSerial": 111,
+    "topic": "Preposition",
+    "question": "He broke the jug – a hundred pieces. I divided the cake – four parts.",
+    "options": [
+      "with",
+      "into",
+      "at",
+      "in"
+    ]
+  },
+  {
+    "id": 2828,
+    "serial": "PREP-0112",
+    "topicSerial": 112,
+    "topic": "Preposition",
+    "question": "Don't let the child put its hand — the car window. Mother was looking – the window.",
+    "options": [
+      "inside",
+      "out of",
+      "across",
+      "in"
+    ]
+  },
+  {
+    "id": 2829,
+    "serial": "PREP-0113",
+    "topicSerial": 113,
+    "topic": "Preposition",
+    "question": "A lion jumped — the trees.",
+    "options": [
+      "out of",
+      "outside of",
+      "from behind",
+      "from among"
+    ]
+  },
+  {
+    "id": 2830,
+    "serial": "PREP-0114",
+    "topicSerial": 114,
+    "topic": "Preposition",
+    "question": "Many people from out – town stayed at that motel.",
+    "options": [
+      "on",
+      "out",
+      "of",
+      "in"
+    ]
+  },
+  {
+    "id": 2831,
+    "serial": "PREP-0115",
+    "topicSerial": 115,
+    "topic": "Preposition",
+    "question": "The ship sailed — of the icy waters — another sea.",
+    "options": [
+      "on, from",
+      "out, into",
+      "of, into",
+      "to, out"
+    ]
+  },
+  {
+    "id": 2832,
+    "serial": "PREP-0116",
+    "topicSerial": 116,
+    "topic": "Preposition",
+    "question": "The dog ran – the road. She drove – the rough road.",
+    "options": [
+      "on",
+      "along",
+      "in",
+      "with"
+    ]
+  },
+  {
+    "id": 2833,
+    "serial": "PREP-0117",
+    "topicSerial": 117,
+    "topic": "Preposition",
+    "question": "We often go fishing – the river bank. He ran — the river bank with full speed. The boys are walking – the river bank. The spent the day/evening walking – the river bank.",
+    "options": [
+      "along",
+      "across",
+      "beyond",
+      "on"
+    ]
+  },
+  {
+    "id": 2834,
+    "serial": "PREP-0118",
+    "topicSerial": 118,
+    "topic": "Preposition",
+    "question": "Soldiers were deployed — the border of the country.",
+    "options": [
+      "by",
+      "to",
+      "on",
+      "along"
+    ]
+  },
+  {
+    "id": 2835,
+    "serial": "PREP-0119",
+    "topicSerial": 119,
+    "topic": "Preposition",
+    "question": "The lady ran – the road. He ran – the field.",
+    "options": [
+      "over",
+      "to",
+      "into",
+      "across"
+    ]
+  },
+  {
+    "id": 2836,
+    "serial": "PREP-0120",
+    "topicSerial": 120,
+    "topic": "Preposition",
+    "question": "It is dangerous to run — the road.",
+    "options": [
+      "on",
+      "across",
+      "after",
+      "over"
+    ]
+  },
+  {
+    "id": 2837,
+    "serial": "PREP-0121",
+    "topicSerial": 121,
+    "topic": "Preposition",
+    "question": "There is a bridge — the river.",
+    "options": [
+      "near",
+      "across",
+      "on",
+      "along"
+    ]
+  },
+  {
+    "id": 2838,
+    "serial": "PREP-0122",
+    "topicSerial": 122,
+    "topic": "Preposition",
+    "question": "Voting took place peacefully – most of the country. Polls took place peacefully – the country.",
+    "options": [
+      "across",
+      "besides",
+      "into",
+      "for"
+    ]
+  },
+  {
+    "id": 2839,
+    "serial": "PREP-0123",
+    "topicSerial": 123,
+    "topic": "Preposition",
+    "question": "No problem can be solved – violence.",
+    "options": [
+      "through",
+      "in",
+      "by",
+      "way"
+    ]
+  },
+  {
+    "id": 2840,
+    "serial": "PREP-0124",
+    "topicSerial": 124,
+    "topic": "Preposition",
+    "question": "The Thames — London.",
+    "options": [
+      "flows by",
+      "flows from",
+      "flows into",
+      "flows through"
+    ]
+  },
+  {
+    "id": 2841,
+    "serial": "PREP-0125",
+    "topicSerial": 125,
+    "topic": "Preposition",
+    "question": "Their journey – the sea was unhappy.",
+    "options": [
+      "on",
+      "over",
+      "to",
+      "through"
+    ]
+  },
+  {
+    "id": 2842,
+    "serial": "PREP-0126",
+    "topicSerial": 126,
+    "topic": "Preposition",
+    "question": "The view – the open window is very pretty.",
+    "options": [
+      "at",
+      "by",
+      "through",
+      "to"
+    ]
+  },
+  {
+    "id": 2843,
+    "serial": "PREP-0127",
+    "topicSerial": 127,
+    "topic": "Preposition",
+    "question": "One day Mr. Ahmed was walking – a wood – the rain.",
+    "options": [
+      "in, through",
+      "through, in",
+      "under, in",
+      "in, under"
+    ]
+  },
+  {
+    "id": 2844,
+    "serial": "PREP-0128",
+    "topicSerial": 128,
+    "topic": "Preposition",
+    "question": "It was a long walk, so he began moving slowly – the town.",
+    "options": [
+      "at",
+      "until",
+      "towards",
+      "for"
+    ]
+  },
+  {
+    "id": 2845,
+    "serial": "PREP-0129",
+    "topicSerial": 129,
+    "topic": "Preposition",
+    "question": "Please walk — the stairs.",
+    "options": [
+      "up",
+      "over",
+      "into",
+      "in"
+    ]
+  },
+  {
+    "id": 2846,
+    "serial": "PREP-0130",
+    "topicSerial": 130,
+    "topic": "Preposition",
+    "question": "Go — these stairs until you reach the top floor.",
+    "options": [
+      "up",
+      "through",
+      "on",
+      "in"
+    ]
+  },
+  {
+    "id": 2847,
+    "serial": "PREP-0131",
+    "topicSerial": 131,
+    "topic": "Preposition",
+    "question": "The tears ran — her face.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "down"
+    ]
+  },
+  {
+    "id": 2848,
+    "serial": "PREP-0132",
+    "topicSerial": 132,
+    "topic": "Preposition",
+    "question": "I kept the pencil — the pencil box.",
+    "options": [
+      "inside",
+      "into",
+      "of",
+      "to"
+    ]
+  },
+  {
+    "id": 2849,
+    "serial": "PREP-0133",
+    "topicSerial": 133,
+    "topic": "Preposition",
+    "question": "The cat jumped _ the chair,",
+    "options": [
+      "from",
+      "out",
+      "off",
+      "on"
+    ]
+  },
+  {
+    "id": 2850,
+    "serial": "PREP-0134",
+    "topicSerial": 134,
+    "topic": "Preposition",
+    "question": "The clinic is – the police station.",
+    "options": [
+      "opposite to",
+      "opposite of",
+      "opposite in",
+      "opposed to"
+    ]
+  },
+  {
+    "id": 2851,
+    "serial": "PREP-0135",
+    "topicSerial": 135,
+    "topic": "Preposition",
+    "question": "Sumi is looking for an apartment — the park.",
+    "options": [
+      "at",
+      "of",
+      "to",
+      "near"
+    ]
+  },
+  {
+    "id": 2852,
+    "serial": "PREP-0136",
+    "topicSerial": 136,
+    "topic": "Preposition",
+    "question": "'The dog jumped — the wall and went — our reach.’",
+    "options": [
+      "over, behind",
+      "over, beyond",
+      "on, beyond",
+      "with, behind"
+    ]
+  },
+  {
+    "id": 2853,
+    "serial": "PREP-0137",
+    "topicSerial": 137,
+    "topic": "Preposition",
+    "question": "Ultrasonic waves are beyond the range of sounds a human can hear.",
+    "options": [
+      "outside",
+      "without",
+      "over",
+      "around"
+    ]
+  },
+  {
+    "id": 2854,
+    "serial": "PREP-0138",
+    "topicSerial": 138,
+    "topic": "Preposition",
+    "question": "Nobody– Alam knew the matter. Nobody – you know the truth.",
+    "options": [
+      "without",
+      "but",
+      "that",
+      "beside"
+    ]
+  },
+  {
+    "id": 2855,
+    "serial": "PREP-0139",
+    "topicSerial": 139,
+    "topic": "Preposition",
+    "question": "There can be no invention _ an inventor.",
+    "options": [
+      "except",
+      "nor",
+      "without",
+      "before"
+    ]
+  },
+  {
+    "id": 2856,
+    "serial": "PREP-0140",
+    "topicSerial": 140,
+    "topic": "Preposition",
+    "question": "I must not condemn her – knowing. He ran 10 kilometers – stopping.",
+    "options": [
+      "without",
+      "by",
+      "for",
+      "before"
+    ]
+  },
+  {
+    "id": 2857,
+    "serial": "PREP-0141",
+    "topicSerial": 141,
+    "topic": "Preposition",
+    "question": "Everyone — Ruma wants milk in the tea.",
+    "options": [
+      "except",
+      "exceptance",
+      "excepting",
+      "exception"
+    ]
+  },
+  {
+    "id": 2858,
+    "serial": "PREP-0142",
+    "topicSerial": 142,
+    "topic": "Preposition",
+    "question": "'Between' is a preposition that is used when – people are involved.",
+    "options": [
+      "two",
+      "three",
+      "four",
+      "many"
+    ]
+  },
+  {
+    "id": 2859,
+    "serial": "PREP-0143",
+    "topicSerial": 143,
+    "topic": "Preposition",
+    "question": "'Among' is a preposition that is used when – people are involved.",
+    "options": [
+      "more than two",
+      "two",
+      "four only",
+      "two or more than two"
+    ]
+  },
+  {
+    "id": 2860,
+    "serial": "PREP-0144",
+    "topicSerial": 144,
+    "topic": "Preposition",
+    "question": "'Among' is a preposition that is used when – persons are involved.",
+    "options": [
+      "three or more",
+      "two",
+      "one",
+      "none of these"
+    ]
+  },
+  {
+    "id": 2861,
+    "serial": "PREP-0145",
+    "topicSerial": 145,
+    "topic": "Preposition",
+    "question": "Nepal lies – India, China and Bhutan. Switzerland lies – France, Germany, Italy and Austria. The growth in trade – SAARC countries remains constrained by border issues.",
+    "options": [
+      "among",
+      "between",
+      "in",
+      "amid"
+    ]
+  },
+  {
+    "id": 2862,
+    "serial": "PREP-0146",
+    "topicSerial": 146,
+    "topic": "Preposition",
+    "question": "He was happy to be – friends.",
+    "options": [
+      "between",
+      "into",
+      "after",
+      "among"
+    ]
+  },
+  {
+    "id": 2863,
+    "serial": "PREP-0147",
+    "topicSerial": 147,
+    "topic": "Preposition",
+    "question": "Distribute these mangoes – Arif and Babu. He divided money – the two children. Divide the money – the two boys.",
+    "options": [
+      "among",
+      "between",
+      "in between",
+      "over"
+    ]
+  },
+  {
+    "id": 2864,
+    "serial": "PREP-0148",
+    "topicSerial": 148,
+    "topic": "Preposition",
+    "question": "Divide the apples — the boys.",
+    "options": [
+      "between",
+      "among",
+      "to",
+      "with"
+    ]
+  },
+  {
+    "id": 2865,
+    "serial": "PREP-0149",
+    "topicSerial": 149,
+    "topic": "Preposition",
+    "question": "Can tell me the difference — butter and margarine?",
+    "options": [
+      "over",
+      "with",
+      "between",
+      "in"
+    ]
+  },
+  {
+    "id": 2866,
+    "serial": "PREP-0150",
+    "topicSerial": 150,
+    "topic": "Preposition",
+    "question": "Our teacher told the monitor to hand out scripts — the class. _ _",
+    "options": [
+      "between",
+      "into",
+      "through",
+      "among"
+    ]
+  },
+  {
+    "id": 2867,
+    "serial": "PREP-0151",
+    "topicSerial": 151,
+    "topic": "Preposition",
+    "question": "You boys must settle it – yourselves.",
+    "options": [
+      "between",
+      "into",
+      "about",
+      "among"
+    ]
+  },
+  {
+    "id": 2868,
+    "serial": "PREP-0152",
+    "topicSerial": 152,
+    "topic": "Preposition",
+    "question": "The money was divided not — his two sons only but — all his sons and daughters,",
+    "options": [
+      "among, among",
+      "between, between",
+      "within, among",
+      "between, among"
+    ]
+  },
+  {
+    "id": 2869,
+    "serial": "PREP-0153",
+    "topicSerial": 153,
+    "topic": "Preposition",
+    "question": "The divisions — the various classes of society are not so sharply marked as they used to be.",
+    "options": [
+      "among",
+      "between",
+      "within",
+      "in"
+    ]
+  },
+  {
+    "id": 2870,
+    "serial": "PREP-0154",
+    "topicSerial": 154,
+    "topic": "Preposition",
+    "question": "I'll arrive sometime — 8 and 9 am.",
+    "options": [
+      "next to",
+      "in",
+      "between",
+      "one"
+    ]
+  },
+  {
+    "id": 2871,
+    "serial": "PREP-0155",
+    "topicSerial": 155,
+    "topic": "Preposition",
+    "question": "He has been studying — morning.",
+    "options": [
+      "from",
+      "since",
+      "for",
+      "after"
+    ]
+  },
+  {
+    "id": 2872,
+    "serial": "PREP-0156",
+    "topicSerial": 156,
+    "topic": "Preposition",
+    "question": "Find out the correct sentence.",
+    "options": [
+      "She is sleeping for six hours",
+      "She has been sleeping for six hours",
+      "She is sleeping since six hours",
+      "She has been sleeping since six hours"
+    ]
+  },
+  {
+    "id": 2873,
+    "serial": "PREP-0157",
+    "topicSerial": 157,
+    "topic": "Preposition",
+    "question": "I have eaten nothing — yesterday. He has been ill — last Sunday.",
+    "options": [
+      "from",
+      "since",
+      "for",
+      "none of these"
+    ]
+  },
+  {
+    "id": 2874,
+    "serial": "PREP-0158",
+    "topicSerial": 158,
+    "topic": "Preposition",
+    "question": "It has been raining – Sunday.",
+    "options": [
+      "from",
+      "since",
+      "along",
+      "till"
+    ]
+  },
+  {
+    "id": 2875,
+    "serial": "PREP-0159",
+    "topicSerial": 159,
+    "topic": "Preposition",
+    "question": "Julia has been ill – three months. Sonia has been sick – two months. He has been sick – a month. It has been raining – two days. We have been waiting – twenty minutes.",
+    "options": [
+      "since",
+      "about",
+      "in",
+      "for"
+    ]
+  },
+  {
+    "id": 2876,
+    "serial": "PREP-0160",
+    "topicSerial": 160,
+    "topic": "Preposition",
+    "question": "Mr. Rahim has been absent from the office – Friday last. He has been ill – Friday last. [26th BCS, BSMRSTU 11-12, JU (D) 14-15]",
+    "options": [
+      "since",
+      "on",
+      "from",
+      "in"
+    ]
+  },
+  {
+    "id": 2877,
+    "serial": "PREP-0161",
+    "topicSerial": 161,
+    "topic": "Preposition",
+    "question": "He has been working here – three years. We have been reading in this school – four years. He lived in Dhaka —— ten years. — sixteen years I lived with a lie.",
+    "options": [
+      "since",
+      "for",
+      "in",
+      "during"
+    ]
+  },
+  {
+    "id": 2878,
+    "serial": "PREP-0162",
+    "topicSerial": 162,
+    "topic": "Preposition",
+    "question": "I have been living in Dhaka – 2000. She has lived here – 1975.",
+    "options": [
+      "since",
+      "from",
+      "after",
+      "till"
+    ]
+  },
+  {
+    "id": 2879,
+    "serial": "PREP-0163",
+    "topicSerial": 163,
+    "topic": "Preposition",
+    "question": "I have been waiting – five o'clock.",
+    "options": [
+      "since",
+      "for",
+      "at",
+      "by"
+    ]
+  },
+  {
+    "id": 2880,
+    "serial": "PREP-0164",
+    "topicSerial": 164,
+    "topic": "Preposition",
+    "question": "We haven't seen him – almost a year. I have been reading ‘Crime and Punishment’ – the last twenty days. I have not seen you — a week.",
+    "options": [
+      "since",
+      "for",
+      "from",
+      "until"
+    ]
+  },
+  {
+    "id": 2881,
+    "serial": "PREP-0165",
+    "topicSerial": 165,
+    "topic": "Preposition",
+    "question": "He has been living in Italy —.",
+    "options": [
+      "to ages",
+      "from ages",
+      "for ages",
+      "since ages"
+    ]
+  },
+  {
+    "id": 2882,
+    "serial": "PREP-0166",
+    "topicSerial": 166,
+    "topic": "Preposition",
+    "question": "Hi there! I haven't seen you – ages. I have not seen you — ages.",
+    "options": [
+      "since",
+      "for",
+      "during",
+      "from"
+    ]
+  },
+  {
+    "id": 2883,
+    "serial": "PREP-0167",
+    "topicSerial": 167,
+    "topic": "Preposition",
+    "question": "He said nothing – a long time. I have known him – a long time.",
+    "options": [
+      "after",
+      "since",
+      "during",
+      "for"
+    ]
+  },
+  {
+    "id": 2884,
+    "serial": "PREP-0168",
+    "topicSerial": 168,
+    "topic": "Preposition",
+    "question": "We need two hundred dollars — this to pay for everything.",
+    "options": [
+      "as well",
+      "also",
+      "beside",
+      "besides"
+    ]
+  },
+  {
+    "id": 2885,
+    "serial": "PREP-0169",
+    "topicSerial": 169,
+    "topic": "Preposition",
+    "question": "— many lands, he has a big business.",
+    "options": [
+      "Besides",
+      "Along",
+      "In addition",
+      "Further more"
+    ]
+  },
+  {
+    "id": 2886,
+    "serial": "PREP-0170",
+    "topicSerial": 170,
+    "topic": "Preposition",
+    "question": "Rita sat on the corner of the table — the door. -",
+    "options": [
+      "of",
+      "to",
+      "near",
+      "beside"
+    ]
+  },
+  {
+    "id": 2887,
+    "serial": "PREP-0171",
+    "topicSerial": 171,
+    "topic": "Preposition",
+    "question": "Farin was standing – the table.",
+    "options": [
+      "in",
+      "next",
+      "beside",
+      "under"
+    ]
+  },
+  {
+    "id": 2888,
+    "serial": "PREP-0172",
+    "topicSerial": 172,
+    "topic": "Preposition",
+    "question": "The bank is – the restaurant. The sea is – the hotel.",
+    "options": [
+      "besides",
+      "nearby",
+      "beside",
+      "close"
+    ]
+  },
+  {
+    "id": 2889,
+    "serial": "PREP-0173",
+    "topicSerial": 173,
+    "topic": "Preposition",
+    "question": "— giving me books, he prepared notes for me. — being fined, he was sentenced to a term of imprisonment.",
+    "options": [
+      "Along with",
+      "Besides",
+      "Beside",
+      "Not only"
+    ]
+  },
+  {
+    "id": 2890,
+    "serial": "PREP-0174",
+    "topicSerial": 174,
+    "topic": "Preposition",
+    "question": "We sat — the teacher.",
+    "options": [
+      "besides",
+      "beside",
+      "to",
+      "for"
+    ]
+  },
+  {
+    "id": 2891,
+    "serial": "PREP-0175",
+    "topicSerial": 175,
+    "topic": "Preposition",
+    "question": "To lead a well balanced life, you need to have other interests – studying.",
+    "options": [
+      "beside",
+      "with",
+      "along",
+      "besides"
+    ]
+  },
+  {
+    "id": 2892,
+    "serial": "PREP-0176",
+    "topicSerial": 176,
+    "topic": "Preposition",
+    "question": "We should take vaccine — all spread able diseases.",
+    "options": [
+      "by",
+      "about",
+      "for",
+      "against"
+    ]
+  },
+  {
+    "id": 2893,
+    "serial": "PREP-0177",
+    "topicSerial": 177,
+    "topic": "Preposition",
+    "question": "Please lean the ladder — the wall. She sat leaning – the wall. She is leaning – a tree. He is leaning – the wall.",
+    "options": [
+      "with",
+      "on",
+      "against",
+      "by"
+    ]
+  },
+  {
+    "id": 2894,
+    "serial": "PREP-0178",
+    "topicSerial": 178,
+    "topic": "Preposition",
+    "question": "He is swimming – the current. They were sailing – the wind.",
+    "options": [
+      "at",
+      "with",
+      "against",
+      "on"
+    ]
+  },
+  {
+    "id": 2895,
+    "serial": "PREP-0179",
+    "topicSerial": 179,
+    "topic": "Preposition",
+    "question": "The client lodged a compliant — the cashier. The charge of murder was brought – him.",
+    "options": [
+      "against",
+      "for",
+      "with",
+      "by"
+    ]
+  },
+  {
+    "id": 2896,
+    "serial": "PREP-0180",
+    "topicSerial": 180,
+    "topic": "Preposition",
+    "question": "Because of discrimination – women, she was required to work as a nurse rather than a doctor.",
+    "options": [
+      "for",
+      "of",
+      "against",
+      "with"
+    ]
+  },
+  {
+    "id": 2897,
+    "serial": "PREP-0181",
+    "topicSerial": 181,
+    "topic": "Preposition",
+    "question": "He is very interested in birds. He is writing a book – them.",
+    "options": [
+      "for",
+      "about",
+      "to",
+      "around"
+    ]
+  },
+  {
+    "id": 2898,
+    "serial": "PREP-0182",
+    "topicSerial": 182,
+    "topic": "Preposition",
+    "question": "I know nothing – the matter.",
+    "options": [
+      "of",
+      "off",
+      "about",
+      "beside"
+    ]
+  },
+  {
+    "id": 2899,
+    "serial": "PREP-0183",
+    "topicSerial": 183,
+    "topic": "Preposition",
+    "question": "The train is — to leave the station.",
+    "options": [
+      "over",
+      "from",
+      "about",
+      "under"
+    ]
+  },
+  {
+    "id": 2900,
+    "serial": "PREP-0185",
+    "topicSerial": 185,
+    "topic": "Preposition",
+    "question": "I asked Razia to come to the cinema – me.",
+    "options": [
+      "to",
+      "by",
+      "in",
+      "with"
+    ]
+  },
+  {
+    "id": 2901,
+    "serial": "PREP-0186",
+    "topicSerial": 186,
+    "topic": "Preposition",
+    "question": "He is reading — me.",
+    "options": [
+      "on",
+      "with",
+      "down",
+      "along"
+    ]
+  },
+  {
+    "id": 2902,
+    "serial": "PREP-0187",
+    "topicSerial": 187,
+    "topic": "Preposition",
+    "question": "Choose the right sentence,",
+    "options": [
+      "I left the book to him",
+      "I left the book with him",
+      "I left the book by him",
+      "I left the book near him"
+    ]
+  },
+  {
+    "id": 2903,
+    "serial": "PREP-0188",
+    "topicSerial": 188,
+    "topic": "Preposition",
+    "question": "The matter is too serious — him to handle.",
+    "options": [
+      "to",
+      "for",
+      "with",
+      "against"
+    ]
+  },
+  {
+    "id": 2904,
+    "serial": "PREP-0189",
+    "topicSerial": 189,
+    "topic": "Preposition",
+    "question": "He sent me a cheque — TK 500.",
+    "options": [
+      "of",
+      "for",
+      "on",
+      "with"
+    ]
+  },
+  {
+    "id": 2905,
+    "serial": "PREP-0190",
+    "topicSerial": 190,
+    "topic": "Preposition",
+    "question": "I shall vote for you. Here ‘for’ is used as – The agent is acting for ALICO. Here ‘for’ is used as –",
+    "options": [
+      "In spite of",
+      "By dint of",
+      "In favour of",
+      "In lieu of"
+    ]
+  },
+  {
+    "id": 2906,
+    "serial": "PREP-0191",
+    "topicSerial": 191,
+    "topic": "Preposition",
+    "question": "'I want a pen for a writing pad.' Here ‘for’ is used as –",
+    "options": [
+      "In favour of",
+      "In lieu of",
+      "In spite of",
+      "Due to"
+    ]
+  },
+  {
+    "id": 2907,
+    "serial": "PREP-0192",
+    "topicSerial": 192,
+    "topic": "Preposition",
+    "question": "What a waste of money! What did you buy that —?",
+    "options": [
+      "for",
+      "to",
+      "at",
+      "about"
+    ]
+  },
+  {
+    "id": 2908,
+    "serial": "PREP-0193",
+    "topicSerial": 193,
+    "topic": "Preposition",
+    "question": "– all his wealth, he is unhappy.",
+    "options": [
+      "For",
+      "At",
+      "of",
+      "on"
+    ]
+  },
+  {
+    "id": 2909,
+    "serial": "PREP-0194",
+    "topicSerial": 194,
+    "topic": "Preposition",
+    "question": "For all his wealth, he is unhappy. Here ‘for’ is used as–",
+    "options": [
+      "In favour of",
+      "In spite of",
+      "During",
+      "On account of"
+    ]
+  },
+  {
+    "id": 2910,
+    "serial": "PREP-0195",
+    "topicSerial": 195,
+    "topic": "Preposition",
+    "question": "You may go for a walk if you feel — it.",
+    "options": [
+      "about",
+      "on",
+      "like",
+      "for"
+    ]
+  },
+  {
+    "id": 2911,
+    "serial": "PREP-0196",
+    "topicSerial": 196,
+    "topic": "Preposition",
+    "question": "The family doesn’t feel — going out this season.",
+    "options": [
+      "in",
+      "on",
+      "like",
+      "of"
+    ]
+  },
+  {
+    "id": 2912,
+    "serial": "PREP-0197",
+    "topicSerial": 197,
+    "topic": "Preposition",
+    "question": "Do you feel – taking a walk?",
+    "options": [
+      "upto",
+      "about",
+      "like",
+      "for"
+    ]
+  },
+  {
+    "id": 2913,
+    "serial": "PREP-0198",
+    "topicSerial": 198,
+    "topic": "Preposition",
+    "question": "Manar will be away — Monday.",
+    "options": [
+      "by",
+      "till",
+      "to",
+      "during"
+    ]
+  },
+  {
+    "id": 2914,
+    "serial": "PREP-0199",
+    "topicSerial": 199,
+    "topic": "Preposition",
+    "question": "He slept — eight O'clock.",
+    "options": [
+      "till",
+      "from",
+      "for",
+      "since"
+    ]
+  },
+  {
+    "id": 2915,
+    "serial": "PREP-0200",
+    "topicSerial": 200,
+    "topic": "Preposition",
+    "question": "The lecture will be held right – the tutorial.",
+    "options": [
+      "at",
+      "before",
+      "over",
+      "beyond"
+    ]
+  },
+  {
+    "id": 2916,
+    "serial": "PREP-0201",
+    "topicSerial": 201,
+    "topic": "Preposition",
+    "question": "Please leave your keys at reception – departure.",
+    "options": [
+      "during",
+      "before",
+      "for",
+      "by"
+    ]
+  },
+  {
+    "id": 2917,
+    "serial": "PREP-0202",
+    "topicSerial": 202,
+    "topic": "Preposition",
+    "question": "He was caught by the teacher for cheating – the exam.",
+    "options": [
+      "during",
+      "after",
+      "near",
+      "outside"
+    ]
+  },
+  {
+    "id": 2918,
+    "serial": "PREP-0203",
+    "topicSerial": 203,
+    "topic": "Preposition",
+    "question": "– the summer, we went to the beach once a week.",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "During"
+    ]
+  },
+  {
+    "id": 2919,
+    "serial": "PREP-0204",
+    "topicSerial": 204,
+    "topic": "Preposition",
+    "question": "I fell asleep — the film.",
+    "options": [
+      "in",
+      "during",
+      "for",
+      "while"
+    ]
+  },
+  {
+    "id": 2920,
+    "serial": "PREP-0205",
+    "topicSerial": 205,
+    "topic": "Preposition",
+    "question": "All – a sudden, one day the police showed up and caught them – the act and arrested them.",
+    "options": [
+      "of, in",
+      "on, in",
+      "in, during",
+      "of, during"
+    ]
+  },
+  {
+    "id": 2921,
+    "serial": "PREP-0206",
+    "topicSerial": 206,
+    "topic": "Preposition",
+    "question": "He lives – Mirpur Road in Dhaka.",
+    "options": [
+      "on",
+      "at",
+      "into",
+      "from"
+    ]
+  },
+  {
+    "id": 2922,
+    "serial": "PREP-0207",
+    "topicSerial": 207,
+    "topic": "Preposition",
+    "question": "My best friend lives — the Chittaranjan Road.",
+    "options": [
+      "in",
+      "at",
+      "by",
+      "on"
+    ]
+  },
+  {
+    "id": 2923,
+    "serial": "PREP-0208",
+    "topicSerial": 208,
+    "topic": "Preposition",
+    "question": "To complete the sentence “Mr. Smith lives — 75, Ranking Street, Dhaka.” we have to use -.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "by"
+    ]
+  },
+  {
+    "id": 2924,
+    "serial": "PREP-0209",
+    "topicSerial": 209,
+    "topic": "Preposition",
+    "question": "Dhaka is — the bank of Buriganga.",
+    "options": [
+      "in",
+      "at",
+      "from",
+      "on"
+    ]
+  },
+  {
+    "id": 2925,
+    "serial": "PREP-0210",
+    "topicSerial": 210,
+    "topic": "Preposition",
+    "question": "London lies — the Thames.",
+    "options": [
+      "over",
+      "under",
+      "on",
+      "at"
+    ]
+  },
+  {
+    "id": 2926,
+    "serial": "PREP-0211",
+    "topicSerial": 211,
+    "topic": "Preposition",
+    "question": "The Sundarbans is – the south of the country. Japan is – the east of India. The Bay of Bengal is – the south of Bangladesh.",
+    "options": [
+      "in",
+      "to",
+      "on",
+      "towards"
+    ]
+  },
+  {
+    "id": 2927,
+    "serial": "PREP-0212",
+    "topicSerial": 212,
+    "topic": "Preposition",
+    "question": "The Buriganga is – the south of Dhaka city.",
+    "options": [
+      "in",
+      "at",
+      "to",
+      "around"
+    ]
+  },
+  {
+    "id": 2928,
+    "serial": "PREP-0213",
+    "topicSerial": 213,
+    "topic": "Preposition",
+    "question": "The Himalayas is – the north of India.",
+    "options": [
+      "in",
+      "on",
+      "into",
+      "to"
+    ]
+  },
+  {
+    "id": 2929,
+    "serial": "PREP-0214",
+    "topicSerial": 214,
+    "topic": "Preposition",
+    "question": "Please wait for me. I will be finished – five or ten minutes.",
+    "options": [
+      "at",
+      "in",
+      "by",
+      "from"
+    ]
+  },
+  {
+    "id": 2930,
+    "serial": "PREP-0215",
+    "topicSerial": 215,
+    "topic": "Preposition",
+    "question": "Hurry up! We have to go — five minutes.",
+    "options": [
+      "in",
+      "on",
+      "by",
+      "for"
+    ]
+  },
+  {
+    "id": 2931,
+    "serial": "PREP-0216",
+    "topicSerial": 216,
+    "topic": "Preposition",
+    "question": "The program will start – 15 minutes. The concert will begin – fifteen minutes.",
+    "options": [
+      "by",
+      "at",
+      "in",
+      "about"
+    ]
+  },
+  {
+    "id": 2932,
+    "serial": "PREP-0217",
+    "topicSerial": 217,
+    "topic": "Preposition",
+    "question": "This papers are to be prepared _ a month.",
+    "options": [
+      "within",
+      "by",
+      "on",
+      "in"
+    ]
+  },
+  {
+    "id": 2933,
+    "serial": "PREP-0218",
+    "topicSerial": 218,
+    "topic": "Preposition",
+    "question": "Try to finish the work – a week. I learnt to drive – four weeks.",
+    "options": [
+      "at",
+      "on",
+      "by",
+      "in"
+    ]
+  },
+  {
+    "id": 2934,
+    "serial": "PREP-0219",
+    "topicSerial": 219,
+    "topic": "Preposition",
+    "question": "They arranged to meet – seven. Let's meet – six o'clock. Phone me – 7 of the evening.",
+    "options": [
+      "in",
+      "on",
+      "during",
+      "at"
+    ]
+  },
+  {
+    "id": 2935,
+    "serial": "PREP-0220",
+    "topicSerial": 220,
+    "topic": "Preposition",
+    "question": "You must be back — four o’clock.",
+    "options": [
+      "in",
+      "to",
+      "for",
+      "by"
+    ]
+  },
+  {
+    "id": 2936,
+    "serial": "PREP-0221",
+    "topicSerial": 221,
+    "topic": "Preposition",
+    "question": "I should appreciate it if you could complete this work – Thursday.",
+    "options": [
+      "till",
+      "until",
+      "upto",
+      "by"
+    ]
+  },
+  {
+    "id": 2937,
+    "serial": "PREP-0222",
+    "topicSerial": 222,
+    "topic": "Preposition",
+    "question": "I will be back – an hour.",
+    "options": [
+      "in",
+      "with",
+      "from",
+      "to"
+    ]
+  },
+  {
+    "id": 2938,
+    "serial": "PREP-0223",
+    "topicSerial": 223,
+    "topic": "Preposition",
+    "question": "The storm burst – five o'clock on Monday.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ]
+  },
+  {
+    "id": 2939,
+    "serial": "PREP-0224",
+    "topicSerial": 224,
+    "topic": "Preposition",
+    "question": "If we work steadily, we can finish – noon.",
+    "options": [
+      "by",
+      "on",
+      "in",
+      "between"
+    ]
+  },
+  {
+    "id": 2940,
+    "serial": "PREP-0225",
+    "topicSerial": 225,
+    "topic": "Preposition",
+    "question": "The train will be leaving – a few minutes.",
+    "options": [
+      "on",
+      "before",
+      "at",
+      "in"
+    ]
+  },
+  {
+    "id": 2941,
+    "serial": "PREP-0226",
+    "topicSerial": 226,
+    "topic": "Preposition",
+    "question": "My flight departs – 5 pm.",
+    "options": [
+      "in",
+      "at",
+      "from",
+      "on"
+    ]
+  },
+  {
+    "id": 2942,
+    "serial": "PREP-0227",
+    "topicSerial": 227,
+    "topic": "Preposition",
+    "question": "Munna is – the phone right now. They called us – the telephone. She called me – the telephone.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ]
+  },
+  {
+    "id": 2943,
+    "serial": "PREP-0228",
+    "topicSerial": 228,
+    "topic": "Preposition",
+    "question": "I will talk to you – telephone. Rizvi requested Rini — telephone to attend the meeting.",
+    "options": [
+      "over",
+      "through",
+      "by",
+      "with"
+    ]
+  },
+  {
+    "id": 2944,
+    "serial": "PREP-0229",
+    "topicSerial": 229,
+    "topic": "Preposition",
+    "question": "Noureen will discuss the issue with Nasir – phone. She will discuss the issue with the officer – phone.",
+    "options": [
+      "in",
+      "over",
+      "by",
+      "on"
+    ]
+  },
+  {
+    "id": 2945,
+    "serial": "PREP-0230",
+    "topicSerial": 230,
+    "topic": "Preposition",
+    "question": "He spent the entire afternoon – the phone. It is Akash – the phone.",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "with"
+    ]
+  },
+  {
+    "id": 2946,
+    "serial": "PREP-0231",
+    "topicSerial": 231,
+    "topic": "Preposition",
+    "question": "He is a man — letters.",
+    "options": [
+      "about",
+      "off",
+      "of",
+      "in"
+    ]
+  },
+  {
+    "id": 2947,
+    "serial": "PREP-0232",
+    "topicSerial": 232,
+    "topic": "Preposition",
+    "question": "Professor Razzak was a scholar — refute.",
+    "options": [
+      "in",
+      "of",
+      "after",
+      "by"
+    ]
+  },
+  {
+    "id": 2948,
+    "serial": "PREP-0233",
+    "topicSerial": 233,
+    "topic": "Preposition",
+    "question": "The chairman is in fact a man – sixty.",
+    "options": [
+      "in",
+      "at",
+      "of",
+      "for"
+    ]
+  },
+  {
+    "id": 2949,
+    "serial": "PREP-0234",
+    "topicSerial": 234,
+    "topic": "Preposition",
+    "question": "It was careless – you to leave your cell phone in the canteen.",
+    "options": [
+      "by",
+      "for",
+      "on",
+      "of"
+    ]
+  },
+  {
+    "id": 2950,
+    "serial": "PREP-0235",
+    "topicSerial": 235,
+    "topic": "Preposition",
+    "question": "It is quite unkind – you to criticize me. It is wise – you to study properly.",
+    "options": [
+      "of",
+      "for",
+      "to",
+      "from"
+    ]
+  },
+  {
+    "id": 2951,
+    "serial": "PREP-0236",
+    "topicSerial": 236,
+    "topic": "Preposition",
+    "question": "The load is too heavy – carry. Some people are too selfish – consider the needs of others. This is a difficult question – answer.",
+    "options": [
+      "for",
+      "on",
+      "to",
+      "in"
+    ]
+  },
+  {
+    "id": 2952,
+    "serial": "PREP-0237",
+    "topicSerial": 237,
+    "topic": "Preposition",
+    "question": "I am pleased – hear about you promotion. We are always anxious – buy the best products in the market.",
+    "options": [
+      "by",
+      "to",
+      "with",
+      "for"
+    ]
+  },
+  {
+    "id": 2953,
+    "serial": "PREP-0238",
+    "topicSerial": 238,
+    "topic": "Preposition",
+    "question": "It takes two – make a quarrel. Fools rush in where angels fear – tread.",
+    "options": [
+      "for",
+      "without",
+      "to",
+      "into"
+    ]
+  },
+  {
+    "id": 2954,
+    "serial": "PREP-0239",
+    "topicSerial": 239,
+    "topic": "Preposition",
+    "question": "We want to take legal action against the hoodlum. Here in this sentence ‘to’ is a/an–",
+    "options": [
+      "Adverb",
+      "Infinitive marker",
+      "Preposition",
+      "Conjunction"
+    ]
+  },
+  {
+    "id": 2955,
+    "serial": "PREP-0240",
+    "topicSerial": 240,
+    "topic": "Preposition",
+    "question": "It is ten O’clock. Here ‘O’ is–",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Preposition",
+      "Cinjunction"
+    ]
+  },
+  {
+    "id": 2956,
+    "serial": "PREP-0241",
+    "topicSerial": 241,
+    "topic": "Preposition",
+    "question": "He came at 4 O’clock. Here “O’clock” means",
+    "options": [
+      "of the clock",
+      "off the clock",
+      "on the clock",
+      "over the clock"
+    ]
+  },
+  {
+    "id": 2957,
+    "serial": "PREP-0242",
+    "topicSerial": 242,
+    "topic": "Preposition",
+    "question": "Where did you find this —.",
+    "options": [
+      "from",
+      "to",
+      "in",
+      "of"
+    ]
+  },
+  {
+    "id": 2958,
+    "serial": "PREP-0243",
+    "topicSerial": 243,
+    "topic": "Preposition",
+    "question": "Rubel needs to submit the report – his boss before 5 pm.",
+    "options": [
+      "at",
+      "to",
+      "of",
+      "on"
+    ]
+  },
+  {
+    "id": 2959,
+    "serial": "PREP-0244",
+    "topicSerial": 244,
+    "topic": "Preposition",
+    "question": "I like to watch TV – late – night.",
+    "options": [
+      "at, in",
+      "in, on",
+      "until, at",
+      "to, in"
+    ]
+  },
+  {
+    "id": 2960,
+    "serial": "PREP-0245",
+    "topicSerial": 245,
+    "topic": "Preposition",
+    "question": "Linda rides the bus – school every day.",
+    "options": [
+      "at",
+      "to",
+      "by",
+      "on"
+    ]
+  },
+  {
+    "id": 2961,
+    "serial": "PREP-0246",
+    "topicSerial": 246,
+    "topic": "Preposition",
+    "question": "Nature has given us an abundant wealth – the form of forests.",
+    "options": [
+      "by",
+      "in",
+      "at",
+      "with"
+    ]
+  },
+  {
+    "id": 2962,
+    "serial": "PREP-0247",
+    "topicSerial": 247,
+    "topic": "Preposition",
+    "question": "This ship’s restaurant is located – the sun deck.",
+    "options": [
+      "under",
+      "on",
+      "in",
+      "over"
+    ]
+  },
+  {
+    "id": 2963,
+    "serial": "PREP-0248",
+    "topicSerial": 248,
+    "topic": "Preposition",
+    "question": "May I come – sir?",
+    "options": [
+      "in",
+      "into",
+      "to",
+      "by"
+    ]
+  },
+  {
+    "id": 2964,
+    "serial": "PREP-0249",
+    "topicSerial": 249,
+    "topic": "Preposition",
+    "question": "What are you crying –?",
+    "options": [
+      "at",
+      "against",
+      "for",
+      "about"
+    ]
+  },
+  {
+    "id": 2965,
+    "serial": "PREP-0250",
+    "topicSerial": 250,
+    "topic": "Preposition",
+    "question": "Do you work – night?",
+    "options": [
+      "in",
+      "of",
+      "at",
+      "by"
+    ]
+  },
+  {
+    "id": 2966,
+    "serial": "PREP-0251",
+    "topicSerial": 251,
+    "topic": "Preposition",
+    "question": "He lives – the 3rd floor.",
+    "options": [
+      "in",
+      "by",
+      "on",
+      "at"
+    ]
+  },
+  {
+    "id": 2967,
+    "serial": "PREP-0252",
+    "topicSerial": 252,
+    "topic": "Preposition",
+    "question": "A new moon hung – the mountains.",
+    "options": [
+      "by",
+      "around",
+      "over",
+      "beside"
+    ]
+  },
+  {
+    "id": 2968,
+    "serial": "PREP-0253",
+    "topicSerial": 253,
+    "topic": "Preposition",
+    "question": "The road runs — hill and plain.",
+    "options": [
+      "by",
+      "to",
+      "across",
+      "over"
+    ]
+  },
+  {
+    "id": 2969,
+    "serial": "PREP-0254",
+    "topicSerial": 254,
+    "topic": "Preposition",
+    "question": "Technology has developed – great speed. He drives – a tremendous speed.",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "by"
+    ]
+  },
+  {
+    "id": 2970,
+    "serial": "PREP-0255",
+    "topicSerial": 255,
+    "topic": "Preposition",
+    "question": "The sky is— us.",
+    "options": [
+      "on",
+      "upon",
+      "above",
+      "far"
+    ]
+  },
+  {
+    "id": 2971,
+    "serial": "PREP-0256",
+    "topicSerial": 256,
+    "topic": "Preposition",
+    "question": "My friend is — African origin.",
+    "options": [
+      "to",
+      "of",
+      "from",
+      "an"
+    ]
+  },
+  {
+    "id": 2972,
+    "serial": "PREP-0257",
+    "topicSerial": 257,
+    "topic": "Preposition",
+    "question": "Will you come— me to the store?",
+    "options": [
+      "with",
+      "along",
+      "to",
+      "by"
+    ]
+  },
+  {
+    "id": 2973,
+    "serial": "PREP-0258",
+    "topicSerial": 258,
+    "topic": "Preposition",
+    "question": "Foyot's is a restaurant – where the French Senators eat. Which restaurant do you want to eat–?",
+    "options": [
+      "at",
+      "for",
+      "with",
+      "of"
+    ]
+  },
+  {
+    "id": 2974,
+    "serial": "PREP-0259",
+    "topicSerial": 259,
+    "topic": "Preposition",
+    "question": "We were— friends in that strange but magical country. We were — friends in that strange country.",
+    "options": [
+      "among",
+      "upon",
+      "looking",
+      "between"
+    ]
+  },
+  {
+    "id": 2975,
+    "serial": "PREP-0260",
+    "topicSerial": 260,
+    "topic": "Preposition",
+    "question": "— talking, prove your worth by doing something.",
+    "options": [
+      "Instead of",
+      "In lieu of",
+      "Despite",
+      "Without"
+    ]
+  },
+  {
+    "id": 2976,
+    "serial": "PREP-0261",
+    "topicSerial": 261,
+    "topic": "Preposition",
+    "question": "The discussion was deferred — the next meeting.",
+    "options": [
+      "for",
+      "into",
+      "to",
+      "with"
+    ]
+  },
+  {
+    "id": 2977,
+    "serial": "PREP-0262",
+    "topicSerial": 262,
+    "topic": "Preposition",
+    "question": "I have classes – 9:30 am – Saturday and Thursday – the university.",
+    "options": [
+      "on, at, in",
+      "at, on, in",
+      "at, in, in",
+      "in, on, at"
+    ]
+  },
+  {
+    "id": 2978,
+    "serial": "PREP-0263",
+    "topicSerial": 263,
+    "topic": "Preposition",
+    "question": "The girl was reclining – the couch.",
+    "options": [
+      "on",
+      "by",
+      "in",
+      "to"
+    ]
+  },
+  {
+    "id": 2979,
+    "serial": "PREP-0264",
+    "topicSerial": 264,
+    "topic": "Preposition",
+    "question": "The hunter shot the bird – a gun.",
+    "options": [
+      "by",
+      "with",
+      "through",
+      "at"
+    ]
+  },
+  {
+    "id": 2980,
+    "serial": "PREP-0265",
+    "topicSerial": 265,
+    "topic": "Preposition",
+    "question": "Have you come – train?",
+    "options": [
+      "by",
+      "with",
+      "on",
+      "to"
+    ]
+  },
+  {
+    "id": 2981,
+    "serial": "PREP-0266",
+    "topicSerial": 266,
+    "topic": "Preposition",
+    "question": "Why do we always submit – his authority?",
+    "options": [
+      "under",
+      "to",
+      "for",
+      "with"
+    ]
+  },
+  {
+    "id": 2982,
+    "serial": "PREP-0267",
+    "topicSerial": 267,
+    "topic": "Preposition",
+    "question": "Meet me — Dhaka college. Meet me — IBA.",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "into"
+    ]
+  },
+  {
+    "id": 2983,
+    "serial": "PREP-0268",
+    "topicSerial": 268,
+    "topic": "Preposition",
+    "question": "He will go Dhaka – Sunday. My birthday is — Friday.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ]
+  },
+  {
+    "id": 2984,
+    "serial": "PREP-0269",
+    "topicSerial": 269,
+    "topic": "Preposition",
+    "question": "The bag is too heavy — to carry.",
+    "options": [
+      "for him",
+      "to him",
+      "by him",
+      "on him"
+    ]
+  },
+  {
+    "id": 2985,
+    "serial": "PREP-0270",
+    "topicSerial": 270,
+    "topic": "Preposition",
+    "question": "Put the book — the table.",
+    "options": [
+      "on",
+      "in",
+      "into",
+      "at"
+    ]
+  },
+  {
+    "id": 2986,
+    "serial": "PREP-0271",
+    "topicSerial": 271,
+    "topic": "Preposition",
+    "question": "I know nothing – the boy.",
+    "options": [
+      "with",
+      "in the dark",
+      "to",
+      "as to"
+    ]
+  },
+  {
+    "id": 2987,
+    "serial": "PREP-0272",
+    "topicSerial": 272,
+    "topic": "Preposition",
+    "question": "She sent me that – Christmas.",
+    "options": [
+      "by",
+      "to",
+      "in",
+      "for"
+    ]
+  },
+  {
+    "id": 2988,
+    "serial": "PREP-0273",
+    "topicSerial": 273,
+    "topic": "Preposition",
+    "question": "The helicopter is hovering — the trees.",
+    "options": [
+      "on",
+      "over",
+      "between",
+      "of"
+    ]
+  },
+  {
+    "id": 2989,
+    "serial": "PREP-0274",
+    "topicSerial": 274,
+    "topic": "Preposition",
+    "question": "He came here – 9 O'clock – Wednesday.",
+    "options": [
+      "on, at",
+      "with, for",
+      "at, on",
+      "by, in"
+    ]
+  },
+  {
+    "id": 2990,
+    "serial": "PREP-0275",
+    "topicSerial": 275,
+    "topic": "Preposition",
+    "question": "We went – a party – Rita's house on Sunday.",
+    "options": [
+      "for, to",
+      "to, at",
+      "on, at",
+      "to, to"
+    ]
+  },
+  {
+    "id": 2991,
+    "serial": "PREP-0276",
+    "topicSerial": 276,
+    "topic": "Preposition",
+    "question": "You are looking smart – this dress.",
+    "options": [
+      "on",
+      "in",
+      "for",
+      "with"
+    ]
+  },
+  {
+    "id": 2992,
+    "serial": "PREP-0277",
+    "topicSerial": 277,
+    "topic": "Preposition",
+    "question": "We watch football matches —.",
+    "options": [
+      "on TV",
+      "in TV",
+      "in the TV",
+      "at TV"
+    ]
+  },
+  {
+    "id": 2993,
+    "serial": "PREP-0278",
+    "topicSerial": 278,
+    "topic": "Preposition",
+    "question": "To understand it, read — the lines.",
+    "options": [
+      "behind",
+      "without",
+      "between",
+      "with"
+    ]
+  },
+  {
+    "id": 2994,
+    "serial": "PREP-0279",
+    "topicSerial": 279,
+    "topic": "Preposition",
+    "question": "Our school is – the main road.",
+    "options": [
+      "on",
+      "in",
+      "to",
+      "by"
+    ]
+  },
+  {
+    "id": 2995,
+    "serial": "PREP-0280",
+    "topicSerial": 280,
+    "topic": "Preposition",
+    "question": "I have not heard from him ----.",
+    "options": [
+      "long since",
+      "for a long time",
+      "since long",
+      "for long"
+    ]
+  },
+  {
+    "id": 2996,
+    "serial": "PREP-0281",
+    "topicSerial": 281,
+    "topic": "Preposition",
+    "question": "Who says that you can go — the world in eighty days?",
+    "options": [
+      "over",
+      "around",
+      "across",
+      "beyond"
+    ]
+  },
+  {
+    "id": 2997,
+    "serial": "PREP-0282",
+    "topicSerial": 282,
+    "topic": "Preposition",
+    "question": "He said he had left the parcel — the chair — the window.",
+    "options": [
+      "on, by",
+      "in, near",
+      "under, on",
+      "on, at"
+    ]
+  },
+  {
+    "id": 2998,
+    "serial": "PREP-0283",
+    "topicSerial": 283,
+    "topic": "Preposition",
+    "question": "There's paper — the floor. Please put it — the wastebasket.",
+    "options": [
+      "at, into",
+      "on, at",
+      "on, in",
+      "over, at"
+    ]
+  },
+  {
+    "id": 2999,
+    "serial": "PREP-0284",
+    "topicSerial": 284,
+    "topic": "Preposition",
+    "question": "I met her – a concert.",
+    "options": [
+      "to",
+      "on",
+      "for",
+      "at"
+    ]
+  },
+  {
+    "id": 3000,
+    "serial": "PREP-0285",
+    "topicSerial": 285,
+    "topic": "Preposition",
+    "question": "The correct sentence is —.",
+    "options": [
+      "Open page at 30",
+      "Open page 30",
+      "Open for page 30",
+      "Open at page 30"
+    ]
+  },
+  {
+    "id": 3001,
+    "serial": "PREP-0286",
+    "topicSerial": 286,
+    "topic": "Preposition",
+    "question": "The shops here are open – 9 am to 7 pm.",
+    "options": [
+      "from",
+      "for",
+      "on",
+      "at"
+    ]
+  },
+  {
+    "id": 3002,
+    "serial": "PREP-0287",
+    "topicSerial": 287,
+    "topic": "Preposition",
+    "question": "This play is a satire — the dowry system.",
+    "options": [
+      "of",
+      "all",
+      "on",
+      "over"
+    ]
+  },
+  {
+    "id": 3003,
+    "serial": "PREP-0288",
+    "topicSerial": 288,
+    "topic": "Preposition",
+    "question": "Gopalganj stands – the bank of the Modhumati river.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "by"
+    ]
+  },
+  {
+    "id": 3004,
+    "serial": "PREP-0289",
+    "topicSerial": 289,
+    "topic": "Preposition",
+    "question": "They reached the airport — 11 o'clock — bus.",
+    "options": [
+      "at, by",
+      "by, on",
+      "in, on",
+      "on, by"
+    ]
+  },
+  {
+    "id": 3005,
+    "serial": "PREP-0290",
+    "topicSerial": 290,
+    "topic": "Preposition",
+    "question": "Finding himself short – money, he wrote – his uncle – help.",
+    "options": [
+      "to, for, with",
+      "to, to, about",
+      "of, to, for",
+      "in, to, to"
+    ]
+  },
+  {
+    "id": 3006,
+    "serial": "PREP-0291",
+    "topicSerial": 291,
+    "topic": "Preposition",
+    "question": "It was very thoughtful — you to send the letter on time.",
+    "options": [
+      "for",
+      "on",
+      "to",
+      "of"
+    ]
+  },
+  {
+    "id": 3007,
+    "serial": "PREP-0292",
+    "topicSerial": 292,
+    "topic": "Preposition",
+    "question": "He persuaded me – take the decision. People too often want – have their own way.",
+    "options": [
+      "for",
+      "on",
+      "to",
+      "in"
+    ]
+  },
+  {
+    "id": 3008,
+    "serial": "PREP-0293",
+    "topicSerial": 293,
+    "topic": "Preposition",
+    "question": "I don’t like going out — midnight.",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "to"
+    ]
+  },
+  {
+    "id": 3009,
+    "serial": "PREP-0294",
+    "topicSerial": 294,
+    "topic": "Preposition",
+    "question": "Charlie Chaplin was born — 6 April — 1889.",
+    "options": [
+      "at, in",
+      "on, in",
+      "in, in",
+      "in, on"
+    ]
+  },
+  {
+    "id": 3010,
+    "serial": "PREP-0295",
+    "topicSerial": 295,
+    "topic": "Preposition",
+    "question": "The construction of the Padma bridge — the Padma is a landmark in the history of Bangladesh.",
+    "options": [
+      "on",
+      "above",
+      "over",
+      "upon"
+    ]
+  },
+  {
+    "id": 3011,
+    "serial": "PREP-0296",
+    "topicSerial": 296,
+    "topic": "Preposition",
+    "question": "If I were a bird, I would fly – you. You can complain — the principal if you like.",
+    "options": [
+      "for",
+      "by",
+      "with",
+      "to"
+    ]
+  },
+  {
+    "id": 3012,
+    "serial": "PREP-0297",
+    "topicSerial": 297,
+    "topic": "Preposition",
+    "question": "Taj Mahal, a world-famous monument, is situated – the bank – Jamuna river.",
+    "options": [
+      "on, of",
+      "to, of",
+      "of, at",
+      "of, to"
+    ]
+  },
+  {
+    "id": 3013,
+    "serial": "PREP-0298",
+    "topicSerial": 298,
+    "topic": "Preposition",
+    "question": "The guard caught the thief — the corner of Science Laboratory and Mirpur Road.",
+    "options": [
+      "in",
+      "at",
+      "from",
+      "on"
+    ]
+  },
+  {
+    "id": 3014,
+    "serial": "PREP-0299",
+    "topicSerial": 299,
+    "topic": "Preposition",
+    "question": "We sat in the middle of the theater, — the twelfth row.",
+    "options": [
+      "on",
+      "in",
+      "by",
+      "at"
+    ]
+  },
+  {
+    "id": 3015,
+    "serial": "PREP-0300",
+    "topicSerial": 300,
+    "topic": "Preposition",
+    "question": "She has a refined sense — clothes.",
+    "options": [
+      "for",
+      "of",
+      "with",
+      "on"
+    ]
+  },
+  {
+    "id": 3016,
+    "serial": "PREP-0301",
+    "topicSerial": 301,
+    "topic": "Preposition",
+    "question": "We went – the big gate – the prison – the road.",
+    "options": [
+      "through, of, onto",
+      "into, by, to",
+      "by, to, on",
+      "across, inside, over"
+    ]
+  },
+  {
+    "id": 3017,
+    "serial": "PREP-0302",
+    "topicSerial": 302,
+    "topic": "Preposition",
+    "question": "The court ordered that the.entire correspondence – the deal should be produced.",
+    "options": [
+      "of",
+      "from",
+      "about",
+      "towards"
+    ]
+  },
+  {
+    "id": 3018,
+    "serial": "PREP-0303",
+    "topicSerial": 303,
+    "topic": "Preposition",
+    "question": "You must have this report finished — Monday.",
+    "options": [
+      "while",
+      "since",
+      "at",
+      "by"
+    ]
+  },
+  {
+    "id": 3019,
+    "serial": "PREP-0304",
+    "topicSerial": 304,
+    "topic": "Preposition",
+    "question": "The picture is — the corner of the room.",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "to"
+    ]
+  },
+  {
+    "id": 3020,
+    "serial": "PREP-0305",
+    "topicSerial": 305,
+    "topic": "Preposition",
+    "question": "I have been always interested in photography — my school days.",
+    "options": [
+      "from",
+      "since",
+      "in",
+      "at"
+    ]
+  },
+  {
+    "id": 3021,
+    "serial": "PREP-0306",
+    "topicSerial": 306,
+    "topic": "Preposition",
+    "question": "He was walking — the field — the forest.",
+    "options": [
+      "in, by",
+      "along, by",
+      "across, in",
+      "over, in"
+    ]
+  },
+  {
+    "id": 3022,
+    "serial": "PREP-0307",
+    "topicSerial": 307,
+    "topic": "Preposition",
+    "question": "Do not waste your time — facebook.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "over"
+    ]
+  },
+  {
+    "id": 3023,
+    "serial": "PREP-0308",
+    "topicSerial": 308,
+    "topic": "Preposition",
+    "question": "I saw the news — television and my mother read it — the newspaper.",
+    "options": [
+      "on, in",
+      "in, in",
+      "on, on",
+      "at, in"
+    ]
+  },
+  {
+    "id": 3024,
+    "serial": "PREP-0309",
+    "topicSerial": 309,
+    "topic": "Preposition",
+    "question": "When out, he will carry an umbrella — him.",
+    "options": [
+      "by",
+      "with",
+      "about",
+      "for"
+    ]
+  },
+  {
+    "id": 3025,
+    "serial": "PREP-0310",
+    "topicSerial": 310,
+    "topic": "Preposition",
+    "question": "I gave him a dollar — payment.",
+    "options": [
+      "for",
+      "into",
+      "in",
+      "of"
+    ]
+  },
+  {
+    "id": 3026,
+    "serial": "PREP-0311",
+    "topicSerial": 311,
+    "topic": "Preposition",
+    "question": "It is time — review the protocol — testing nuclear weapons.",
+    "options": [
+      "to, in",
+      "of, on",
+      "to, on",
+      "on, to"
+    ]
+  },
+  {
+    "id": 3027,
+    "serial": "PREP-0312",
+    "topicSerial": 312,
+    "topic": "Preposition",
+    "question": "We drove — the river for an hour — turned north before we reached it.",
+    "options": [
+      "to, and",
+      "back, when",
+      "towards, but",
+      "in, to"
+    ]
+  },
+  {
+    "id": 3028,
+    "serial": "PREP-0313",
+    "topicSerial": 313,
+    "topic": "Preposition",
+    "question": "They will — reaching Sylhet — Monday next — visit the tea gardens.",
+    "options": [
+      "be, at, for",
+      "be, on, to",
+      "be, at, to",
+      "be, around, for"
+    ]
+  },
+  {
+    "id": 3029,
+    "serial": "PREP-0314",
+    "topicSerial": 314,
+    "topic": "Preposition",
+    "question": "I am going away – a few days, I will be back – Tuesday.",
+    "options": [
+      "at, on",
+      "in, at",
+      "for, in",
+      "for, on"
+    ]
+  },
+  {
+    "id": 3030,
+    "serial": "PREP-0315",
+    "topicSerial": 315,
+    "topic": "Preposition",
+    "question": "I am going away – a week – September.",
+    "options": [
+      "on, for",
+      "in, on",
+      "on, in",
+      "for, in"
+    ]
+  },
+  {
+    "id": 3031,
+    "serial": "PREP-0316",
+    "topicSerial": 316,
+    "topic": "Preposition",
+    "question": "Shall we discuss it – my room, or shall I come – your office.",
+    "options": [
+      "in, to",
+      "in, in",
+      "in, into",
+      "on, to"
+    ]
+  },
+  {
+    "id": 3032,
+    "serial": "PREP-0317",
+    "topicSerial": 317,
+    "topic": "Preposition",
+    "question": "Can you put your arm – the window and open the door?",
+    "options": [
+      "into",
+      "in",
+      "through",
+      "to"
+    ]
+  },
+  {
+    "id": 3033,
+    "serial": "PREP-0318",
+    "topicSerial": 318,
+    "topic": "Preposition",
+    "question": "The report says that the student's appeal was heard – the High Court.",
+    "options": [
+      "at",
+      "by",
+      "for",
+      "with"
+    ]
+  },
+  {
+    "id": 3034,
+    "serial": "PREP-0319",
+    "topicSerial": 319,
+    "topic": "Preposition",
+    "question": "He is always – a bad temper – breakfast time.",
+    "options": [
+      "at, in",
+      "on, at",
+      "in, at",
+      "with, during"
+    ]
+  },
+  {
+    "id": 3035,
+    "serial": "PREP-0320",
+    "topicSerial": 320,
+    "topic": "Preposition",
+    "question": "She stood – the window and looked – dully – a grey cat walking a grey fence in a grey backyard.",
+    "options": [
+      "Near, at, to",
+      "at, for, of",
+      "by, out, at",
+      "out, through, for"
+    ]
+  },
+  {
+    "id": 3036,
+    "serial": "PREP-0321",
+    "topicSerial": 321,
+    "topic": "Preposition",
+    "question": "They went to Australia – a month – the summer.",
+    "options": [
+      "during, for",
+      "for, during",
+      "for, last",
+      "last, during"
+    ]
+  },
+  {
+    "id": 3037,
+    "serial": "PREP-0322",
+    "topicSerial": 322,
+    "topic": "Preposition",
+    "question": "He was needed – work – the orphanage.",
+    "options": [
+      "for, for",
+      "to, at",
+      "for, at",
+      "to, in"
+    ]
+  },
+  {
+    "id": 3038,
+    "serial": "PREP-0323",
+    "topicSerial": 323,
+    "topic": "Preposition",
+    "question": "She had to pay an excess of one hundred taka — the regular fare.",
+    "options": [
+      "with",
+      "about",
+      "over",
+      "for"
+    ]
+  },
+  {
+    "id": 3039,
+    "serial": "PREP-0324",
+    "topicSerial": 324,
+    "topic": "Preposition",
+    "question": "The manner — which this transfer was effected was unique.",
+    "options": [
+      "in",
+      "with",
+      "about",
+      "for"
+    ]
+  },
+  {
+    "id": 3040,
+    "serial": "PREP-0325",
+    "topicSerial": 325,
+    "topic": "Preposition",
+    "question": "We have five fingers — each hand.",
+    "options": [
+      "in",
+      "for",
+      "with",
+      "on"
+    ]
+  },
+  {
+    "id": 3041,
+    "serial": "PREP-0326",
+    "topicSerial": 326,
+    "topic": "Preposition",
+    "question": "We walked — the beach for several hours last night.",
+    "options": [
+      "by",
+      "at",
+      "on",
+      "to"
+    ]
+  },
+  {
+    "id": 3042,
+    "serial": "PREP-0327",
+    "topicSerial": 327,
+    "topic": "Preposition",
+    "question": "It is important to distinguish – compound interest and simple interest.",
+    "options": [
+      "from",
+      "between",
+      "on",
+      "about"
+    ]
+  },
+  {
+    "id": 3043,
+    "serial": "PREP-0328",
+    "topicSerial": 328,
+    "topic": "Preposition",
+    "question": "Have you read the article — Time magazine — Google.",
+    "options": [
+      "on; on",
+      "to; on",
+      "in; on",
+      "from; on"
+    ]
+  },
+  {
+    "id": 3044,
+    "serial": "PREP-0329",
+    "topicSerial": 329,
+    "topic": "Preposition",
+    "question": "There is a portrait – the wall.",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "over"
+    ]
+  },
+  {
+    "id": 3045,
+    "serial": "PREP-0330",
+    "topicSerial": 330,
+    "topic": "Preposition",
+    "question": "The man uttered a caution – any error.",
+    "options": [
+      "against",
+      "for",
+      "in",
+      "to"
+    ]
+  },
+  {
+    "id": 3046,
+    "serial": "PREP-0331",
+    "topicSerial": 331,
+    "topic": "Preposition",
+    "question": "Everyone ate snake soup — Halima.",
+    "options": [
+      "and",
+      "so",
+      "but",
+      "all so"
+    ]
+  },
+  {
+    "id": 3047,
+    "serial": "PREP-0332",
+    "topicSerial": 332,
+    "topic": "Preposition",
+    "question": "Shakespeare’s plays have been translated – English – many languages.",
+    "options": [
+      "into, from",
+      "in, with",
+      "from, into",
+      "in, from"
+    ]
+  },
+  {
+    "id": 3048,
+    "serial": "PREP-0333",
+    "topicSerial": 333,
+    "topic": "Preposition",
+    "question": "The iron bridge — England’s longest river is the world’s first iron bridge.",
+    "options": [
+      "on",
+      "over",
+      "across",
+      "up"
+    ]
+  },
+  {
+    "id": 3049,
+    "serial": "PREP-0334",
+    "topicSerial": 334,
+    "topic": "Preposition",
+    "question": "The Agra Fort is situated — the gardens of the Tajmahal.",
+    "options": [
+      "to",
+      "next to",
+      "over to",
+      "across to"
+    ]
+  },
+  {
+    "id": 3050,
+    "serial": "PREP-0335",
+    "topicSerial": 335,
+    "topic": "Preposition",
+    "question": "I am tired. As soon as I get — home, I'm going — bed.",
+    "options": [
+      "no preposition, to",
+      "at, to",
+      "into, on",
+      "in, on"
+    ]
+  },
+  {
+    "id": 3051,
+    "serial": "PREP-0336",
+    "topicSerial": 336,
+    "topic": "Preposition",
+    "question": "You must check the petrol – regular intervals.",
+    "options": [
+      "in",
+      "after",
+      "at",
+      "during"
+    ]
+  }
+]

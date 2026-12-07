@@ -9,7 +9,7 @@ export const TOPICS: Topic[] = [
     category: 'grammar',
     description: 'Rules governing singular/plural subjects and their agreeing verbs in competitive exams.',
     totalQuestions: 48,
-    lessonsCount: 5,
+    lessonsCount: 1,
     iconName: 'CheckCircle2'
   },
   {
@@ -20,7 +20,7 @@ export const TOPICS: Topic[] = [
     category: 'grammar',
     description: 'Fixed prepositions, idiom patterns, and deceptive spatial/temporal relations.',
     totalQuestions: 64,
-    lessonsCount: 6,
+    lessonsCount: 1,
     iconName: 'Compass'
   },
   {
@@ -31,7 +31,7 @@ export const TOPICS: Topic[] = [
     category: 'grammar',
     description: 'Time markers, conditional sentences, subjunctive mood, and sequence rules.',
     totalQuestions: 35,
-    lessonsCount: 4,
+    lessonsCount: 1,
     iconName: 'Clock'
   },
   {
@@ -42,7 +42,7 @@ export const TOPICS: Topic[] = [
     category: 'grammar',
     description: 'Imperatives, quasi-passive verbs, and complex object transformations.',
     totalQuestions: 28,
-    lessonsCount: 3,
+    lessonsCount: 1,
     iconName: 'Repeat'
   },
   {
@@ -53,7 +53,7 @@ export const TOPICS: Topic[] = [
     category: 'vocabulary',
     description: 'High-frequency exam vocabulary, contextual nuances, and root words.',
     totalQuestions: 92,
-    lessonsCount: 8,
+    lessonsCount: 1,
     iconName: 'BookOpen'
   },
   {
@@ -64,7 +64,7 @@ export const TOPICS: Topic[] = [
     category: 'sentence',
     description: 'Dangling modifiers, parallel structure, redundancy, and faulty comparisons.',
     totalQuestions: 42,
-    lessonsCount: 5,
+    lessonsCount: 1,
     iconName: 'AlertCircle'
   }
 ];

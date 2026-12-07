@@ -1,0 +1,132 @@
+[
+  {
+    "id": 7335,
+    "serial": "PIN-0002",
+    "topicSerial": 2,
+    "topic": "Pinpoint error",
+    "question": "ii The professor",
+    "options": [
+      "is thinking",
+      "to go the conference",
+      "on history in Kolkata",
+      "next month"
+    ]
+  },
+  {
+    "id": 7337,
+    "serial": "PIN-0004",
+    "topicSerial": 4,
+    "topic": "Pinpoint error",
+    "question": "In Bangladesh, there are much holidays throughout the year. |",
+    "options": [
+      "There",
+      "Much",
+      "Throughout",
+      "The"
+    ]
+  },
+  {
+    "id": 7339,
+    "serial": "PIN-0006",
+    "topicSerial": 6,
+    "topic": "Pinpoint error",
+    "question": "Maes You are the man who have always troubled me. \"",
+    "options": [
+      "The",
+      "Man",
+      "Have",
+      "Me"
+    ]
+  },
+  {
+    "id": 7340,
+    "serial": "PIN-0007",
+    "topicSerial": 7,
+    "topic": "Pinpoint error",
+    "question": "a A selection of Nazrul’s poems have been published to the joy of the readers, lig",
+    "options": [
+      "Selection",
+      "Have been published",
+      "To",
+      "Readers — hi"
+    ]
+  },
+  {
+    "id": 7341,
+    "serial": "PIN-0008",
+    "topicSerial": 8,
+    "topic": "Pinpoint error",
+    "question": "He was so angry that he made me to leave the classroom.",
+    "options": [
+      "So",
+      "That",
+      "Made",
+      "To leave"
+    ]
+  },
+  {
+    "id": 7342,
+    "serial": "PIN-0009",
+    "topicSerial": 9,
+    "topic": "Pinpoint error",
+    "question": "? Do you know the student who books were stolen? &",
+    "options": [
+      "Do",
+      "know",
+      "who",
+      "were"
+    ]
+  },
+  {
+    "id": 7343,
+    "serial": "PIN-0010",
+    "topicSerial": 10,
+    "topic": "Pinpoint error",
+    "question": "The maj news is about violence or scandal.",
+    "options": [
+      "The",
+      "to",
+      "news",
+      "violence"
+    ]
+  },
+  {
+    "id": 7344,
+    "serial": "PIN-0011",
+    "topicSerial": 11,
+    "topic": "Pinpoint error",
+    "question": "Sitara is finally used to cook on an electric stove after having a gas one for so long.",
+    "options": [
+      "finally",
+      "cook",
+      "after having",
+      "one"
+    ]
+  },
+  {
+    "id": 7345,
+    "serial": "PIN-0012",
+    "topicSerial": 12,
+    "topic": "Pinpoint error",
+    "question": "Professor Chowdhury teaches both anthropology as well as sociology each fall.",
+    "options": [
+      "teaches",
+      "both",
+      "anthropology",
+      "each fall"
+    ]
+  },
+  {
+    "id": 7346,
+    "serial": "PIN-0013",
+    "topicSerial": 13,
+    "topic": "Pinpoint error",
+    "question": "Find out the error in the following sentence: ' They asked me what I have taken for breakfast. — '",
+    "options": [
+      "asked",
+      "what",
+      "have taken",
+      "for !"
+    ]
+  }
+]

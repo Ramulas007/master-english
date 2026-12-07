@@ -1,0 +1,4136 @@
+[
+  {
+    "id": 4970,
+    "serial": "SVA-0001",
+    "topicSerial": 1,
+    "topic": "Subject-Verb Agreement",
+    "question": "‘Subject-Verb Agreement’ refers to -",
+    "options": [
+      "person only",
+      "number, person and gender",
+      "number and person",
+      "number only"
+    ]
+  },
+  {
+    "id": 4971,
+    "serial": "SVA-0002",
+    "topicSerial": 2,
+    "topic": "Subject-Verb Agreement",
+    "question": "The big room _ air-conditioned.",
+    "options": [
+      "is",
+      "are",
+      "should",
+      "do"
+    ]
+  },
+  {
+    "id": 4972,
+    "serial": "SVA-0003",
+    "topicSerial": 3,
+    "topic": "Subject-Verb Agreement",
+    "question": "The headmaster — to speak to you.",
+    "options": [
+      "wants",
+      "is wanting",
+      "was wanting",
+      "has wanting"
+    ]
+  },
+  {
+    "id": 4973,
+    "serial": "SVA-0004",
+    "topicSerial": 4,
+    "topic": "Subject-Verb Agreement",
+    "question": "This book — to my uncle. বইটি আমার চাচার/মামার",
+    "options": [
+      "belonging",
+      "belongs",
+      "was belonging",
+      "is belonging"
+    ]
+  },
+  {
+    "id": 4974,
+    "serial": "SVA-0005",
+    "topicSerial": 5,
+    "topic": "Subject-Verb Agreement",
+    "question": "Monir — Yasmin because she is kind to him.",
+    "options": [
+      "is liking",
+      "has liked",
+      "was liking",
+      "likes"
+    ]
+  },
+  {
+    "id": 4975,
+    "serial": "SVA-0006",
+    "topicSerial": 6,
+    "topic": "Subject-Verb Agreement",
+    "question": "Mars — a planet in our solar system.",
+    "options": [
+      "are",
+      "is",
+      "was",
+      "will be"
+    ]
+  },
+  {
+    "id": 4976,
+    "serial": "SVA-0007",
+    "topicSerial": 7,
+    "topic": "Subject-Verb Agreement",
+    "question": "Cultural Studies _ new meaning of culture.",
+    "options": [
+      "gives",
+      "give",
+      "offer",
+      "showing"
+    ]
+  },
+  {
+    "id": 4977,
+    "serial": "SVA-0008",
+    "topicSerial": 8,
+    "topic": "Subject-Verb Agreement",
+    "question": "The United States of America _ a rich country.",
+    "options": [
+      "are",
+      "were",
+      "was",
+      "is"
+    ]
+  },
+  {
+    "id": 4978,
+    "serial": "SVA-0009",
+    "topicSerial": 9,
+    "topic": "Subject-Verb Agreement",
+    "question": "The United States _ a big Navy.",
+    "options": [
+      "has",
+      "have",
+      "is",
+      "was"
+    ]
+  },
+  {
+    "id": 4979,
+    "serial": "SVA-0010",
+    "topicSerial": 10,
+    "topic": "Subject-Verb Agreement",
+    "question": "Gulliver’s Travels — wonderful to read. ‘The Arabian Nights’ (be) my favourite book. The Arabian Nights — still a great favourite to many people. The Arabian Nights — still a great favourite. [26th BCS, DU (D) 06-07, BU (B-AE) 14-15, IU (C) 10-11, CU (D2) 12-13, RU 15-16, PUST (B) 16-17]",
+    "options": [
+      "has",
+      "are",
+      "is",
+      "were"
+    ]
+  },
+  {
+    "id": 4980,
+    "serial": "SVA-0011",
+    "topicSerial": 11,
+    "topic": "Subject-Verb Agreement",
+    "question": "I — the 9th letter of the English alphabet.",
+    "options": [
+      "is",
+      "are",
+      "am",
+      "will be"
+    ]
+  },
+  {
+    "id": 4981,
+    "serial": "SVA-0012",
+    "topicSerial": 12,
+    "topic": "Subject-Verb Agreement",
+    "question": "These grapes — sour.",
+    "options": [
+      "tasting",
+      "are tasting",
+      "tastes",
+      "taste"
+    ]
+  },
+  {
+    "id": 4982,
+    "serial": "SVA-0013",
+    "topicSerial": 13,
+    "topic": "Subject-Verb Agreement",
+    "question": "—there any nursing schools — Chittagong?",
+    "options": [
+      "Is, at",
+      "Are, on",
+      "Was, in",
+      "Are, in"
+    ]
+  },
+  {
+    "id": 4983,
+    "serial": "SVA-0014",
+    "topicSerial": 14,
+    "topic": "Subject-Verb Agreement",
+    "question": "The memoranda — not important.",
+    "options": [
+      "is",
+      "has",
+      "have",
+      "are"
+    ]
+  },
+  {
+    "id": 4984,
+    "serial": "SVA-0015",
+    "topicSerial": 15,
+    "topic": "Subject-Verb Agreement",
+    "question": "Where —all the boys —?",
+    "options": [
+      "has, gone",
+      "have, gone",
+      "did, went",
+      "does, go"
+    ]
+  },
+  {
+    "id": 4985,
+    "serial": "SVA-0016",
+    "topicSerial": 16,
+    "topic": "Subject-Verb Agreement",
+    "question": "Those — the type I like.",
+    "options": [
+      "isn’t",
+      "aren’t",
+      "won’t",
+      "don’t"
+    ]
+  },
+  {
+    "id": 4986,
+    "serial": "SVA-0017",
+    "topicSerial": 17,
+    "topic": "Subject-Verb Agreement",
+    "question": "The pair of scissors _ dull. A pair of pants — in the drawer.",
+    "options": [
+      "have been",
+      "is",
+      "are",
+      "has"
+    ]
+  },
+  {
+    "id": 4987,
+    "serial": "SVA-0018",
+    "topicSerial": 18,
+    "topic": "Subject-Verb Agreement",
+    "question": "— pair of socks — too small for me. — pair of shoes — too tight for Shanta.",
+    "options": [
+      "This, is",
+      "These, are",
+      "These, is",
+      "This, are"
+    ]
+  },
+  {
+    "id": 4988,
+    "serial": "SVA-0019",
+    "topicSerial": 19,
+    "topic": "Subject-Verb Agreement",
+    "question": "Sweet — the uses of adversity.",
+    "options": [
+      "is",
+      "are",
+      "has",
+      "have"
+    ]
+  },
+  {
+    "id": 4989,
+    "serial": "SVA-0020",
+    "topicSerial": 20,
+    "topic": "Subject-Verb Agreement",
+    "question": "Loud —the cries of the victim.",
+    "options": [
+      "was",
+      "were",
+      "raised",
+      "rang"
+    ]
+  },
+  {
+    "id": 4990,
+    "serial": "SVA-0021",
+    "topicSerial": 21,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "One and a half hour is a long time",
+      "One and a half hours is a long time",
+      "One and a half hour are a long time",
+      "One and half hour is a longtime"
+    ]
+  },
+  {
+    "id": 4991,
+    "serial": "SVA-0022",
+    "topicSerial": 22,
+    "topic": "Subject-Verb Agreement",
+    "question": "Fill in the blank with right form of verb. If I — a king!",
+    "options": [
+      "am",
+      "was",
+      "were",
+      "shall be"
+    ]
+  },
+  {
+    "id": 4992,
+    "serial": "SVA-0023",
+    "topicSerial": 23,
+    "topic": "Subject-Verb Agreement",
+    "question": "If I — rich, I would travel around the world.",
+    "options": [
+      "am",
+      "was",
+      "were",
+      "have been"
+    ]
+  },
+  {
+    "id": 4993,
+    "serial": "SVA-0024",
+    "topicSerial": 24,
+    "topic": "Subject-Verb Agreement",
+    "question": "I wish I — a lawyer. I wish I — a king. I wish I — a cricketer.",
+    "options": [
+      "was",
+      "am",
+      "is",
+      "were"
+    ]
+  },
+  {
+    "id": 4994,
+    "serial": "SVA-0025",
+    "topicSerial": 25,
+    "topic": "Subject-Verb Agreement",
+    "question": "I and Bokul — friends when I studied in high school.",
+    "options": [
+      "are",
+      "is",
+      "was",
+      "were"
+    ]
+  },
+  {
+    "id": 4995,
+    "serial": "SVA-0026",
+    "topicSerial": 26,
+    "topic": "Subject-Verb Agreement",
+    "question": "Mithila and Jarin — not — to each other for two years due to a misunderstanding.",
+    "options": [
+      "are, spoken",
+      "are, speaking",
+      "has, spoken",
+      "have, spoken"
+    ]
+  },
+  {
+    "id": 4996,
+    "serial": "SVA-0027",
+    "topicSerial": 27,
+    "topic": "Subject-Verb Agreement",
+    "question": "Here — the note book and the report that I promised you last week.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "has been"
+    ]
+  },
+  {
+    "id": 4997,
+    "serial": "SVA-0028",
+    "topicSerial": 28,
+    "topic": "Subject-Verb Agreement",
+    "question": "Coffee and tea — served in the evening.",
+    "options": [
+      "was",
+      "were",
+      "have",
+      "had"
+    ]
+  },
+  {
+    "id": 4998,
+    "serial": "SVA-0029",
+    "topicSerial": 29,
+    "topic": "Subject-Verb Agreement",
+    "question": "The bed and breakfast — charming.",
+    "options": [
+      "is",
+      "were",
+      "was",
+      "have been"
+    ]
+  },
+  {
+    "id": 4999,
+    "serial": "SVA-0030",
+    "topicSerial": 30,
+    "topic": "Subject-Verb Agreement",
+    "question": "The poet and philosopher — dead. My friend and benefactor — come.",
+    "options": [
+      "have",
+      "has",
+      "have been",
+      "has been"
+    ]
+  },
+  {
+    "id": 5000,
+    "serial": "SVA-0031",
+    "topicSerial": 31,
+    "topic": "Subject-Verb Agreement",
+    "question": "Bread and butter — a popular weekend breakfast. Bread and butter — my favourable food.",
+    "options": [
+      "is",
+      "are",
+      "have",
+      "were"
+    ]
+  },
+  {
+    "id": 5001,
+    "serial": "SVA-0032",
+    "topicSerial": 32,
+    "topic": "Subject-Verb Agreement",
+    "question": "Ill news — apace.",
+    "options": [
+      "run",
+      "runs",
+      "running",
+      "ran"
+    ]
+  },
+  {
+    "id": 5002,
+    "serial": "SVA-0033",
+    "topicSerial": 33,
+    "topic": "Subject-Verb Agreement",
+    "question": "No news — good news.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "were"
+    ]
+  },
+  {
+    "id": 5003,
+    "serial": "SVA-0034",
+    "topicSerial": 34,
+    "topic": "Subject-Verb Agreement",
+    "question": "The Headmaster and Secretary — present at the last meeting.",
+    "options": [
+      "is",
+      "was",
+      "have",
+      "were"
+    ]
+  },
+  {
+    "id": 5004,
+    "serial": "SVA-0035",
+    "topicSerial": 35,
+    "topic": "Subject-Verb Agreement",
+    "question": "The Headmaster and the Principal — present in the last meeting.",
+    "options": [
+      "was",
+      "were",
+      "had been",
+      "have been"
+    ]
+  },
+  {
+    "id": 5005,
+    "serial": "SVA-0036",
+    "topicSerial": 36,
+    "topic": "Subject-Verb Agreement",
+    "question": "The great scholar and poet — dead. The poet and novelist — dead.",
+    "options": [
+      "is",
+      "been",
+      "are",
+      "has been"
+    ]
+  },
+  {
+    "id": 5006,
+    "serial": "SVA-0037",
+    "topicSerial": 37,
+    "topic": "Subject-Verb Agreement",
+    "question": "Physics — a difficult subject. Physics/Forestry/Economics/ Mathematics — my favourite subject.",
+    "options": [
+      "are",
+      "will be",
+      "be",
+      "is"
+    ]
+  },
+  {
+    "id": 5007,
+    "serial": "SVA-0038",
+    "topicSerial": 38,
+    "topic": "Subject-Verb Agreement",
+    "question": "His mathematics — weak.",
+    "options": [
+      "is",
+      "are",
+      "have",
+      "none"
+    ]
+  },
+  {
+    "id": 5008,
+    "serial": "SVA-0039",
+    "topicSerial": 39,
+    "topic": "Subject-Verb Agreement",
+    "question": "Ethics — the study of moral duties, principles & values.",
+    "options": [
+      "are",
+      "is",
+      "are about",
+      "deal"
+    ]
+  },
+  {
+    "id": 5009,
+    "serial": "SVA-0040",
+    "topicSerial": 40,
+    "topic": "Subject-Verb Agreement",
+    "question": "Each boy and each girl — given a prize yesterday.",
+    "options": [
+      "is",
+      "was",
+      "are",
+      "were"
+    ]
+  },
+  {
+    "id": 5010,
+    "serial": "SVA-0041",
+    "topicSerial": 41,
+    "topic": "Subject-Verb Agreement",
+    "question": "Every man, woman and child on the island — the effects of the fuel shortage.",
+    "options": [
+      "has suffered",
+      "suffer",
+      "have suffered",
+      "both a & c"
+    ]
+  },
+  {
+    "id": 5011,
+    "serial": "SVA-0042",
+    "topicSerial": 42,
+    "topic": "Subject-Verb Agreement",
+    "question": "Each boy and each girl (dress) with a new dress.",
+    "options": [
+      "was dressed",
+      "were dressed",
+      "dresses,",
+      "have dressed"
+    ]
+  },
+  {
+    "id": 5012,
+    "serial": "SVA-0043",
+    "topicSerial": 43,
+    "topic": "Subject-Verb Agreement",
+    "question": "The correct tense is-",
+    "options": [
+      "No boy and no girl perform well",
+      "No boy and no girl performs well",
+      "No boy and no girl have performed well",
+      "No boy and no girl are performed well"
+    ]
+  },
+  {
+    "id": 5013,
+    "serial": "SVA-0044",
+    "topicSerial": 44,
+    "topic": "Subject-Verb Agreement",
+    "question": "The cautious — not always cowards.",
+    "options": [
+      "is",
+      "was",
+      "are",
+      "were"
+    ]
+  },
+  {
+    "id": 5014,
+    "serial": "SVA-0045",
+    "topicSerial": 45,
+    "topic": "Subject-Verb Agreement",
+    "question": "The virtuous (be) always happy. The virtuous (be) blessed",
+    "options": [
+      "have been",
+      "are",
+      "is",
+      "none of these"
+    ]
+  },
+  {
+    "id": 5015,
+    "serial": "SVA-0046",
+    "topicSerial": 46,
+    "topic": "Subject-Verb Agreement",
+    "question": "The poor — much in winter.",
+    "options": [
+      "suffer",
+      "suffers",
+      "suffering",
+      "suffered"
+    ]
+  },
+  {
+    "id": 5016,
+    "serial": "SVA-0047",
+    "topicSerial": 47,
+    "topic": "Subject-Verb Agreement",
+    "question": "The man along with her neighbours — working for the welfare of the people. The headmaster along with his colleagues — coming here today.",
+    "options": [
+      "have",
+      "is",
+      "were",
+      "are"
+    ]
+  },
+  {
+    "id": 5017,
+    "serial": "SVA-0048",
+    "topicSerial": 48,
+    "topic": "Subject-Verb Agreement",
+    "question": "‘Karim as well as Rahim — praise. The young entrepreneur as well as her sales team members _ praise.",
+    "options": [
+      "deserve",
+      "deserves",
+      "has deserved",
+      "deserving"
+    ]
+  },
+  {
+    "id": 5018,
+    "serial": "SVA-0049",
+    "topicSerial": 49,
+    "topic": "Subject-Verb Agreement",
+    "question": "Ram as well as Rahim — there.",
+    "options": [
+      "were",
+      "was",
+      "have",
+      "has"
+    ]
+  },
+  {
+    "id": 5019,
+    "serial": "SVA-0050",
+    "topicSerial": 50,
+    "topic": "Subject-Verb Agreement",
+    "question": "My parents as well as I — present there.",
+    "options": [
+      "was",
+      "am",
+      "were",
+      "will"
+    ]
+  },
+  {
+    "id": 5020,
+    "serial": "SVA-0051",
+    "topicSerial": 51,
+    "topic": "Subject-Verb Agreement",
+    "question": "The father with his seven daughters — left the house.",
+    "options": [
+      "have",
+      "are",
+      "has",
+      "was"
+    ]
+  },
+  {
+    "id": 5021,
+    "serial": "SVA-0052",
+    "topicSerial": 52,
+    "topic": "Subject-Verb Agreement",
+    "question": "The principal along with his students — planting trees for two hours.",
+    "options": [
+      "have been",
+      "has been",
+      "is",
+      "are"
+    ]
+  },
+  {
+    "id": 5022,
+    "serial": "SVA-0053",
+    "topicSerial": 53,
+    "topic": "Subject-Verb Agreement",
+    "question": "Lima along with her friends — to school every day.",
+    "options": [
+      "go",
+      "goes",
+      "is going",
+      "are going"
+    ]
+  },
+  {
+    "id": 5023,
+    "serial": "SVA-0054",
+    "topicSerial": 54,
+    "topic": "Subject-Verb Agreement",
+    "question": "Orthita as well as Obhinibesh (to be) — attending the party.",
+    "options": [
+      "are",
+      "is",
+      "have been",
+      "been"
+    ]
+  },
+  {
+    "id": 5024,
+    "serial": "SVA-0055",
+    "topicSerial": 55,
+    "topic": "Subject-Verb Agreement",
+    "question": "The ship with all its crew — lost after the terrible storm.",
+    "options": [
+      "were",
+      "has",
+      "have",
+      "was"
+    ]
+  },
+  {
+    "id": 5025,
+    "serial": "SVA-0056",
+    "topicSerial": 56,
+    "topic": "Subject-Verb Agreement",
+    "question": "Shormi as well as her sisters — to buy fashionable jewellery.",
+    "options": [
+      "like",
+      "likes",
+      "is liked",
+      "were liked"
+    ]
+  },
+  {
+    "id": 5026,
+    "serial": "SVA-0057",
+    "topicSerial": 57,
+    "topic": "Subject-Verb Agreement",
+    "question": "Her brother along with her parents insist that she remain in school.",
+    "options": [
+      "are insisting",
+      "have insisted",
+      "insists",
+      "were insisting"
+    ]
+  },
+  {
+    "id": 5027,
+    "serial": "SVA-0058",
+    "topicSerial": 58,
+    "topic": "Subject-Verb Agreement",
+    "question": "Rahim and not you _ won the prize.",
+    "options": [
+      "have",
+      "has",
+      "was",
+      "are"
+    ]
+  },
+  {
+    "id": 5028,
+    "serial": "SVA-0059",
+    "topicSerial": 59,
+    "topic": "Subject-Verb Agreement",
+    "question": "The father with his three sons — left the place.",
+    "options": [
+      "have",
+      "were",
+      "has",
+      "will"
+    ]
+  },
+  {
+    "id": 5029,
+    "serial": "SVA-0060",
+    "topicSerial": 60,
+    "topic": "Subject-Verb Agreement",
+    "question": "Everything including the books — bought.",
+    "options": [
+      "were",
+      "was",
+      "are",
+      "have"
+    ]
+  },
+  {
+    "id": 5030,
+    "serial": "SVA-0061",
+    "topicSerial": 61,
+    "topic": "Subject-Verb Agreement",
+    "question": "Nipa as well as her brothers (come) to me.",
+    "options": [
+      "have come",
+      "are coming",
+      "was gone",
+      "has come"
+    ]
+  },
+  {
+    "id": 5031,
+    "serial": "SVA-0062",
+    "topicSerial": 62,
+    "topic": "Subject-Verb Agreement",
+    "question": "They as well as he — incorrect.",
+    "options": [
+      "is",
+      "be",
+      "will",
+      "not"
+    ]
+  },
+  {
+    "id": 5032,
+    "serial": "SVA-0063",
+    "topicSerial": 63,
+    "topic": "Subject-Verb Agreement",
+    "question": "They as well as he — incorrect.",
+    "options": [
+      "is",
+      "are",
+      "will",
+      "was"
+    ]
+  },
+  {
+    "id": 5033,
+    "serial": "SVA-0064",
+    "topicSerial": 64,
+    "topic": "Subject-Verb Agreement",
+    "question": "She together with her teacher — present in the meeting.",
+    "options": [
+      "were",
+      "was",
+      "have",
+      "had"
+    ]
+  },
+  {
+    "id": 5034,
+    "serial": "SVA-0065",
+    "topicSerial": 65,
+    "topic": "Subject-Verb Agreement",
+    "question": "Ruma as well as Jnuma — happy. The tiger as well as the leopard — a big cat.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have been"
+    ]
+  },
+  {
+    "id": 5035,
+    "serial": "SVA-0066",
+    "topicSerial": 66,
+    "topic": "Subject-Verb Agreement",
+    "question": "Mr Ali as well as his two sons (to be) present there yesterday.",
+    "options": [
+      "was",
+      "were",
+      "is",
+      "are"
+    ]
+  },
+  {
+    "id": 5036,
+    "serial": "SVA-0067",
+    "topicSerial": 67,
+    "topic": "Subject-Verb Agreement",
+    "question": "Find out the correct sentence.",
+    "options": [
+      "Fame as well as fortune were his goals in life",
+      "Fame as well as fortune was his goals in life",
+      "Fame also fortune was his goals in life",
+      "Fame and fortune were his goals in life"
+    ]
+  },
+  {
+    "id": 5037,
+    "serial": "SVA-0068",
+    "topicSerial": 68,
+    "topic": "Subject-Verb Agreement",
+    "question": "The verb agrees with its subject in---",
+    "options": [
+      "The mother together with the daughter was walking slowly",
+      "The mother together with the daughter were walking slowly",
+      "The mother together with the daughter had been walking slowly",
+      "The mother together with the daughter have been walking slowly"
+    ]
+  },
+  {
+    "id": 5038,
+    "serial": "SVA-0069",
+    "topicSerial": 69,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the best option.",
+    "options": [
+      "The teacher along with the students were present",
+      "The teacher and a student was present",
+      "The teacher along with the student was present",
+      "Every student were with the teacher"
+    ]
+  },
+  {
+    "id": 5039,
+    "serial": "SVA-0070",
+    "topicSerial": 70,
+    "topic": "Subject-Verb Agreement",
+    "question": "The decoration of the new office block, including the furniture and curtains, --.",
+    "options": [
+      "is more pleasing",
+      "are more pleasing",
+      "have most pleasing",
+      "is most pleasing"
+    ]
+  },
+  {
+    "id": 5040,
+    "serial": "SVA-0071",
+    "topicSerial": 71,
+    "topic": "Subject-Verb Agreement",
+    "question": "Identify the correct sentence.",
+    "options": [
+      "He together with his friends has come yet",
+      "He together with his friends have already come",
+      "He together with his friends have not come yet",
+      "He together with his friends has already come"
+    ]
+  },
+  {
+    "id": 5041,
+    "serial": "SVA-0072",
+    "topicSerial": 72,
+    "topic": "Subject-Verb Agreement",
+    "question": "The actress, along with her friends ------.",
+    "options": [
+      "are going to a party tonight",
+      "is going to a party tonight",
+      "had been gone to a party tonight",
+      "would be going to a party tonight"
+    ]
+  },
+  {
+    "id": 5042,
+    "serial": "SVA-0073",
+    "topicSerial": 73,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which sentence is correct?",
+    "options": [
+      "Tania as well as her friends are participating in the party",
+      "Tania as well as her friends is participating in the party",
+      "Tania and her friends is participating in the party",
+      "Tania with her friends are participating in the party"
+    ]
+  },
+  {
+    "id": 5043,
+    "serial": "SVA-0074",
+    "topicSerial": 74,
+    "topic": "Subject-Verb Agreement",
+    "question": "The scopes in the new subject, including the availability of a celebrated Professor,--",
+    "options": [
+      "are to be taken into consideration",
+      "is to be taken into consideration",
+      "has to be taken into consideration",
+      "both a and b"
+    ]
+  },
+  {
+    "id": 5044,
+    "serial": "SVA-0075",
+    "topicSerial": 75,
+    "topic": "Subject-Verb Agreement",
+    "question": "Show the correct use of ‘along with’.",
+    "options": [
+      "Karim along with his sons were there",
+      "Karim along with his sons was there",
+      "Karim along with his sons are eating rice",
+      "Karim along with his sons have gone to Dhaka"
+    ]
+  },
+  {
+    "id": 5045,
+    "serial": "SVA-0076",
+    "topicSerial": 76,
+    "topic": "Subject-Verb Agreement",
+    "question": "The verb agrees with subject in _",
+    "options": [
+      "He as well as his two brothers are skilful drivers",
+      "He as well as his two brothers have been skilful drivers",
+      "He as well as his two brothers were skilful drivers",
+      "He as well as his two brothers is a skilful driver"
+    ]
+  },
+  {
+    "id": 5046,
+    "serial": "SVA-0077",
+    "topicSerial": 77,
+    "topic": "Subject-Verb Agreement",
+    "question": "Neither the moon nor the stars — visible last night.",
+    "options": [
+      "was",
+      "were",
+      "are",
+      "had been"
+    ]
+  },
+  {
+    "id": 5047,
+    "serial": "SVA-0078",
+    "topicSerial": 78,
+    "topic": "Subject-Verb Agreement",
+    "question": "Neither Sharmin nor her friend — present last week.",
+    "options": [
+      "were",
+      "was",
+      "have been",
+      "is"
+    ]
+  },
+  {
+    "id": 5048,
+    "serial": "SVA-0079",
+    "topicSerial": 79,
+    "topic": "Subject-Verb Agreement",
+    "question": "Neither Rini nor Ritu _ qualified for the job. [29th BCS, JU 09-10, CU (B) 12-13, IU (D) 15-16] Neither Rahim nor Karim — qualified for the admission test 2015. Neither Rima nor Hira — qualified for the admission test.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "had"
+    ]
+  },
+  {
+    "id": 5049,
+    "serial": "SVA-0080",
+    "topicSerial": 80,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Either they or I are wrong",
+      "Either they or I is wrong",
+      "Either they or I am wrong",
+      "Either they or I were wrong"
+    ]
+  },
+  {
+    "id": 5050,
+    "serial": "SVA-0081",
+    "topicSerial": 81,
+    "topic": "Subject-Verb Agreement",
+    "question": "Either you or I _ wrong. Neither Sufia nor I — capable of solving the problem.",
+    "options": [
+      "are",
+      "were",
+      "am",
+      "is"
+    ]
+  },
+  {
+    "id": 5051,
+    "serial": "SVA-0082",
+    "topicSerial": 82,
+    "topic": "Subject-Verb Agreement",
+    "question": "Neither Jane nor her brothers — a consent form for tomorrow’s field trip.",
+    "options": [
+      "need",
+      "needs",
+      "is needing",
+      "has need"
+    ]
+  },
+  {
+    "id": 5052,
+    "serial": "SVA-0083",
+    "topicSerial": 83,
+    "topic": "Subject-Verb Agreement",
+    "question": "Neither Mr. Karim nor his friend are invited to speak at the seminar.",
+    "options": [
+      "is invited to speak at the seminar",
+      "are invited to speak at the seminar",
+      "is to speak at the seminar",
+      "are speaking at the seminar"
+    ]
+  },
+  {
+    "id": 5053,
+    "serial": "SVA-0084",
+    "topicSerial": 84,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which of these is correct?",
+    "options": [
+      "Either he or his friends have pulled the wall down",
+      "Either he or his friends has pulled the wall down",
+      "Neither he or his friends have pulled the wall down",
+      "Both B & C"
+    ]
+  },
+  {
+    "id": 5054,
+    "serial": "SVA-0085",
+    "topicSerial": 85,
+    "topic": "Subject-Verb Agreement",
+    "question": "Neither Professor Abdul Quader nor any other faculty member — to contest for the Dean’s position.",
+    "options": [
+      "intend",
+      "is intended",
+      "has intend",
+      "intends"
+    ]
+  },
+  {
+    "id": 5055,
+    "serial": "SVA-0086",
+    "topicSerial": 86,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which of the following sentences is correct?",
+    "options": [
+      "Either the student or the teacher are to blame",
+      "Either the students or the teacher have to blame",
+      "Either the students or the teacher has to blame",
+      "Either the students or the teacher is to blame"
+    ]
+  },
+  {
+    "id": 5056,
+    "serial": "SVA-0087",
+    "topicSerial": 87,
+    "topic": "Subject-Verb Agreement",
+    "question": "Identify the correct sentence.",
+    "options": [
+      "Either she or her sisters is responsible",
+      "Neither she nor her sisters is responsible",
+      "Neither she nor her sisters are responsible",
+      "Either she nor her sisters are responsible"
+    ]
+  },
+  {
+    "id": 5057,
+    "serial": "SVA-0088",
+    "topicSerial": 88,
+    "topic": "Subject-Verb Agreement",
+    "question": "Many a student — his/her time in idleness.",
+    "options": [
+      "waste",
+      "wastes",
+      "wasting",
+      "are wasting"
+    ]
+  },
+  {
+    "id": 5058,
+    "serial": "SVA-0089",
+    "topicSerial": 89,
+    "topic": "Subject-Verb Agreement",
+    "question": "Many a — tried to complete the work.",
+    "options": [
+      "men has",
+      "men have",
+      "man have",
+      "man has"
+    ]
+  },
+  {
+    "id": 5059,
+    "serial": "SVA-0090",
+    "topicSerial": 90,
+    "topic": "Subject-Verb Agreement",
+    "question": "Many a man — succumbed to such temptation.",
+    "options": [
+      "get",
+      "are",
+      "have",
+      "has"
+    ]
+  },
+  {
+    "id": 5060,
+    "serial": "SVA-0091",
+    "topicSerial": 91,
+    "topic": "Subject-Verb Agreement",
+    "question": "Many a student — to qualify the driving test on the first try.",
+    "options": [
+      "fail",
+      "fails",
+      "pass",
+      "passes"
+    ]
+  },
+  {
+    "id": 5061,
+    "serial": "SVA-0092",
+    "topicSerial": 92,
+    "topic": "Subject-Verb Agreement",
+    "question": "Many a flower — born to blush unseen.",
+    "options": [
+      "are",
+      "were",
+      "was",
+      "is"
+    ]
+  },
+  {
+    "id": 5062,
+    "serial": "SVA-0093",
+    "topicSerial": 93,
+    "topic": "Subject-Verb Agreement",
+    "question": "Telling lies — a great sin. Buying clothes — often a very time consuming practice.",
+    "options": [
+      "am",
+      "are",
+      "was",
+      "is"
+    ]
+  },
+  {
+    "id": 5063,
+    "serial": "SVA-0094",
+    "topicSerial": 94,
+    "topic": "Subject-Verb Agreement",
+    "question": "Educating all people — a mammoth task. Reading novels _ my favourite pastime. Reading novels _ my passion",
+    "options": [
+      "is",
+      "are",
+      "be",
+      "have"
+    ]
+  },
+  {
+    "id": 5064,
+    "serial": "SVA-0095",
+    "topicSerial": 95,
+    "topic": "Subject-Verb Agreement",
+    "question": "Studying lots of books (make) a person knowledgeable and wise.",
+    "options": [
+      "makes",
+      "make",
+      "is made",
+      "making"
+    ]
+  },
+  {
+    "id": 5065,
+    "serial": "SVA-0096",
+    "topicSerial": 96,
+    "topic": "Subject-Verb Agreement",
+    "question": "What you say — true.",
+    "options": [
+      "do",
+      "does",
+      "is",
+      "are"
+    ]
+  },
+  {
+    "id": 5066,
+    "serial": "SVA-0097",
+    "topicSerial": 97,
+    "topic": "Subject-Verb Agreement",
+    "question": "To err — human.",
+    "options": [
+      "are",
+      "be",
+      "is",
+      "not"
+    ]
+  },
+  {
+    "id": 5067,
+    "serial": "SVA-0098",
+    "topicSerial": 98,
+    "topic": "Subject-Verb Agreement",
+    "question": "Fifty kg - really a heavy weight to carry. Six gallons of milk (to be) still in the refrigerator.",
+    "options": [
+      "are",
+      "was",
+      "is",
+      "were"
+    ]
+  },
+  {
+    "id": 5068,
+    "serial": "SVA-0099",
+    "topicSerial": 99,
+    "topic": "Subject-Verb Agreement",
+    "question": "Twenty years — passed since my father died.",
+    "options": [
+      "has",
+      "have",
+      "is",
+      "having"
+    ]
+  },
+  {
+    "id": 5069,
+    "serial": "SVA-0100",
+    "topicSerial": 100,
+    "topic": "Subject-Verb Agreement",
+    "question": "Twenty years — since my mother died.",
+    "options": [
+      "has passed",
+      "have passed",
+      "pass",
+      "passed"
+    ]
+  },
+  {
+    "id": 5070,
+    "serial": "SVA-0101",
+    "topicSerial": 101,
+    "topic": "Subject-Verb Agreement",
+    "question": "Taka five lakhs _ a good amount. Forty yards _ a good distance.",
+    "options": [
+      "are",
+      "is",
+      "have",
+      "were"
+    ]
+  },
+  {
+    "id": 5071,
+    "serial": "SVA-0102",
+    "topicSerial": 102,
+    "topic": "Subject-Verb Agreement",
+    "question": "Fifty miles _ a long distance. Five miles — a long distance.",
+    "options": [
+      "are",
+      "is",
+      "had",
+      "were"
+    ]
+  },
+  {
+    "id": 5072,
+    "serial": "SVA-0103",
+    "topicSerial": 103,
+    "topic": "Subject-Verb Agreement",
+    "question": "Ten years — a long time to wait.",
+    "options": [
+      "have been",
+      "are",
+      "is",
+      "were"
+    ]
+  },
+  {
+    "id": 5073,
+    "serial": "SVA-0104",
+    "topicSerial": 104,
+    "topic": "Subject-Verb Agreement",
+    "question": "Ten thousand dollars — a lot of money. Ten dollars — a lot of money for a cup of coffee. Fifty thousand dollars _ a big amount of money. Nine thousand taka — a good amount of money.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "aren't"
+    ]
+  },
+  {
+    "id": 5074,
+    "serial": "SVA-0105",
+    "topicSerial": 105,
+    "topic": "Subject-Verb Agreement",
+    "question": "Twenty dollars a week (not go) far.",
+    "options": [
+      "Is not go",
+      "Does not go",
+      "Will not go",
+      "Are not go"
+    ]
+  },
+  {
+    "id": 5075,
+    "serial": "SVA-0106",
+    "topicSerial": 106,
+    "topic": "Subject-Verb Agreement",
+    "question": "The prices of rice — rising.",
+    "options": [
+      "is",
+      "was",
+      "have",
+      "are"
+    ]
+  },
+  {
+    "id": 5076,
+    "serial": "SVA-0107",
+    "topicSerial": 107,
+    "topic": "Subject-Verb Agreement",
+    "question": "The colour of her eyes — blue. The list of items — on the desk.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "none of the above"
+    ]
+  },
+  {
+    "id": 5077,
+    "serial": "SVA-0108",
+    "topicSerial": 108,
+    "topic": "Subject-Verb Agreement",
+    "question": "The taste of mangoes —— me very much.",
+    "options": [
+      "tempting",
+      "tempts",
+      "tempt",
+      "have tempted"
+    ]
+  },
+  {
+    "id": 5078,
+    "serial": "SVA-0109",
+    "topicSerial": 109,
+    "topic": "Subject-Verb Agreement",
+    "question": "The presence of students is important. Here —",
+    "options": [
+      "subject differs from verb",
+      "subject agrees with verb",
+      "subject is in plural number",
+      "subject and verb do not go together"
+    ]
+  },
+  {
+    "id": 5079,
+    "serial": "SVA-0110",
+    "topicSerial": 110,
+    "topic": "Subject-Verb Agreement",
+    "question": "The reason of my absence — my illness.",
+    "options": [
+      "of course",
+      "nothing but",
+      "was",
+      "due to"
+    ]
+  },
+  {
+    "id": 5080,
+    "serial": "SVA-0111",
+    "topicSerial": 111,
+    "topic": "Subject-Verb Agreement",
+    "question": "Poor visibility due to fog and rain — accident.",
+    "options": [
+      "cause",
+      "causes",
+      "causing",
+      "have caused"
+    ]
+  },
+  {
+    "id": 5081,
+    "serial": "SVA-0112",
+    "topicSerial": 112,
+    "topic": "Subject-Verb Agreement",
+    "question": "The capacity of the students — to be evaluated.",
+    "options": [
+      "are",
+      "has",
+      "were",
+      "will"
+    ]
+  },
+  {
+    "id": 5082,
+    "serial": "SVA-0113",
+    "topicSerial": 113,
+    "topic": "Subject-Verb Agreement",
+    "question": "The invention of automatic weapons — endangered our life.",
+    "options": [
+      "is",
+      "have",
+      "was",
+      "has"
+    ]
+  },
+  {
+    "id": 5083,
+    "serial": "SVA-0114",
+    "topicSerial": 114,
+    "topic": "Subject-Verb Agreement",
+    "question": "The effects of the climate change — devastating,",
+    "options": [
+      "is",
+      "are",
+      "has",
+      "had"
+    ]
+  },
+  {
+    "id": 5084,
+    "serial": "SVA-0115",
+    "topicSerial": 115,
+    "topic": "Subject-Verb Agreement",
+    "question": "The files of any computer — vulnerable to any electronic age thieves.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "has been"
+    ]
+  },
+  {
+    "id": 5085,
+    "serial": "SVA-0116",
+    "topicSerial": 116,
+    "topic": "Subject-Verb Agreement",
+    "question": "A basket of rotten oranges _ thrown away.",
+    "options": [
+      "were",
+      "was",
+      "have been",
+      "have"
+    ]
+  },
+  {
+    "id": 5086,
+    "serial": "SVA-0117",
+    "topicSerial": 117,
+    "topic": "Subject-Verb Agreement",
+    "question": "A basket of apples — been sold.",
+    "options": [
+      "has",
+      "have",
+      "having",
+      "haven’t"
+    ]
+  },
+  {
+    "id": 5087,
+    "serial": "SVA-0118",
+    "topicSerial": 118,
+    "topic": "Subject-Verb Agreement",
+    "question": "A writer of stories — need of imagination,",
+    "options": [
+      "does",
+      "have",
+      "is",
+      "has"
+    ]
+  },
+  {
+    "id": 5088,
+    "serial": "SVA-0119",
+    "topicSerial": 119,
+    "topic": "Subject-Verb Agreement",
+    "question": "The use of pictures _ speaking tests _ common.",
+    "options": [
+      "in, is",
+      "to, was",
+      "on, were",
+      "of, is"
+    ]
+  },
+  {
+    "id": 5089,
+    "serial": "SVA-0120",
+    "topicSerial": 120,
+    "topic": "Subject-Verb Agreement",
+    "question": "The cause of the series of disasters — not yet known but an enquiry committee has been set up to find out what happened.",
+    "options": [
+      "has",
+      "is",
+      "are",
+      "were"
+    ]
+  },
+  {
+    "id": 5090,
+    "serial": "SVA-0121",
+    "topicSerial": 121,
+    "topic": "Subject-Verb Agreement",
+    "question": "I stretched for tissue but the box of the tissues - nearly empty.",
+    "options": [
+      "was",
+      "were",
+      "has",
+      "have"
+    ]
+  },
+  {
+    "id": 5091,
+    "serial": "SVA-0122",
+    "topicSerial": 122,
+    "topic": "Subject-Verb Agreement",
+    "question": "The most important period of physical growth in humans — during their first few years.",
+    "options": [
+      "occur",
+      "occurred",
+      "has occurred",
+      "occurs"
+    ]
+  },
+  {
+    "id": 5092,
+    "serial": "SVA-0123",
+    "topicSerial": 123,
+    "topic": "Subject-Verb Agreement",
+    "question": "The possibility of massive earthquakes in Dhaka — regarded by most residents with a mixture of skepticism and caution.",
+    "options": [
+      "are",
+      "have been",
+      "is",
+      "were"
+    ]
+  },
+  {
+    "id": 5093,
+    "serial": "SVA-0124",
+    "topicSerial": 124,
+    "topic": "Subject-Verb Agreement",
+    "question": "The wages of sin (be) death.",
+    "options": [
+      "are",
+      "is",
+      "has been",
+      "have been"
+    ]
+  },
+  {
+    "id": 5094,
+    "serial": "SVA-0125",
+    "topicSerial": 125,
+    "topic": "Subject-Verb Agreement",
+    "question": "Each member of the large family — his own set of priorities.",
+    "options": [
+      "have",
+      "is",
+      "has",
+      "are"
+    ]
+  },
+  {
+    "id": 5095,
+    "serial": "SVA-0126",
+    "topicSerial": 126,
+    "topic": "Subject-Verb Agreement",
+    "question": "Each of the students who filled out the admission form — the test.",
+    "options": [
+      "have appeared at",
+      "has appeared at",
+      "are appearing at",
+      "is appearing"
+    ]
+  },
+  {
+    "id": 5096,
+    "serial": "SVA-0127",
+    "topicSerial": 127,
+    "topic": "Subject-Verb Agreement",
+    "question": "One of the crucial problems _ traffic jam. One of my friends — a student.",
+    "options": [
+      "is",
+      "are",
+      "is being",
+      "being"
+    ]
+  },
+  {
+    "id": 5097,
+    "serial": "SVA-0128",
+    "topicSerial": 128,
+    "topic": "Subject-Verb Agreement",
+    "question": "Each of the Olympic athletes — for months, even years.",
+    "options": [
+      "have been training",
+      "were training",
+      "has been training",
+      "been training"
+    ]
+  },
+  {
+    "id": 5098,
+    "serial": "SVA-0129",
+    "topicSerial": 129,
+    "topic": "Subject-Verb Agreement",
+    "question": "One of the common ——.",
+    "options": [
+      "phenomenon is that most people are doing crimes now",
+      "phenomena is that most people are committing crimes now",
+      "phenome is that most people are committing crimes now",
+      "phenomena is that most people are committed crimes now"
+    ]
+  },
+  {
+    "id": 5099,
+    "serial": "SVA-0130",
+    "topicSerial": 130,
+    "topic": "Subject-Verb Agreement",
+    "question": "One of my best — getting PhD today.",
+    "options": [
+      "friend are",
+      "friends are",
+      "friends is",
+      "friend is"
+    ]
+  },
+  {
+    "id": 5100,
+    "serial": "SVA-0131",
+    "topicSerial": 131,
+    "topic": "Subject-Verb Agreement",
+    "question": "At least one of the students — full marks every time. [24th BCS, JU 12-13,. (SO)]",
+    "options": [
+      "get",
+      "are getting",
+      "gets",
+      "have got"
+    ]
+  },
+  {
+    "id": 5101,
+    "serial": "SVA-0132",
+    "topicSerial": 132,
+    "topic": "Subject-Verb Agreement",
+    "question": "Each of the girls — the class regularly,.",
+    "options": [
+      "attended",
+      "attends",
+      "attending",
+      "attend"
+    ]
+  },
+  {
+    "id": 5102,
+    "serial": "SVA-0133",
+    "topicSerial": 133,
+    "topic": "Subject-Verb Agreement",
+    "question": "Neither of the students — turned in the term papers to the teachers yet.",
+    "options": [
+      "is",
+      "has",
+      "have",
+      "was"
+    ]
+  },
+  {
+    "id": 5103,
+    "serial": "SVA-0134",
+    "topicSerial": 134,
+    "topic": "Subject-Verb Agreement",
+    "question": "Neither of the two boys — selected. Neither of the girls — quite at her ease.",
+    "options": [
+      "were",
+      "are",
+      "was",
+      "have"
+    ]
+  },
+  {
+    "id": 5104,
+    "serial": "SVA-0135",
+    "topicSerial": 135,
+    "topic": "Subject-Verb Agreement",
+    "question": "They each — informed last night.",
+    "options": [
+      "are",
+      "was",
+      "were",
+      "has been"
+    ]
+  },
+  {
+    "id": 5105,
+    "serial": "SVA-0136",
+    "topicSerial": 136,
+    "topic": "Subject-Verb Agreement",
+    "question": "He is one of the boys —.",
+    "options": [
+      "who has written the letter",
+      "who is written the letter",
+      "who is being written the letter",
+      "who have written the letter"
+    ]
+  },
+  {
+    "id": 5106,
+    "serial": "SVA-0137",
+    "topicSerial": 137,
+    "topic": "Subject-Verb Agreement",
+    "question": "She is one of the students who always — late.",
+    "options": [
+      "come",
+      "comes",
+      "has come",
+      "arrive"
+    ]
+  },
+  {
+    "id": 5107,
+    "serial": "SVA-0138",
+    "topicSerial": 138,
+    "topic": "Subject-Verb Agreement",
+    "question": "He is one of those who — not smoke.",
+    "options": [
+      "do",
+      "does",
+      "is",
+      "has"
+    ]
+  },
+  {
+    "id": 5108,
+    "serial": "SVA-0139",
+    "topicSerial": 139,
+    "topic": "Subject-Verb Agreement",
+    "question": "Joe is one of the boys who — on time.",
+    "options": [
+      "is",
+      "are",
+      "do",
+      "being"
+    ]
+  },
+  {
+    "id": 5109,
+    "serial": "SVA-0140",
+    "topicSerial": 140,
+    "topic": "Subject-Verb Agreement",
+    "question": "She is one of the delegates who was chosen to attend the convention. Select the alternative that best replaces the underlined portion of the sentence.",
+    "options": [
+      "who was chosen",
+      "that was chosen",
+      "whom was chosen",
+      "who were chosen"
+    ]
+  },
+  {
+    "id": 5110,
+    "serial": "SVA-0141",
+    "topicSerial": 141,
+    "topic": "Subject-Verb Agreement",
+    "question": "Two-thirds of the children — present in the function.",
+    "options": [
+      "is",
+      "was",
+      "were",
+      "have"
+    ]
+  },
+  {
+    "id": 5111,
+    "serial": "SVA-0142",
+    "topicSerial": 142,
+    "topic": "Subject-Verb Agreement",
+    "question": "One-third of the students — present in the class.",
+    "options": [
+      "is",
+      "are",
+      "remains",
+      "do not"
+    ]
+  },
+  {
+    "id": 5112,
+    "serial": "SVA-0143",
+    "topicSerial": 143,
+    "topic": "Subject-Verb Agreement",
+    "question": "Three-fourths of the work — finished. [23rd BCS, DU (D) 99-00, BRUR (B) 14-15, JKKNIU () 15-16, BSMRSTU (E) 16-17]",
+    "options": [
+      "have been",
+      "was",
+      "were",
+      "has been"
+    ]
+  },
+  {
+    "id": 5113,
+    "serial": "SVA-0144",
+    "topicSerial": 144,
+    "topic": "Subject-Verb Agreement",
+    "question": "Three-fourths of the earth’s surface — covered by water.",
+    "options": [
+      "are covered",
+      "covered",
+      "is covered",
+      "has covered"
+    ]
+  },
+  {
+    "id": 5114,
+    "serial": "SVA-0145",
+    "topicSerial": 145,
+    "topic": "Subject-Verb Agreement",
+    "question": "The correct sentence is —",
+    "options": [
+      "Two-thirds of it is fine",
+      "Two-third of it is fine",
+      "Two-thirds of it are fine",
+      "Two-third is fine"
+    ]
+  },
+  {
+    "id": 5115,
+    "serial": "SVA-0146",
+    "topicSerial": 146,
+    "topic": "Subject-Verb Agreement",
+    "question": "দুই-ততীয়াংশের সঠিক ইংরেজি ----",
+    "options": [
+      "two-thirds",
+      "two-third",
+      "two by three",
+      "two above three"
+    ]
+  },
+  {
+    "id": 5116,
+    "serial": "SVA-0147",
+    "topicSerial": 147,
+    "topic": "Subject-Verb Agreement",
+    "question": "Three-fourths of the books — sold.",
+    "options": [
+      "have been",
+      "has been",
+      "had",
+      "was"
+    ]
+  },
+  {
+    "id": 5117,
+    "serial": "SVA-0148",
+    "topicSerial": 148,
+    "topic": "Subject-Verb Agreement",
+    "question": "Three-fourths of the novel —.",
+    "options": [
+      "was read",
+      "were read",
+      "had read",
+      "been read"
+    ]
+  },
+  {
+    "id": 5118,
+    "serial": "SVA-0149",
+    "topicSerial": 149,
+    "topic": "Subject-Verb Agreement",
+    "question": "Two-thirds of the road — repaired.",
+    "options": [
+      "have been",
+      "are",
+      "were",
+      "has been"
+    ]
+  },
+  {
+    "id": 5119,
+    "serial": "SVA-0150",
+    "topicSerial": 150,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Two thirds of the students is present in the class/today",
+      "Two third of the students is present in the class/today",
+      "Two thirds of the students are present in the class/today",
+      "Two thirds of the student is present in the class/today"
+    ]
+  },
+  {
+    "id": 5120,
+    "serial": "SVA-0151",
+    "topicSerial": 151,
+    "topic": "Subject-Verb Agreement",
+    "question": "Identify the correct sentence.",
+    "options": [
+      "Two thirds of the jackfruit have been eaten",
+      "Two thirds of the jack fruits has been eaten",
+      "Two thirds of the jack fruits have been eaten",
+      "Two third of the jackfruit has been eaten"
+    ]
+  },
+  {
+    "id": 5121,
+    "serial": "SVA-0152",
+    "topicSerial": 152,
+    "topic": "Subject-Verb Agreement",
+    "question": "Identify the correct sentence.",
+    "options": [
+      "Three fourths of the people are absent",
+      "Three fourth of the people are absent",
+      "Three fourths of the people is absent",
+      "Three fourth if the people is absent"
+    ]
+  },
+  {
+    "id": 5122,
+    "serial": "SVA-0153",
+    "topicSerial": 153,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Two third of the crops are damaged",
+      "Two third of the crops is damaged",
+      "Two thirds of the crops are damaged",
+      "Two third of the crop is damaged"
+    ]
+  },
+  {
+    "id": 5123,
+    "serial": "SVA-0154",
+    "topicSerial": 154,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which one is correct sentence?",
+    "options": [
+      "I have finished two-third of the works",
+      "I have finished two-thirds of the work",
+      "I have finished two-thirds of the works",
+      "I have finished two-third of the work"
+    ]
+  },
+  {
+    "id": 5124,
+    "serial": "SVA-0155",
+    "topicSerial": 155,
+    "topic": "Subject-Verb Agreement",
+    "question": "Use the right form of verb: Three-fourths of the road (to be) pitched.",
+    "options": [
+      "Three-fourths of the road is pitched",
+      "Three-fourths of the road were pitched",
+      "Three-fourths of the road has been pitched",
+      "Three-fourths of the road was pitched"
+    ]
+  },
+  {
+    "id": 5125,
+    "serial": "SVA-0156",
+    "topicSerial": 156,
+    "topic": "Subject-Verb Agreement",
+    "question": "What is the correct expression of the fraction 5 2/3?",
+    "options": [
+      "Five and two- third",
+      "Five and two- thirds",
+      "Five and a two- thirds",
+      "Five and a two- third"
+    ]
+  },
+  {
+    "id": 5126,
+    "serial": "SVA-0157",
+    "topicSerial": 157,
+    "topic": "Subject-Verb Agreement",
+    "question": "Fifty percent of the land — cultivated.",
+    "options": [
+      "are",
+      "were",
+      "had",
+      "is"
+    ]
+  },
+  {
+    "id": 5127,
+    "serial": "SVA-0158",
+    "topicSerial": 158,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Only four percentage of the prisoners are women",
+      "Only four percent of the prisoners are women",
+      "Only women are the four percent prisoners",
+      "Only the prisoners are four percent women"
+    ]
+  },
+  {
+    "id": 5128,
+    "serial": "SVA-0159",
+    "topicSerial": 159,
+    "topic": "Subject-Verb Agreement",
+    "question": "In those days there (to be) no steamships.",
+    "options": [
+      "were",
+      "was",
+      "would",
+      "are"
+    ]
+  },
+  {
+    "id": 5129,
+    "serial": "SVA-0160",
+    "topicSerial": 160,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which of the following is a correct sentence?",
+    "options": [
+      "There is no lessons today",
+      "There are no lessons today",
+      "There are no lesson today",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 5130,
+    "serial": "SVA-0161",
+    "topicSerial": 161,
+    "topic": "Subject-Verb Agreement",
+    "question": "A lot of news in those papers — unreliable.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "be"
+    ]
+  },
+  {
+    "id": 5131,
+    "serial": "SVA-0162",
+    "topicSerial": 162,
+    "topic": "Subject-Verb Agreement",
+    "question": "There — a lot of people here waiting for the leader.",
+    "options": [
+      "is",
+      "has",
+      "have",
+      "are"
+    ]
+  },
+  {
+    "id": 5132,
+    "serial": "SVA-0163",
+    "topicSerial": 163,
+    "topic": "Subject-Verb Agreement",
+    "question": "It — the students who should not miss any class.",
+    "options": [
+      "are",
+      "is",
+      "has",
+      "have"
+    ]
+  },
+  {
+    "id": 5133,
+    "serial": "SVA-0164",
+    "topicSerial": 164,
+    "topic": "Subject-Verb Agreement",
+    "question": "Find out the correct sentence.",
+    "options": [
+      "Who does not know that two and two make four?",
+      "Who do not know that two and two make four?",
+      "Who does not know that two and two makes four?",
+      "Who does not know that two and two have make four?"
+    ]
+  },
+  {
+    "id": 5134,
+    "serial": "SVA-0165",
+    "topicSerial": 165,
+    "topic": "Subject-Verb Agreement",
+    "question": "You are the man who — always troubled me.",
+    "options": [
+      "is",
+      "have",
+      "has",
+      "were"
+    ]
+  },
+  {
+    "id": 5135,
+    "serial": "SVA-0166",
+    "topicSerial": 166,
+    "topic": "Subject-Verb Agreement",
+    "question": "It is you who — to blame. [ATEO-05, JU (E) 14-15, BU 15-16, NSI, CU (A) 19-20]",
+    "options": [
+      "was",
+      "are",
+      "is",
+      "were"
+    ]
+  },
+  {
+    "id": 5136,
+    "serial": "SVA-0167",
+    "topicSerial": 167,
+    "topic": "Subject-Verb Agreement",
+    "question": "I, who — your friend, will help you in all possible ways.",
+    "options": [
+      "am",
+      "are",
+      "is",
+      "were"
+    ]
+  },
+  {
+    "id": 5137,
+    "serial": "SVA-0168",
+    "topicSerial": 168,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "It is you who is to play",
+      "It is you who are to leave",
+      "It is you who is late",
+      "It is you who has won the prize"
+    ]
+  },
+  {
+    "id": 5138,
+    "serial": "SVA-0169",
+    "topicSerial": 169,
+    "topic": "Subject-Verb Agreement",
+    "question": "A reward has been announced for the employees who — hard.",
+    "options": [
+      "have worked",
+      "has worked",
+      "will be work",
+      "have had worked"
+    ]
+  },
+  {
+    "id": 5139,
+    "serial": "SVA-0170",
+    "topicSerial": 170,
+    "topic": "Subject-Verb Agreement",
+    "question": "It is I who — to blame.",
+    "options": [
+      "is",
+      "are",
+      "am",
+      "were"
+    ]
+  },
+  {
+    "id": 5140,
+    "serial": "SVA-0171",
+    "topicSerial": 171,
+    "topic": "Subject-Verb Agreement",
+    "question": "Everybody who — a fever must go home immediately.",
+    "options": [
+      "have",
+      "had",
+      "has",
+      "none"
+    ]
+  },
+  {
+    "id": 5141,
+    "serial": "SVA-0172",
+    "topicSerial": 172,
+    "topic": "Subject-Verb Agreement",
+    "question": "More than two general people (to kill) in the fighting.",
+    "options": [
+      "More than two general people is killed in the fighting",
+      "More than two general people were killed in the fighting",
+      "More than two general people was killed in the fighting",
+      "More than two general people have killed in the fighting"
+    ]
+  },
+  {
+    "id": 5142,
+    "serial": "SVA-0173",
+    "topicSerial": 173,
+    "topic": "Subject-Verb Agreement",
+    "question": "Identify the correct sentence.",
+    "options": [
+      "A number of students is absent today",
+      "A number of students are absent today",
+      "Number of students are absent today",
+      "A number of student is absent today"
+    ]
+  },
+  {
+    "id": 5143,
+    "serial": "SVA-0174",
+    "topicSerial": 174,
+    "topic": "Subject-Verb Agreement",
+    "question": "A number of refugees — been turned back at the border.",
+    "options": [
+      "are",
+      "has",
+      "is",
+      "have"
+    ]
+  },
+  {
+    "id": 5144,
+    "serial": "SVA-0175",
+    "topicSerial": 175,
+    "topic": "Subject-Verb Agreement",
+    "question": "The number of boys present in the function — satisfactory.",
+    "options": [
+      "was",
+      "have",
+      "were",
+      "have been"
+    ]
+  },
+  {
+    "id": 5145,
+    "serial": "SVA-0176",
+    "topicSerial": 176,
+    "topic": "Subject-Verb Agreement",
+    "question": "A number of students — joined together to form a club for hockey fans.",
+    "options": [
+      "has",
+      "have",
+      "is",
+      "are"
+    ]
+  },
+  {
+    "id": 5146,
+    "serial": "SVA-0177",
+    "topicSerial": 177,
+    "topic": "Subject-Verb Agreement",
+    "question": "There — an equal number of boys and girls in the class.",
+    "options": [
+      "are",
+      "is",
+      "has",
+      "were"
+    ]
+  },
+  {
+    "id": 5147,
+    "serial": "SVA-0178",
+    "topicSerial": 178,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "There are a large number of boys playing in the field",
+      "There is a large number of boys playing in the field",
+      "There has a large number of boys playing in the field",
+      "There is a large number of boy playing in the field"
+    ]
+  },
+  {
+    "id": 5148,
+    "serial": "SVA-0179",
+    "topicSerial": 179,
+    "topic": "Subject-Verb Agreement",
+    "question": "The number of students seeking admission —.",
+    "options": [
+      "have increased",
+      "have been increased",
+      "is increased",
+      "has increased"
+    ]
+  },
+  {
+    "id": 5149,
+    "serial": "SVA-0180",
+    "topicSerial": 180,
+    "topic": "Subject-Verb Agreement",
+    "question": "The number of people who came to the concert — disappointing.",
+    "options": [
+      "are",
+      "is",
+      "would be",
+      "very"
+    ]
+  },
+  {
+    "id": 5150,
+    "serial": "SVA-0181",
+    "topicSerial": 181,
+    "topic": "Subject-Verb Agreement",
+    "question": "— there any cars on the street?",
+    "options": [
+      "Is",
+      "Are",
+      "Am",
+      "Isn’t"
+    ]
+  },
+  {
+    "id": 5151,
+    "serial": "SVA-0182",
+    "topicSerial": 182,
+    "topic": "Subject-Verb Agreement",
+    "question": "There — twelve months in a year. There — six seasons in Bangladesh.",
+    "options": [
+      "were",
+      "was",
+      "are",
+      "have"
+    ]
+  },
+  {
+    "id": 5152,
+    "serial": "SVA-0183",
+    "topicSerial": 183,
+    "topic": "Subject-Verb Agreement",
+    "question": "Here — book and bag that I lost last week. Here — notebook and report that I promised you last week.",
+    "options": [
+      "are the",
+      "is the",
+      "was the",
+      "has been"
+    ]
+  },
+  {
+    "id": 5153,
+    "serial": "SVA-0184",
+    "topicSerial": 184,
+    "topic": "Subject-Verb Agreement",
+    "question": "There — some changes recently.",
+    "options": [
+      "are",
+      "has been",
+      "have been",
+      "had been"
+    ]
+  },
+  {
+    "id": 5154,
+    "serial": "SVA-0185",
+    "topicSerial": 185,
+    "topic": "Subject-Verb Agreement",
+    "question": "Many goats are grazing and few sheep — sleeping in the field.",
+    "options": [
+      "is",
+      "are",
+      "has been",
+      "was"
+    ]
+  },
+  {
+    "id": 5155,
+    "serial": "SVA-0186",
+    "topicSerial": 186,
+    "topic": "Subject-Verb Agreement",
+    "question": "All the books have been sold. There — left.",
+    "options": [
+      "are none",
+      "is none",
+      "none",
+      "not any"
+    ]
+  },
+  {
+    "id": 5156,
+    "serial": "SVA-0187",
+    "topicSerial": 187,
+    "topic": "Subject-Verb Agreement",
+    "question": "None of the students — a car.",
+    "options": [
+      "has",
+      "have",
+      "have got",
+      "own"
+    ]
+  },
+  {
+    "id": 5157,
+    "serial": "SVA-0188",
+    "topicSerial": 188,
+    "topic": "Subject-Verb Agreement",
+    "question": "None _ helpless because they can always try.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "was"
+    ]
+  },
+  {
+    "id": 5158,
+    "serial": "SVA-0189",
+    "topicSerial": 189,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "None of the pen writes well",
+      "No one of the pen writes well",
+      "None of the pens writes well",
+      "None of the pens write well"
+    ]
+  },
+  {
+    "id": 5159,
+    "serial": "SVA-0190",
+    "topicSerial": 190,
+    "topic": "Subject-Verb Agreement",
+    "question": "None of the students — the exam yet.",
+    "options": [
+      "has finished",
+      "finish",
+      "finished",
+      "have finished"
+    ]
+  },
+  {
+    "id": 5160,
+    "serial": "SVA-0191",
+    "topicSerial": 191,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which of these is correct?",
+    "options": [
+      "No one of his friends has taken breakfast",
+      "None of his friends has taken breakfast",
+      "None of his friends have taken breakfast",
+      "Both A & C"
+    ]
+  },
+  {
+    "id": 5161,
+    "serial": "SVA-0192",
+    "topicSerial": 192,
+    "topic": "Subject-Verb Agreement",
+    "question": "Two and two — four. Four and four — eight.",
+    "options": [
+      "makes",
+      "make",
+      "made",
+      "are"
+    ]
+  },
+  {
+    "id": 5162,
+    "serial": "SVA-0193",
+    "topicSerial": 193,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence. [26th BCS, JnU (B) 05-06, PSTU (BSc) 10-11, JKKNIU 16-17]",
+    "options": [
+      "Everybody have gone there",
+      "Everybody has gone there",
+      "Everybody are gone there",
+      "Everybody has went there"
+    ]
+  },
+  {
+    "id": 5163,
+    "serial": "SVA-0194",
+    "topicSerial": 194,
+    "topic": "Subject-Verb Agreement",
+    "question": "— any of the witnesses been sworn in yet?",
+    "options": [
+      "Has",
+      "Is",
+      "Are",
+      "Have"
+    ]
+  },
+  {
+    "id": 5164,
+    "serial": "SVA-0195",
+    "topicSerial": 195,
+    "topic": "Subject-Verb Agreement",
+    "question": "Everybody wants to go the cinema but nobody —— willing to pay for the tickets. What shall we do?",
+    "options": [
+      "is seeming",
+      "seem",
+      "seems",
+      "are seem"
+    ]
+  },
+  {
+    "id": 5165,
+    "serial": "SVA-0196",
+    "topicSerial": 196,
+    "topic": "Subject-Verb Agreement",
+    "question": "Both of the mice — underfed.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "will"
+    ]
+  },
+  {
+    "id": 5166,
+    "serial": "SVA-0197",
+    "topicSerial": 197,
+    "topic": "Subject-Verb Agreement",
+    "question": "Neither of my brothers is handsome, but both — to be flattered.",
+    "options": [
+      "likes",
+      "like",
+      "liking",
+      "were liked"
+    ]
+  },
+  {
+    "id": 5167,
+    "serial": "SVA-0198",
+    "topicSerial": 198,
+    "topic": "Subject-Verb Agreement",
+    "question": "Fill in the blanks: Most — my jewellery — still missing.",
+    "options": [
+      "of, are",
+      "of, is",
+      "every, are",
+      "all, is"
+    ]
+  },
+  {
+    "id": 5168,
+    "serial": "SVA-0199",
+    "topicSerial": 199,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which sentence is correct?",
+    "options": [
+      "Brazil have won the world cup five times",
+      "Brazil has won the world cup four times",
+      "Brazil have won world cup four times",
+      "Brazil has won world cup four times"
+    ]
+  },
+  {
+    "id": 5169,
+    "serial": "SVA-0200",
+    "topicSerial": 200,
+    "topic": "Subject-Verb Agreement",
+    "question": "The police — informed yesterday.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "were"
+    ]
+  },
+  {
+    "id": 5170,
+    "serial": "SVA-0201",
+    "topicSerial": 201,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The matter was informed to the police",
+      "The matter has been informed of the police",
+      "The police was informed of the matter",
+      "The police were informed of the matter"
+    ]
+  },
+  {
+    "id": 5171,
+    "serial": "SVA-0202",
+    "topicSerial": 202,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The police are very often helpless",
+      "The police is never helpless",
+      "The police is sometimes helpful",
+      "All police is not bad"
+    ]
+  },
+  {
+    "id": 5172,
+    "serial": "SVA-0203",
+    "topicSerial": 203,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Cattle is grazing in the field",
+      "Cattle are grazing in the field",
+      "Cattles were grazing in the field",
+      "Cattles are grazing in the field"
+    ]
+  },
+  {
+    "id": 5173,
+    "serial": "SVA-0204",
+    "topicSerial": 204,
+    "topic": "Subject-Verb Agreement",
+    "question": "The mob — dispersed.",
+    "options": [
+      "is",
+      "are",
+      "have",
+      "has"
+    ]
+  },
+  {
+    "id": 5174,
+    "serial": "SVA-0205",
+    "topicSerial": 205,
+    "topic": "Subject-Verb Agreement",
+    "question": "--------- in the field is feeling sick.",
+    "options": [
+      "One of the player",
+      "One of the players",
+      "Most of the players",
+      "Most of the player"
+    ]
+  },
+  {
+    "id": 5175,
+    "serial": "SVA-0206",
+    "topicSerial": 206,
+    "topic": "Subject-Verb Agreement",
+    "question": "Either the manager or his assistant — the company’s personnel needs.",
+    "options": [
+      "reviews",
+      "review",
+      "are reviewing",
+      "is reviewing"
+    ]
+  },
+  {
+    "id": 5176,
+    "serial": "SVA-0207",
+    "topicSerial": 207,
+    "topic": "Subject-Verb Agreement",
+    "question": "Every member of my family — here tonight.",
+    "options": [
+      "be",
+      "are",
+      "is",
+      "in"
+    ]
+  },
+  {
+    "id": 5177,
+    "serial": "SVA-0208",
+    "topicSerial": 208,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "It is you who is to pay for the loss",
+      "It is you who are to pay for the loss",
+      "It is you who has to pay for the loss",
+      "It is you who is to responsible for the loss"
+    ]
+  },
+  {
+    "id": 5178,
+    "serial": "SVA-0209",
+    "topicSerial": 209,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Poors are not always dishonest",
+      "The poor are not always dishonest",
+      "The poors are not always dishonest",
+      "The poor is not always dishonest"
+    ]
+  },
+  {
+    "id": 5179,
+    "serial": "SVA-0210",
+    "topicSerial": 210,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which of the following sentences is correct?",
+    "options": [
+      "Neither of the two boys were wrong",
+      "Neither of the two boy was wrong",
+      "Neither of the two boys was wrong",
+      "Neither of the two boy were wrong"
+    ]
+  },
+  {
+    "id": 5180,
+    "serial": "SVA-0211",
+    "topicSerial": 211,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which one is the correct sentence?",
+    "options": [
+      "Either of the book is stolen",
+      "Either of the books are stolen",
+      "None of the three",
+      "Either of the books is stolen"
+    ]
+  },
+  {
+    "id": 5181,
+    "serial": "SVA-0212",
+    "topicSerial": 212,
+    "topic": "Subject-Verb Agreement",
+    "question": "The principal and chairman — present at the last meeting. The chairman and secretary — present at the last meeting.",
+    "options": [
+      "is",
+      "was",
+      "have",
+      "were"
+    ]
+  },
+  {
+    "id": 5182,
+    "serial": "SVA-0213",
+    "topicSerial": 213,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which one is correct?",
+    "options": [
+      "One of my sisters are a nurse",
+      "One of my sister is a nurse",
+      "One of my sisters is a nurse",
+      "One of my sister are a nurse"
+    ]
+  },
+  {
+    "id": 5183,
+    "serial": "SVA-0214",
+    "topicSerial": 214,
+    "topic": "Subject-Verb Agreement",
+    "question": "The dangers of a storm — torrential rains, high winds and storm surges.",
+    "options": [
+      "include",
+      "includes",
+      "including",
+      "to include"
+    ]
+  },
+  {
+    "id": 5184,
+    "serial": "SVA-0215",
+    "topicSerial": 215,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "One thirds of the students are absent",
+      "One third of the students are absent",
+      "One thirds of the student are absent",
+      "One third of the student are absent"
+    ]
+  },
+  {
+    "id": 5185,
+    "serial": "SVA-0216",
+    "topicSerial": 216,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "One of the boy’s are meeting me today",
+      "One of the boy will meet me today",
+      "One of the boy is meeting me today",
+      "One of the boys is meeting me today"
+    ]
+  },
+  {
+    "id": 5186,
+    "serial": "SVA-0217",
+    "topicSerial": 217,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which one is the correct sentence?",
+    "options": [
+      "Each boy and each girl have a pen",
+      "Each boy and each girl are having a pen",
+      "Each boy and each girl has a pen",
+      "Each boy and each girl were having a pen"
+    ]
+  },
+  {
+    "id": 5187,
+    "serial": "SVA-0218",
+    "topicSerial": 218,
+    "topic": "Subject-Verb Agreement",
+    "question": "Each learner of English — a good dictionary.",
+    "options": [
+      "need",
+      "is",
+      "are",
+      "needs"
+    ]
+  },
+  {
+    "id": 5188,
+    "serial": "SVA-0219",
+    "topicSerial": 219,
+    "topic": "Subject-Verb Agreement",
+    "question": "All that glitters — not gold.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "make"
+    ]
+  },
+  {
+    "id": 5189,
+    "serial": "SVA-0220",
+    "topicSerial": 220,
+    "topic": "Subject-Verb Agreement",
+    "question": "One of the boys — present.",
+    "options": [
+      "was",
+      "were",
+      "have been",
+      "are"
+    ]
+  },
+  {
+    "id": 5190,
+    "serial": "SVA-0221",
+    "topicSerial": 221,
+    "topic": "Subject-Verb Agreement",
+    "question": "One of the crucial — traffic jam.",
+    "options": [
+      "problems is",
+      "problems are",
+      "problem is",
+      "problems were"
+    ]
+  },
+  {
+    "id": 5191,
+    "serial": "SVA-0222",
+    "topicSerial": 222,
+    "topic": "Subject-Verb Agreement",
+    "question": "Two and two — four.",
+    "options": [
+      "make",
+      "makes",
+      "made",
+      "make/makes"
+    ]
+  },
+  {
+    "id": 5192,
+    "serial": "SVA-0223",
+    "topicSerial": 223,
+    "topic": "Subject-Verb Agreement",
+    "question": "Karim as well as Nayeem — praise.",
+    "options": [
+      "are deserving",
+      "deserves",
+      "deserve",
+      "is deserving"
+    ]
+  },
+  {
+    "id": 5193,
+    "serial": "SVA-0224",
+    "topicSerial": 224,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which one of the following sentence is correct?",
+    "options": [
+      "Each boy and each girl have pens",
+      "Each boy and each girl have a pen",
+      "Each boy and each girl has a pen",
+      "Each boy and each girl has had a pen"
+    ]
+  },
+  {
+    "id": 5194,
+    "serial": "SVA-0225",
+    "topicSerial": 225,
+    "topic": "Subject-Verb Agreement",
+    "question": "Jamal and I — to school.",
+    "options": [
+      "walking",
+      "walk",
+      "walks",
+      "are walk"
+    ]
+  },
+  {
+    "id": 5195,
+    "serial": "SVA-0226",
+    "topicSerial": 226,
+    "topic": "Subject-Verb Agreement",
+    "question": "He and I — ill. He and I — well. My family and I — well.",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "was"
+    ]
+  },
+  {
+    "id": 5196,
+    "serial": "SVA-0227",
+    "topicSerial": 227,
+    "topic": "Subject-Verb Agreement",
+    "question": "The principal along with the teachers and parents demand that the police department install a traffic light at the street crossing.",
+    "options": [
+      "are demanding",
+      "demand",
+      "demanding",
+      "demands"
+    ]
+  },
+  {
+    "id": 5197,
+    "serial": "SVA-0228",
+    "topicSerial": 228,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which of the following sentence is correct?",
+    "options": [
+      "The poet and novelists are dead",
+      "The poet and the novelist is dead",
+      "The poet and novelist is dead",
+      "The poet, the novelist and the playwright is dead"
+    ]
+  },
+  {
+    "id": 5198,
+    "serial": "SVA-0229",
+    "topicSerial": 229,
+    "topic": "Subject-Verb Agreement",
+    "question": "Slow and steady — the race. [CU (D) 03-04, IU (B) 10-11, PUST (D) 12-13, 36th BCS]",
+    "options": [
+      "will win",
+      "won",
+      "wins",
+      "has won"
+    ]
+  },
+  {
+    "id": 5199,
+    "serial": "SVA-0230",
+    "topicSerial": 230,
+    "topic": "Subject-Verb Agreement",
+    "question": "Neither the salesman nor the marketing manager — of the system.",
+    "options": [
+      "is favouring",
+      "are for favour",
+      "are in favour",
+      "is in favour"
+    ]
+  },
+  {
+    "id": 5200,
+    "serial": "SVA-0231",
+    "topicSerial": 231,
+    "topic": "Subject-Verb Agreement",
+    "question": "The chief competitor, as well as ourselves, — prices this summer.",
+    "options": [
+      "is obliged to raise",
+      "is obliged to rising",
+      "are obliged to raise",
+      "are obliged in rising"
+    ]
+  },
+  {
+    "id": 5201,
+    "serial": "SVA-0232",
+    "topicSerial": 232,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which of the following is a correct sentence?",
+    "options": [
+      "The cost of all these articles have risen",
+      "Between you and me affairs look dark",
+      "No news are good news.",
+      "The formation of the paragraphs are very important"
+    ]
+  },
+  {
+    "id": 5202,
+    "serial": "SVA-0233",
+    "topicSerial": 233,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Rina as well as Mina has come",
+      "Rina as well as Mina have come",
+      "Rina and Mina is coming",
+      "Rina and Mina were arrived"
+    ]
+  },
+  {
+    "id": 5203,
+    "serial": "SVA-0234",
+    "topicSerial": 234,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The can of beans were opened by Josh",
+      "The can of beans is opened by Josh",
+      "The can of beans was opened by Josh",
+      "The can of beans have been opened by Josh"
+    ]
+  },
+  {
+    "id": 5204,
+    "serial": "SVA-0235",
+    "topicSerial": 235,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Two-third of it is true",
+      "Two-thirds of it is true",
+      "Two-thirds of it are true",
+      "All the above"
+    ]
+  },
+  {
+    "id": 5205,
+    "serial": "SVA-0236",
+    "topicSerial": 236,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which of the following is correct?",
+    "options": [
+      "Each of the students are good",
+      "Each of the students is good",
+      "Each of the student is good",
+      "All of the students is good"
+    ]
+  },
+  {
+    "id": 5206,
+    "serial": "SVA-0237",
+    "topicSerial": 237,
+    "topic": "Subject-Verb Agreement",
+    "question": "Select the correct answer.",
+    "options": [
+      "The number of people was very high",
+      "The number of people were very high",
+      "The number of peoples was very high",
+      "The numbers of peoples were very high"
+    ]
+  },
+  {
+    "id": 5207,
+    "serial": "SVA-0238",
+    "topicSerial": 238,
+    "topic": "Subject-Verb Agreement",
+    "question": "Each of the suspected men — arrested.",
+    "options": [
+      "had",
+      "have",
+      "was",
+      "were"
+    ]
+  },
+  {
+    "id": 5208,
+    "serial": "SVA-0239",
+    "topicSerial": 239,
+    "topic": "Subject-Verb Agreement",
+    "question": "The Honourable Prime Minister with all her cabinet members — the function just now.",
+    "options": [
+      "have attended",
+      "attended",
+      "had attended",
+      "has attended"
+    ]
+  },
+  {
+    "id": 5209,
+    "serial": "SVA-0240",
+    "topicSerial": 240,
+    "topic": "Subject-Verb Agreement",
+    "question": "Neither of the books — interesting.",
+    "options": [
+      "were",
+      "are",
+      "had",
+      "was"
+    ]
+  },
+  {
+    "id": 5210,
+    "serial": "SVA-0241",
+    "topicSerial": 241,
+    "topic": "Subject-Verb Agreement",
+    "question": "Junaibah along with her brothers — three.",
+    "options": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ]
+  },
+  {
+    "id": 5211,
+    "serial": "SVA-0242",
+    "topicSerial": 242,
+    "topic": "Subject-Verb Agreement",
+    "question": "The wealthy — not always happy.",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ]
+  },
+  {
+    "id": 5212,
+    "serial": "SVA-0243",
+    "topicSerial": 243,
+    "topic": "Subject-Verb Agreement",
+    "question": "Two-thirds of the city —.",
+    "options": [
+      "have been inundated",
+      "has been inundated",
+      "have inundated",
+      "has inundated"
+    ]
+  },
+  {
+    "id": 5213,
+    "serial": "SVA-0244",
+    "topicSerial": 244,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which one is correct sentence?",
+    "options": [
+      "Two hours is a long time",
+      "Two hour is a long time",
+      "Two hours are a long time",
+      "Two hours are long time"
+    ]
+  },
+  {
+    "id": 5214,
+    "serial": "SVA-0245",
+    "topicSerial": 245,
+    "topic": "Subject-Verb Agreement",
+    "question": "None (to show) respect there. Right form of verb is-",
+    "options": [
+      "shows",
+      "show",
+      "is showing",
+      "was showing"
+    ]
+  },
+  {
+    "id": 5215,
+    "serial": "SVA-0246",
+    "topicSerial": 246,
+    "topic": "Subject-Verb Agreement",
+    "question": "One of the snake charmers — playing on flute. One of my friends — a student of Rajshahi University...",
+    "options": [
+      "is",
+      "are",
+      "has",
+      "have"
+    ]
+  },
+  {
+    "id": 5216,
+    "serial": "SVA-0247",
+    "topicSerial": 247,
+    "topic": "Subject-Verb Agreement",
+    "question": "Everybody — flowers.",
+    "options": [
+      "love",
+      "loves",
+      "like",
+      "loving"
+    ]
+  },
+  {
+    "id": 5217,
+    "serial": "SVA-0248",
+    "topicSerial": 248,
+    "topic": "Subject-Verb Agreement",
+    "question": "The Vice Chancellor and Dean of science faculty — signed the paper.",
+    "options": [
+      "is",
+      "are",
+      "has",
+      "have"
+    ]
+  },
+  {
+    "id": 5218,
+    "serial": "SVA-0249",
+    "topicSerial": 249,
+    "topic": "Subject-Verb Agreement",
+    "question": "The influence of diverse branches of science —.",
+    "options": [
+      "have captured widespread attention",
+      "has captured widespread attention",
+      "have had captured widespread attention",
+      "has had captured widespread attention"
+    ]
+  },
+  {
+    "id": 5219,
+    "serial": "SVA-0251",
+    "topicSerial": 251,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which of the following is written in correct form?",
+    "options": [
+      "Each of the girl is responsible for it",
+      "Each of the girls are responsible for it",
+      "Each of the girls is responsible for it",
+      "Each of the girl are responsible for it"
+    ]
+  },
+  {
+    "id": 5220,
+    "serial": "SVA-0252",
+    "topicSerial": 252,
+    "topic": "Subject-Verb Agreement",
+    "question": "Mr. A Mannan along with his four children (visit) the island.",
+    "options": [
+      "visit",
+      "has visited",
+      "have visited",
+      "Both a & c"
+    ]
+  },
+  {
+    "id": 5221,
+    "serial": "SVA-0253",
+    "topicSerial": 253,
+    "topic": "Subject-Verb Agreement",
+    "question": "A bouquet of yellow roses — color and fragrance to the room.",
+    "options": [
+      "lend",
+      "have lent",
+      "has lent",
+      "lends"
+    ]
+  },
+  {
+    "id": 5222,
+    "serial": "SVA-0254",
+    "topicSerial": 254,
+    "topic": "Subject-Verb Agreement",
+    "question": "Either of the boys — done the work.",
+    "options": [
+      "is",
+      "has",
+      "are",
+      "have"
+    ]
+  },
+  {
+    "id": 5223,
+    "serial": "SVA-0255",
+    "topicSerial": 255,
+    "topic": "Subject-Verb Agreement",
+    "question": "The bed and breakfast ——.",
+    "options": [
+      "are entertaining",
+      "was entertaining",
+      "has entertaining",
+      "have entertained"
+    ]
+  },
+  {
+    "id": 5224,
+    "serial": "SVA-0256",
+    "topicSerial": 256,
+    "topic": "Subject-Verb Agreement",
+    "question": "Select the correct sentence.",
+    "options": [
+      "The rich do not last for ever",
+      "Riches does not last for ever",
+      "Rich do not last for ever",
+      "Riches do not last for ever"
+    ]
+  },
+  {
+    "id": 5225,
+    "serial": "SVA-0257",
+    "topicSerial": 257,
+    "topic": "Subject-Verb Agreement",
+    "question": "Neither Bulbul nor his parents — come.",
+    "options": [
+      "have",
+      "has",
+      "has to",
+      "shall have been"
+    ]
+  },
+  {
+    "id": 5226,
+    "serial": "SVA-0258",
+    "topicSerial": 258,
+    "topic": "Subject-Verb Agreement",
+    "question": "Neither the teacher nor the students — to use this book again.",
+    "options": [
+      "wants",
+      "want",
+      "wanting",
+      "is wanting"
+    ]
+  },
+  {
+    "id": 5227,
+    "serial": "SVA-0259",
+    "topicSerial": 259,
+    "topic": "Subject-Verb Agreement",
+    "question": "Refrigerating meats — the spread of bacteria.",
+    "options": [
+      "slows",
+      "slowing",
+      "to slow",
+      "is slowed"
+    ]
+  },
+  {
+    "id": 5228,
+    "serial": "SVA-0260",
+    "topicSerial": 260,
+    "topic": "Subject-Verb Agreement",
+    "question": "Storing raw fishes long time in refrigerators — the taste gradually.",
+    "options": [
+      "subside",
+      "decreases",
+      "destroy",
+      "augments"
+    ]
+  },
+  {
+    "id": 5229,
+    "serial": "SVA-0261",
+    "topicSerial": 261,
+    "topic": "Subject-Verb Agreement",
+    "question": "A lawyer — with clients in the court room. A doctor — with patients in the big room.",
+    "options": [
+      "working",
+      "to work",
+      "is working",
+      "work"
+    ]
+  },
+  {
+    "id": 5230,
+    "serial": "SVA-0262",
+    "topicSerial": 262,
+    "topic": "Subject-Verb Agreement",
+    "question": "Either my shoes or your coat — always on the floor.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+    ]
+  },
+  {
+    "id": 5231,
+    "serial": "SVA-0263",
+    "topicSerial": 263,
+    "topic": "Subject-Verb Agreement",
+    "question": "Shakespeare is of the view that “Sweet — the uses of adversity”.",
+    "options": [
+      "are",
+      "is",
+      "has",
+      "have"
+    ]
+  },
+  {
+    "id": 5232,
+    "serial": "SVA-0264",
+    "topicSerial": 264,
+    "topic": "Subject-Verb Agreement",
+    "question": "There is no denying fact that the sufferings of the Rohingyas —",
+    "options": [
+      "are beggar description",
+      "beggar description",
+      "have beggar description",
+      "beggars description"
+    ]
+  },
+  {
+    "id": 5233,
+    "serial": "SVA-0265",
+    "topicSerial": 265,
+    "topic": "Subject-Verb Agreement",
+    "question": "Two-thirds of the mega city —.",
+    "options": [
+      "have been destroyed by dynamite",
+      "have destroyed by dynamite",
+      "has been destroyed by dynamite",
+      "has destroyed by dynamite"
+    ]
+  },
+  {
+    "id": 5234,
+    "serial": "SVA-0266",
+    "topicSerial": 266,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which sentence of the following is incorrect?",
+    "options": [
+      "Slow and steady win the race",
+      "Slow and steady won the race",
+      "Slow and steady wins the race",
+      "Slow and steady has won the race"
+    ]
+  },
+  {
+    "id": 5235,
+    "serial": "SVA-0267",
+    "topicSerial": 267,
+    "topic": "Subject-Verb Agreement",
+    "question": "The inmates of the juvenile home — well by their caretakers.",
+    "options": [
+      "were not being treated",
+      "were not treating",
+      "have not being treated",
+      "was not being treated"
+    ]
+  },
+  {
+    "id": 5236,
+    "serial": "SVA-0268",
+    "topicSerial": 268,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Fame as well as fortune were his goals",
+      "Fame as well as fortune was his goals",
+      "Fame as well fortune were his goals",
+      "Fame and fortune were his goals"
+    ]
+  },
+  {
+    "id": 5237,
+    "serial": "SVA-0269",
+    "topicSerial": 269,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which of the following sentence is correct:",
+    "options": [
+      "It is you who is to pay",
+      "It is you who has won the prize",
+      "It is you who is late",
+      "It is you who are to leave"
+    ]
+  },
+  {
+    "id": 5238,
+    "serial": "SVA-0270",
+    "topicSerial": 270,
+    "topic": "Subject-Verb Agreement",
+    "question": "Select the correct sentence.",
+    "options": [
+      "The jury was unanimous in its decision",
+      "The jury was unanimous in their decision",
+      "The jury were unanimous in the decision",
+      "The jury were unanimous in its decision"
+    ]
+  },
+  {
+    "id": 5239,
+    "serial": "SVA-0271",
+    "topicSerial": 271,
+    "topic": "Subject-Verb Agreement",
+    "question": "Majority — present in the meeting.",
+    "options": [
+      "am",
+      "are",
+      "is",
+      "have"
+    ]
+  },
+  {
+    "id": 5240,
+    "serial": "SVA-0272",
+    "topicSerial": 272,
+    "topic": "Subject-Verb Agreement",
+    "question": "The majority — that he is an honest man.",
+    "options": [
+      "believes",
+      "believe",
+      "is believing",
+      "are believing"
+    ]
+  },
+  {
+    "id": 5241,
+    "serial": "SVA-0273",
+    "topicSerial": 273,
+    "topic": "Subject-Verb Agreement",
+    "question": "Every leaf and every flower — fallen off the tree. — [COU B 17-18)]",
+    "options": [
+      "has",
+      "have",
+      "is",
+      "was"
+    ]
+  },
+  {
+    "id": 5242,
+    "serial": "SVA-0274",
+    "topicSerial": 274,
+    "topic": "Subject-Verb Agreement",
+    "question": "Identify the incorrect sentence.",
+    "options": [
+      "The news is true",
+      "Neither of the two men was very strong",
+      "The United States has a big navy",
+      "Fifty thousand dollars are a large sum"
+    ]
+  },
+  {
+    "id": 5243,
+    "serial": "SVA-0275",
+    "topicSerial": 275,
+    "topic": "Subject-Verb Agreement",
+    "question": "Much of the machinery on these farms — unusable.",
+    "options": [
+      "is",
+      "are",
+      "have",
+      "has"
+    ]
+  },
+  {
+    "id": 5244,
+    "serial": "SVA-0276",
+    "topicSerial": 276,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which one is correct sentence?",
+    "options": [
+      "Each of the students have applied for the football match",
+      "Either of the two boys are talent",
+      "There are two pens; neither are good",
+      "I have three dogs; none of them is ferocious"
+    ]
+  },
+  {
+    "id": 5245,
+    "serial": "SVA-0277",
+    "topicSerial": 277,
+    "topic": "Subject-Verb Agreement",
+    "question": "My brother, together with his friends always — round collecting wood for bonfire night?",
+    "options": [
+      "are going",
+      "have gone",
+      "was going",
+      "go"
+    ]
+  },
+  {
+    "id": 5246,
+    "serial": "SVA-0278",
+    "topicSerial": 278,
+    "topic": "Subject-Verb Agreement",
+    "question": "Now a good number of courses — the Internet.",
+    "options": [
+      "are offered in",
+      "offer on",
+      "are offering in",
+      "are offered on"
+    ]
+  },
+  {
+    "id": 5247,
+    "serial": "SVA-0279",
+    "topicSerial": 279,
+    "topic": "Subject-Verb Agreement",
+    "question": "The movie, including the previews, — about two hours to watch.",
+    "options": [
+      "need",
+      "takes",
+      "has fixed",
+      "have required"
+    ]
+  },
+  {
+    "id": 5248,
+    "serial": "SVA-0280",
+    "topicSerial": 280,
+    "topic": "Subject-Verb Agreement",
+    "question": "The secretary as well as the members — to submit the proposal to the Minister.",
+    "options": [
+      "need",
+      "needs",
+      "have",
+      "are likely"
+    ]
+  },
+  {
+    "id": 5249,
+    "serial": "SVA-0281",
+    "topicSerial": 281,
+    "topic": "Subject-Verb Agreement",
+    "question": "Identify the correct sentence.",
+    "options": [
+      "Time and tide waits for no man",
+      "Fire and water does not agree",
+      "The novelist and poet are dead",
+      "The mayor, with his councillors are to be present"
+    ]
+  },
+  {
+    "id": 5250,
+    "serial": "SVA-0282",
+    "topicSerial": 282,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which of the following sentences is not correct?",
+    "options": [
+      "Fire and water does not agree",
+      "Every boy and girl was ready",
+      "You and I have done our duty",
+      "The majority is against any compromise"
+    ]
+  },
+  {
+    "id": 5251,
+    "serial": "SVA-0283",
+    "topicSerial": 283,
+    "topic": "Subject-Verb Agreement",
+    "question": "Twenty divided by ten — two.",
+    "options": [
+      "are",
+      "were",
+      "make",
+      "is"
+    ]
+  },
+  {
+    "id": 5252,
+    "serial": "SVA-0284",
+    "topicSerial": 284,
+    "topic": "Subject-Verb Agreement",
+    "question": "Identify the error: Either of the solutions you have proposed are acceptable to the committee, whose members are willing to compromise.",
+    "options": [
+      "have",
+      "are",
+      "whose",
+      "are willing"
+    ]
+  },
+  {
+    "id": 5253,
+    "serial": "SVA-0285",
+    "topicSerial": 285,
+    "topic": "Subject-Verb Agreement",
+    "question": "At present, the upsetting issue of abusing children ----------.",
+    "options": [
+      "was made people concern",
+      "have made people concern",
+      "are made people concern",
+      "has made people concern"
+    ]
+  },
+  {
+    "id": 5254,
+    "serial": "SVA-0286",
+    "topicSerial": 286,
+    "topic": "Subject-Verb Agreement",
+    "question": "His furniture, including a dinning table and six chairs, — being sold.",
+    "options": [
+      "are",
+      "is",
+      "will",
+      "shall"
+    ]
+  },
+  {
+    "id": 5255,
+    "serial": "SVA-0287",
+    "topicSerial": 287,
+    "topic": "Subject-Verb Agreement",
+    "question": "Karim as well as his classmates — present in today’s meeting.",
+    "options": [
+      "is",
+      "are",
+      "am",
+      "are to remain"
+    ]
+  },
+  {
+    "id": 5256,
+    "serial": "SVA-0288",
+    "topicSerial": 288,
+    "topic": "Subject-Verb Agreement",
+    "question": "Either my sister, or the neighbours — looking after the dogs.",
+    "options": [
+      "is",
+      "are",
+      "both a & b",
+      "none"
+    ]
+  },
+  {
+    "id": 5257,
+    "serial": "SVA-0289",
+    "topicSerial": 289,
+    "topic": "Subject-Verb Agreement",
+    "question": "Many a student — present in the class.",
+    "options": [
+      "are",
+      "have",
+      "is",
+      "has"
+    ]
+  },
+  {
+    "id": 5258,
+    "serial": "SVA-0290",
+    "topicSerial": 290,
+    "topic": "Subject-Verb Agreement",
+    "question": "It — you who should have completed the task in time. It — I who helped you take preparations for the examinations last year.",
+    "options": [
+      "is",
+      "are",
+      "am",
+      "can"
+    ]
+  },
+  {
+    "id": 5259,
+    "serial": "SVA-0291",
+    "topicSerial": 291,
+    "topic": "Subject-Verb Agreement",
+    "question": "The man as well as the woman — much money.",
+    "options": [
+      "have",
+      "has",
+      "will",
+      "were"
+    ]
+  },
+  {
+    "id": 5260,
+    "serial": "SVA-0292",
+    "topicSerial": 292,
+    "topic": "Subject-Verb Agreement",
+    "question": "Praising all alike — praising none. Writing letters — his hobby.",
+    "options": [
+      "is",
+      "are",
+      "will",
+      "had"
+    ]
+  },
+  {
+    "id": 5261,
+    "serial": "SVA-0293",
+    "topicSerial": 293,
+    "topic": "Subject-Verb Agreement",
+    "question": "The chairman and the secretary — present in the meeting.",
+    "options": [
+      "was",
+      "were",
+      "had",
+      "had been"
+    ]
+  },
+  {
+    "id": 5262,
+    "serial": "SVA-0294",
+    "topicSerial": 294,
+    "topic": "Subject-Verb Agreement",
+    "question": "The captain and team manager — personally met the president of the club.",
+    "options": [
+      "has",
+      "have",
+      "was",
+      "were"
+    ]
+  },
+  {
+    "id": 5263,
+    "serial": "SVA-0295",
+    "topicSerial": 295,
+    "topic": "Subject-Verb Agreement",
+    "question": "Economics — my favourite subject. Bread and jelly (be) her favourite breakfast.",
+    "options": [
+      "is",
+      "are",
+      "had",
+      "have"
+    ]
+  },
+  {
+    "id": 5264,
+    "serial": "SVA-0296",
+    "topicSerial": 296,
+    "topic": "Subject-Verb Agreement",
+    "question": "A great deal of thought — into the designing of the auditorium.",
+    "options": [
+      "go",
+      "have gone",
+      "went",
+      "has gone"
+    ]
+  },
+  {
+    "id": 5265,
+    "serial": "SVA-0297",
+    "topicSerial": 297,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which of the following sentences is correct?",
+    "options": [
+      "The board of trustees meets in Denver twice in a year",
+      "‘Lost Cities’ describes the discoveries of many ancient civilizations",
+      "Each of my friends attends a different college",
+      "All the three"
+    ]
+  },
+  {
+    "id": 5266,
+    "serial": "SVA-0298",
+    "topicSerial": 298,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Neither Sheila nor her parents is going to the place tomorrow",
+      "Neither her parents nor Sheila are going to the place tomorrow",
+      "Neither Sheila nor her parents are going to the place tomorrow",
+      "Sheila and her parents is going to the place tomorrow"
+    ]
+  },
+  {
+    "id": 5267,
+    "serial": "SVA-0299",
+    "topicSerial": 299,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Every boy and every girl are participating in the programme",
+      "Every boys and every girls are participating in the programme",
+      "Every boy and every girl is participating in the programme",
+      "Each boy and girl are participating in the programme"
+    ]
+  },
+  {
+    "id": 5268,
+    "serial": "SVA-0300",
+    "topicSerial": 300,
+    "topic": "Subject-Verb Agreement",
+    "question": "Choose the correct sentence from the following:",
+    "options": [
+      "It are the students who have decorated the room.",
+      "It is the students who has decorated the room",
+      "It is the students who have decorated the room",
+      "It are the students who has decorated the room"
+    ]
+  },
+  {
+    "id": 5269,
+    "serial": "SVA-0301",
+    "topicSerial": 301,
+    "topic": "Subject-Verb Agreement",
+    "question": "Neither the students nor the teacher — about what happens on this trip.",
+    "options": [
+      "is",
+      "care",
+      "was",
+      "cares"
+    ]
+  },
+  {
+    "id": 5270,
+    "serial": "SVA-0302",
+    "topicSerial": 302,
+    "topic": "Subject-Verb Agreement",
+    "question": "Rain falling on the roof —",
+    "options": [
+      "making noise",
+      "makes a noise",
+      "make a noise",
+      "is making a noise"
+    ]
+  },
+  {
+    "id": 5271,
+    "serial": "SVA-0303",
+    "topicSerial": 303,
+    "topic": "Subject-Verb Agreement",
+    "question": "The cost of living in Sylhet — risen dramatically in the last few years. The cost of all these articles — risen.",
+    "options": [
+      "have",
+      "would",
+      "will",
+      "has"
+    ]
+  },
+  {
+    "id": 5272,
+    "serial": "SVA-0304",
+    "topicSerial": 304,
+    "topic": "Subject-Verb Agreement",
+    "question": "Verb agrees with —",
+    "options": [
+      "noun",
+      "pronoun",
+      "adjective",
+      "subject, number and person"
+    ]
+  },
+  {
+    "id": 5273,
+    "serial": "SVA-0305",
+    "topicSerial": 305,
+    "topic": "Subject-Verb Agreement",
+    "question": "Mr. Salim, accompanied by his daughter Sumi and his only son Dipu,— killed yesterday.",
+    "options": [
+      "was",
+      "were",
+      "have been",
+      "had"
+    ]
+  },
+  {
+    "id": 5274,
+    "serial": "SVA-0306",
+    "topicSerial": 306,
+    "topic": "Subject-Verb Agreement",
+    "question": "None of the sardines — been eaten.",
+    "options": [
+      "has",
+      "have",
+      "has had",
+      "have had"
+    ]
+  },
+  {
+    "id": 5275,
+    "serial": "SVA-0307",
+    "topicSerial": 307,
+    "topic": "Subject-Verb Agreement",
+    "question": "One of the paramedics — from Chile.",
+    "options": [
+      "come",
+      "have come",
+      "comes",
+      "has come"
+    ]
+  },
+  {
+    "id": 5276,
+    "serial": "SVA-0308",
+    "topicSerial": 308,
+    "topic": "Subject-Verb Agreement",
+    "question": "The poor — in rainy days.",
+    "options": [
+      "starves",
+      "starve",
+      "depend",
+      "stays"
+    ]
+  },
+  {
+    "id": 5277,
+    "serial": "SVA-0309",
+    "topicSerial": 309,
+    "topic": "Subject-Verb Agreement",
+    "question": "One of the boys — absent yesterday. We found, one of the boys — ill.",
+    "options": [
+      "is",
+      "were",
+      "are",
+      "was"
+    ]
+  },
+  {
+    "id": 5278,
+    "serial": "SVA-0310",
+    "topicSerial": 310,
+    "topic": "Subject-Verb Agreement",
+    "question": "Coffee and tea — nowadays offered as alternative.",
+    "options": [
+      "are",
+      "had",
+      "have",
+      "will"
+    ]
+  },
+  {
+    "id": 5279,
+    "serial": "SVA-0311",
+    "topicSerial": 311,
+    "topic": "Subject-Verb Agreement",
+    "question": "Neither of the two candidates who had applied for admission to the Business Faculty — eligible for scholarship.",
+    "options": [
+      "was",
+      "were",
+      "is",
+      "are"
+    ]
+  },
+  {
+    "id": 5280,
+    "serial": "SVA-0312",
+    "topicSerial": 312,
+    "topic": "Subject-Verb Agreement",
+    "question": "The attendance of the students — poor. The study of languages — very interesting.",
+    "options": [
+      "are",
+      "were",
+      "was",
+      "is"
+    ]
+  },
+  {
+    "id": 5281,
+    "serial": "SVA-0313",
+    "topicSerial": 313,
+    "topic": "Subject-Verb Agreement",
+    "question": "Which one is correct?",
+    "options": [
+      "The news are true",
+      "A few has come",
+      "The wages of sin is death",
+      "The number of students are seventy"
+    ]
+  },
+  {
+    "id": 5282,
+    "serial": "SVA-0314",
+    "topicSerial": 314,
+    "topic": "Subject-Verb Agreement",
+    "question": "Identify the sentence with the appropriate subject-verb agreement.",
+    "options": [
+      "Each of them has five minutes to do the job",
+      "Karim as well Rahim have visited the zoo",
+      "Many a man come to see the temple every year",
+      "Neither you nor I are to blame"
+    ]
+  },
+  {
+    "id": 5283,
+    "serial": "SVA-0315",
+    "topicSerial": 315,
+    "topic": "Subject-Verb Agreement",
+    "question": "One-fourth of the work — finished.",
+    "options": [
+      "have been",
+      "were",
+      "are",
+      "has been"
+    ]
+  },
+  {
+    "id": 5284,
+    "serial": "SVA-0316",
+    "topicSerial": 316,
+    "topic": "Subject-Verb Agreement",
+    "question": "The professor and the student — on that point.",
+    "options": [
+      "has agreed",
+      "agrees",
+      "agreeing",
+      "agree"
+    ]
+  },
+  {
+    "id": 5285,
+    "serial": "SVA-0317",
+    "topicSerial": 317,
+    "topic": "Subject-Verb Agreement",
+    "question": "The scenery of Cox’s Bazaar — charming.",
+    "options": [
+      "was",
+      "are",
+      "were",
+      "is"
+    ]
+  },
+  {
+    "id": 5286,
+    "serial": "SVA-0318",
+    "topicSerial": 318,
+    "topic": "Subject-Verb Agreement",
+    "question": "In this film, the normal order of events — reversed.",
+    "options": [
+      "have been",
+      "has been",
+      "are",
+      "being"
+    ]
+  },
+  {
+    "id": 5287,
+    "serial": "SVA-0319",
+    "topicSerial": 319,
+    "topic": "Subject-Verb Agreement",
+    "question": "The news — always bad nowadays.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "were"
+    ]
+  }
+]

@@ -354,6 +354,9 @@ export interface UserAccount {
   onboardingStatus: OnboardingStatus;
   onboardingVersion: number;
   primaryExamGoalId?: string;
+  targetExamDate?: string;
+  dailyStudyMinutes?: number;
+  selfReportedLevel?: 'beginner' | 'intermediate' | 'advanced';
   createdAt: string;
   updatedAt: string;
 }

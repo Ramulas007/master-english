@@ -1,0 +1,2615 @@
+[
+  {
+    "id": 4769,
+    "serial": "NARR-0001",
+    "topicSerial": 1,
+    "topic": "Narration/Speech",
+    "question": "We use a ___ before the indirect speech.",
+    "options": [
+      "linker",
+      "article",
+      "adjective",
+      "preposition"
+    ]
+  },
+  {
+    "id": 4770,
+    "serial": "NARR-0002",
+    "topicSerial": 2,
+    "topic": "Narration/Speech",
+    "question": "‘Munmun says that she did not go there.’ (Make it direct)",
+    "options": [
+      "Munmun says, “I did not go there.”",
+      "Munmun says, “I do not go there.”",
+      "Munmun said, “I did not went there.”",
+      "Munmun says that I did not go there"
+    ]
+  },
+  {
+    "id": 4771,
+    "serial": "NARR-0003",
+    "topicSerial": 3,
+    "topic": "Narration/Speech",
+    "question": "Report the following in indirect speech: You will say, “I am ill”",
+    "options": [
+      "You will say that you are ill",
+      "You will say that I am ill",
+      "You will say that you were ill",
+      "You would say that I was ill"
+    ]
+  },
+  {
+    "id": 4772,
+    "serial": "NARR-0004",
+    "topicSerial": 4,
+    "topic": "Narration/Speech",
+    "question": "He has said to me, “I shall go out but you will stay.’ Make it indirect speech.",
+    "options": [
+      "He has told me that he would go out but I should stay",
+      "He has told me that he will go out but I shall stay",
+      "He told me that he will go out but I shall stay",
+      "He has said me that he would go out but I would stay"
+    ]
+  },
+  {
+    "id": 4773,
+    "serial": "NARR-0005",
+    "topicSerial": 5,
+    "topic": "Narration/Speech",
+    "question": "‘Karim says that he did not go.’ (Make it direct)",
+    "options": [
+      "Karim says, “He did not go.”",
+      "Karim says, “I do not go.”",
+      "Karim says, “I have not gone.”",
+      "Karim says, “I did not go”"
+    ]
+  },
+  {
+    "id": 4774,
+    "serial": "NARR-0006",
+    "topicSerial": 6,
+    "topic": "Narration/Speech",
+    "question": "Meena said to me, “I want to go to Dhaka now.” The indirect speech of the sentence is",
+    "options": [
+      "Meena said to me that she wanted to go to Dhaka now",
+      "Meena said to me that she wanted to go to Dhaka then",
+      "Meena told to me that she wanted to go to Dhaka then",
+      "Meena told to me that she had wanted to go to Dhaka then"
+    ]
+  },
+  {
+    "id": 4775,
+    "serial": "NARR-0007",
+    "topicSerial": 7,
+    "topic": "Narration/Speech",
+    "question": "The correct narration of “He said, I am well”—",
+    "options": [
+      "He said that I am well",
+      "He said that I was well",
+      "He said that he was well",
+      "He said that he is well"
+    ]
+  },
+  {
+    "id": 4776,
+    "serial": "NARR-0008",
+    "topicSerial": 8,
+    "topic": "Narration/Speech",
+    "question": "My friend said, “I was ill.” (Change the narration)",
+    "options": [
+      "My friend said that he was ill",
+      "My friend told that I was ill",
+      "My friend said that he had been ill",
+      "My friend said that I were ill"
+    ]
+  },
+  {
+    "id": 4777,
+    "serial": "NARR-0009",
+    "topicSerial": 9,
+    "topic": "Narration/Speech",
+    "question": "Rahim said, “I am ill.” উপরিউক্ত বাক্যটির পরিপ্রেক্ষিতে কোনটি সঠিক?",
+    "options": [
+      "Rahim said that he is ill",
+      "Rahim told about his illness",
+      "Rahim described that his state of health",
+      "Rahim said that he was ill"
+    ]
+  },
+  {
+    "id": 4778,
+    "serial": "NARR-0010",
+    "topicSerial": 10,
+    "topic": "Narration/Speech",
+    "question": "Kalpana said, “I am ill”. makes direct speech",
+    "options": [
+      "Kalpana said that she is ill",
+      "Kalpana said that she had been ill",
+      "Kalpana said that she was ill",
+      "Kalpana said that she was not well"
+    ]
+  },
+  {
+    "id": 4779,
+    "serial": "NARR-0011",
+    "topicSerial": 11,
+    "topic": "Narration/Speech",
+    "question": "You said to me, ‘You are right’? Indirect from is —",
+    "options": [
+      "You told that you are right",
+      "You told me that I am right",
+      "You told me that I was right",
+      "You told me that you were right"
+    ]
+  },
+  {
+    "id": 4780,
+    "serial": "NARR-0012",
+    "topicSerial": 12,
+    "topic": "Narration/Speech",
+    "question": "Select the correct indirect form of the following sentence: He said to me, “You are always unreliable.”",
+    "options": [
+      "He said to me that I am going to be unreliable",
+      "He told me that I was always unreliable",
+      "He told me I had been always unreliable",
+      "He told me that I would be unreliable"
+    ]
+  },
+  {
+    "id": 4781,
+    "serial": "NARR-0013",
+    "topicSerial": 13,
+    "topic": "Narration/Speech",
+    "question": "The correct indirect speech of He said, “I finished reading the book.” is",
+    "options": [
+      "He said that he finished reading the book",
+      "He said that he had finished reading the book",
+      "He said that he have had finished reading the book",
+      "He said that he finished to have read the book"
+    ]
+  },
+  {
+    "id": 4782,
+    "serial": "NARR-0014",
+    "topicSerial": 14,
+    "topic": "Narration/Speech",
+    "question": "Change the sentence from direct speech to indirect. He said, “The horse died in the night.”",
+    "options": [
+      "He said that the horse died in the night",
+      "He said that the horse had died in the night",
+      "He said that the horse was died in the night",
+      "He said that the horse will be died in the night"
+    ]
+  },
+  {
+    "id": 4783,
+    "serial": "NARR-0015",
+    "topicSerial": 15,
+    "topic": "Narration/Speech",
+    "question": "What is the correct indirect from of the sentence. He said, “The train reached at nine.”",
+    "options": [
+      "He said that the train has reached at nine",
+      "He said that the train had reached at nine",
+      "He said that the train reached at nine",
+      "He said that train reached at nine"
+    ]
+  },
+  {
+    "id": 4784,
+    "serial": "NARR-0016",
+    "topicSerial": 16,
+    "topic": "Narration/Speech",
+    "question": "He said, “I went to Tangail.” (Indirect)",
+    "options": [
+      "He said that had he gone to Tangail",
+      "He said that I had gone to Tangail",
+      "He said that he had gone to Tangail",
+      "He said that he went to Tangail"
+    ]
+  },
+  {
+    "id": 4785,
+    "serial": "NARR-0017",
+    "topicSerial": 17,
+    "topic": "Narration/Speech",
+    "question": "Halima — that she would not attend classes next week.",
+    "options": [
+      "told to her professors",
+      "said her professors",
+      "told her professors",
+      "is telling her professors"
+    ]
+  },
+  {
+    "id": 4786,
+    "serial": "NARR-0018",
+    "topicSerial": 18,
+    "topic": "Narration/Speech",
+    "question": "He said that he had come to see me. এর direct speech-",
+    "options": [
+      "He said, “she has come to see you.”",
+      "He said, “I came to see you.”",
+      "He said, “I have come to see you.”",
+      "He said, “I had come to see you.”"
+    ]
+  },
+  {
+    "id": 4787,
+    "serial": "NARR-0019",
+    "topicSerial": 19,
+    "topic": "Narration/Speech",
+    "question": "He said \"I met her long ago.\" The correct indirect speech is:",
+    "options": [
+      "He said that he met her long ago",
+      "He said that he had met her long ago",
+      "He said that he was met her long ago",
+      "He said that he has met her long ago"
+    ]
+  },
+  {
+    "id": 4788,
+    "serial": "NARR-0020",
+    "topicSerial": 20,
+    "topic": "Narration/Speech",
+    "question": "Arif told us that he had waited an hour. বাক্যটির direct speech হবে-",
+    "options": [
+      "Arif said to us, I waited an hour.’",
+      "Arif said to us, ‘I have been waiting an hour.’",
+      "Arif said to us, ‘I had to wait an hour",
+      "Arif told to us, ‘I have waited an hour"
+    ]
+  },
+  {
+    "id": 4789,
+    "serial": "NARR-0021",
+    "topicSerial": 21,
+    "topic": "Narration/Speech",
+    "question": "Correct indirect speech of — Shumi said, “I was suffering from fever.” is-",
+    "options": [
+      "Shumi said that she was suffering from fever",
+      "Shumi said that she had suffering from fever",
+      "Shumi said that she had been suffering from fever",
+      "Shumi said that she was being suffered from fever"
+    ]
+  },
+  {
+    "id": 4790,
+    "serial": "NARR-0022",
+    "topicSerial": 22,
+    "topic": "Narration/Speech",
+    "question": "He said, “I have been working since sunrise.” Make it indirect speech.",
+    "options": [
+      "He said that he has been working since sunrise",
+      "He said that he has worked for sunrise",
+      "He said that he had been working since sunrise",
+      "He said that he is working since sunrise"
+    ]
+  },
+  {
+    "id": 4791,
+    "serial": "NARR-0023",
+    "topicSerial": 23,
+    "topic": "Narration/Speech",
+    "question": "He said that he had been writing a letter. Make it direct —",
+    "options": [
+      "He said, “I was writing a letter.”",
+      "He said, “I wrote a letter.”",
+      "He said, “I write a letter.”",
+      "He said, “I have written a letter.”"
+    ]
+  },
+  {
+    "id": 4792,
+    "serial": "NARR-0024",
+    "topicSerial": 24,
+    "topic": "Narration/Speech",
+    "question": "He said that he had seen him long before. Which one is the correct direct form?",
+    "options": [
+      "He said, “I saw him long ago,”",
+      "He said, “I have seen him long before.”",
+      "He said, “I did see him long ago,”",
+      "He said, “I had seen him long before.”"
+    ]
+  },
+  {
+    "id": 4793,
+    "serial": "NARR-0025",
+    "topicSerial": 25,
+    "topic": "Narration/Speech",
+    "question": "Put the following into indirect speech: “when I got home, I found I had lost my umbrella,” Laila said.",
+    "options": [
+      "Laila said that when she had got home she found that she had lost her umbrella",
+      "Laila said that when she got home she found she had lost her umbrella",
+      "Laila said that when she got home she had found that she had lost her umbrella",
+      "Laila said that when she had got home she found she lost her umbrella"
+    ]
+  },
+  {
+    "id": 4794,
+    "serial": "NARR-0026",
+    "topicSerial": 26,
+    "topic": "Narration/Speech",
+    "question": "Choose the correct indirect speech of ‘He said, “I take bath in the Padma every morning.”",
+    "options": [
+      "He said that he took bath in the Padma every morning",
+      "He said that he take bath in the Padma every morning",
+      "He said that he takes bath in the Padma every morning",
+      "He said that he taken bath in the Padma every morning"
+    ]
+  },
+  {
+    "id": 4795,
+    "serial": "NARR-0027",
+    "topicSerial": 27,
+    "topic": "Narration/Speech",
+    "question": "He said to me, “Regular exercise is good for health.” Make it indirect speech.",
+    "options": [
+      "He told me that regular exercise is good for health",
+      "He told me that regular exercise is to be good for health",
+      "He told me that regular exercise was good for health",
+      "He told me that regular exercise is best for health"
+    ]
+  },
+  {
+    "id": 4796,
+    "serial": "NARR-0028",
+    "topicSerial": 28,
+    "topic": "Narration/Speech",
+    "question": "Soya said, “I walk a mile every day”. Find out indirect narration-",
+    "options": [
+      "Soya said that she walked a mile every day",
+      "Soya said that she walks a mile every day",
+      "Soya said that I am walking a mile every day",
+      "Soya said that I walk a mile every day"
+    ]
+  },
+  {
+    "id": 4797,
+    "serial": "NARR-0029",
+    "topicSerial": 29,
+    "topic": "Narration/Speech",
+    "question": "The indirect speech of —Zinnia said, “I read all sorts of magazine” is-",
+    "options": [
+      "Zinnia said that she reads all sorts of magazines",
+      "Zinnia said that I read all sorts of magazines",
+      "Zinnia said that she were reading all magazines",
+      "Zinnia reported that she had been reading magazines"
+    ]
+  },
+  {
+    "id": 4798,
+    "serial": "NARR-0030",
+    "topicSerial": 30,
+    "topic": "Narration/Speech",
+    "question": "Choose the correct indirect form of the following direct sentence: He said, “We are all sinners.”",
+    "options": [
+      "He said that all of them were sinners",
+      "All of them were sinners was told by them",
+      "All of us are sinners was told by him",
+      "He said that we are all sinners"
+    ]
+  },
+  {
+    "id": 4799,
+    "serial": "NARR-0031",
+    "topicSerial": 31,
+    "topic": "Narration/Speech",
+    "question": "He said that we are all sinners. Change into direct speech.",
+    "options": [
+      "He opined, “We are all sinners.”",
+      "He told that, “You are all sinners.”",
+      "He said, “We are all sinners.”",
+      "He said, “You are all sinners.”"
+    ]
+  },
+  {
+    "id": 4800,
+    "serial": "NARR-0032",
+    "topicSerial": 32,
+    "topic": "Narration/Speech",
+    "question": "What is the right changed form of the sentence “The saint said, “Man is mortal”?",
+    "options": [
+      "The saint says that man is mortal",
+      "The saint said that man is mortal",
+      "The saint told that man was mortal",
+      "The saint says that man be mortal"
+    ]
+  },
+  {
+    "id": 4801,
+    "serial": "NARR-0033",
+    "topicSerial": 33,
+    "topic": "Narration/Speech",
+    "question": "The teacher said, “The earth moves round the sun.” Make it indirect speech.",
+    "options": [
+      "The teacher said that the earth moved round the sun",
+      "The teacher said that the earth moves round the sun",
+      "The teacher said that the earth has moved round the sun",
+      "The teacher said that the earth had moved round the sun"
+    ]
+  },
+  {
+    "id": 4802,
+    "serial": "NARR-0034",
+    "topicSerial": 34,
+    "topic": "Narration/Speech",
+    "question": "Anis said, “I must write a letter” The indirect speech is —",
+    "options": [
+      "Anis said he must write a letter",
+      "Anis said that he must write a letter",
+      "Anis said he had to write a letter",
+      "Anis said that he had to write a letter"
+    ]
+  },
+  {
+    "id": 4803,
+    "serial": "NARR-0035",
+    "topicSerial": 35,
+    "topic": "Narration/Speech",
+    "question": "He said, “All must go.” What is the correct indirect speech of it?",
+    "options": [
+      "He said that they should go",
+      "He told that they ought to go",
+      "He said that they ought to go",
+      "He said that they must go"
+    ]
+  },
+  {
+    "id": 4804,
+    "serial": "NARR-0036",
+    "topicSerial": 36,
+    "topic": "Narration/Speech",
+    "question": "What is the indirect speech of “Must you leave now?” he asked me?",
+    "options": [
+      "He asked me if I had to leave now",
+      "He asked me if I must have to leave now",
+      "He asked me if I had to leave then",
+      "He asked me if I must have left then"
+    ]
+  },
+  {
+    "id": 4805,
+    "serial": "NARR-0037",
+    "topicSerial": 37,
+    "topic": "Narration/Speech",
+    "question": "Anee: “must I do the shopping?” (make it indirect)",
+    "options": [
+      "Anee asked if she had to do the shopping",
+      "Anee wanted to know if she must have done the shopping",
+      "Anee wanted to know if she should do the shopping",
+      "Anee asked if she should do the shopping"
+    ]
+  },
+  {
+    "id": 4806,
+    "serial": "NARR-0038",
+    "topicSerial": 38,
+    "topic": "Narration/Speech",
+    "question": "Find out the indirect narration of: “He said, “I know this boy.”",
+    "options": [
+      "He said he knew this boy",
+      "He said that he knew that boy",
+      "He said that he knows this boy",
+      "He said that he knew the boy"
+    ]
+  },
+  {
+    "id": 4807,
+    "serial": "NARR-0039",
+    "topicSerial": 39,
+    "topic": "Narration/Speech",
+    "question": "‘Come here.’ Choose the correct indirect speech-",
+    "options": [
+      "He told come here",
+      "He told that I should come here",
+      "He ordered that I go there",
+      "He told me to go there"
+    ]
+  },
+  {
+    "id": 4808,
+    "serial": "NARR-0040",
+    "topicSerial": 40,
+    "topic": "Narration/Speech",
+    "question": "Correct narration of the sentence- He said to me, “You cannot do it thus”",
+    "options": [
+      "He told me that I could not do it that way",
+      "He said to me that I could not have done it that way",
+      "He told me that I could not do that thus",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 4809,
+    "serial": "NARR-0041",
+    "topicSerial": 41,
+    "topic": "Narration/Speech",
+    "question": "Munna said to Zuhan, “I shall come to you tomorrow.” Its indirect form is-",
+    "options": [
+      "Munna told Zuhan that he would be going to him the next day",
+      "Munna told Zuhan that he would go to him the following day",
+      "Munna told Zuhan that he should come to him the next day",
+      "Munna informed Zuhan that he would come to him the following day"
+    ]
+  },
+  {
+    "id": 4810,
+    "serial": "NARR-0042",
+    "topicSerial": 42,
+    "topic": "Narration/Speech",
+    "question": "“I will have a cup of tea,” my father said, “because I’m not hungry.” Which of the following sentence is the correct indirect speech?",
+    "options": [
+      "My father said that he will have a cup of tea because he wasn’t hungry",
+      "My father said that he would have had a cup of tea because he wasn’t hungry",
+      "My father said that he would have a cup of tea because he wasn’t hungry",
+      "My father said that he will had a cup of tea because he wasn’t hungry"
+    ]
+  },
+  {
+    "id": 4811,
+    "serial": "NARR-0043",
+    "topicSerial": 43,
+    "topic": "Narration/Speech",
+    "question": "Farid said to her mother, ‘I shall go to bed now.’ Make Indirect speech",
+    "options": [
+      "Farid said to her mother that she should go to bed now",
+      "Farid told her mother that she will go to bed then",
+      "Farid said to her mother that she would go to bed then",
+      "Farid said to her mother that she should goes to bed now"
+    ]
+  },
+  {
+    "id": 4812,
+    "serial": "NARR-0044",
+    "topicSerial": 44,
+    "topic": "Narration/Speech",
+    "question": "The teacher said, “I shall not teach him English”.",
+    "options": [
+      "The teacher said he would not teach him English",
+      "The teacher said that he would not taught him English",
+      "The teacher said that he would not teach him English",
+      "The teacher said that he will not teach him English"
+    ]
+  },
+  {
+    "id": 4813,
+    "serial": "NARR-0045",
+    "topicSerial": 45,
+    "topic": "Narration/Speech",
+    "question": "Correct narration of the sentence: He said to me, “You cannot do it.”",
+    "options": [
+      "He told me that I could not do it",
+      "He told me that I could not do that",
+      "He told me that I could not have done it",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 4814,
+    "serial": "NARR-0046",
+    "topicSerial": 46,
+    "topic": "Narration/Speech",
+    "question": "She said to him, “I will call you as soon as possible.” Which of the following is correct indirect speech?",
+    "options": [
+      "She told that she will call him as soon as possible",
+      "She told him she called him as soon as possible,",
+      "She told him that she would call him as soon as possible",
+      "She told him she will call him as soon as possible"
+    ]
+  },
+  {
+    "id": 4815,
+    "serial": "NARR-0047",
+    "topicSerial": 47,
+    "topic": "Narration/Speech",
+    "question": "Choose the correct indirect speech— She asked me. ‘Are you happy in your new job?’",
+    "options": [
+      "She asked me if I was happy in my new job",
+      "She asked me if I have been happy in my new job",
+      "She asked me whether I am happy in my new job",
+      "She asked me if I had been happy in my new job"
+    ]
+  },
+  {
+    "id": 4816,
+    "serial": "NARR-0048",
+    "topicSerial": 48,
+    "topic": "Narration/Speech",
+    "question": "The indirect speech of Mother said to me, “Did you spread the rumour?”",
+    "options": [
+      "Mother asked to me if I had spread the rumour",
+      "Mother asked me if I spread the rumour",
+      "Mother asked me whether I had spread the rumour",
+      "Mother asked me whether I had spreaded the rumour"
+    ]
+  },
+  {
+    "id": 4817,
+    "serial": "NARR-0049",
+    "topicSerial": 49,
+    "topic": "Narration/Speech",
+    "question": "The indirect form of “How dare you wake me up?” the lion roared at the mouse is:",
+    "options": [
+      "The lion roared and said to the mouse why he wakes him up",
+      "The lion said to the mouse why he got him up",
+      "The lion questioned the mouse about its waking up",
+      "The lion roared and asked the mouse how it dared to wake him up"
+    ]
+  },
+  {
+    "id": 4818,
+    "serial": "NARR-0050",
+    "topicSerial": 50,
+    "topic": "Narration/Speech",
+    "question": "Correct indirect speech of He said to me, “Where were you born?”",
+    "options": [
+      "He told me where I were born",
+      "He asked me where I was born",
+      "He asked me where I had been born",
+      "He asked me where I had born"
+    ]
+  },
+  {
+    "id": 4819,
+    "serial": "NARR-0051",
+    "topicSerial": 51,
+    "topic": "Narration/Speech",
+    "question": "Change to indirect speech: He said to me, “How did you do it?”",
+    "options": [
+      "He enquired of me if I had done it",
+      "He enquired of me how I had done it",
+      "He said to me if I had done it",
+      "He said to me how I had done it"
+    ]
+  },
+  {
+    "id": 4820,
+    "serial": "NARR-0052",
+    "topicSerial": 52,
+    "topic": "Narration/Speech",
+    "question": "He said to me, “Did you take the examination?” The indirect form is:",
+    "options": [
+      "He asked me did I take the examination",
+      "He asked to me if I took the examination",
+      "He asked me if I had given the examination",
+      "He asked me if I had taken the examination"
+    ]
+  },
+  {
+    "id": 4821,
+    "serial": "NARR-0053",
+    "topicSerial": 53,
+    "topic": "Narration/Speech",
+    "question": "Change the form of speech: He said to me, “Which job do you want?”",
+    "options": [
+      "He asked me which job I had wanted",
+      "He told me which job I wanted",
+      "He enquired about me which job I was wanted",
+      "He asked me which job I wanted"
+    ]
+  },
+  {
+    "id": 4822,
+    "serial": "NARR-0054",
+    "topicSerial": 54,
+    "topic": "Narration/Speech",
+    "question": "He said to me, “Why did you come here?” The indirect speech will be:",
+    "options": [
+      "He asked me why I went there",
+      "He asked me if I had gone there",
+      "He asked me why I had come here",
+      "He asked me why I had gone there"
+    ]
+  },
+  {
+    "id": 4823,
+    "serial": "NARR-0055",
+    "topicSerial": 55,
+    "topic": "Narration/Speech",
+    "question": "He said to me, ‘Have you got a pencil?’ The correct indirect speech of the sentence is:",
+    "options": [
+      "He said to me if I had got a pencil",
+      "He asked me if I had got a pencil",
+      "He asked me had I got a pencil",
+      "He asked me that if I had got a pencil"
+    ]
+  },
+  {
+    "id": 4824,
+    "serial": "NARR-0056",
+    "topicSerial": 56,
+    "topic": "Narration/Speech",
+    "question": "What is the correct indirect from of the following sentence “I said to him, “Will you follow me?”",
+    "options": [
+      "I said to him if he would follow me",
+      "I asked him if he would have follow me",
+      "I asked him if he would follow me",
+      "I asked him would he follow me"
+    ]
+  },
+  {
+    "id": 4825,
+    "serial": "NARR-0057",
+    "topicSerial": 57,
+    "topic": "Narration/Speech",
+    "question": "Change the narration: He said to me, “Which book do you want?”",
+    "options": [
+      "He said to me which book I wanted",
+      "He asked to me which book I wanted",
+      "He asked me which book I wanted",
+      "He said me which book I wanted"
+    ]
+  },
+  {
+    "id": 4826,
+    "serial": "NARR-0058",
+    "topicSerial": 58,
+    "topic": "Narration/Speech",
+    "question": "Change the speech: A man said to his father, “What are you doing?”",
+    "options": [
+      "A man asked his father what he was doing",
+      "A man asked to his father what he was doing",
+      "A man asked what his father was doing",
+      "A man said to his father what you are doing"
+    ]
+  },
+  {
+    "id": 4827,
+    "serial": "NARR-0059",
+    "topicSerial": 59,
+    "topic": "Narration/Speech",
+    "question": "Change the speech: She asked me, “Are you a student?”",
+    "options": [
+      "She asked me that I was a student",
+      "She asked me if I was a student",
+      "She asked me was I a student",
+      "She asked me if I am a student"
+    ]
+  },
+  {
+    "id": 4828,
+    "serial": "NARR-0060",
+    "topicSerial": 60,
+    "topic": "Narration/Speech",
+    "question": "Change the narration. He said to him, “Is not your name Ahmed?”",
+    "options": [
+      "I told him that his name is Ahmed",
+      "He enquired whether his name was not Ahmed",
+      "He exclaimed is not your name Ahmed?",
+      "He said that his name was Ahmed"
+    ]
+  },
+  {
+    "id": 4829,
+    "serial": "NARR-0061",
+    "topicSerial": 61,
+    "topic": "Narration/Speech",
+    "question": "They said to me, “Who are you and what do you want here now?” The indirect form is -.",
+    "options": [
+      "They enquired me who were you and what you wanted there then",
+      "They enquired me who I was and what I wanted there then?",
+      "They enquired me who I was and what I wanted there now",
+      "They enquired me who I was and what I wanted there then"
+    ]
+  },
+  {
+    "id": 4830,
+    "serial": "NARR-0062",
+    "topicSerial": 62,
+    "topic": "Narration/Speech",
+    "question": "The right direct speech of The teacher enquired why I had been absent from class?",
+    "options": [
+      "The teacher said to me, “Why are you absent from class?",
+      "The teacher said to me, “Why you have been absent from class?",
+      "The teacher said to me, “Why were you been absenting from class?",
+      "The teacher said to me, “Why were you absent from class?"
+    ]
+  },
+  {
+    "id": 4831,
+    "serial": "NARR-0063",
+    "topicSerial": 63,
+    "topic": "Narration/Speech",
+    "question": "I said, “Do it.” (Change the narration) [DU (D) 90-91, BRUR (C) 12-13, IU 12-13, RU 12-13, 17-18]",
+    "options": [
+      "I said that it should be done",
+      "I said that let it be done",
+      "I said to do it,",
+      "I ordered someone to do it"
+    ]
+  },
+  {
+    "id": 4832,
+    "serial": "NARR-0064",
+    "topicSerial": 64,
+    "topic": "Narration/Speech",
+    "question": "Put the following into indirect narration: “You had better not leave your room unlocked,” said my friends.",
+    "options": [
+      "My friends warned me not to leave my room unlocked",
+      "My friends asked me not to leave my room unlocked",
+      "My friends reminded me to leave lock my room",
+      "My friends advised me to leave lock my room"
+    ]
+  },
+  {
+    "id": 4833,
+    "serial": "NARR-0065",
+    "topicSerial": 65,
+    "topic": "Narration/Speech",
+    "question": "What is the correct indirect form of: He said, “You had better see a doctor”?",
+    "options": [
+      "He advised me to see a doctor",
+      "He advised that he should see a doctor",
+      "He proposed to see a doctor",
+      "He suggested that he had seen a doctor"
+    ]
+  },
+  {
+    "id": 4834,
+    "serial": "NARR-0066",
+    "topicSerial": 66,
+    "topic": "Narration/Speech",
+    "question": "Which one is correct sentence?",
+    "options": [
+      "The captain ordered to his soldiers to march on",
+      "The captain ordered his soldiers to march on",
+      "The captain gave order to his soldiers to march on",
+      "The captain did order to his soldiers to march on"
+    ]
+  },
+  {
+    "id": 4835,
+    "serial": "NARR-0067",
+    "topicSerial": 67,
+    "topic": "Narration/Speech",
+    "question": "The teacher said to his pupils. “Stand up.” Turn into indirect speech.",
+    "options": [
+      "The teacher said to his pupils to stand up",
+      "The teacher ordered his pupils to stand up",
+      "The teacher requested his pupils to stand up",
+      "The teacher requests his pupils to stand up"
+    ]
+  },
+  {
+    "id": 4836,
+    "serial": "NARR-0068",
+    "topicSerial": 68,
+    "topic": "Narration/Speech",
+    "question": "Direct speech of the sentence “He asked Karim to go with him” is —",
+    "options": [
+      "He said to Karim, “go with me”",
+      "He told Karim, “go with him”",
+      "He asked Karim, “go with his”",
+      "He said to Karim, “go with he”"
+    ]
+  },
+  {
+    "id": 4837,
+    "serial": "NARR-0069",
+    "topicSerial": 69,
+    "topic": "Narration/Speech",
+    "question": "The indirect form of: He said to me, “Please wait until I return” is—",
+    "options": [
+      "He said to me wait till he returned",
+      "He asked to me wait till he return",
+      "He asked me to wait till return",
+      "He requested me to wait till he returned"
+    ]
+  },
+  {
+    "id": 4838,
+    "serial": "NARR-0070",
+    "topicSerial": 70,
+    "topic": "Narration/Speech",
+    "question": "The man said to the officer, “Please, help me.” Indirect form —",
+    "options": [
+      "The man told the officer to please help him",
+      "The man requested the officer to help him",
+      "The man said to the officer to please help him",
+      "The man requested to the officer to help"
+    ]
+  },
+  {
+    "id": 4839,
+    "serial": "NARR-0071",
+    "topicSerial": 71,
+    "topic": "Narration/Speech",
+    "question": "The teacher said to the student, “Do not waste time.” Its indirect from is —",
+    "options": [
+      "The teacher told the student do not waste time",
+      "The teacher prohibited the students not to waste time",
+      "The teacher advised the student not to waste time",
+      "The teacher advised the student not to wasting time"
+    ]
+  },
+  {
+    "id": 4840,
+    "serial": "NARR-0072",
+    "topicSerial": 72,
+    "topic": "Narration/Speech",
+    "question": "The indirect form of the sentence: My father said to me, “Do not waste your time.” Is —",
+    "options": [
+      "My father told me that do not waste time",
+      "My father told me that I do not waste my time",
+      "My father forbade me to waste my time",
+      "My father told me to waste not my time"
+    ]
+  },
+  {
+    "id": 4841,
+    "serial": "NARR-0073",
+    "topicSerial": 73,
+    "topic": "Narration/Speech",
+    "question": "He said to his master, “Forgive me, Sir.”",
+    "options": [
+      "He begged his master to forgave him",
+      "He begged his master to forgive him, Sir",
+      "He begged his master to forgive him",
+      "He requested his master to forgive him"
+    ]
+  },
+  {
+    "id": 4842,
+    "serial": "NARR-0074",
+    "topicSerial": 74,
+    "topic": "Narration/Speech",
+    "question": "Change the narration: He said to me, “Let us go home together ”",
+    "options": [
+      "He proposed to me to go home together",
+      "He proposed to me that we should go home together",
+      "He asked me to go home with him",
+      "He urged me to go home with him"
+    ]
+  },
+  {
+    "id": 4843,
+    "serial": "NARR-0075",
+    "topicSerial": 75,
+    "topic": "Narration/Speech",
+    "question": "Choose the correct form of speech for the sentence: “He proposed that they should wait for the award.”",
+    "options": [
+      "He said, “We should wait for the award.”",
+      "He said, “Let me wait for the award.”",
+      "He said, “Let us wait for the award.”",
+      "He said, “Let everybody wait for the award.”"
+    ]
+  },
+  {
+    "id": 4844,
+    "serial": "NARR-0076",
+    "topicSerial": 76,
+    "topic": "Narration/Speech",
+    "question": "The indirect form of “Let’s sell the house”, said Reaz. “Let’s not” said Rina would be—",
+    "options": [
+      "Reaz told to sell the house but Rina opposed",
+      "Reaz proposed to sell the house while Rina opposed",
+      "Reaz and Rina could not reach an agreement in selling the house",
+      "Reaz suggested selling the house but Rina objected"
+    ]
+  },
+  {
+    "id": 4845,
+    "serial": "NARR-0077",
+    "topicSerial": 77,
+    "topic": "Narration/Speech",
+    "question": "What is the indirect speech of “Let me come in,” said he.",
+    "options": [
+      "He proposed that he should come in",
+      "He said that he should come in",
+      "He proposed that he might be allowed to come in",
+      "He requested that he might be allowed to come in"
+    ]
+  },
+  {
+    "id": 4846,
+    "serial": "NARR-0078",
+    "topicSerial": 78,
+    "topic": "Narration/Speech",
+    "question": "He said, ‘Let me have some milk’ Make it indirect.",
+    "options": [
+      "He said that he wanted some milk",
+      "He prayed that he might have some milk",
+      "He wished that he might have some milk",
+      "He said that he might have some milk"
+    ]
+  },
+  {
+    "id": 4847,
+    "serial": "NARR-0079",
+    "topicSerial": 79,
+    "topic": "Narration/Speech",
+    "question": "Which one is a correct change of narration? He said to me, “Let me stay alone.”",
+    "options": [
+      "He suggested to me that he should stay alone",
+      "He told me that he should stay alone",
+      "He requested me to let him stay alone",
+      "He proposed to me that he might stay alone"
+    ]
+  },
+  {
+    "id": 4848,
+    "serial": "NARR-0080",
+    "topicSerial": 80,
+    "topic": "Narration/Speech",
+    "question": "The indirect speech of ‘He said, “Let me have some milk.”",
+    "options": [
+      "He told that he let have some milk",
+      "He said that he had some milk",
+      "He replied that he should have some milk",
+      "He desired that he might have some milk"
+    ]
+  },
+  {
+    "id": 4849,
+    "serial": "NARR-0081",
+    "topicSerial": 81,
+    "topic": "Narration/Speech",
+    "question": "The teacher said to me, ‘May you pass the examination.’ Its indirect form is —",
+    "options": [
+      "The teacher prayed that I could pass the examination",
+      "The teacher wished that I may have passed the examination",
+      "The teacher wished that I might pass the examination",
+      "The teacher prayed that I might have passed the examination"
+    ]
+  },
+  {
+    "id": 4850,
+    "serial": "NARR-0082",
+    "topicSerial": 82,
+    "topic": "Narration/Speech",
+    "question": "Teacher said to me, “May God bless you ”",
+    "options": [
+      "Teacher wished so that may God bless me",
+      "Teacher prayed so that may God bless me",
+      "Teacher prayed that God might bless me",
+      "Both a and b"
+    ]
+  },
+  {
+    "id": 4851,
+    "serial": "NARR-0083",
+    "topicSerial": 83,
+    "topic": "Narration/Speech",
+    "question": "Which one is a correct change of narration? She said, “May Allah save my child.”",
+    "options": [
+      "She prayed that Allah may save her child",
+      "She wished that Allah might save her child",
+      "She said that Allah might save her child",
+      "She prayed that Allah might save her child"
+    ]
+  },
+  {
+    "id": 4852,
+    "serial": "NARR-0084",
+    "topicSerial": 84,
+    "topic": "Narration/Speech",
+    "question": "The mother said to her son,” May you pass the examination.” makes Indirect speech-",
+    "options": [
+      "The mother wished her son that he might pass the examination",
+      "The mother said to her son that he might pass the examination",
+      "The mother wished that her son might pass the examination",
+      "The mother wished her son that he may pass the examination"
+    ]
+  },
+  {
+    "id": 4853,
+    "serial": "NARR-0085",
+    "topicSerial": 85,
+    "topic": "Narration/Speech",
+    "question": "Aneeka exclaimed that she was a pretty fool. Make direct speech —",
+    "options": [
+      "Aneeka said, “I am a pretty fool!”",
+      "Aneeka said, “What a fool I am!”",
+      "Aneeka told, “What a fool I am!”",
+      "Aneeka said, “What am I fool!”"
+    ]
+  },
+  {
+    "id": 4854,
+    "serial": "NARR-0086",
+    "topicSerial": 86,
+    "topic": "Narration/Speech",
+    "question": "Nasima said, “What a fine picture it is!” বাক্যটির indirect speech হবে —",
+    "options": [
+      "Nasima said that it is a very fine picture,",
+      "Nasima exclaimed that it was a very fine picture,",
+      "Nasima exclaimed that it is a very fine picture",
+      "Nasima exclaimed that what a fine picture it was"
+    ]
+  },
+  {
+    "id": 4855,
+    "serial": "NARR-0087",
+    "topicSerial": 87,
+    "topic": "Narration/Speech",
+    "question": "Choose the indirect speech: He said, “How beautiful the flowers are!”",
+    "options": [
+      "He exclaimed with joy that the flowers were very beautiful",
+      "He exclaimed with joy that the flowers were beautiful",
+      "He cried out that the flowers were beautiful",
+      "He exclaimed with joy that the flowers are beautiful"
+    ]
+  },
+  {
+    "id": 4856,
+    "serial": "NARR-0088",
+    "topicSerial": 88,
+    "topic": "Narration/Speech",
+    "question": "He said, “Alas! I am undone.” Find out the correct indirect speech of the sentence.",
+    "options": [
+      "He exclaimed with sorrow that he was undone",
+      "He cried out so that he is undone",
+      "He was sorry, because he was undone,",
+      "He expressed his misfortune"
+    ]
+  },
+  {
+    "id": 4857,
+    "serial": "NARR-0089",
+    "topicSerial": 89,
+    "topic": "Narration/Speech",
+    "question": "The prisoner strongly desired that he had the wings of a dove.",
+    "options": [
+      "The prisoner said, “Had I the Wings of a dove!”",
+      "The prisoner told, “I have the wings of a dove.”",
+      "The prisoner said in joy, “He had the wings of a dove”",
+      "The prisoner said, “Had I the wings of a dove”"
+    ]
+  },
+  {
+    "id": 4858,
+    "serial": "NARR-0090",
+    "topicSerial": 90,
+    "topic": "Narration/Speech",
+    "question": "The indirect form of the sentence \"The man said to him, 'Fie! You are such a coward' is",
+    "options": [
+      "The man exclaimed that it is shameful that he is such a coward,",
+      "The man claimed that it is shameful that he was such a coward",
+      "The man exclaimed that it was shameful that he was such a coward",
+      "The man claimed that it is shameful that were such a coward,"
+    ]
+  },
+  {
+    "id": 4859,
+    "serial": "NARR-0091",
+    "topicSerial": 91,
+    "topic": "Narration/Speech",
+    "question": "‘You have all done very badly!’ remarked the teacher — বাক্যটির indirect speech হবে",
+    "options": [
+      "The teacher remarked that they had all done it very badly",
+      "The teacher told that they did it very badly",
+      "The teacher said that they have done worse",
+      "The teacher remarked that they do it bad"
+    ]
+  },
+  {
+    "id": 4860,
+    "serial": "NARR-0092",
+    "topicSerial": 92,
+    "topic": "Narration/Speech",
+    "question": "He said, ‘Good morning, Mr. Kamal.’ Make indirect speech [RU 13-14]",
+    "options": [
+      "He had wished Mr. Kamal good morning",
+      "He wished Mr. Kamal good morning",
+      "He said Mr. Kamal good morning",
+      "He told Mr. Kamal good morning"
+    ]
+  },
+  {
+    "id": 4861,
+    "serial": "NARR-0093",
+    "topicSerial": 93,
+    "topic": "Narration/Speech",
+    "question": "He said, “Friends, goodbye.” Indirect speech is —",
+    "options": [
+      "He told his friends goodbye",
+      "He bade his friends goodbye",
+      "He bade his friends with good wishes",
+      "He said goodbye to his friends"
+    ]
+  },
+  {
+    "id": 4862,
+    "serial": "NARR-0094",
+    "topicSerial": 94,
+    "topic": "Narration/Speech",
+    "question": "He said, 'Farewell, my friends.'",
+    "options": [
+      "He said to his friends farewell",
+      "He told to her friends farewell",
+      "He bade farewell to his friends",
+      "He told addressing his friends"
+    ]
+  },
+  {
+    "id": 4863,
+    "serial": "NARR-0095",
+    "topicSerial": 95,
+    "topic": "Narration/Speech",
+    "question": "Anis said, “Good night, Father.” বাক্যটির Indirect speech হবে-",
+    "options": [
+      "Anis said good night for his father",
+      "Anis addressed his father and told good- bye",
+      "Anis gave good night to his father",
+      "Anis bade his father good-bye"
+    ]
+  },
+  {
+    "id": 4864,
+    "serial": "NARR-0096",
+    "topicSerial": 96,
+    "topic": "Narration/Speech",
+    "question": "Choose the correct direct speech of the following sentence. I called him a coward.",
+    "options": [
+      "I said to him, “You are a coward.”",
+      "I said to him that, “You are a coward.”",
+      "I called him, “You are coward.”",
+      "I said to him, “You are coward.”"
+    ]
+  },
+  {
+    "id": 4865,
+    "serial": "NARR-0097",
+    "topicSerial": 97,
+    "topic": "Narration/Speech",
+    "question": "Rafiq called me a liar. — make direct speech",
+    "options": [
+      "Rafiq said to me, ‘you were a liar’",
+      "Rafiq says to me, ‘you are a liar’",
+      "Rafiq told me, you are a liar’",
+      "Rafiq said to me, ‘you are a liar’"
+    ]
+  },
+  {
+    "id": 4866,
+    "serial": "NARR-0098",
+    "topicSerial": 98,
+    "topic": "Narration/Speech",
+    "question": "Rahim called me a coward.",
+    "options": [
+      "Rahim exclaimed, “You are coward.”",
+      "Rahim said, “You coward.”",
+      "Rahim said to me, “coward.”",
+      "Rahim told me, “A coward.”"
+    ]
+  },
+  {
+    "id": 4867,
+    "serial": "NARR-0099",
+    "topicSerial": 99,
+    "topic": "Narration/Speech",
+    "question": "He said to me, “Thank you”. Make it indirect speech. [BRUR (BBA) 13-14, HSTU (A) 13-14, (B) 15-16, IU (B) 17-18]",
+    "options": [
+      "He thanked me",
+      "He had thanked me",
+      "He told me that thank you",
+      "He wished a thank to me"
+    ]
+  },
+  {
+    "id": 4868,
+    "serial": "NARR-0100",
+    "topicSerial": 100,
+    "topic": "Narration/Speech",
+    "question": "He said, “Thanks, my friends.” The indirect form is-",
+    "options": [
+      "He told his friends thanks",
+      "He thanked his friends",
+      "He said thanks to his friends",
+      "He said to his friends thanks"
+    ]
+  },
+  {
+    "id": 4869,
+    "serial": "NARR-0101",
+    "topicSerial": 101,
+    "topic": "Narration/Speech",
+    "question": "‘Come in, my friend,’ said I — বাক্যটির indirect speech হবে",
+    "options": [
+      "Addressing him as my friend, I told him to go in",
+      "Addressing him as my friend, I asked him to go in",
+      "Addressing him as my friend, I have said him to go in",
+      "Addressing him as my friend, I told him to come in"
+    ]
+  },
+  {
+    "id": 4870,
+    "serial": "NARR-0102",
+    "topicSerial": 102,
+    "topic": "Narration/Speech",
+    "question": "Change the following speech into indirect form. “By God, I am telling the truth,” he said.",
+    "options": [
+      "Swearing by God he said that he was telling the truth",
+      "He said that God was telling the truth",
+      "Saying by God he was telling the truth",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 4871,
+    "serial": "NARR-0103",
+    "topicSerial": 103,
+    "topic": "Narration/Speech",
+    "question": "‘By Allah’ he replied, ‘I will not leave this house.’",
+    "options": [
+      "Swearing by Allah, he replied that he will not leave the house",
+      "Swearing by Allah, he replied that he won't leave the house,",
+      "Swearing by Allah, he replied that he would not leave the house",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 4872,
+    "serial": "NARR-0105",
+    "topicSerial": 105,
+    "topic": "Narration/Speech",
+    "question": "He said to me, “You had better do the work.” Change the speech into indirect.",
+    "options": [
+      "He advised me to do the work",
+      "He told me to do the work",
+      "He asked me to do the work",
+      "He told that I should do the work,"
+    ]
+  },
+  {
+    "id": 4873,
+    "serial": "NARR-0106",
+    "topicSerial": 106,
+    "topic": "Narration/Speech",
+    "question": "Choose the correct indirect speech: “If I were you I'd wait”, I said.",
+    "options": [
+      "I advised him to wait",
+      "I ordered him to wait",
+      "I requested him to wait",
+      "I told him to wait"
+    ]
+  },
+  {
+    "id": 4874,
+    "serial": "NARR-0107",
+    "topicSerial": 107,
+    "topic": "Narration/Speech",
+    "question": "“If I were you, I wouldn’t go”, he said. The indirect speech is -",
+    "options": [
+      "He told me to stay with me",
+      "He asked me not to go",
+      "He advised me against going",
+      "He advised me never to go"
+    ]
+  },
+  {
+    "id": 4875,
+    "serial": "NARR-0108",
+    "topicSerial": 108,
+    "topic": "Narration/Speech",
+    "question": "Choose the direct speech of the sentence: She told us to hurry.",
+    "options": [
+      "She said, “Do hurry up”",
+      "She said to us, “Hurry up”",
+      "She told, “Hurry up”",
+      "She said us, “Hurry up”"
+    ]
+  },
+  {
+    "id": 4876,
+    "serial": "NARR-0109",
+    "topicSerial": 109,
+    "topic": "Narration/Speech",
+    "question": "Rehana said to the teacher, “Sir, I need two days’ leave” Change it as indirect.",
+    "options": [
+      "Rehana said the teacher that she needed two days’ leave",
+      "Rehana respectfully told the teacher that she needed two days’ leave",
+      "Rehana told that she needed two days’ leave",
+      "Rehana told the teacher that she had needed two days’ leave"
+    ]
+  },
+  {
+    "id": 4877,
+    "serial": "NARR-0110",
+    "topicSerial": 110,
+    "topic": "Narration/Speech",
+    "question": "The teacher said, “Thank you, my boys.” The indirect narration of the sentence is —",
+    "options": [
+      "The teacher said that thank you my boys",
+      "The teacher told the boys and thanked them",
+      "The teacher thanked the boys",
+      "The boys were thanked by the teacher"
+    ]
+  },
+  {
+    "id": 4878,
+    "serial": "NARR-0111",
+    "topicSerial": 111,
+    "topic": "Narration/Speech",
+    "question": "The direct form of the indirect sentence ‘He said that the patient had died early in the morning’ is-",
+    "options": [
+      "He said, “The patient has died early in the morning",
+      "He said, “The patient had died early in the morning",
+      "He said, “The patient died early in the last morning",
+      "He said, “The patient died early in the morning"
+    ]
+  },
+  {
+    "id": 4879,
+    "serial": "NARR-0112",
+    "topicSerial": 112,
+    "topic": "Narration/Speech",
+    "question": "The old man said, “Curse the flood.” The indirect narration of the sentence is-",
+    "options": [
+      "The old man said that the flood be cursed",
+      "The old man cursed the flood",
+      "The old man told that the flood is cursed",
+      "The old man cursing the flood"
+    ]
+  },
+  {
+    "id": 4880,
+    "serial": "NARR-0113",
+    "topicSerial": 113,
+    "topic": "Narration/Speech",
+    "question": "Change the narration- The teacher says, “Rose smells sweet”.",
+    "options": [
+      "The teacher said that rose smells sweet",
+      "The teacher says that rose smells sweet",
+      "Rose smells sweet is said by the teacher",
+      "Rose smells sweet was said by the teacher"
+    ]
+  },
+  {
+    "id": 4881,
+    "serial": "NARR-0114",
+    "topicSerial": 114,
+    "topic": "Narration/Speech",
+    "question": "Change the narration- John said to me, “Do you know where he is?”",
+    "options": [
+      "John asked me if I knew where he was",
+      "John asked me do I know where he was",
+      "John said to me if I know where he is",
+      "John said to me if I knew where he was"
+    ]
+  },
+  {
+    "id": 4882,
+    "serial": "NARR-0115",
+    "topicSerial": 115,
+    "topic": "Narration/Speech",
+    "question": "Change the form of speech: They said to him, “Sir, please visit our office today.’",
+    "options": [
+      "They asked him to visit their office today",
+      "They requested him respectfully to visit their office that day",
+      "They addressed him Sir and requested him to visit the office today",
+      "They told him in humble manner to visit their office that day"
+    ]
+  },
+  {
+    "id": 4883,
+    "serial": "NARR-0116",
+    "topicSerial": 116,
+    "topic": "Narration/Speech",
+    "question": "The indirect form of the sentence, He said, “We cannot be quite happy in this life” should be",
+    "options": [
+      "He said that we could not be quite happy in this life",
+      "He said that we cannot be quite happy in this life",
+      "He said that they cannot be quite happy in this life",
+      "He said that they could not be quite happy in this life"
+    ]
+  },
+  {
+    "id": 4884,
+    "serial": "NARR-0117",
+    "topicSerial": 117,
+    "topic": "Narration/Speech",
+    "question": "Kamal said to me, “What is your name?” (Indirect form)",
+    "options": [
+      "Kamal asked you your name",
+      "Kamal asked me what was my name",
+      "What my name is, Kamal asked",
+      "Kamal asked me what my name was"
+    ]
+  },
+  {
+    "id": 4885,
+    "serial": "NARR-0118",
+    "topicSerial": 118,
+    "topic": "Narration/Speech",
+    "question": "Choose the correct answer.",
+    "options": [
+      "He gave me good- bye",
+      "He bade me good- bye",
+      "He told me good- bye",
+      "He wished me good-bye"
+    ]
+  },
+  {
+    "id": 4886,
+    "serial": "NARR-0119",
+    "topicSerial": 119,
+    "topic": "Narration/Speech",
+    "question": "He said, “I shall go to office”. Indirect form is-",
+    "options": [
+      "He said that he shall go to office",
+      "He said that he would go to office",
+      "He said that he will go to office",
+      "He said that he should go to office"
+    ]
+  },
+  {
+    "id": 4887,
+    "serial": "NARR-0120",
+    "topicSerial": 120,
+    "topic": "Narration/Speech",
+    "question": "Which one is the correct indirect narration? “Why have you beaten my dog”? he said to me",
+    "options": [
+      "He demanded me why had I beaten his dog",
+      "He asked me why have had I beaten his dog",
+      "He enquired me why had I beaten his dog",
+      "He demanded of me why I had beaten his dog"
+    ]
+  },
+  {
+    "id": 4888,
+    "serial": "NARR-0121",
+    "topicSerial": 121,
+    "topic": "Narration/Speech",
+    "question": "The indirect speech of the sentence “Sally said to me, “Please get me a drink” is:",
+    "options": [
+      "Sally told me to get a drink for her",
+      "Sally asked me to get her a drink",
+      "Sally told me to get a drink",
+      "Sally inquired me to have a drink for her"
+    ]
+  },
+  {
+    "id": 4889,
+    "serial": "NARR-0122",
+    "topicSerial": 122,
+    "topic": "Narration/Speech",
+    "question": "Choose the correct indirect sentence: He said, “Man is mortal.”",
+    "options": [
+      "He said man is mortal",
+      "He told that man had been mortal",
+      "He said that man was mortal",
+      "He said that man is mortal"
+    ]
+  },
+  {
+    "id": 4890,
+    "serial": "NARR-0123",
+    "topicSerial": 123,
+    "topic": "Narration/Speech",
+    "question": "The correct indirect form of I said to him, “I don’t believe you.”",
+    "options": [
+      "I said I don’t believe him",
+      "I said I didn’t believe him",
+      "I said I don’t believes you",
+      "I have said I didn’t believe him,"
+    ]
+  },
+  {
+    "id": 4891,
+    "serial": "NARR-0124",
+    "topicSerial": 124,
+    "topic": "Narration/Speech",
+    "question": "Choose the correct indirect form of the following sentence: He said to me, “I don’t believe you.”",
+    "options": [
+      "He said that he didn’t believe you",
+      "He said he hadn’t believe me",
+      "He told me that he didn’t believe me",
+      "He told me he wouldn’t believe me,"
+    ]
+  },
+  {
+    "id": 4892,
+    "serial": "NARR-0125",
+    "topicSerial": 125,
+    "topic": "Narration/Speech",
+    "question": "Change the narration: The captain says, ‘Company move forward’",
+    "options": [
+      "The captain commands the company to move forward",
+      "The captain commanded to move the company forward",
+      "The captain instructed the company for a forward move",
+      "The captain requests the company to move forward"
+    ]
+  },
+  {
+    "id": 4893,
+    "serial": "NARR-0126",
+    "topicSerial": 126,
+    "topic": "Narration/Speech",
+    "question": "Change the form of speech: They said, “We cannot live without air,”",
+    "options": [
+      "They said that human cannot live without air",
+      "They said that we cannot live without air,",
+      "They said that it is not possible to live without air,",
+      "They realized that people could not live without air,"
+    ]
+  },
+  {
+    "id": 4894,
+    "serial": "NARR-0127",
+    "topicSerial": 127,
+    "topic": "Narration/Speech",
+    "question": "Change into indirect speech: “Are you alone, my son?” asked a soft voice close behind me.",
+    "options": [
+      "What I was doing there alone was asked by a soft voice",
+      "A soft voice told me as his son and asked me whether I was alone",
+      "A soft voice from my behind asked me if I was alone",
+      "Addressing me as his son a soft voice asked if I was alone"
+    ]
+  },
+  {
+    "id": 4895,
+    "serial": "NARR-0128",
+    "topicSerial": 128,
+    "topic": "Narration/Speech",
+    "question": "He said to her, ‘What a cold day!’ The underlined speech of this:",
+    "options": [
+      "He told her that it was a cold day",
+      "He exclaimed that it was a cold day",
+      "He exclaimed sorrowfully that it was a cold day",
+      "He exclaimed that it was a very cold day"
+    ]
+  },
+  {
+    "id": 4896,
+    "serial": "NARR-0129",
+    "topicSerial": 129,
+    "topic": "Narration/Speech",
+    "question": "The indirect form of the sentence “He said, ‘Let us go for a walk’.” is",
+    "options": [
+      "He said that they must go for a walk",
+      "He suggested that they should go for a walk",
+      "He proposed that they would go for a walk",
+      "He proposed to go for a walk"
+    ]
+  },
+  {
+    "id": 4897,
+    "serial": "NARR-0130",
+    "topicSerial": 130,
+    "topic": "Narration/Speech",
+    "question": "‘Don’t waste time’, the teacher said to the students. The indirect form of the speech is —",
+    "options": [
+      "The teacher forbade the students not to waste time",
+      "The teacher advised the students not to waste time",
+      "The teacher advised the students to not waste time",
+      "The teacher ordered the students don’t waste time"
+    ]
+  },
+  {
+    "id": 4898,
+    "serial": "NARR-0131",
+    "topicSerial": 131,
+    "topic": "Narration/Speech",
+    "question": "My father said to me, “We are going there tomorrow.” বাক্যের indirect speech হবে-",
+    "options": [
+      "My father told me that they would be going there the next day",
+      "My father said to me that they are going there the next day",
+      "My father told me that they were going there the next day",
+      "My father told me that they are going there the next day"
+    ]
+  },
+  {
+    "id": 4899,
+    "serial": "NARR-0132",
+    "topicSerial": 132,
+    "topic": "Narration/Speech",
+    "question": "Find out the correct sentence in indirect speech. He said to me, “What are you doing?”",
+    "options": [
+      "He said to me what I am doing?",
+      "He asked me what I was doing",
+      "He said what was to do",
+      "He said about my doing"
+    ]
+  },
+  {
+    "id": 4900,
+    "serial": "NARR-0133",
+    "topicSerial": 133,
+    "topic": "Narration/Speech",
+    "question": "Choose correct direct form of “He asked me what I was doing.”",
+    "options": [
+      "He said to me, “What I was doing?”",
+      "He said me, “What was I doing?”",
+      "He said, “What I am doing?”",
+      "He said to me, “What are you doing?”"
+    ]
+  },
+  {
+    "id": 4901,
+    "serial": "NARR-0134",
+    "topicSerial": 134,
+    "topic": "Narration/Speech",
+    "question": "He said to me, “Do you like music?” The indirect form of this sentence is -",
+    "options": [
+      "He said if I like music",
+      "He asked me do I like music",
+      "He asked to me if I like music",
+      "He asked me if I liked music"
+    ]
+  },
+  {
+    "id": 4902,
+    "serial": "NARR-0135",
+    "topicSerial": 135,
+    "topic": "Narration/Speech",
+    "question": "Turn into indirect narration: I asked, \"Whose picture is it?\"",
+    "options": [
+      "I asked which picture it was",
+      "I asked whose picture it was",
+      "I asked to which the picture is",
+      "I asked whose the picture is"
+    ]
+  },
+  {
+    "id": 4903,
+    "serial": "NARR-0136",
+    "topicSerial": 136,
+    "topic": "Narration/Speech",
+    "question": "Change the speech: “What do you want?” she asked him.",
+    "options": [
+      "She asked him what he wanted",
+      "She asked him what he wants",
+      "She asks him what he wants",
+      "She wanted him"
+    ]
+  },
+  {
+    "id": 4904,
+    "serial": "NARR-0137",
+    "topicSerial": 137,
+    "topic": "Narration/Speech",
+    "question": "Choose the correct indirect speech: He said, “What a beautiful bird!”",
+    "options": [
+      "He said that what a beautiful bird it was",
+      "He exclaimed that it was a very beautiful bird",
+      "He exclaimed that what a beautiful bird",
+      "He said that it was a very beautiful bird"
+    ]
+  },
+  {
+    "id": 4905,
+    "serial": "NARR-0138",
+    "topicSerial": 138,
+    "topic": "Narration/Speech",
+    "question": "The indirect form of the sentence “He said, “Let me have some milk.”",
+    "options": [
+      "He said that he wanted some milk",
+      "He prayed that he might have some milk",
+      "He requested to let him have some milk",
+      "He wished that he might have some milk,"
+    ]
+  },
+  {
+    "id": 4906,
+    "serial": "NARR-0139",
+    "topicSerial": 139,
+    "topic": "Narration/Speech",
+    "question": "Change the narration, He remarked, “Two and two makes four”",
+    "options": [
+      "He remarked that two and two would make four",
+      "He remarked that two and two made four",
+      "He remarked that two and two makes four",
+      "He adviced that two and two makes four"
+    ]
+  },
+  {
+    "id": 4907,
+    "serial": "NARR-0140",
+    "topicSerial": 140,
+    "topic": "Narration/Speech",
+    "question": "“He asked me when the next letter would come” বাক্যের direct speech হচ্ছে-",
+    "options": [
+      "He said to me, “When would the next letter come?”",
+      "He asked to me, “When will the next letter come?”",
+      "He said to me, “When will the next letter come?”",
+      "He said to me, “When the next letter will come?”"
+    ]
+  },
+  {
+    "id": 4908,
+    "serial": "NARR-0141",
+    "topicSerial": 141,
+    "topic": "Narration/Speech",
+    "question": "He addressed Mr. Rahman and wished him good morning. বাক্যটির direct speech হবে",
+    "options": [
+      "He said to Mr. Rahman, ‘Good morning.’",
+      "He said, ‘Good morning, Mr. Rahman.’",
+      "He said, ‘Good morning, to Mr. Rahman.’",
+      "He bade good morning to Mr. Rahman"
+    ]
+  },
+  {
+    "id": 4909,
+    "serial": "NARR-0142",
+    "topicSerial": 142,
+    "topic": "Narration/Speech",
+    "question": "The boy said, ‘Let me have a pencil.’ - বাক্যটির indirect speech হবে-",
+    "options": [
+      "The boy said that he would have a pencil",
+      "The boy said that he might have a pencil",
+      "The boy told that he will have a pencil",
+      "The boy told that he needed a pencil"
+    ]
+  },
+  {
+    "id": 4910,
+    "serial": "NARR-0143",
+    "topicSerial": 143,
+    "topic": "Narration/Speech",
+    "question": "I said to him, “Is he a doctor?”",
+    "options": [
+      "I said to that he was a doctor",
+      "I said to him whether he was a doctor",
+      "I asked him whether he was a doctor",
+      "I asked him whether he is a doctor"
+    ]
+  },
+  {
+    "id": 4911,
+    "serial": "NARR-0144",
+    "topicSerial": 144,
+    "topic": "Narration/Speech",
+    "question": "He said, “What a pity!” বাক্যের indirect speech হচ্ছে - [JUST (F) 15-16, IU (D) 15-16]",
+    "options": [
+      "He said that it was a great pity",
+      "He exclaimed that it is great pity",
+      "He exclaimed that it was a great pity",
+      "He said that it is great pity"
+    ]
+  },
+  {
+    "id": 4912,
+    "serial": "NARR-0145",
+    "topicSerial": 145,
+    "topic": "Narration/Speech",
+    "question": "The Captain ordered the soldiers to march on. বাক্যের direct speech হবে",
+    "options": [
+      "The Captain asked, \"Soldiers, I ask you to march\"",
+      "The Captain said to the soldiers, \"Please march on\"",
+      "The Captain said, \"Soldiers, I ask you to march on\"",
+      "The Captain said to the soldiers, \"March on\""
+    ]
+  },
+  {
+    "id": 4913,
+    "serial": "NARR-0146",
+    "topicSerial": 146,
+    "topic": "Narration/Speech",
+    "question": "I said to you, He has done his duty. বাক্যের indirect speech হবে",
+    "options": [
+      "I said to you that you have done your duty",
+      "I said to you that he had done his duty",
+      "I told you that you had done your duty",
+      "I told you that he has done your duty"
+    ]
+  },
+  {
+    "id": 4914,
+    "serial": "NARR-0147",
+    "topicSerial": 147,
+    "topic": "Narration/Speech",
+    "question": "The Chairman said to the members, ‘Let us drop the matter today.\" বাক্যের indirect speech হবে",
+    "options": [
+      "The Chairman proposed to the members to drop the matter that day",
+      "The Chairman proposed to the members that they should drop the matter today",
+      "The Chairman proposed to the members that they should drop the matter that day",
+      "The Chairman proposed to the members that they might drop the matter today"
+    ]
+  },
+  {
+    "id": 4915,
+    "serial": "NARR-0148",
+    "topicSerial": 148,
+    "topic": "Narration/Speech",
+    "question": "“He asked me where I had gone the previous day” বাক্যের direct speech হবে",
+    "options": [
+      "He said to me, \"Where did you go yesterday?\"",
+      "He asked me, \"Where have you gone yesterday?\"",
+      "He asked me, \"Where had you gone previous day?\"",
+      "He asked me, \"Where did you go previous day?\""
+    ]
+  },
+  {
+    "id": 4916,
+    "serial": "NARR-0149",
+    "topicSerial": 149,
+    "topic": "Narration/Speech",
+    "question": "What is the indirect speech of the sentence. He said, ‘Good morning, sir?’",
+    "options": [
+      "He respectfully wished good morning to the person spoken to",
+      "He respectfully wishes good morning to the person spoken to",
+      "He respectfully wish good morning to the person spoken to",
+      "He respectfully wished good morning to the person spoke to"
+    ]
+  },
+  {
+    "id": 4917,
+    "serial": "NARR-0150",
+    "topicSerial": 150,
+    "topic": "Narration/Speech",
+    "question": "The manager said to the strikers, ‘Resume your work.’ বাক্যের indirect speech হবে",
+    "options": [
+      "The manager requested the strikers to resume their work",
+      "The manager ordered the strikers to resume their work",
+      "The manager told the strikers to resume their work",
+      "The manager requested to the strikers to resume their work"
+    ]
+  },
+  {
+    "id": 4918,
+    "serial": "NARR-0151",
+    "topicSerial": 151,
+    "topic": "Narration/Speech",
+    "question": "Anwer said, ‘Let him say whatever he likes.’ বাক্যটির indirect speech হবে",
+    "options": [
+      "Anwer said that he may say whatever he liked",
+      "Anwer said that he might say whatever he liked",
+      "Anwer told that he might say whatever he likes",
+      "Anwer said that he might say whatever he likes"
+    ]
+  },
+  {
+    "id": 4919,
+    "serial": "NARR-0152",
+    "topicSerial": 152,
+    "topic": "Narration/Speech",
+    "question": "He said to his friend, ‘Let us play now’ বাক্যের indirect speech হবে",
+    "options": [
+      "He requested to his friends that they should play then",
+      "He proposed to his friends that they would play then",
+      "He proposed to his friends that they should play then",
+      "He proposed to his friends that we should play then"
+    ]
+  },
+  {
+    "id": 4920,
+    "serial": "NARR-0153",
+    "topicSerial": 153,
+    "topic": "Narration/Speech",
+    "question": "‘The poor man said, “Let me have some food.”’ বাক্যের indirect speech হবে",
+    "options": [
+      "The poorman begged that I might had some food",
+      "The poorman begged that I might have some food",
+      "The poorman begged that he might had some food",
+      "The poorman begged that he might have some food"
+    ]
+  },
+  {
+    "id": 4921,
+    "serial": "NARR-0155",
+    "topicSerial": 155,
+    "topic": "Narration/Speech",
+    "question": "The indirect form of the sentence — ‘Zuhan said to Zahra, “Are you going to Dhaka tomorrow?”’ is-",
+    "options": [
+      "Zuhan wanted to know whether Zahra would go to Dhaka the following day,",
+      "Zuhan enquired from Zahra if she would be going to Dhaka the next day",
+      "Zuhan asked Zahra if she was going to Dhaka the next day",
+      "Zuhan wanted to confirm whether Zahra would be going to Dhaka the next day,"
+    ]
+  },
+  {
+    "id": 4922,
+    "serial": "NARR-0156",
+    "topicSerial": 156,
+    "topic": "Narration/Speech",
+    "question": "Put the following sentence into indirect speech, “Why are you getting wet in the rain?” I said.",
+    "options": [
+      "I told why he was getting wet in the rain",
+      "I asked why he were getting wet in the rain",
+      "I asked why he was getting wet in the rain",
+      "I asked were why he getting wet in the rain"
+    ]
+  },
+  {
+    "id": 4923,
+    "serial": "NARR-0157",
+    "topicSerial": 157,
+    "topic": "Narration/Speech",
+    "question": "Which one is the correct from of speech? The children sang, “May Bangladesh live forever”.",
+    "options": [
+      "The children wished that Bangladesh might live forever,",
+      "The children prayed that Bangladesh might live forever",
+      "The children sang wished that Bangladesh might live forever",
+      "The children sang wishing that Bangladesh might live forever"
+    ]
+  },
+  {
+    "id": 4924,
+    "serial": "NARR-0158",
+    "topicSerial": 158,
+    "topic": "Narration/Speech",
+    "question": "Choose the correct indirect form.",
+    "options": [
+      "She said that she was happy to be there that evening",
+      "She said she was happy to be there that evening",
+      "She said that she is happy to be there that evening",
+      "She said that she were happy to be there that evening,"
+    ]
+  },
+  {
+    "id": 4925,
+    "serial": "NARR-0159",
+    "topicSerial": 159,
+    "topic": "Narration/Speech",
+    "question": "Which of the following is the correct indirect form of the given direct speech: “Who are you and what do you want?” he said to me.",
+    "options": [
+      "He asked me who was I and what did I want",
+      "He asked to me who were you and what did you want,",
+      "He asked me who I was and what I wanted",
+      "He told me who you are and what you want"
+    ]
+  },
+  {
+    "id": 4926,
+    "serial": "NARR-0160",
+    "topicSerial": 160,
+    "topic": "Narration/Speech",
+    "question": "Abul said, “I was busy.” বাক্যের indirect speech হবে",
+    "options": [
+      "Abul said that I was busy",
+      "Abul said that he was busy",
+      "Abul said that I had been busy",
+      "Abul said that he had been busy"
+    ]
+  },
+  {
+    "id": 4927,
+    "serial": "NARR-0161",
+    "topicSerial": 161,
+    "topic": "Narration/Speech",
+    "question": "He said to me, “By God! I shall support you.” বাক্যটির indirect speech হবে-",
+    "options": [
+      "He swore by God that he will support me",
+      "He swore by God that he will have supported me",
+      "He swear by God that he would have supported me",
+      "He swore by God that he would support me"
+    ]
+  },
+  {
+    "id": 4928,
+    "serial": "NARR-0162",
+    "topicSerial": 162,
+    "topic": "Narration/Speech",
+    "question": "The man said, “Good Morning! My friends” বাক্যটির indirect speech হবে-",
+    "options": [
+      "The man said that my friends good morning",
+      "The man bade his friends good morning",
+      "The man wished his friends good morning",
+      "The man addressing his friends good morning"
+    ]
+  },
+  {
+    "id": 4929,
+    "serial": "NARR-0163",
+    "topicSerial": 163,
+    "topic": "Narration/Speech",
+    "question": "“Are you weeping?” he asked her. বাক্যের indirect speech হবে-",
+    "options": [
+      "He asked her that she was weeping",
+      "He asked her if she was weeping",
+      "He asked her that he is weeping",
+      "None of these"
+    ]
+  },
+  {
+    "id": 4930,
+    "serial": "NARR-0164",
+    "topicSerial": 164,
+    "topic": "Narration/Speech",
+    "question": "Find out the correct indirect form of the following sentence: Karim said, “I must go home.”",
+    "options": [
+      "Karim said that he will have to go home",
+      "Karim said that he shall have to go home",
+      "Karim said that he had to go home",
+      "Karim said that he must go home"
+    ]
+  },
+  {
+    "id": 4931,
+    "serial": "NARR-0165",
+    "topicSerial": 165,
+    "topic": "Narration/Speech",
+    "question": "‘What are you doing?’ asked the teacher. Choose the right indirect speech.",
+    "options": [
+      "The teacher asked what he was doing",
+      "The teacher asked what was he doing",
+      "The teacher asked what he has been doing",
+      "The teacher asked what he had been doing"
+    ]
+  },
+  {
+    "id": 4932,
+    "serial": "NARR-0166",
+    "topicSerial": 166,
+    "topic": "Narration/Speech",
+    "question": "Choose the correct indirect speech. She asked me, “Where were you?”",
+    "options": [
+      "She asked me where I went",
+      "She asked me where I had gone",
+      "She asked me where I had been",
+      "She asked me where I was"
+    ]
+  },
+  {
+    "id": 4933,
+    "serial": "NARR-0167",
+    "topicSerial": 167,
+    "topic": "Narration/Speech",
+    "question": "I said angrily, ‘Leave me alone’. Find out the correct indirect narration. }",
+    "options": [
+      "I said to him angrily to leave me alone",
+      "I told him angrily to leave me alone",
+      "I asked him angrily to leave me alone",
+      "I told angrily to leave me alone"
+    ]
+  },
+  {
+    "id": 4934,
+    "serial": "NARR-0168",
+    "topicSerial": 168,
+    "topic": "Narration/Speech",
+    "question": "The indirect form of the sentence He said, ‘I did not refuse to help’",
+    "options": [
+      "He said that he does not want to help",
+      "He denied that he had refused to help",
+      "He denied that he refused to help",
+      "He said he did not refuse to help"
+    ]
+  },
+  {
+    "id": 4935,
+    "serial": "NARR-0169",
+    "topicSerial": 169,
+    "topic": "Narration/Speech",
+    "question": "Change the narration: We said, “Long live Bangladesh”.",
+    "options": [
+      "We wished that Bangladesh might live long",
+      "We prayed that Bangladesh might live long",
+      "We wished Bangladesh a long life",
+      "All the above"
+    ]
+  },
+  {
+    "id": 4936,
+    "serial": "NARR-0170",
+    "topicSerial": 170,
+    "topic": "Narration/Speech",
+    "question": "Change into reported form: She said to me, ‘Why don’t you come on Monday?’",
+    "options": [
+      "He told me not to go on Monday",
+      "She said me why did not she go on Monday",
+      "She asked me why I did not go on Monday",
+      "She asked me not to go on that day"
+    ]
+  },
+  {
+    "id": 4937,
+    "serial": "NARR-0171",
+    "topicSerial": 171,
+    "topic": "Narration/Speech",
+    "question": "He said, “where are my glasses?” Its indirect form is:",
+    "options": [
+      "He asked where are my glasses",
+      "He asked where were his glasses",
+      "He asked where his glasses were",
+      "He asked where his glasses had been"
+    ]
+  },
+  {
+    "id": 4938,
+    "serial": "NARR-0172",
+    "topicSerial": 172,
+    "topic": "Narration/Speech",
+    "question": "She said to him, “Are you an engineer?” Its indirect form of speech is:",
+    "options": [
+      "She asked him that he was an engineer",
+      "She said to him that he was an engineer",
+      "She asked him if he was an engineer",
+      "She said to him if he is an engineer"
+    ]
+  },
+  {
+    "id": 4939,
+    "serial": "NARR-0173",
+    "topicSerial": 173,
+    "topic": "Narration/Speech",
+    "question": "Choose the correct indirect speech of the following sentences: He said to me, “Are you ill?” I replied, “No”.",
+    "options": [
+      "He asked me if I was ill. I replied I was not",
+      "He asked me if I was ill. I replied I was",
+      "He asked me that I am ill. I replied that I was",
+      "He asked me that I am ill. I replied that I was not"
+    ]
+  },
+  {
+    "id": 4940,
+    "serial": "NARR-0174",
+    "topicSerial": 174,
+    "topic": "Narration/Speech",
+    "question": "I said to him, “Why are you working so hard?” What is the indirect form of the sentence?",
+    "options": [
+      "I asked him why he was working so hard",
+      "I asked him why was he working so hard",
+      "I asked him why had he been working so hard",
+      "I asked him why he had been working so hard"
+    ]
+  },
+  {
+    "id": 4941,
+    "serial": "NARR-0175",
+    "topicSerial": 175,
+    "topic": "Narration/Speech",
+    "question": "He asked me where I came from. The direct speech is:",
+    "options": [
+      "He said to me, “Where do you come from?”",
+      "He asked me, “Where are you from?”",
+      "He said to me, “Where do you come?”",
+      "He said to me, “Where you come from?”"
+    ]
+  },
+  {
+    "id": 4942,
+    "serial": "NARR-0176",
+    "topicSerial": 176,
+    "topic": "Narration/Speech",
+    "question": "The correct indirect speech of He said to me, “Never move very fast.”",
+    "options": [
+      "He forbade me to move very fast",
+      "He requested me not to move very fast",
+      "He said to me that I should not move very fast",
+      "He told me don’t move very fast"
+    ]
+  },
+  {
+    "id": 4943,
+    "serial": "NARR-0177",
+    "topicSerial": 177,
+    "topic": "Narration/Speech",
+    "question": "He said to me, “Do you know me?” Its indirect speech is:",
+    "options": [
+      "He asked me if I know him",
+      "He said do I know him",
+      "He asked me if I knew him",
+      "He asked me if I did know him"
+    ]
+  },
+  {
+    "id": 4944,
+    "serial": "NARR-0178",
+    "topicSerial": 178,
+    "topic": "Narration/Speech",
+    "question": "Mother said to me, ‘Do not tell a lie.” Change into indirect narration.",
+    "options": [
+      "Mother frightened me not to tell a lie",
+      "Mother suggested me not to tell a lie",
+      "Mother advised me not to tell a lie",
+      "Mother warned me not to tell a lie"
+    ]
+  },
+  {
+    "id": 4945,
+    "serial": "NARR-0179",
+    "topicSerial": 179,
+    "topic": "Narration/Speech",
+    "question": "The headmaster says, “The inspector will visit our school at 11 am today.”",
+    "options": [
+      "The Headmaster says that the Inspector will visit their school at 11 am today",
+      "The Headmaster said that the inspector will visit their school at 11 am today",
+      "The Headmaster said that the inspector is being visit their school at 11 am today",
+      "The Headmaster said that today at 11 am the inspector must visit their school"
+    ]
+  },
+  {
+    "id": 4946,
+    "serial": "NARR-0180",
+    "topicSerial": 180,
+    "topic": "Narration/Speech",
+    "question": "My friend said to me, “Go home at once.”",
+    "options": [
+      "My friend asked me go home at once",
+      "My friend asked me to go home at once",
+      "My friend said me go home at once",
+      "My friend told me to went home at once"
+    ]
+  },
+  {
+    "id": 4947,
+    "serial": "NARR-0181",
+    "topicSerial": 181,
+    "topic": "Narration/Speech",
+    "question": "He said, “Good morning, can you help me?”",
+    "options": [
+      "He wished him good morning and asked whether he could help him",
+      "He wished him good morning and asked for help",
+      "He told good morning and asked whether he can help him",
+      "He wished him good morning and requested to help him"
+    ]
+  },
+  {
+    "id": 4948,
+    "serial": "NARR-0182",
+    "topicSerial": 182,
+    "topic": "Narration/Speech",
+    "question": "Angel said, “I bought a pen yesterday.”",
+    "options": [
+      "Angel said that she had bought a pen the day before",
+      "Angel said that I had bought a pen the day before",
+      "Angel said that she bought a pen the day before",
+      "Angel said that she has bought a pen the day before"
+    ]
+  },
+  {
+    "id": 4949,
+    "serial": "NARR-0183",
+    "topicSerial": 183,
+    "topic": "Narration/Speech",
+    "question": "He said to me, “Where were you staying when you were in Dhaka.” The correct indirect speech is:",
+    "options": [
+      "He asked me where I was staying when I was in Dhaka",
+      "He asked me where I had been staying when I was in Dhaka,",
+      "He asked me where I had been staying when I had been in Dhaka",
+      "He asked me where I stayed when I was in Dhaka"
+    ]
+  },
+  {
+    "id": 4950,
+    "serial": "NARR-0184",
+    "topicSerial": 184,
+    "topic": "Narration/Speech",
+    "question": "The indirect speech of the sentence- “I have been teaching English for 7 years”, She said -is",
+    "options": [
+      "She said, she was teaching English for 7 years",
+      "She said that he had been teaching English for 7 years",
+      "She was saying that she had been teaching English for 7 years,",
+      "She said that she had been teaching English for 7 years,"
+    ]
+  },
+  {
+    "id": 4951,
+    "serial": "NARR-0185",
+    "topicSerial": 185,
+    "topic": "Narration/Speech",
+    "question": "He said to me, “I know who killed the tiger.” The correct indirect speech is:",
+    "options": [
+      "He said to me that he knows who killed the tiger,",
+      "He told me that he had known who killed the tiger",
+      "He told me that he knew who killed the tiger",
+      "He told me that he knew who had killed the tiger"
+    ]
+  },
+  {
+    "id": 4952,
+    "serial": "NARR-0186",
+    "topicSerial": 186,
+    "topic": "Narration/Speech",
+    "question": "Change the speech. “I don’t know the way. Do you?” She asked.",
+    "options": [
+      "She said that she didn’t know the way and did I know it",
+      "She said that she didn’t know the way and asked me if I did",
+      "She told that she was not knowing the way, but wondered if I knew",
+      "She asked me if I knew the way which she didn’t"
+    ]
+  },
+  {
+    "id": 4953,
+    "serial": "NARR-0187",
+    "topicSerial": 187,
+    "topic": "Narration/Speech",
+    "question": "Turn the direct form of speech: ‘Rimi said that her brother was getting married.’",
+    "options": [
+      "Rimi said, “Her brother is getting married.”",
+      "Rimi told, “Her brother is getting married.”",
+      "Rimi said, “My brother is getting married.”",
+      "Rimi said, “My brother was getting married,”"
+    ]
+  },
+  {
+    "id": 4954,
+    "serial": "NARR-0188",
+    "topicSerial": 188,
+    "topic": "Narration/Speech",
+    "question": "Turn the indirect form of speech: “How cruel the boss is!” said the clerk.",
+    "options": [
+      "The clerk said that the boss was very cruel",
+      "The clerk exclaimed that the boss was very cruel",
+      "The clerk told that the boss was very cruel",
+      "The clerk describe that the boss was very cruel"
+    ]
+  },
+  {
+    "id": 4955,
+    "serial": "NARR-0189",
+    "topicSerial": 189,
+    "topic": "Narration/Speech",
+    "question": "She said, “I was teaching earlier.” (Indirect Speech)",
+    "options": [
+      "She said that she had been teaching earlier",
+      "She said she had been teaching earlier",
+      "She said that I had been teaching earlier",
+      "She says that she was been teaching earlier"
+    ]
+  },
+  {
+    "id": 4956,
+    "serial": "NARR-0190",
+    "topicSerial": 190,
+    "topic": "Narration/Speech",
+    "question": "Karim said \"I met him long ago.\" Change the narration",
+    "options": [
+      "Karim said that he had met him long ago",
+      "Karim said that he met him long ago",
+      "Karim said that he has met him long ago",
+      "Karim said that he had had met him long ago"
+    ]
+  },
+  {
+    "id": 4957,
+    "serial": "NARR-0191",
+    "topicSerial": 191,
+    "topic": "Narration/Speech",
+    "question": "Choose indirect speech of the following: The stranger said to me, “Could you help me?”",
+    "options": [
+      "The stranger asked me if I could help him",
+      "The stranger said to me if I could help him",
+      "The stranger asked me if I might help him",
+      "The stranger told me to help him"
+    ]
+  },
+  {
+    "id": 4958,
+    "serial": "NARR-0192",
+    "topicSerial": 192,
+    "topic": "Narration/Speech",
+    "question": "He said to me, “When did you come here?” The indirect narration of the sentence is -",
+    "options": [
+      "He asked me when I had gone here",
+      "He asked me when I had gone there",
+      "He asked me when I had come there",
+      "He asked me when I went there"
+    ]
+  },
+  {
+    "id": 4959,
+    "serial": "NARR-0193",
+    "topicSerial": 193,
+    "topic": "Narration/Speech",
+    "question": "Choose indirect speech of the following: He said, “Would that I were rich”,",
+    "options": [
+      "He wished he would be rich",
+      "He said that he were rich",
+      "He wished he had been rich",
+      "He said would that he were rich"
+    ]
+  },
+  {
+    "id": 4960,
+    "serial": "NARR-0194",
+    "topicSerial": 194,
+    "topic": "Narration/Speech",
+    "question": "You said to me, “Why were you absent?” (Make it indirect speech)",
+    "options": [
+      "You asked me why I had been absent",
+      "You told me why I had been absent",
+      "You asked me why had I been absent",
+      "You told me why had I been absent"
+    ]
+  },
+  {
+    "id": 4961,
+    "serial": "NARR-0195",
+    "topicSerial": 195,
+    "topic": "Narration/Speech",
+    "question": "Change the narration: I said to him. “You should give up smoking” —",
+    "options": [
+      "I asked him to give up smoking",
+      "I advised him to give up smoking",
+      "I said he should give up smoking",
+      "I said smoking should be given up"
+    ]
+  },
+  {
+    "id": 4962,
+    "serial": "NARR-0196",
+    "topicSerial": 196,
+    "topic": "Narration/Speech",
+    "question": "The correct indirect speech of -He said to me, “Did you watch the film last night?”",
+    "options": [
+      "He asked whether I watched the film last night",
+      "He asked me whether I had watched the film the night before",
+      "He asked me whether I had watched the film last night",
+      "He asked me whether I had watched the film yesterday night"
+    ]
+  },
+  {
+    "id": 4963,
+    "serial": "NARR-0197",
+    "topicSerial": 197,
+    "topic": "Narration/Speech",
+    "question": "He said, “Poor fellow! How changed you are.” The indirect speech of the sentence is ---",
+    "options": [
+      "He exclaimed in surprise that he was greatly changed",
+      "He pitied that he was a poor fellow",
+      "He pitied the poor fellow and surprised that he was greatly changed",
+      "He pitied the man and exclaimed that he was greatly changed"
+    ]
+  },
+  {
+    "id": 4964,
+    "serial": "NARR-0198",
+    "topicSerial": 198,
+    "topic": "Narration/Speech",
+    "question": "‘Sadia exclaimed with joy that the mango was very sweet.’ The direct speech of this sentence is:",
+    "options": [
+      "Sadia said, “How sweet the mango is!”",
+      "Sadia said, “How sweet the mango!”",
+      "Sadia said, “What a sweet the mango is!”",
+      "Sadia said, “What sweet the mango is!”"
+    ]
+  },
+  {
+    "id": 4965,
+    "serial": "NARR-0199",
+    "topicSerial": 199,
+    "topic": "Narration/Speech",
+    "question": "The correct indirect speech of He said, “Have you submitted your assignment?” is-",
+    "options": [
+      "He said to me if I have submitted his assignment",
+      "He told me that if I submitted my assignment",
+      "He asked me that if I would have submitted my assignment",
+      "He asked me if I had submitted my assignment"
+    ]
+  },
+  {
+    "id": 4966,
+    "serial": "NARR-0200",
+    "topicSerial": 200,
+    "topic": "Narration/Speech",
+    "question": "The direct narration of the sentence \"He told me that he had killed the bird.\" is",
+    "options": [
+      "He asked to me, \"Why did you kill the bird?\"",
+      "He said to me, \"Why did I kill the bird?\"",
+      "He said to me, \"He had killed the bird\"",
+      "He said to me, \"He killed the bird\""
+    ]
+  },
+  {
+    "id": 4967,
+    "serial": "NARR-0201",
+    "topicSerial": 201,
+    "topic": "Narration/Speech",
+    "question": "You said to me,\"would you help me, please?\" (Make it indirect.)",
+    "options": [
+      "You said to me, would you help me",
+      "You said to me, you would help me",
+      "You said to me if I would help me",
+      "You asked me if I would help you kindly"
+    ]
+  },
+  {
+    "id": 4968,
+    "serial": "NARR-0202",
+    "topicSerial": 202,
+    "topic": "Narration/Speech",
+    "question": "The correct reported speech of, He said to me, “If you come here, I will try to help you” is",
+    "options": [
+      "He said to me that If I come here he will try to help me",
+      "He told me that If I came here he would help me",
+      "He told me that If I went there he would try to help me",
+      "He told me that If I had gone there he will try to help me"
+    ]
+  },
+  {
+    "id": 4969,
+    "serial": "NARR-0203",
+    "topicSerial": 203,
+    "topic": "Narration/Speech",
+    "question": "Choose the indirect form: ‘Could I help you, sir?’ said the receptionist to the customer.",
+    "options": [
+      "The receptionist asked if she could help the customer",
+      "The receptionist asked the customer if they could help him/her",
+      "The receptionist asked the customer if she could help him/her",
+      "The receptionist said that she could help the customer"
+    ]
+  }
+]

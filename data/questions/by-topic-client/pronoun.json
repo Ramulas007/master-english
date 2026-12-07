@@ -1,0 +1,3148 @@
+[
+  {
+    "id": 605,
+    "serial": "PRON-0001",
+    "topicSerial": 1,
+    "topic": "Pronoun",
+    "question": "A word that takes the place of a noun is called-",
+    "options": [
+      "a subject",
+      "an adverb",
+      "an object",
+      "a pronoun"
+    ]
+  },
+  {
+    "id": 606,
+    "serial": "PRON-0002",
+    "topicSerial": 2,
+    "topic": "Pronoun",
+    "question": "A pronoun takes the place of a/an –",
+    "options": [
+      "antecedent",
+      "verb",
+      "noun",
+      "subject"
+    ]
+  },
+  {
+    "id": 607,
+    "serial": "PRON-0003",
+    "topicSerial": 3,
+    "topic": "Pronoun",
+    "question": "A substituting word is called a –",
+    "options": [
+      "noun",
+      "pronoun",
+      "verb",
+      "adjective"
+    ]
+  },
+  {
+    "id": 608,
+    "serial": "PRON-0004",
+    "topicSerial": 4,
+    "topic": "Pronoun",
+    "question": "‘Among the students, the best one is a boy.’ Here 'one' is used as –",
+    "options": [
+      "adverb",
+      "pronoun",
+      "adjective",
+      "number"
+    ]
+  },
+  {
+    "id": 609,
+    "serial": "PRON-0005",
+    "topicSerial": 5,
+    "topic": "Pronoun",
+    "question": "Which one of the following words is an example of a distributive pronoun?",
+    "options": [
+      "such",
+      "either",
+      "that",
+      "any"
+    ]
+  },
+  {
+    "id": 610,
+    "serial": "PRON-0006",
+    "topicSerial": 6,
+    "topic": "Pronoun",
+    "question": "Which one of the following is an example of an indefinite pronoun?",
+    "options": [
+      "such",
+      "this",
+      "any",
+      "either"
+    ]
+  },
+  {
+    "id": 611,
+    "serial": "PRON-0007",
+    "topicSerial": 7,
+    "topic": "Pronoun",
+    "question": "Which one is the indefinite pronoun?",
+    "options": [
+      "myself",
+      "they",
+      "who",
+      "anybody"
+    ]
+  },
+  {
+    "id": 612,
+    "serial": "PRON-0008",
+    "topicSerial": 8,
+    "topic": "Pronoun",
+    "question": "Anybody can apply for the post. Here ‘anybody’ is-",
+    "options": [
+      "Possessive pronoun",
+      "Indefinite pronoun",
+      "Distributive pronoun",
+      "Relative pronoun"
+    ]
+  },
+  {
+    "id": 613,
+    "serial": "PRON-0009",
+    "topicSerial": 9,
+    "topic": "Pronoun",
+    "question": "Who, Which, What are -",
+    "options": [
+      "interrogative pronoun",
+      "both a & c",
+      "relative pronoun",
+      "demonstrative pronoun"
+    ]
+  },
+  {
+    "id": 614,
+    "serial": "PRON-0010",
+    "topicSerial": 10,
+    "topic": "Pronoun",
+    "question": "Each of the boys gets a prize. Here ‘each’ is a:",
+    "options": [
+      "Definite pronoun",
+      "Relative pronoun",
+      "Indefinite pronoun",
+      "Distributive pronoun"
+    ]
+  },
+  {
+    "id": 615,
+    "serial": "PRON-0011",
+    "topicSerial": 11,
+    "topic": "Pronoun",
+    "question": "My, our, her are —",
+    "options": [
+      "nominative case",
+      "dative case",
+      "objective case",
+      "possessive case"
+    ]
+  },
+  {
+    "id": 616,
+    "serial": "PRON-0012",
+    "topicSerial": 12,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I, you and he were present in the class",
+      "You, he and I were present in the class",
+      "You, he and I was present in the class",
+      "He, you and I was present in the class"
+    ]
+  },
+  {
+    "id": 617,
+    "serial": "PRON-0013",
+    "topicSerial": 13,
+    "topic": "Pronoun",
+    "question": "Identify the correct sentence.",
+    "options": [
+      "I, you and Rahim have passed",
+      "I, Rahim and you have passed",
+      "Rahim, I and you have passed",
+      "You, Rahim and I have passed"
+    ]
+  },
+  {
+    "id": 618,
+    "serial": "PRON-0014",
+    "topicSerial": 14,
+    "topic": "Pronoun",
+    "question": "Which one of the following sentences is correct?",
+    "options": [
+      "Selim, you and I shall be punished",
+      "I, you and Selim shall be punished",
+      "You, me and Selim shall be punished",
+      "You, Selim and I shall be punished"
+    ]
+  },
+  {
+    "id": 619,
+    "serial": "PRON-0015",
+    "topicSerial": 15,
+    "topic": "Pronoun",
+    "question": "Which one is the correct sentence given below?",
+    "options": [
+      "You, he and I went there",
+      "He, you and I went there",
+      "I, you and he went there",
+      "You, I and he went there"
+    ]
+  },
+  {
+    "id": 620,
+    "serial": "PRON-0016",
+    "topicSerial": 16,
+    "topic": "Pronoun",
+    "question": "Select the correct translation of “তুমি, সে ও আমি পরস্পর বন্ধু।”",
+    "options": [
+      "You, he and I am friends",
+      "You, he and I are friends",
+      "He, you and I are friends",
+      "I, you and he are friends"
+    ]
+  },
+  {
+    "id": 621,
+    "serial": "PRON-0017",
+    "topicSerial": 17,
+    "topic": "Pronoun",
+    "question": "Which one is correct?",
+    "options": [
+      "I, you and he are present",
+      "You, he and I are present",
+      "You, he and I am present",
+      "He, you, and I am present"
+    ]
+  },
+  {
+    "id": 622,
+    "serial": "PRON-0018",
+    "topicSerial": 18,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence: [BRDB, RU 13-14]",
+    "options": [
+      "I, you and he are present",
+      "You, he and I are present",
+      "You, he and I am present",
+      "He, you and I are present"
+    ]
+  },
+  {
+    "id": 623,
+    "serial": "PRON-0019",
+    "topicSerial": 19,
+    "topic": "Pronoun",
+    "question": "Which of the following sentences is correct?",
+    "options": [
+      "He and I am well",
+      "He and I is well",
+      "He and I are well",
+      "He and I was well"
+    ]
+  },
+  {
+    "id": 624,
+    "serial": "PRON-0020",
+    "topicSerial": 20,
+    "topic": "Pronoun",
+    "question": "Chose the correct sentence.",
+    "options": [
+      "You, he and I am guilty",
+      "You, he and I are guilty",
+      "I, you and he are guilty",
+      "He, I and you are guilty"
+    ]
+  },
+  {
+    "id": 625,
+    "serial": "PRON-0021",
+    "topicSerial": 21,
+    "topic": "Pronoun",
+    "question": "Mark the correct sentence.",
+    "options": [
+      "He, you and I are to blame",
+      "He, you and I am to blame",
+      "You, he and I are to blame",
+      "I, you and he are to blame"
+    ]
+  },
+  {
+    "id": 626,
+    "serial": "PRON-0022",
+    "topicSerial": 22,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "You, he and me are to blame for the mess",
+      "He, you and I am to blame for the mess",
+      "I, he and you are to blame for the mess",
+      "You, I and he are to blame for the mess"
+    ]
+  },
+  {
+    "id": 627,
+    "serial": "PRON-0023",
+    "topicSerial": 23,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "I, you and he committed the crime",
+      "You, he and I committed the crime",
+      "He, I and you committed the crime",
+      "I, he and you committed the crime"
+    ]
+  },
+  {
+    "id": 628,
+    "serial": "PRON-0024",
+    "topicSerial": 24,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "He, not I, am to be held responsible for loss",
+      "He, not me, is to be held responsible for loss",
+      "He, not I, is to be held responsible for loss",
+      "He, not I, is to be hold responsible for loss"
+    ]
+  },
+  {
+    "id": 629,
+    "serial": "PRON-0025",
+    "topicSerial": 25,
+    "topic": "Pronoun",
+    "question": "Neither Jane nor — have been to the opera.",
+    "options": [
+      "me",
+      "I",
+      "he",
+      "him"
+    ]
+  },
+  {
+    "id": 630,
+    "serial": "PRON-0026",
+    "topicSerial": 26,
+    "topic": "Pronoun",
+    "question": "It is correct to say-",
+    "options": [
+      "Habib and myself stayed home",
+      "Habib and me stayed home",
+      "Myself and Habib stayed home",
+      "Habib and I stayed home"
+    ]
+  },
+  {
+    "id": 631,
+    "serial": "PRON-0027",
+    "topicSerial": 27,
+    "topic": "Pronoun",
+    "question": "Which is right?",
+    "options": [
+      "He and myself went out",
+      "Myself and he went out",
+      "I and he went out",
+      "He and I went out"
+    ]
+  },
+  {
+    "id": 632,
+    "serial": "PRON-0028",
+    "topicSerial": 28,
+    "topic": "Pronoun",
+    "question": "Choose the right pronoun in the blank. — boys want to hit it big.",
+    "options": [
+      "Them",
+      "We",
+      "Us",
+      "Theirs"
+    ]
+  },
+  {
+    "id": 633,
+    "serial": "PRON-0029",
+    "topicSerial": 29,
+    "topic": "Pronoun",
+    "question": "They called — on the telephone.",
+    "options": [
+      "we",
+      "they",
+      "hers",
+      "us"
+    ]
+  },
+  {
+    "id": 634,
+    "serial": "PRON-0030",
+    "topicSerial": 30,
+    "topic": "Pronoun",
+    "question": "Suhina showed – her photographs. Lima showed – the photographs.",
+    "options": [
+      "my",
+      "they",
+      "me",
+      "hers"
+    ]
+  },
+  {
+    "id": 635,
+    "serial": "PRON-0031",
+    "topicSerial": 31,
+    "topic": "Pronoun",
+    "question": "My uncle decided to take — and my sister to the market.",
+    "options": [
+      "I",
+      "me",
+      "mine",
+      "myself"
+    ]
+  },
+  {
+    "id": 636,
+    "serial": "PRON-0032",
+    "topicSerial": 32,
+    "topic": "Pronoun",
+    "question": "The teacher told — to leave.",
+    "options": [
+      "he and me",
+      "him and me",
+      "him and I",
+      "he and I"
+    ]
+  },
+  {
+    "id": 637,
+    "serial": "PRON-0033",
+    "topicSerial": 33,
+    "topic": "Pronoun",
+    "question": "Choose the sentence with the correct agreement of pronouns-",
+    "options": [
+      "Rahim kindly helped you, me and him",
+      "Rahim kindly helped you, him and me",
+      "Rahim kindly helped me, him and you",
+      "Rahim kindly helped him, you and me"
+    ]
+  },
+  {
+    "id": 638,
+    "serial": "PRON-0034",
+    "topicSerial": 34,
+    "topic": "Pronoun",
+    "question": "Let — go there.",
+    "options": [
+      "her and you",
+      "she and you",
+      "you and she",
+      "you and her"
+    ]
+  },
+  {
+    "id": 639,
+    "serial": "PRON-0035",
+    "topicSerial": 35,
+    "topic": "Pronoun",
+    "question": "Choose the correct one:",
+    "options": [
+      "Let Ruma and I go",
+      "Let Ruma and mine go",
+      "Let Ruma and me go",
+      "Let Ruma and myself go"
+    ]
+  },
+  {
+    "id": 640,
+    "serial": "PRON-0036",
+    "topicSerial": 36,
+    "topic": "Pronoun",
+    "question": "Which is the correct sentence?",
+    "options": [
+      "Let he and I go",
+      "Let I and he go",
+      "Let me and he go",
+      "Let him and me go"
+    ]
+  },
+  {
+    "id": 641,
+    "serial": "PRON-0037",
+    "topicSerial": 37,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Let you and I go together",
+      "Let I and you go together",
+      "Let me and you go together",
+      "Let you and me go together"
+    ]
+  },
+  {
+    "id": 642,
+    "serial": "PRON-0038",
+    "topicSerial": 38,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Let he and you be witness",
+      "Let you and him be witness",
+      "Let you and he be witness",
+      "Let him and you be witness"
+    ]
+  },
+  {
+    "id": 643,
+    "serial": "PRON-0039",
+    "topicSerial": 39,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Between you and I, I doubt that he will come",
+      "Between you and I, I doubt that he would come",
+      "Between you and me, I doubt that he will come",
+      "Between you and me, I doubt that he would come"
+    ]
+  },
+  {
+    "id": 644,
+    "serial": "PRON-0040",
+    "topicSerial": 40,
+    "topic": "Pronoun",
+    "question": "Between ---, this is the greatest book I've ever read.",
+    "options": [
+      "you and I",
+      "I and you",
+      "you and me",
+      "me and you"
+    ]
+  },
+  {
+    "id": 645,
+    "serial": "PRON-0041",
+    "topicSerial": 41,
+    "topic": "Pronoun",
+    "question": "There is really no/ too difference between you and —",
+    "options": [
+      "I",
+      "we",
+      "them",
+      "me"
+    ]
+  },
+  {
+    "id": 646,
+    "serial": "PRON-0042",
+    "topicSerial": 42,
+    "topic": "Pronoun",
+    "question": "Every student in the classroom understands the lecture —.",
+    "options": [
+      "except me",
+      "except I",
+      "excepting I",
+      "excepting me"
+    ]
+  },
+  {
+    "id": 647,
+    "serial": "PRON-0043",
+    "topicSerial": 43,
+    "topic": "Pronoun",
+    "question": "For — did the board of directors vote?",
+    "options": [
+      "who",
+      "whom",
+      "whoever",
+      "whichever"
+    ]
+  },
+  {
+    "id": 648,
+    "serial": "PRON-0044",
+    "topicSerial": 44,
+    "topic": "Pronoun",
+    "question": "Which sentence is correct?",
+    "options": [
+      "This is his speaking",
+      "This is himself speaking",
+      "This is him speaking",
+      "This is he speaking"
+    ]
+  },
+  {
+    "id": 649,
+    "serial": "PRON-0045",
+    "topicSerial": 45,
+    "topic": "Pronoun",
+    "question": "It is not — who are to blame.",
+    "options": [
+      "me",
+      "we",
+      "us",
+      "him"
+    ]
+  },
+  {
+    "id": 650,
+    "serial": "PRON-0046",
+    "topicSerial": 46,
+    "topic": "Pronoun",
+    "question": "It is — whom the committee has chosen.",
+    "options": [
+      "him",
+      "he himself",
+      "he",
+      "himself"
+    ]
+  },
+  {
+    "id": 651,
+    "serial": "PRON-0047",
+    "topicSerial": 47,
+    "topic": "Pronoun",
+    "question": "I wish I were —.",
+    "options": [
+      "him",
+      "his",
+      "he",
+      "himself"
+    ]
+  },
+  {
+    "id": 652,
+    "serial": "PRON-0048",
+    "topicSerial": 48,
+    "topic": "Pronoun",
+    "question": "It was she not me, who put forth the attractive proposition.",
+    "options": [
+      "she, not I",
+      "her, not me",
+      "her, not I",
+      "she, but me"
+    ]
+  },
+  {
+    "id": 653,
+    "serial": "PRON-0049",
+    "topicSerial": 49,
+    "topic": "Pronoun",
+    "question": "It was — who first raised the issue in the meeting.",
+    "options": [
+      "I",
+      "me",
+      "myself",
+      "himself"
+    ]
+  },
+  {
+    "id": 654,
+    "serial": "PRON-0050",
+    "topicSerial": 50,
+    "topic": "Pronoun",
+    "question": "It was us who had left before he arrived.",
+    "options": [
+      "us who had left before he arrived",
+      "we who had left before he arrived",
+      "us who had went before he arrived",
+      "we who had left before the time he had arrived"
+    ]
+  },
+  {
+    "id": 655,
+    "serial": "PRON-0051",
+    "topicSerial": 51,
+    "topic": "Pronoun",
+    "question": "Choose the correct option: Take — time.",
+    "options": [
+      "you",
+      "your",
+      "you’re",
+      "yourself"
+    ]
+  },
+  {
+    "id": 656,
+    "serial": "PRON-0052",
+    "topicSerial": 52,
+    "topic": "Pronoun",
+    "question": "I really like the way that car looks, but — price is more than I can afford.",
+    "options": [
+      "its",
+      "it's",
+      "it has",
+      "it"
+    ]
+  },
+  {
+    "id": 657,
+    "serial": "PRON-0053",
+    "topicSerial": 53,
+    "topic": "Pronoun",
+    "question": "'Youth, I do adore thee.' What is the meaning of the word 'thee' in this line?",
+    "options": [
+      "you",
+      "them",
+      "your",
+      "yours"
+    ]
+  },
+  {
+    "id": 658,
+    "serial": "PRON-0054",
+    "topicSerial": 54,
+    "topic": "Pronoun",
+    "question": "My father never approved of — a foreigner,",
+    "options": [
+      "her to marry",
+      "her marrying",
+      "she marrying",
+      "she not marry"
+    ]
+  },
+  {
+    "id": 659,
+    "serial": "PRON-0055",
+    "topicSerial": 55,
+    "topic": "Pronoun",
+    "question": "We insist on — leaving the room.",
+    "options": [
+      "you",
+      "to you",
+      "yours",
+      "your"
+    ]
+  },
+  {
+    "id": 660,
+    "serial": "PRON-0056",
+    "topicSerial": 56,
+    "topic": "Pronoun",
+    "question": "If you insist — you must pay my money.",
+    "options": [
+      "on my coming",
+      "me to come",
+      "on me to come",
+      "so that I come"
+    ]
+  },
+  {
+    "id": 661,
+    "serial": "PRON-0057",
+    "topicSerial": 57,
+    "topic": "Pronoun",
+    "question": "When friends insist on — expensive gifts, it makes most people uncomfortable.",
+    "options": [
+      "them to accept",
+      "their accepting",
+      "they accepting",
+      "they accept"
+    ]
+  },
+  {
+    "id": 662,
+    "serial": "PRON-0058",
+    "topicSerial": 58,
+    "topic": "Pronoun",
+    "question": "My dog is smarter than —.",
+    "options": [
+      "their",
+      "theirs",
+      "your",
+      "her"
+    ]
+  },
+  {
+    "id": 663,
+    "serial": "PRON-0059",
+    "topicSerial": 59,
+    "topic": "Pronoun",
+    "question": "Is that my key, or is it —.",
+    "options": [
+      "the yours?",
+      "they your’s?",
+      "your?",
+      "yours"
+    ]
+  },
+  {
+    "id": 664,
+    "serial": "PRON-0060",
+    "topicSerial": 60,
+    "topic": "Pronoun",
+    "question": "Our laboratory is much more spacious than —.",
+    "options": [
+      "you",
+      "him",
+      "their",
+      "hers"
+    ]
+  },
+  {
+    "id": 665,
+    "serial": "PRON-0061",
+    "topicSerial": 61,
+    "topic": "Pronoun",
+    "question": "You should not say nasty things about Jessica. She is a friend of—.",
+    "options": [
+      "her",
+      "you",
+      "ours",
+      "me"
+    ]
+  },
+  {
+    "id": 666,
+    "serial": "PRON-0062",
+    "topicSerial": 62,
+    "topic": "Pronoun",
+    "question": "— among you are from Class XII? — among you would like to go first?",
+    "options": [
+      "Who",
+      "Which",
+      "Whom",
+      "Whose"
+    ]
+  },
+  {
+    "id": 667,
+    "serial": "PRON-0063",
+    "topicSerial": 63,
+    "topic": "Pronoun",
+    "question": "The first half of the game belonged to us, the second half to —.",
+    "options": [
+      "they",
+      "their",
+      "those",
+      "them"
+    ]
+  },
+  {
+    "id": 668,
+    "serial": "PRON-0064",
+    "topicSerial": 64,
+    "topic": "Pronoun",
+    "question": "He is a liar. Do you trust —?",
+    "options": [
+      "his",
+      "him",
+      "her",
+      "he"
+    ]
+  },
+  {
+    "id": 669,
+    "serial": "PRON-0065",
+    "topicSerial": 65,
+    "topic": "Pronoun",
+    "question": "Didn’t you know that it — who played the joke?",
+    "options": [
+      "was us",
+      "were us",
+      "were we",
+      "was we"
+    ]
+  },
+  {
+    "id": 670,
+    "serial": "PRON-0066",
+    "topicSerial": 66,
+    "topic": "Pronoun",
+    "question": "The Captain, -- had a score of 30.",
+    "options": [
+      "Joy and me",
+      "Joy and us",
+      "Joy and I",
+      "Joy and myself"
+    ]
+  },
+  {
+    "id": 671,
+    "serial": "PRON-0067",
+    "topicSerial": 67,
+    "topic": "Pronoun",
+    "question": "Let — introduce — to —.",
+    "options": [
+      "my, your, his",
+      "me, you, him",
+      "myself, yourself, himself",
+      "mine, yours, he"
+    ]
+  },
+  {
+    "id": 672,
+    "serial": "PRON-0068",
+    "topicSerial": 68,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The presents are for you and me",
+      "The presents are for you and I",
+      "The presents are for me and you",
+      "The presents are for I and we"
+    ]
+  },
+  {
+    "id": 673,
+    "serial": "PRON-0069",
+    "topicSerial": 69,
+    "topic": "Pronoun",
+    "question": "Find out the correct sentence.",
+    "options": [
+      "I insist you to go there",
+      "I insist on your going there",
+      "I insist upon you to go there",
+      "I insist yourself to go there"
+    ]
+  },
+  {
+    "id": 674,
+    "serial": "PRON-0070",
+    "topicSerial": 70,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I and he is present",
+      "I and him is present",
+      "He and me are present",
+      "He and I are present"
+    ]
+  },
+  {
+    "id": 675,
+    "serial": "PRON-0071",
+    "topicSerial": 71,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I, you and he are to blame",
+      "I, you and he should obey our teacher",
+      "He, you and I are to blame",
+      "You and I are guilty"
+    ]
+  },
+  {
+    "id": 676,
+    "serial": "PRON-0072",
+    "topicSerial": 72,
+    "topic": "Pronoun",
+    "question": "It was – came running into the class room.",
+    "options": [
+      "him",
+      "he",
+      "her",
+      "his"
+    ]
+  },
+  {
+    "id": 677,
+    "serial": "PRON-0073",
+    "topicSerial": 73,
+    "topic": "Pronoun",
+    "question": "All of us Abir, Wafi, Nibir, Aritro and — were present.",
+    "options": [
+      "me",
+      "mine",
+      "I",
+      "none"
+    ]
+  },
+  {
+    "id": 678,
+    "serial": "PRON-0074",
+    "topicSerial": 74,
+    "topic": "Pronoun",
+    "question": "Shamim and — are going to the cinema.",
+    "options": [
+      "me",
+      "myself",
+      "my",
+      "I"
+    ]
+  },
+  {
+    "id": 679,
+    "serial": "PRON-0075",
+    "topicSerial": 75,
+    "topic": "Pronoun",
+    "question": "The woman asked me where the hotel was so I told — how to get there.",
+    "options": [
+      "them",
+      "she",
+      "her",
+      "it"
+    ]
+  },
+  {
+    "id": 680,
+    "serial": "PRON-0076",
+    "topicSerial": 76,
+    "topic": "Pronoun",
+    "question": "কোনটি reflexive pronoun?",
+    "options": [
+      "Each",
+      "Who",
+      "Myself",
+      "He"
+    ]
+  },
+  {
+    "id": 681,
+    "serial": "PRON-0077",
+    "topicSerial": 77,
+    "topic": "Pronoun",
+    "question": "Which one is a reflexive pronoun?",
+    "options": [
+      "me",
+      "they",
+      "himself",
+      "self"
+    ]
+  },
+  {
+    "id": 682,
+    "serial": "PRON-0078",
+    "topicSerial": 78,
+    "topic": "Pronoun",
+    "question": "Which one is a reflexive pronoun?",
+    "options": [
+      "yourself",
+      "that",
+      "you",
+      "both"
+    ]
+  },
+  {
+    "id": 683,
+    "serial": "PRON-0079",
+    "topicSerial": 79,
+    "topic": "Pronoun",
+    "question": "I cut myself. Here 'myself' is a/an- 'Myself' is a/an - 'itself' is a/an --",
+    "options": [
+      "Pronoun",
+      "Adjective",
+      "Adverb",
+      "Reflexive pronoun"
+    ]
+  },
+  {
+    "id": 684,
+    "serial": "PRON-0080",
+    "topicSerial": 80,
+    "topic": "Pronoun",
+    "question": "Do it yourself. What kind of pronoun 'yourself' is —",
+    "options": [
+      "demonstrative",
+      "relative",
+      "distributive",
+      "reflexive"
+    ]
+  },
+  {
+    "id": 685,
+    "serial": "PRON-0081",
+    "topicSerial": 81,
+    "topic": "Pronoun",
+    "question": "'He looked at himself in the mirror.' What kind of pronoun is 'himself' in this sentence?",
+    "options": [
+      "Reflexive",
+      "Emphatic",
+      "Distributive",
+      "Relative"
+    ]
+  },
+  {
+    "id": 686,
+    "serial": "PRON-0082",
+    "topicSerial": 82,
+    "topic": "Pronoun",
+    "question": "'He killed himself'— Here 'himself' is — The heroine looked at herself in the pond. The underlined word is — If you do this you will hurt yourself.",
+    "options": [
+      "Personal pronoun",
+      "Relative pronoun",
+      "Reflexive pronoun",
+      "An emphatic pronoun"
+    ]
+  },
+  {
+    "id": 687,
+    "serial": "PRON-0083",
+    "topicSerial": 83,
+    "topic": "Pronoun",
+    "question": "Pinocchio is hungry and looks for an egg to cook — an omelet; but, to his surprise, the omelet flies out of the window.",
+    "options": [
+      "his own self",
+      "itself",
+      "oneself",
+      "himself"
+    ]
+  },
+  {
+    "id": 688,
+    "serial": "PRON-0084",
+    "topicSerial": 84,
+    "topic": "Pronoun",
+    "question": "Nobody likes her: she talks about — all the time.",
+    "options": [
+      "her",
+      "hers",
+      "herself",
+      "self"
+    ]
+  },
+  {
+    "id": 689,
+    "serial": "PRON-0085",
+    "topicSerial": 85,
+    "topic": "Pronoun",
+    "question": "Control -, Sabah! Everything is fine, so don't start crying.",
+    "options": [
+      "yourself",
+      "you",
+      "me",
+      "herself"
+    ]
+  },
+  {
+    "id": 690,
+    "serial": "PRON-0086",
+    "topicSerial": 86,
+    "topic": "Pronoun",
+    "question": "Control – Farhana! Don't get hysterical.",
+    "options": [
+      "you",
+      "oneself",
+      "self",
+      "yourself"
+    ]
+  },
+  {
+    "id": 691,
+    "serial": "PRON-0087",
+    "topicSerial": 87,
+    "topic": "Pronoun",
+    "question": "He wanted nobody _ to know — the treasure was hidden.",
+    "options": [
+      "except him, what",
+      "but himself, where",
+      "else, which",
+      "and him, when"
+    ]
+  },
+  {
+    "id": 692,
+    "serial": "PRON-0088",
+    "topicSerial": 88,
+    "topic": "Pronoun",
+    "question": "A snake can eat and digest animals much larger than —.",
+    "options": [
+      "it",
+      "itself",
+      "its",
+      "it has"
+    ]
+  },
+  {
+    "id": 693,
+    "serial": "PRON-0089",
+    "topicSerial": 89,
+    "topic": "Pronoun",
+    "question": "I certainly esteem — as a steady, reasonable kind of person.",
+    "options": [
+      "me",
+      "mine",
+      "my",
+      "myself"
+    ]
+  },
+  {
+    "id": 694,
+    "serial": "PRON-0090",
+    "topicSerial": 90,
+    "topic": "Pronoun",
+    "question": "Complete the sentence: Masud introduced —— to the other guests.",
+    "options": [
+      "his self",
+      "him",
+      "himself",
+      "itself"
+    ]
+  },
+  {
+    "id": 695,
+    "serial": "PRON-0091",
+    "topicSerial": 91,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I shall avail this opportunity",
+      "I shall avail myself of this opportunity",
+      "I will avail this opportunity",
+      "I would avail this opportunity"
+    ]
+  },
+  {
+    "id": 696,
+    "serial": "PRON-0092",
+    "topicSerial": 92,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "He absented from the meeting",
+      "He absented himself from the meeting",
+      "He was absented from the meeting",
+      "He had absented from the meeting"
+    ]
+  },
+  {
+    "id": 697,
+    "serial": "PRON-0093",
+    "topicSerial": 93,
+    "topic": "Pronoun",
+    "question": "This is my pen. That is yours. Here 'This' and 'That' are —",
+    "options": [
+      "Personal pronoun",
+      "Demonstrative pronoun",
+      "Possessive pronoun",
+      "Noun"
+    ]
+  },
+  {
+    "id": 698,
+    "serial": "PRON-0094",
+    "topicSerial": 94,
+    "topic": "Pronoun",
+    "question": "Which of the following is demonstrative pronoun? [DU 90-91, BRDB]",
+    "options": [
+      "he",
+      "yourself",
+      "those",
+      "who"
+    ]
+  },
+  {
+    "id": 699,
+    "serial": "PRON-0095",
+    "topicSerial": 95,
+    "topic": "Pronoun",
+    "question": "Modern farms are much larger than — of former times.",
+    "options": [
+      "that",
+      "those",
+      "this",
+      "these"
+    ]
+  },
+  {
+    "id": 700,
+    "serial": "PRON-0096",
+    "topicSerial": 96,
+    "topic": "Pronoun",
+    "question": "The students of Bangladesh are more meritorious than — of the USA.",
+    "options": [
+      "that",
+      "those",
+      "all",
+      "another"
+    ]
+  },
+  {
+    "id": 701,
+    "serial": "PRON-0097",
+    "topicSerial": 97,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The sceneries of Chittagong are better than Dhaka",
+      "The sceneries of Chittagong are better than that of Dhaka",
+      "The scenery of Chittagong is better than that of Dhaka",
+      "The scenery of Chittagong is better than Dhaka"
+    ]
+  },
+  {
+    "id": 702,
+    "serial": "PRON-0098",
+    "topicSerial": 98,
+    "topic": "Pronoun",
+    "question": "The climate of Dinajpur is like—of Rangpur.",
+    "options": [
+      "the",
+      "that",
+      "as",
+      "exactly"
+    ]
+  },
+  {
+    "id": 703,
+    "serial": "PRON-0099",
+    "topicSerial": 99,
+    "topic": "Pronoun",
+    "question": "Your advice is no different from the other friends.",
+    "options": [
+      "not different from",
+      "no different from that of the",
+      "not different from the",
+      "not different to"
+    ]
+  },
+  {
+    "id": 704,
+    "serial": "PRON-0100",
+    "topicSerial": 100,
+    "topic": "Pronoun",
+    "question": "Your courage is as great as any other person in defending your country.",
+    "options": [
+      "as great as any other person",
+      "as great as any other persons",
+      "great like other person",
+      "as great as that of any other person"
+    ]
+  },
+  {
+    "id": 705,
+    "serial": "PRON-0101",
+    "topicSerial": 101,
+    "topic": "Pronoun",
+    "question": "The roads of Rajshahi are wider —.",
+    "options": [
+      "than those of Dhaka",
+      "than Dhaka",
+      "than that of Dhaka",
+      "than Dhaka's roads"
+    ]
+  },
+  {
+    "id": 706,
+    "serial": "PRON-0102",
+    "topicSerial": 102,
+    "topic": "Pronoun",
+    "question": "One’s finger prints are —.",
+    "options": [
+      "different from those of any other person",
+      "different from any other person",
+      "different than any other person",
+      "differs from another person"
+    ]
+  },
+  {
+    "id": 707,
+    "serial": "PRON-0103",
+    "topicSerial": 103,
+    "topic": "Pronoun",
+    "question": "Select the correct sentence.",
+    "options": [
+      "The roads of Dhaka is wider than Khulna",
+      "The roads of Dhaka are wider than those of Khulna",
+      "The roads of Dhaka are wider then those of Khulna",
+      "The roads of Dhaka is wider than those of Khulna"
+    ]
+  },
+  {
+    "id": 708,
+    "serial": "PRON-0104",
+    "topicSerial": 104,
+    "topic": "Pronoun",
+    "question": "Which one is correct?",
+    "options": [
+      "The streets of Dhaka are cleaner than Rajshahi",
+      "The streets of Dhaka are cleaner than those of Rajshahi",
+      "The streets of Dhaka are more cleaner than Rajshahi",
+      "The streets of Dhaka are more clean than Rajshahi"
+    ]
+  },
+  {
+    "id": 709,
+    "serial": "PRON-0105",
+    "topicSerial": 105,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The houses of our village is better than yours",
+      "The houses of our village is good than yours",
+      "The houses of our village are good than those of yours",
+      "The houses of our village are better than those of yours"
+    ]
+  },
+  {
+    "id": 710,
+    "serial": "PRON-0106",
+    "topicSerial": 106,
+    "topic": "Pronoun",
+    "question": "Put correct part of speech in the gap. One, some, any, many, none are-",
+    "options": [
+      "Personal pronoun",
+      "Interrogative pronoun",
+      "Demonstrative pronoun",
+      "Indefinite pronoun"
+    ]
+  },
+  {
+    "id": 711,
+    "serial": "PRON-0107",
+    "topicSerial": 107,
+    "topic": "Pronoun",
+    "question": "'None but Allah can help us' What kind of pronoun 'None' is?",
+    "options": [
+      "Reflexive",
+      "Reciprocal",
+      "Indefinite",
+      "Demonstrative"
+    ]
+  },
+  {
+    "id": 712,
+    "serial": "PRON-0108",
+    "topicSerial": 108,
+    "topic": "Pronoun",
+    "question": "Which of the following is correct?",
+    "options": [
+      "One of the most favourite fruit is mango",
+      "One of the most favourite fruits is mango",
+      "One of most favourite fruit is mango",
+      "One of my most favourite fruits are mango"
+    ]
+  },
+  {
+    "id": 713,
+    "serial": "PRON-0109",
+    "topicSerial": 109,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "One of the most beautiful girls has come",
+      "One of the most beautiful girl has come",
+      "One of the most beautiful girls have come",
+      "One of the most beautiful girl are come"
+    ]
+  },
+  {
+    "id": 714,
+    "serial": "PRON-0110",
+    "topicSerial": 110,
+    "topic": "Pronoun",
+    "question": "One of the — his ability to lecture.",
+    "options": [
+      "greater attribute of a professor is",
+      "greatest attributes of a professor are",
+      "greatest attributes of a professor is",
+      "greatest attribute of a professor is"
+    ]
+  },
+  {
+    "id": 715,
+    "serial": "PRON-0111",
+    "topicSerial": 111,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "One of the problems are extremely easy to solve",
+      "One of the problem is extremely easy to solve",
+      "One of the problems is extremely easy to solve",
+      "One of the problem's are extremely easy to solve"
+    ]
+  },
+  {
+    "id": 716,
+    "serial": "PRON-0112",
+    "topicSerial": 112,
+    "topic": "Pronoun",
+    "question": "Which of the following sentences is correct? [16th BCS, DU B 95-96, 00-01, RU 07-08, (D) 12-13, JU (E) 14-15, BRUR (F) 14-15, IU (C) 14-15, (H) 16-17, NSI, CU A 19-20, DU C 21-22]",
+    "options": [
+      "One of my friends are lawyers",
+      "One of my friend is a lawyer",
+      "One of my friends is a lawyer",
+      "One of my friends are a lawyer"
+    ]
+  },
+  {
+    "id": 717,
+    "serial": "PRON-0113",
+    "topicSerial": 113,
+    "topic": "Pronoun",
+    "question": "Which one is correct?",
+    "options": [
+      "One of my cousins are a doctor",
+      "One of my cousin is a doctor",
+      "One of my cousins is a doctor",
+      "One of my cousin are a doctor"
+    ]
+  },
+  {
+    "id": 718,
+    "serial": "PRON-0114",
+    "topicSerial": 114,
+    "topic": "Pronoun",
+    "question": "Which one is correct?",
+    "options": [
+      "One of my friends lives in Brighton",
+      "One of my friend lives in Brighton",
+      "One of my friends live in Brighton",
+      "One of my friend live in Brighton"
+    ]
+  },
+  {
+    "id": 719,
+    "serial": "PRON-0115",
+    "topicSerial": 115,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "One of my best friend is getting married today",
+      "One of my best friends are getting married today",
+      "One of my best friends is getting married today",
+      "One of my best friends is getting marry today"
+    ]
+  },
+  {
+    "id": 720,
+    "serial": "PRON-0116",
+    "topicSerial": 116,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "One of my bags were stolen from the shop",
+      "One of my bags was stolen from the shop",
+      "One of my bag were stolen from the shop",
+      "One of my bag was stolen from the shop"
+    ]
+  },
+  {
+    "id": 721,
+    "serial": "PRON-0117",
+    "topicSerial": 117,
+    "topic": "Pronoun",
+    "question": "One of the major — load shedding.",
+    "options": [
+      "problems are",
+      "problem is",
+      "problems is",
+      "problematic issues are"
+    ]
+  },
+  {
+    "id": 722,
+    "serial": "PRON-0118",
+    "topicSerial": 118,
+    "topic": "Pronoun",
+    "question": "Last year, one of the major — load shedding.",
+    "options": [
+      "problems is",
+      "problem was",
+      "problems was",
+      "problems has been"
+    ]
+  },
+  {
+    "id": 723,
+    "serial": "PRON-0119",
+    "topicSerial": 119,
+    "topic": "Pronoun",
+    "question": "One should take care of — health. One should obey — parents.",
+    "options": [
+      "his",
+      "your",
+      "their",
+      "one's"
+    ]
+  },
+  {
+    "id": 724,
+    "serial": "PRON-0120",
+    "topicSerial": 120,
+    "topic": "Pronoun",
+    "question": "Find out the correct sentence.",
+    "options": [
+      "One should not give opinion unasked",
+      "One should not give one's opinion unasked",
+      "One should not deliver his opinion unasked",
+      "One should not give his opinion unasked"
+    ]
+  },
+  {
+    "id": 725,
+    "serial": "PRON-0121",
+    "topicSerial": 121,
+    "topic": "Pronoun",
+    "question": "The more hemoglobin one has, the more oxygen is carried to — cells.",
+    "options": [
+      "its",
+      "our",
+      "their",
+      "one’s"
+    ]
+  },
+  {
+    "id": 726,
+    "serial": "PRON-0122",
+    "topicSerial": 122,
+    "topic": "Pronoun",
+    "question": "One should be careful about — duty. [23rd BCS, KU 07-08, RU 10-11, JU A3 13-14, JKKNIU 16-17]",
+    "options": [
+      "her",
+      "his",
+      "the",
+      "one's"
+    ]
+  },
+  {
+    "id": 727,
+    "serial": "PRON-0123",
+    "topicSerial": 123,
+    "topic": "Pronoun",
+    "question": "One must follow — conscience.",
+    "options": [
+      "individual's",
+      "one's",
+      "right",
+      "personal"
+    ]
+  },
+  {
+    "id": 728,
+    "serial": "PRON-0124",
+    "topicSerial": 124,
+    "topic": "Pronoun",
+    "question": "Carl was one of the most intelligent ----- class.",
+    "options": [
+      "student of their",
+      "student of his",
+      "students of his",
+      "students of their"
+    ]
+  },
+  {
+    "id": 729,
+    "serial": "PRON-0125",
+    "topicSerial": 125,
+    "topic": "Pronoun",
+    "question": "Everyone should respect — parents.",
+    "options": [
+      "one's",
+      "his",
+      "their",
+      "our"
+    ]
+  },
+  {
+    "id": 730,
+    "serial": "PRON-0126",
+    "topicSerial": 126,
+    "topic": "Pronoun",
+    "question": "A student should be careful about — duty.",
+    "options": [
+      "his",
+      "one’s",
+      "all",
+      "the"
+    ]
+  },
+  {
+    "id": 731,
+    "serial": "PRON-0127",
+    "topicSerial": 127,
+    "topic": "Pronoun",
+    "question": "Whom did you meet yesterday? The word 'whom' is ----- pronoun.",
+    "options": [
+      "Relative",
+      "Interrogative",
+      "Demonstrative",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 732,
+    "serial": "PRON-0128",
+    "topicSerial": 128,
+    "topic": "Pronoun",
+    "question": "Which one is the relative pronoun?",
+    "options": [
+      "He",
+      "You",
+      "His",
+      "Who"
+    ]
+  },
+  {
+    "id": 733,
+    "serial": "PRON-0129",
+    "topicSerial": 129,
+    "topic": "Pronoun",
+    "question": "'Who', 'what', and 'which' are — pronouns.",
+    "options": [
+      "demonstrative",
+      "personal",
+      "relative",
+      "reflexive"
+    ]
+  },
+  {
+    "id": 734,
+    "serial": "PRON-0130",
+    "topicSerial": 130,
+    "topic": "Pronoun",
+    "question": "In which type of sentences a relative pronoun joins two clauses?",
+    "options": [
+      "simple",
+      "complex",
+      "compound",
+      "interrogative"
+    ]
+  },
+  {
+    "id": 735,
+    "serial": "PRON-0131",
+    "topicSerial": 131,
+    "topic": "Pronoun",
+    "question": "In the sentence, ‘I know the man who has done this.’ The word ‘who’ is which pronoun?",
+    "options": [
+      "Demonstrative",
+      "Relative",
+      "Reflexive",
+      "Reciprocal"
+    ]
+  },
+  {
+    "id": 736,
+    "serial": "PRON-0132",
+    "topicSerial": 132,
+    "topic": "Pronoun",
+    "question": "It is I who am to blame. Name the pronoun of the underlined word-",
+    "options": [
+      "Interrogative pronoun",
+      "Demonstrative pronoun",
+      "Relative pronoun",
+      "Distributive pronoun"
+    ]
+  },
+  {
+    "id": 737,
+    "serial": "PRON-0133",
+    "topicSerial": 133,
+    "topic": "Pronoun",
+    "question": "Who is the man that came to you? Here 'that' is a/an — 'All that glitters is not gold.' What kind of pronoun 'that' is in the sentence",
+    "options": [
+      "Indefinite pronoun",
+      "Demonstrative pronoun",
+      "Interrogative pronoun",
+      "Relative pronoun"
+    ]
+  },
+  {
+    "id": 738,
+    "serial": "PRON-0134",
+    "topicSerial": 134,
+    "topic": "Pronoun",
+    "question": "The underlined word in the sentence 'Sheela works for a company that makes furniture' is-",
+    "options": [
+      "a relative pronoun",
+      "a demonstrative pronoun",
+      "a distributive pronoun",
+      "an indefinite pronoun"
+    ]
+  },
+  {
+    "id": 739,
+    "serial": "PRON-0135",
+    "topicSerial": 135,
+    "topic": "Pronoun",
+    "question": "Which of the following has not used relative pronoun?",
+    "options": [
+      "I like people who smile a lot",
+      "There is a programme tonight which you might like",
+      "Which book do you like?",
+      "Those who want tickets can get them from the office"
+    ]
+  },
+  {
+    "id": 740,
+    "serial": "PRON-0136",
+    "topicSerial": 136,
+    "topic": "Pronoun",
+    "question": "Who, Which, What are- [12th BCS, RU 09-10, (G) 16-17, JU 09-10, JKKNIU (B) 12-13, KU 11-12, BRDB, IU (H) 17-18]",
+    "options": [
+      "Demonstrative pronoun",
+      "Relative pronoun",
+      "Reflexive pronoun",
+      "Indefinite pronoun"
+    ]
+  },
+  {
+    "id": 741,
+    "serial": "PRON-0137",
+    "topicSerial": 137,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The boy was short who snatched my hand bag",
+      "The boy snatched my hand bag who was short",
+      "The boy who snatched my hand bag was short",
+      "The boy was short who was snatching my hand bag"
+    ]
+  },
+  {
+    "id": 742,
+    "serial": "PRON-0138",
+    "topicSerial": 138,
+    "topic": "Pronoun",
+    "question": "Select the correct sentence: (KU (B) 14-15-তে tall-এর জায়গায় clever ছিল)",
+    "options": [
+      "The man was tall who came to my office,",
+      "The man came to my office who was tall,",
+      "The man who came to my office was tall",
+      "my office who came was tall"
+    ]
+  },
+  {
+    "id": 743,
+    "serial": "PRON-0139",
+    "topicSerial": 139,
+    "topic": "Pronoun",
+    "question": "Which one is correct? [26th BCS, ATEO, DU (D) 03-04, NU 07-08, IU (G) 11-12, JKKNIU 16-17, JnU (D) 17-18, RU (D) 18-19, BSMRSTU (D) 18-19]",
+    "options": [
+      "The man was tall who stole my bag",
+      "The man stole my bag who is tall",
+      "The man stole my bag who was tall",
+      "The man who stole my bag was tall"
+    ]
+  },
+  {
+    "id": 744,
+    "serial": "PRON-0140",
+    "topicSerial": 140,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence. [10th BCS, DU (D) 05-06, RU 05-06, 07-08, 09-10, IU 10-11]",
+    "options": [
+      "The man that said that was a fool",
+      "The man whom said that was a fool",
+      "The man who said that was a fool",
+      "The man which said that was a fool"
+    ]
+  },
+  {
+    "id": 745,
+    "serial": "PRON-0141",
+    "topicSerial": 141,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "It is I who is to blame",
+      "It is I who am to blame",
+      "It is I who are to blame",
+      "It is me who are to blame"
+    ]
+  },
+  {
+    "id": 746,
+    "serial": "PRON-0142",
+    "topicSerial": 142,
+    "topic": "Pronoun",
+    "question": "‘I don’t like stories — have unhappy endings.’",
+    "options": [
+      "that",
+      "they",
+      "whom",
+      "who"
+    ]
+  },
+  {
+    "id": 747,
+    "serial": "PRON-0143",
+    "topicSerial": 143,
+    "topic": "Pronoun",
+    "question": "The registered parcel — arrived for you is on the table.",
+    "options": [
+      "who",
+      "whom",
+      "which",
+      "when"
+    ]
+  },
+  {
+    "id": 748,
+    "serial": "PRON-0144",
+    "topicSerial": 144,
+    "topic": "Pronoun",
+    "question": "Tell me — that.",
+    "options": [
+      "whom told you",
+      "that told you",
+      "who told you",
+      "told you"
+    ]
+  },
+  {
+    "id": 749,
+    "serial": "PRON-0145",
+    "topicSerial": 145,
+    "topic": "Pronoun",
+    "question": "These are the policemen — caught the thief. This is the person — came the last week. Charlie Chaplin was a comedian — was best known for his work in silent movies.",
+    "options": [
+      "which",
+      "that",
+      "whom",
+      "who"
+    ]
+  },
+  {
+    "id": 750,
+    "serial": "PRON-0146",
+    "topicSerial": 146,
+    "topic": "Pronoun",
+    "question": "The teachers — challenge us are the ones we remember.",
+    "options": [
+      "which",
+      "whose",
+      "whom",
+      "who"
+    ]
+  },
+  {
+    "id": 751,
+    "serial": "PRON-0147",
+    "topicSerial": 147,
+    "topic": "Pronoun",
+    "question": "The old man — lives next door has bought a car.",
+    "options": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+    ]
+  },
+  {
+    "id": 752,
+    "serial": "PRON-0148",
+    "topicSerial": 148,
+    "topic": "Pronoun",
+    "question": "Give the clothes to — needs them.",
+    "options": [
+      "who",
+      "whomever",
+      "whoever",
+      "whom"
+    ]
+  },
+  {
+    "id": 753,
+    "serial": "PRON-0149",
+    "topicSerial": 149,
+    "topic": "Pronoun",
+    "question": "Choose the correct option.",
+    "options": [
+      "Give the work to whichever looks idle",
+      "Give the work to whom looks idle",
+      "Give the work to whomsoever looks idle",
+      "Give the work to whoever looks idle"
+    ]
+  },
+  {
+    "id": 754,
+    "serial": "PRON-0150",
+    "topicSerial": 150,
+    "topic": "Pronoun",
+    "question": "You can discuss the issue with — you feel can solve your problem.",
+    "options": [
+      "who",
+      "whom",
+      "whoever",
+      "whomever"
+    ]
+  },
+  {
+    "id": 755,
+    "serial": "PRON-0151",
+    "topicSerial": 151,
+    "topic": "Pronoun",
+    "question": "I have read the book — you lent me.",
+    "options": [
+      "that",
+      "whom",
+      "whose",
+      "what"
+    ]
+  },
+  {
+    "id": 756,
+    "serial": "PRON-0152",
+    "topicSerial": 152,
+    "topic": "Pronoun",
+    "question": "It was I — he wanted to sing to.",
+    "options": [
+      "who",
+      "whom",
+      "which",
+      "that"
+    ]
+  },
+  {
+    "id": 757,
+    "serial": "PRON-0153",
+    "topicSerial": 153,
+    "topic": "Pronoun",
+    "question": "This is the house — I want to buy. This is the pen — I want.",
+    "options": [
+      "this",
+      "whom",
+      "which",
+      "those"
+    ]
+  },
+  {
+    "id": 758,
+    "serial": "PRON-0154",
+    "topicSerial": 154,
+    "topic": "Pronoun",
+    "question": "I met a person —I never saw earlier.",
+    "options": [
+      "who",
+      "that",
+      "which",
+      "whom"
+    ]
+  },
+  {
+    "id": 759,
+    "serial": "PRON-0155",
+    "topicSerial": 155,
+    "topic": "Pronoun",
+    "question": "Everyone knew the poet — the students had invited to speak at the literary club.",
+    "options": [
+      "who",
+      "because",
+      "whom",
+      "since"
+    ]
+  },
+  {
+    "id": 760,
+    "serial": "PRON-0156",
+    "topicSerial": 156,
+    "topic": "Pronoun",
+    "question": "Life is a succession of lessons — must be lived to be understood.",
+    "options": [
+      "then",
+      "which",
+      "those",
+      "these"
+    ]
+  },
+  {
+    "id": 761,
+    "serial": "PRON-0157",
+    "topicSerial": 157,
+    "topic": "Pronoun",
+    "question": "Humans are the only factors in the ecosystem — are responsible for the changes in the ecology.",
+    "options": [
+      "which",
+      "whom",
+      "who",
+      "what"
+    ]
+  },
+  {
+    "id": 762,
+    "serial": "PRON-0158",
+    "topicSerial": 158,
+    "topic": "Pronoun",
+    "question": "Salma could not tell — books were left on the table.",
+    "options": [
+      "whose",
+      "who’s",
+      "who",
+      "who is"
+    ]
+  },
+  {
+    "id": 763,
+    "serial": "PRON-0159",
+    "topicSerial": 159,
+    "topic": "Pronoun",
+    "question": "The U.S. congress restored the Medal of Honor that was first presented in 1965 to a woman — name few of us have heard.",
+    "options": [
+      "which",
+      "who",
+      "whose",
+      "whom"
+    ]
+  },
+  {
+    "id": 764,
+    "serial": "PRON-0160",
+    "topicSerial": 160,
+    "topic": "Pronoun",
+    "question": "Have you met the boy — father is a Major in the army?",
+    "options": [
+      "which",
+      "of which",
+      "of whom",
+      "whose"
+    ]
+  },
+  {
+    "id": 765,
+    "serial": "PRON-0161",
+    "topicSerial": 161,
+    "topic": "Pronoun",
+    "question": "The book — author won a Pulitzer has become a bestseller. The children studied in a class room — windows were never opened. They came to an old building — walls were made of rocks.",
+    "options": [
+      "that",
+      "which",
+      "where",
+      "whose"
+    ]
+  },
+  {
+    "id": 766,
+    "serial": "PRON-0162",
+    "topicSerial": 162,
+    "topic": "Pronoun",
+    "question": "The teacher — student evaluations were high won an award.",
+    "options": [
+      "which",
+      "whose",
+      "whom",
+      "who"
+    ]
+  },
+  {
+    "id": 767,
+    "serial": "PRON-0163",
+    "topicSerial": 163,
+    "topic": "Pronoun",
+    "question": "I don't know — dress it is. I don't know — book it is.",
+    "options": [
+      "what",
+      "who",
+      "who's",
+      "whose"
+    ]
+  },
+  {
+    "id": 768,
+    "serial": "PRON-0164",
+    "topicSerial": 164,
+    "topic": "Pronoun",
+    "question": "— man is mortal is a universal truth. — Nannu is a good cricketer is known to all.",
+    "options": [
+      "Which",
+      "That",
+      "What",
+      "This"
+    ]
+  },
+  {
+    "id": 769,
+    "serial": "PRON-0165",
+    "topicSerial": 165,
+    "topic": "Pronoun",
+    "question": "My uncle has three sons, ---- work in the same office.",
+    "options": [
+      "Allofthem",
+      "Who all",
+      "They all",
+      "all of whom"
+    ]
+  },
+  {
+    "id": 770,
+    "serial": "PRON-0166",
+    "topicSerial": 166,
+    "topic": "Pronoun",
+    "question": "Suzan has a lot of friends, ----- she was at school with.",
+    "options": [
+      "many of whom",
+      "many of them",
+      "much of whom",
+      "much of them"
+    ]
+  },
+  {
+    "id": 771,
+    "serial": "PRON-0167",
+    "topicSerial": 167,
+    "topic": "Pronoun",
+    "question": "A major concern among archaeologists today is the preservation of archaeological site, ---- are threatened by development.",
+    "options": [
+      "of which many",
+      "many of them",
+      "many of which",
+      "which many"
+    ]
+  },
+  {
+    "id": 772,
+    "serial": "PRON-0168",
+    "topicSerial": 168,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Jahir's the guy who giving us a ride",
+      "Jahir's the guy he giving us a ride",
+      "Jahir's the guy whose giving us a ride",
+      "Jahir's the guy who's giving us a ride"
+    ]
+  },
+  {
+    "id": 773,
+    "serial": "PRON-0169",
+    "topicSerial": 169,
+    "topic": "Pronoun",
+    "question": "Leap years, — have 366 days, contain an extra day in February.",
+    "options": [
+      "that",
+      "which",
+      "who",
+      "what"
+    ]
+  },
+  {
+    "id": 774,
+    "serial": "PRON-0170",
+    "topicSerial": 170,
+    "topic": "Pronoun",
+    "question": "Nazrul, — is our national poet, was also a soldier.",
+    "options": [
+      "whom",
+      "he",
+      "who",
+      "what"
+    ]
+  },
+  {
+    "id": 775,
+    "serial": "PRON-0171",
+    "topicSerial": 171,
+    "topic": "Pronoun",
+    "question": "The lady – I am sending this letter to is a friend of my cousin's.",
+    "options": [
+      "whom",
+      "which",
+      "whose",
+      "who"
+    ]
+  },
+  {
+    "id": 776,
+    "serial": "PRON-0172",
+    "topicSerial": 172,
+    "topic": "Pronoun",
+    "question": "They developed a program — has been refined many times over the years.",
+    "options": [
+      "it",
+      "who",
+      "that",
+      "those"
+    ]
+  },
+  {
+    "id": 777,
+    "serial": "PRON-0173",
+    "topicSerial": 173,
+    "topic": "Pronoun",
+    "question": "I know the boy — is there.",
+    "options": [
+      "whom",
+      "who",
+      "which",
+      "that one"
+    ]
+  },
+  {
+    "id": 778,
+    "serial": "PRON-0174",
+    "topicSerial": 174,
+    "topic": "Pronoun",
+    "question": "He was reading a book, the name of — I have forgotten.",
+    "options": [
+      "that",
+      "whose",
+      "what",
+      "which"
+    ]
+  },
+  {
+    "id": 779,
+    "serial": "PRON-0175",
+    "topicSerial": 175,
+    "topic": "Pronoun",
+    "question": "I haven't met Mr. Sattar, — painting you admire so much.",
+    "options": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+    ]
+  },
+  {
+    "id": 780,
+    "serial": "PRON-0176",
+    "topicSerial": 176,
+    "topic": "Pronoun",
+    "question": "You met four people --------.",
+    "options": [
+      "one of whom was my brother",
+      "who was my brother",
+      "whose one was my brother",
+      "whom my brother was"
+    ]
+  },
+  {
+    "id": 781,
+    "serial": "PRON-0177",
+    "topicSerial": 177,
+    "topic": "Pronoun",
+    "question": "They are two brothers, but — of them was honest. I had two eggs for breakfast and — of them was fresh.",
+    "options": [
+      "neither",
+      "either",
+      "both",
+      "not one"
+    ]
+  },
+  {
+    "id": 782,
+    "serial": "PRON-0178",
+    "topicSerial": 178,
+    "topic": "Pronoun",
+    "question": "Neither of the statements is true. In this sentence the word 'neither' is — Each of them was present. Here, what type of pronoun 'each' is —",
+    "options": [
+      "Reflexive pronoun",
+      "Relative pronoun",
+      "Emphatic pronoun",
+      "Distributive pronoun"
+    ]
+  },
+  {
+    "id": 783,
+    "serial": "PRON-0179",
+    "topicSerial": 179,
+    "topic": "Pronoun",
+    "question": "Which of the following sentence is correct?",
+    "options": [
+      "Any of the three pen will do",
+      "Any of the three pens will do",
+      "Either of the three pen will do",
+      "Either of the three pens will do"
+    ]
+  },
+  {
+    "id": 784,
+    "serial": "PRON-0180",
+    "topicSerial": 180,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence. [10th BCS, KU 03-04, RU (F1) 11-12, (E) 12-13, BRDB']",
+    "options": [
+      "A few of the three boys got a prize",
+      "Every of the three boys got a prize",
+      "All of the three boys got a prize",
+      "Each of the three boys got a prize"
+    ]
+  },
+  {
+    "id": 785,
+    "serial": "PRON-0181",
+    "topicSerial": 181,
+    "topic": "Pronoun",
+    "question": "Fill in the blank: 'Each of the ladies told — own story.'",
+    "options": [
+      "its",
+      "her",
+      "their",
+      "hers"
+    ]
+  },
+  {
+    "id": 786,
+    "serial": "PRON-0182",
+    "topicSerial": 182,
+    "topic": "Pronoun",
+    "question": "Each of the sons followed — father's trade. Each of the workers has done — job.",
+    "options": [
+      "their",
+      "her",
+      "whose",
+      "his"
+    ]
+  },
+  {
+    "id": 787,
+    "serial": "PRON-0183",
+    "topicSerial": 183,
+    "topic": "Pronoun",
+    "question": "Everyone of you should do — duty.",
+    "options": [
+      "his",
+      "their",
+      "your",
+      "one's"
+    ]
+  },
+  {
+    "id": 788,
+    "serial": "PRON-0184",
+    "topicSerial": 184,
+    "topic": "Pronoun",
+    "question": "Neither of the two men wants — son educated.",
+    "options": [
+      "their",
+      "his",
+      "them",
+      "its"
+    ]
+  },
+  {
+    "id": 789,
+    "serial": "PRON-0185",
+    "topicSerial": 185,
+    "topic": "Pronoun",
+    "question": "The pronoun is agreed with its antecedent in —",
+    "options": [
+      "Each of the companies had their books audited",
+      "Each of these companies had it's books audited",
+      "Each of these companies had its books audited",
+      "Each of these companies had their books audited"
+    ]
+  },
+  {
+    "id": 790,
+    "serial": "PRON-0186",
+    "topicSerial": 186,
+    "topic": "Pronoun",
+    "question": "Either of the _ to blame for the damage.",
+    "options": [
+      "three girls",
+      "three girls have",
+      "two girls are",
+      "two girls is"
+    ]
+  },
+  {
+    "id": 791,
+    "serial": "PRON-0187",
+    "topicSerial": 187,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Each of the men and women are bound to obey the law of the country",
+      "Each of the men and women is bound to obey the law of the country",
+      "Each of the men and women were bound to obey the law of the country",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 792,
+    "serial": "PRON-0188",
+    "topicSerial": 188,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Neither of the roads lead to the railway station",
+      "Neither of the roads leads to the railway station",
+      "Neither of the roads are leading to the railway station",
+      "Neither roads are led to the railway station"
+    ]
+  },
+  {
+    "id": 793,
+    "serial": "PRON-0189",
+    "topicSerial": 189,
+    "topic": "Pronoun",
+    "question": "Which of the following sentences is correct?",
+    "options": [
+      "Neither of those mattresses feel comfortable",
+      "Neither of those mattresses are feeling comfortable",
+      "Neither of those mattresses feels comfortable",
+      "Neither of those mattresses have felt comfortable"
+    ]
+  },
+  {
+    "id": 794,
+    "serial": "PRON-0190",
+    "topicSerial": 190,
+    "topic": "Pronoun",
+    "question": "They fought with one another. Here 'one another' is- They two love each other. It is an example of -- Choose the right parts of speech: 'each other'",
+    "options": [
+      "Personal pronoun",
+      "Relative pronoun",
+      "Indefinite pronoun",
+      "Reciprocal pronoun"
+    ]
+  },
+  {
+    "id": 795,
+    "serial": "PRON-0191",
+    "topicSerial": 191,
+    "topic": "Pronoun",
+    "question": "Which of the following sentence is correct?",
+    "options": [
+      "The three sisters love each other",
+      "The three sisters love one another",
+      "The three sisters loves one another",
+      "The three sisters loved each other"
+    ]
+  },
+  {
+    "id": 796,
+    "serial": "PRON-0192",
+    "topicSerial": 192,
+    "topic": "Pronoun",
+    "question": "Identify the correct sentence.",
+    "options": [
+      "The family members love to each other",
+      "The family members love away each other",
+      "The family members love between each other",
+      "The family members love each other"
+    ]
+  },
+  {
+    "id": 797,
+    "serial": "PRON-0193",
+    "topicSerial": 193,
+    "topic": "Pronoun",
+    "question": "The pronoun agrees with its antecedent in.",
+    "options": [
+      "The family does their best to make a living",
+      "The family are doing its best to make a living",
+      "The family is doing their best to make a living",
+      "The family does its best to make a living"
+    ]
+  },
+  {
+    "id": 798,
+    "serial": "PRON-0194",
+    "topicSerial": 194,
+    "topic": "Pronoun",
+    "question": "Which one is the correct sentence?",
+    "options": [
+      "The jury is giving its verdict today",
+      "The jury are giving its verdict today",
+      "The juries is giving its verdict today",
+      "The juries are giving its verdict today"
+    ]
+  },
+  {
+    "id": 799,
+    "serial": "PRON-0195",
+    "topicSerial": 195,
+    "topic": "Pronoun",
+    "question": "An elephant — vigorously when it is overheated.",
+    "options": [
+      "flapping it ears",
+      "it ears flap",
+      "flaps its ears",
+      "ears flap it"
+    ]
+  },
+  {
+    "id": 800,
+    "serial": "PRON-0196",
+    "topicSerial": 196,
+    "topic": "Pronoun",
+    "question": "I have got a week to finish this, --- is just about long enough.",
+    "options": [
+      "what",
+      "which",
+      "that",
+      "who"
+    ]
+  },
+  {
+    "id": 801,
+    "serial": "PRON-0197",
+    "topicSerial": 197,
+    "topic": "Pronoun",
+    "question": "Argentina, - is well known for its mountains, is a very popular spot with ski tourists. Nila couldn't come to the party, - was a pity.",
+    "options": [
+      "who",
+      "which",
+      "what",
+      "that"
+    ]
+  },
+  {
+    "id": 802,
+    "serial": "PRON-0198",
+    "topicSerial": 198,
+    "topic": "Pronoun",
+    "question": "— is a princess.",
+    "options": [
+      "He",
+      "She",
+      "We",
+      "They"
+    ]
+  },
+  {
+    "id": 803,
+    "serial": "PRON-0199",
+    "topicSerial": 199,
+    "topic": "Pronoun",
+    "question": "নিচের কোনটি personal pronoun?",
+    "options": [
+      "Any",
+      "This",
+      "You",
+      "Who"
+    ]
+  },
+  {
+    "id": 804,
+    "serial": "PRON-0200",
+    "topicSerial": 200,
+    "topic": "Pronoun",
+    "question": "The roads of Dhaka are wider than — Rajbari.",
+    "options": [
+      "that of",
+      "those of",
+      "this of",
+      "are"
+    ]
+  },
+  {
+    "id": 805,
+    "serial": "PRON-0201",
+    "topicSerial": 201,
+    "topic": "Pronoun",
+    "question": "Every opposition candidate except she was defeated in the election.",
+    "options": [
+      "except she was",
+      "except her were",
+      "excepting she was",
+      "except her was"
+    ]
+  },
+  {
+    "id": 806,
+    "serial": "PRON-0202",
+    "topicSerial": 202,
+    "topic": "Pronoun",
+    "question": "The specialist — you want to meet is available only on Thursday.",
+    "options": [
+      "whose",
+      "who",
+      "whom",
+      "which"
+    ]
+  },
+  {
+    "id": 807,
+    "serial": "PRON-0203",
+    "topicSerial": 203,
+    "topic": "Pronoun",
+    "question": "Which of the following sentences is correct?",
+    "options": [
+      "Everyone of the boy love to ride",
+      "Everyone of the boys loves to ride",
+      "Everyone of the boys love to ride",
+      "Everyone of the boy loves to ride"
+    ]
+  },
+  {
+    "id": 808,
+    "serial": "PRON-0204",
+    "topicSerial": 204,
+    "topic": "Pronoun",
+    "question": "Any of you may take it; I don't care —.",
+    "options": [
+      "which",
+      "what",
+      "who",
+      "whom"
+    ]
+  },
+  {
+    "id": 809,
+    "serial": "PRON-0205",
+    "topicSerial": 205,
+    "topic": "Pronoun",
+    "question": "I want a red shirt. But they only had —.",
+    "options": [
+      "a one orange",
+      "one orange",
+      "an orange",
+      "an orange one"
+    ]
+  },
+  {
+    "id": 810,
+    "serial": "PRON-0206",
+    "topicSerial": 206,
+    "topic": "Pronoun",
+    "question": "The party was a disaster. There — there.",
+    "options": [
+      "wasn’t nobody",
+      "was anybody",
+      "was nobody",
+      "was somebody"
+    ]
+  },
+  {
+    "id": 811,
+    "serial": "PRON-0207",
+    "topicSerial": 207,
+    "topic": "Pronoun",
+    "question": "Which of the following sentences is correct?",
+    "options": [
+      "I shall be glad to help everyone of my boys in their studies",
+      "I shall be glad to help everyone of my boy in his studies",
+      "I shall be glad to help everyone of my boys in his studies",
+      "I shall be glad to help everyone of my boy in studies"
+    ]
+  },
+  {
+    "id": 812,
+    "serial": "PRON-0208",
+    "topicSerial": 208,
+    "topic": "Pronoun",
+    "question": "Either of these — to the airport.",
+    "options": [
+      "road lead",
+      "roads leads",
+      "roads lead",
+      "road leads"
+    ]
+  },
+  {
+    "id": 813,
+    "serial": "PRON-0209",
+    "topicSerial": 209,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I wish I were them!",
+      "I wish I were he!",
+      "I wish I were his!",
+      "I wish I were him!"
+    ]
+  },
+  {
+    "id": 814,
+    "serial": "PRON-0210",
+    "topicSerial": 210,
+    "topic": "Pronoun",
+    "question": "The underlined word in the sentence 'Whoever violates the rule shall be punished' is",
+    "options": [
+      "a demonstrative pronoun",
+      "a compound relative pronoun",
+      "a distributive pronoun",
+      "a personal pronoun"
+    ]
+  },
+  {
+    "id": 815,
+    "serial": "PRON-0211",
+    "topicSerial": 211,
+    "topic": "Pronoun",
+    "question": "Nobel prize is considered the highest honour — can be achieved in certain fields of work.",
+    "options": [
+      "which",
+      "that",
+      "it",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 816,
+    "serial": "PRON-0212",
+    "topicSerial": 212,
+    "topic": "Pronoun",
+    "question": "I gave him all the money – I had.",
+    "options": [
+      "which",
+      "what",
+      "those",
+      "that"
+    ]
+  },
+  {
+    "id": 817,
+    "serial": "PRON-0213",
+    "topicSerial": 213,
+    "topic": "Pronoun",
+    "question": "It should be —",
+    "options": [
+      "her with whom you share your ideas, not me",
+      "her with whom you share your ideas, not I",
+      "she with whom you share your ideas, not me",
+      "she with whom you share your ideas, not I"
+    ]
+  },
+  {
+    "id": 818,
+    "serial": "PRON-0214",
+    "topicSerial": 214,
+    "topic": "Pronoun",
+    "question": "Which of the following has an emphatic use of the reflexive pronoun?",
+    "options": [
+      "She saw herself in the mirror",
+      "He did the work himself",
+      "I myself did the job",
+      "She cooked the meal herself"
+    ]
+  },
+  {
+    "id": 819,
+    "serial": "PRON-0215",
+    "topicSerial": 215,
+    "topic": "Pronoun",
+    "question": "Please vote for the member — has done the most for our village.",
+    "options": [
+      "whom you believe",
+      "who you believed",
+      "that you believe",
+      "who you believe"
+    ]
+  },
+  {
+    "id": 820,
+    "serial": "PRON-0216",
+    "topicSerial": 216,
+    "topic": "Pronoun",
+    "question": "Correct the sentence: Whoever objects to me going to the convention ought to state his position promptly.",
+    "options": [
+      "Whoever objects to me",
+      "Whomever objects to me",
+      "Whomever objects to my",
+      "Whoever objects to my"
+    ]
+  },
+  {
+    "id": 821,
+    "serial": "PRON-0217",
+    "topicSerial": 217,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "It is I who am responsible for this",
+      "It is me who am responsible for this",
+      "It is me whom is responsible for this",
+      "It is I that is responsible for this"
+    ]
+  },
+  {
+    "id": 822,
+    "serial": "PRON-0218",
+    "topicSerial": 218,
+    "topic": "Pronoun",
+    "question": "The best of the correct sentences is-",
+    "options": [
+      "I hope you will excuse my leaving early",
+      "I hope you will excuse me leaving early",
+      "I hope you will excuse me for my leaving early",
+      "I hope you will excuse of my leaving early"
+    ]
+  },
+  {
+    "id": 823,
+    "serial": "PRON-0219",
+    "topicSerial": 219,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Neither of them saw each other",
+      "Neither of them saw the other",
+      "Neither of them saw one another",
+      "Neither of them saw other"
+    ]
+  },
+  {
+    "id": 824,
+    "serial": "PRON-0220",
+    "topicSerial": 220,
+    "topic": "Pronoun",
+    "question": "Mark the correct sentence.",
+    "options": [
+      "One of the boys lost one's pen",
+      "One of the boys' lost one's pen",
+      "One of the boys lost his pen",
+      "One of the boy's lost his pen"
+    ]
+  },
+  {
+    "id": 825,
+    "serial": "PRON-0221",
+    "topicSerial": 221,
+    "topic": "Pronoun",
+    "question": "It was so dark that the security guard could not see —.",
+    "options": [
+      "nobody",
+      "somebody",
+      "anyone",
+      "none"
+    ]
+  },
+  {
+    "id": 826,
+    "serial": "PRON-0222",
+    "topicSerial": 222,
+    "topic": "Pronoun",
+    "question": "That young man to — we owe many thanks saved our mother’s life after the car accident.",
+    "options": [
+      "whom",
+      "which",
+      "who",
+      "whose"
+    ]
+  },
+  {
+    "id": 827,
+    "serial": "PRON-0223",
+    "topicSerial": 223,
+    "topic": "Pronoun",
+    "question": "We cannot believe that the man whose saved you from drowning.",
+    "options": [
+      "that",
+      "whom",
+      "who",
+      "by whom"
+    ]
+  },
+  {
+    "id": 828,
+    "serial": "PRON-0224",
+    "topicSerial": 224,
+    "topic": "Pronoun",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The announcer awarded the prize to Jamil and myself",
+      "The announcer awarded the prize to Jamil and me",
+      "The announcer awarded the prize to Jamil and I",
+      "The announcer awarded the prize to I and Jamil"
+    ]
+  },
+  {
+    "id": 829,
+    "serial": "PRON-0225",
+    "topicSerial": 225,
+    "topic": "Pronoun",
+    "question": "When a man tended to know how I had got — contact number, I told him that I was given it by a relative of —.",
+    "options": [
+      "him/him",
+      "his/him",
+      "him/his",
+      "his/his"
+    ]
+  },
+  {
+    "id": 830,
+    "serial": "PRON-0226",
+    "topicSerial": 226,
+    "topic": "Pronoun",
+    "question": "John's car runs better than—",
+    "options": [
+      "Mary’s brother",
+      "Mary",
+      "Mary’s",
+      "her brother"
+    ]
+  },
+  {
+    "id": 831,
+    "serial": "PRON-0227",
+    "topicSerial": 227,
+    "topic": "Pronoun",
+    "question": "A baby learns the meaning of words as — are spoken by others and later uses — in sentences.",
+    "options": [
+      "their — they",
+      "they — them",
+      "they — themselves",
+      "it — them"
+    ]
+  },
+  {
+    "id": 832,
+    "serial": "PRON-0228",
+    "topicSerial": 228,
+    "topic": "Pronoun",
+    "question": "One should respect — parents.",
+    "options": [
+      "his",
+      "their",
+      "one’s",
+      "ones"
+    ]
+  },
+  {
+    "id": 833,
+    "serial": "PRON-0229",
+    "topicSerial": 229,
+    "topic": "Pronoun",
+    "question": "Find the correct sentence.",
+    "options": [
+      "It is none of your business",
+      "It is no one your business",
+      "It is not one your business",
+      "It is not any your business"
+    ]
+  },
+  {
+    "id": 834,
+    "serial": "PRON-0230",
+    "topicSerial": 230,
+    "topic": "Pronoun",
+    "question": "Which one is correct?",
+    "options": [
+      "The rice of Dinajpur is better than that of Dhaka",
+      "The rice of Dinajpur is better than Dhaka",
+      "The rice of Dinajpur are better than Dhaka",
+      "Dinajpur's rice is better than Dhaka"
+    ]
+  },
+  {
+    "id": 835,
+    "serial": "PRON-0231",
+    "topicSerial": 231,
+    "topic": "Pronoun",
+    "question": "The country is about to go bilingual, with two official languages, but — of them is English.",
+    "options": [
+      "Both",
+      "None",
+      "No",
+      "Neither"
+    ]
+  },
+  {
+    "id": 836,
+    "serial": "PRON-0232",
+    "topicSerial": 232,
+    "topic": "Pronoun",
+    "question": "Rahim found a laptop in the classroom, but could not determine — it belonged to.",
+    "options": [
+      "who",
+      "whose",
+      "who's",
+      "who is"
+    ]
+  },
+  {
+    "id": 837,
+    "serial": "PRON-0233",
+    "topicSerial": 233,
+    "topic": "Pronoun",
+    "question": "They asked us, Hamid and — whether we thought that the statistics has been presented fairly and accurately.",
+    "options": [
+      "I",
+      "me",
+      "my",
+      "mine"
+    ]
+  },
+  {
+    "id": 838,
+    "serial": "PRON-0234",
+    "topicSerial": 234,
+    "topic": "Pronoun",
+    "question": "Fill in the gap: Tell me — told you about it.",
+    "options": [
+      "Whom",
+      "Who",
+      "Whose",
+      "That"
+    ]
+  },
+  {
+    "id": 839,
+    "serial": "PRON-0235",
+    "topicSerial": 235,
+    "topic": "Pronoun",
+    "question": "Identify the correct syntax-",
+    "options": [
+      "You, he and I",
+      "He, you and I",
+      "I, you and he",
+      "None"
+    ]
+  },
+  {
+    "id": 840,
+    "serial": "PRON-0236",
+    "topicSerial": 236,
+    "topic": "Pronoun",
+    "question": "I asked you —— of these shoes you think would go with my outfit.",
+    "options": [
+      "whose",
+      "who",
+      "which",
+      "that"
+    ]
+  },
+  {
+    "id": 841,
+    "serial": "PRON-0237",
+    "topicSerial": 237,
+    "topic": "Pronoun",
+    "question": "I didn't buy — in the end.",
+    "options": [
+      "nothing",
+      "something",
+      "everybody",
+      "anything"
+    ]
+  },
+  {
+    "id": 842,
+    "serial": "PRON-0238",
+    "topicSerial": 238,
+    "topic": "Pronoun",
+    "question": "A laptop of — has been lost.",
+    "options": [
+      "my",
+      "mine",
+      "me",
+      "I"
+    ]
+  },
+  {
+    "id": 843,
+    "serial": "PRON-0239",
+    "topicSerial": 239,
+    "topic": "Pronoun",
+    "question": "I could not buy anything because — of the shop was open.",
+    "options": [
+      "all",
+      "no one",
+      "none",
+      "nothing"
+    ]
+  },
+  {
+    "id": 844,
+    "serial": "PRON-0240",
+    "topicSerial": 240,
+    "topic": "Pronoun",
+    "question": "She was so fastidious that — of the three houses were to her liking.",
+    "options": [
+      "neither",
+      "either",
+      "none",
+      "no one"
+    ]
+  },
+  {
+    "id": 845,
+    "serial": "PRON-0241",
+    "topicSerial": 241,
+    "topic": "Pronoun",
+    "question": "The red coat belonged to him but the brown one was —.",
+    "options": [
+      "my",
+      "me",
+      "mine",
+      "mines"
+    ]
+  },
+  {
+    "id": 846,
+    "serial": "PRON-0242",
+    "topicSerial": 242,
+    "topic": "Pronoun",
+    "question": "Manzur with — I work, helped me.",
+    "options": [
+      "who",
+      "which",
+      "that",
+      "whom"
+    ]
+  }
+]

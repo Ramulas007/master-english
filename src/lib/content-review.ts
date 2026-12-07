@@ -10,6 +10,9 @@ export interface ReviewRecord {
   explanation: string;
   status: ReviewStatus;
   confidence: number;
+  revision?: number;
+  updatedAt?: string;
+  reviewedBy?: string;
   source: {
     file: string;
     page: number;

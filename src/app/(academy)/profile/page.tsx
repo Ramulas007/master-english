@@ -14,26 +14,34 @@ import {
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { getStoredProfile } from '@/lib/store';
+import { getStoredProfile, isDemoStudent } from '@/lib/store';
 import { getAuthenticatedUser, logoutUser } from '@/lib/auth';
 import { getExamConfig } from '@/lib/exam-catalog';
 import { getHumanPlanFeatures } from '@/lib/entitlements';
+import { useHasHydrated } from '@/lib/use-hydrated';
 
 export default function ProfilePage() {
+  const isHydrated = useHasHydrated();
   const [profile] = React.useState(getStoredProfile);
   const [user] = React.useState(getAuthenticatedUser);
+  const [logoutError, setLogoutError] = React.useState<string | null>(null);
+  const demoAccount = isDemoStudent();
 
   const primaryExam = React.useMemo(() => {
     if (user?.primaryExamGoalId) {
       return getExamConfig(user.primaryExamGoalId);
     }
-    return getExamConfig('du_admission_kha');
+    return null;
   }, [user]);
 
   const planFeatures = React.useMemo(() => {
     const plan = user?.subscriptionPlan || 'academy';
     return getHumanPlanFeatures(plan);
   }, [user]);
+
+  if (!isHydrated) {
+    return <div className="mx-auto max-w-4xl px-4 py-10 text-center text-sm text-muted-foreground">Loading your profile...</div>;
+  }
 
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6 sm:space-y-8">
@@ -48,15 +56,35 @@ export default function ProfilePage() {
           </h1>
         </div>
 
+        {demoAccount && (
+          <p className="rounded-lg border border-amber-500/20 bg-amber-500/10 p-3 text-xs font-medium text-amber-800 dark:text-amber-300">
+            Demo account: profile totals and starting learning records include sample values.
+          </p>
+        )}
+
         <Button
           variant="outline"
-          onClick={logoutUser}
+          onClick={async () => {
+            setLogoutError(null);
+            try {
+              await logoutUser();
+            } catch (error) {
+              console.error('Unable to sign out.', error);
+              setLogoutError(error instanceof Error ? error.message : 'Unable to sign out. Please try again.');
+            }
+          }}
           className="text-destructive hover:bg-destructive/10 border-destructive/30 font-bold gap-2 self-start sm:self-auto cursor-pointer"
         >
           <LogOut className="h-4 w-4" />
           <span>Log Out</span>
         </Button>
       </div>
+
+      {logoutError && (
+        <p role="alert" className="rounded-lg border border-destructive/30 bg-destructive/10 p-3 text-sm text-destructive">
+          {logoutError}
+        </p>
+      )}
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {/* Left Column: Account Info & Target Goal */}
@@ -110,11 +138,13 @@ export default function ProfilePage() {
               <div className="flex items-center gap-2">
                 <Target className="h-4 w-4 text-primary shrink-0" />
                 <p className="text-sm font-bold text-foreground leading-tight">
-                  {primaryExam.name}
+                  {primaryExam?.name || 'No target exam selected'}
                 </p>
               </div>
-              <p className="text-xs text-muted-foreground pl-6">
-                Target: 75% Score · Negative Mark: -{primaryExam.negativeMarking}
+              <p className="pl-6 text-xs text-muted-foreground">
+                {user?.targetExamDate ? `Target date: ${user.targetExamDate}` : 'No target date set'}
+                {user?.dailyStudyMinutes ? ` · ${user.dailyStudyMinutes} minutes per day` : ''}
+                {user?.selfReportedLevel ? ` · ${user.selfReportedLevel} self-assessment` : ''}
               </p>
             </div>
 
@@ -206,7 +236,7 @@ export default function ProfilePage() {
               <span>Academic Data Privacy & Security</span>
             </div>
             <p className="text-xs text-muted-foreground leading-relaxed">
-              Your response latencies, error classifications, and confidence vectors are processed exclusively to optimize your spaced repetition schedule and diagnostic readiness forecasts. Review our{' '}
+              This prototype stores learning progress in this browser under your account, and does not sync it across devices. Older browser data that was not linked to an account is not imported because its owner cannot be verified. Review our{' '}
               <Link href="/privacy" className="text-primary underline hover:text-primary/80">
                 Privacy Policy
               </Link>{' '}

@@ -1,0 +1,418 @@
+[
+  {
+    "id": 4446,
+    "serial": "ID-TENSE-0001",
+    "topicSerial": 1,
+    "topic": "Identification of Tense",
+    "question": "Tense means —",
+    "options": [
+      "Action",
+      "Speed",
+      "Time",
+      "Verb"
+    ]
+  },
+  {
+    "id": 4447,
+    "serial": "ID-TENSE-0002",
+    "topicSerial": 2,
+    "topic": "Identification of Tense",
+    "question": "The tense of a verb is mainly related to: The tense of a verb is related to: [RU 07-08, 09-10, IU C 09-10, JU (D, D3) 13-14]",
+    "options": [
+      "time",
+      "person",
+      "place",
+      "degree"
+    ]
+  },
+  {
+    "id": 4448,
+    "serial": "ID-TENSE-0003",
+    "topicSerial": 3,
+    "topic": "Identification of Tense",
+    "question": "The ‘Present Indefinite Tense’ denotes ----.",
+    "options": [
+      "An action in the present time, habitual or eternal",
+      "An action is continued for a time in present",
+      "An action has already been finished at present",
+      "None of them"
+    ]
+  },
+  {
+    "id": 4449,
+    "serial": "ID-TENSE-0004",
+    "topicSerial": 4,
+    "topic": "Identification of Tense",
+    "question": "Habitual fact is expressed only in-",
+    "options": [
+      "present perfect tense",
+      "present indefinite tense",
+      "past perfect tense",
+      "past indefinite tense"
+    ]
+  },
+  {
+    "id": 4450,
+    "serial": "ID-TENSE-0005",
+    "topicSerial": 5,
+    "topic": "Identification of Tense",
+    "question": "Which of the following is an example of active and present indefinite tense?",
+    "options": [
+      "He is writing a letter",
+      "I have invited them",
+      "He has done the work",
+      "Floods destroy crops"
+    ]
+  },
+  {
+    "id": 4451,
+    "serial": "ID-TENSE-0006",
+    "topicSerial": 6,
+    "topic": "Identification of Tense",
+    "question": "Find out the tense of the following sentence: Let it be done.",
+    "options": [
+      "Present indefinite",
+      "Past indefinite",
+      "Present perfect",
+      "Past perfect"
+    ]
+  },
+  {
+    "id": 4452,
+    "serial": "ID-TENSE-0007",
+    "topicSerial": 7,
+    "topic": "Identification of Tense",
+    "question": "The example of present progressive is ---",
+    "options": [
+      "Walking is a good exercise",
+      "He was reading a book",
+      "You have had your meal",
+      "They are gossiping"
+    ]
+  },
+  {
+    "id": 4453,
+    "serial": "ID-TENSE-0008",
+    "topicSerial": 8,
+    "topic": "Identification of Tense",
+    "question": "Find out the tense of the sentence: It is interesting.",
+    "options": [
+      "Present indefinite",
+      "Present continuous",
+      "Present perfect",
+      "None of them"
+    ]
+  },
+  {
+    "id": 4454,
+    "serial": "ID-TENSE-0009",
+    "topicSerial": 9,
+    "topic": "Identification of Tense",
+    "question": "Which of the sentence the future, even the verb is not future tense?",
+    "options": [
+      "Maria is banana",
+      "John is flying for Germany next week",
+      "He is probably watching TV",
+      "She has gone for some shopping"
+    ]
+  },
+  {
+    "id": 4455,
+    "serial": "ID-TENSE-0010",
+    "topicSerial": 10,
+    "topic": "Identification of Tense",
+    "question": "Which one is present continuous tense?",
+    "options": [
+      "I read",
+      "I am reading",
+      "I have read",
+      "I had read"
+    ]
+  },
+  {
+    "id": 4456,
+    "serial": "ID-TENSE-0011",
+    "topicSerial": 11,
+    "topic": "Identification of Tense",
+    "question": "Which one is present perfect tense?",
+    "options": [
+      "I am walking",
+      "I have been walking",
+      "I was walking",
+      "I have walked"
+    ]
+  },
+  {
+    "id": 4457,
+    "serial": "ID-TENSE-0012",
+    "topicSerial": 12,
+    "topic": "Identification of Tense",
+    "question": "কোনটি present perfect tense এর উদাহরণ?",
+    "options": [
+      "I have had the news",
+      "I have the news",
+      "I shall have the news",
+      "I had the news"
+    ]
+  },
+  {
+    "id": 4458,
+    "serial": "ID-TENSE-0013",
+    "topicSerial": 13,
+    "topic": "Identification of Tense",
+    "question": "Which one is present perfect tense?",
+    "options": [
+      "I am reading",
+      "I have read",
+      "I read",
+      "I have been reading"
+    ]
+  },
+  {
+    "id": 4459,
+    "serial": "ID-TENSE-0014",
+    "topicSerial": 14,
+    "topic": "Identification of Tense",
+    "question": "Change the following sentence into present perfect. I do the sum.",
+    "options": [
+      "I have done the sum",
+      "I was doing the sum",
+      "The sum was done by me",
+      "I did the sum"
+    ]
+  },
+  {
+    "id": 4460,
+    "serial": "ID-TENSE-0015",
+    "topicSerial": 15,
+    "topic": "Identification of Tense",
+    "question": "The tense of verb in the sentence ‘She has broken the pot.’ is:",
+    "options": [
+      "Past indefinite",
+      "Past continuous",
+      "Present indefinite",
+      "Present perfect"
+    ]
+  },
+  {
+    "id": 4461,
+    "serial": "ID-TENSE-0016",
+    "topicSerial": 16,
+    "topic": "Identification of Tense",
+    "question": "‘She has been reading the book since morning.’ This is an example of-",
+    "options": [
+      "past perfect tense",
+      "present continuous tense",
+      "present perfect tense",
+      "present perfect continuous tense"
+    ]
+  },
+  {
+    "id": 4462,
+    "serial": "ID-TENSE-0017",
+    "topicSerial": 17,
+    "topic": "Identification of Tense",
+    "question": "‘It has been raining hard all day.’ This is an example of-",
+    "options": [
+      "present indefinite tense",
+      "present perfect continuous tense",
+      "present continuous tense",
+      "present perfect tense"
+    ]
+  },
+  {
+    "id": 4463,
+    "serial": "ID-TENSE-0018",
+    "topicSerial": 18,
+    "topic": "Identification of Tense",
+    "question": "‘He has been studying in the same class for two years’ Identify the tense:",
+    "options": [
+      "Present perfect tense",
+      "Past perfect tense",
+      "Present perfect continuous tense",
+      "Present continuous tense"
+    ]
+  },
+  {
+    "id": 4464,
+    "serial": "ID-TENSE-0019",
+    "topicSerial": 19,
+    "topic": "Identification of Tense",
+    "question": "‘Past Indefinite Tense’ means ----.",
+    "options": [
+      "To express an action just finished",
+      "A single act in the past",
+      "An action was being done in the past",
+      "An action completed before another past action"
+    ]
+  },
+  {
+    "id": 4465,
+    "serial": "ID-TENSE-0020",
+    "topicSerial": 20,
+    "topic": "Identification of Tense",
+    "question": "I read an interesting book few days ago. (Identify the tense)",
+    "options": [
+      "Present indefinite",
+      "Present perfect",
+      "Past indefinite",
+      "Past perfect"
+    ]
+  },
+  {
+    "id": 4466,
+    "serial": "ID-TENSE-0021",
+    "topicSerial": 21,
+    "topic": "Identification of Tense",
+    "question": "Which sentence is in past indefinite tense?",
+    "options": [
+      "Tomal has played football",
+      "Salam had a house",
+      "Boys were playing",
+      "It has rained"
+    ]
+  },
+  {
+    "id": 4467,
+    "serial": "ID-TENSE-0022",
+    "topicSerial": 22,
+    "topic": "Identification of Tense",
+    "question": "Which of the following is in past indefinite tense?",
+    "options": [
+      "Raihan was sleeping",
+      "It was raining",
+      "It has been raining",
+      "Shohail had car"
+    ]
+  },
+  {
+    "id": 4468,
+    "serial": "ID-TENSE-0023",
+    "topicSerial": 23,
+    "topic": "Identification of Tense",
+    "question": "‘They were disturbing us’ is an example of- I was reading a novel.",
+    "options": [
+      "present continuous tense",
+      "past perfect tense",
+      "past continuous tense",
+      "past indefinite tense"
+    ]
+  },
+  {
+    "id": 4469,
+    "serial": "ID-TENSE-0024",
+    "topicSerial": 24,
+    "topic": "Identification of Tense",
+    "question": "‘The Past Continuous Tense’ means ----.",
+    "options": [
+      "An action was being done in the past",
+      "A single act in the past",
+      "Action has been going on for something",
+      "An action just finished"
+    ]
+  },
+  {
+    "id": 4470,
+    "serial": "ID-TENSE-0025",
+    "topicSerial": 25,
+    "topic": "Identification of Tense",
+    "question": "The construction of past perfect follows -",
+    "options": [
+      "I have spoken",
+      "He has eaten",
+      "I have gone",
+      "He had spoken the truth"
+    ]
+  },
+  {
+    "id": 4471,
+    "serial": "ID-TENSE-0026",
+    "topicSerial": 26,
+    "topic": "Identification of Tense",
+    "question": "The patient had died before the doctor came. কোন tense এর উদাহরণ?",
+    "options": [
+      "Past and present",
+      "Present prefect",
+      "Past perfect",
+      "Past perfect continuous"
+    ]
+  },
+  {
+    "id": 4472,
+    "serial": "ID-TENSE-0027",
+    "topicSerial": 27,
+    "topic": "Identification of Tense",
+    "question": "‘The patient had died’ Which form of tense does the sentence represent?",
+    "options": [
+      "Present perfect",
+      "Past indefinite",
+      "Past perfect",
+      "Future perfect"
+    ]
+  },
+  {
+    "id": 4473,
+    "serial": "ID-TENSE-0028",
+    "topicSerial": 28,
+    "topic": "Identification of Tense",
+    "question": "Past perfect Continuous form of ‘I eat’ is-",
+    "options": [
+      "I have eaten",
+      "I am eating",
+      "I had been eating",
+      "I shall be eating"
+    ]
+  },
+  {
+    "id": 4474,
+    "serial": "ID-TENSE-0029",
+    "topicSerial": 29,
+    "topic": "Identification of Tense",
+    "question": "‘I shall be eating ’ is an example of — tense.",
+    "options": [
+      "Future perfect",
+      "Future continuous",
+      "Future indefinite",
+      "None of these"
+    ]
+  },
+  {
+    "id": 4475,
+    "serial": "ID-TENSE-0030",
+    "topicSerial": 30,
+    "topic": "Identification of Tense",
+    "question": "আমি বইটি পড়িতে থাকব। বাক্যটির ইংরেজি হবে-",
+    "options": [
+      "I shall reading the book",
+      "I can be reading the book",
+      "I shall be reading the book",
+      "I should reading the book"
+    ]
+  },
+  {
+    "id": 4476,
+    "serial": "ID-TENSE-0031",
+    "topicSerial": 31,
+    "topic": "Identification of Tense",
+    "question": "He will have gone home. Choose the correct form of tense.",
+    "options": [
+      "future perfect tense",
+      "future indefinite",
+      "future continuous",
+      "future perfect continuous"
+    ]
+  },
+  {
+    "id": 4477,
+    "serial": "ID-TENSE-0032",
+    "topicSerial": 32,
+    "topic": "Identification of Tense",
+    "question": "Choose the Future Perfect Continuous tense of the verb ‘Do’ (Third person, plural number)",
+    "options": [
+      "They will have been doing",
+      "They will be doing",
+      "They will have done",
+      "They will have to be doing"
+    ]
+  }
+]

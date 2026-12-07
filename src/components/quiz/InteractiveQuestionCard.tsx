@@ -25,6 +25,8 @@ interface InteractiveQuestionCardProps {
   questionNumber?: number;
   totalQuestions?: number;
   onNext?: () => void;
+  onAnswered?: (result: { questionId: string; selectedOptionId: string; isCorrect: boolean }) => void;
+  initialAnswer?: { selectedOptionId: string; isCorrect: boolean };
   showNextButton?: boolean;
 }
 
@@ -33,11 +35,13 @@ export function InteractiveQuestionCard({
   questionNumber,
   totalQuestions,
   onNext,
+  onAnswered,
+  initialAnswer,
   showNextButton = true,
 }: InteractiveQuestionCardProps) {
-  const [selectedOptionId, setSelectedOptionId] = React.useState<string | null>(null);
+  const [selectedOptionId, setSelectedOptionId] = React.useState<string | null>(initialAnswer?.selectedOptionId || null);
   const [confidence, setConfidence] = React.useState<ConfidenceLevel>('sure');
-  const [isAnswerChecked, setIsAnswerChecked] = React.useState(false);
+  const [isAnswerChecked, setIsAnswerChecked] = React.useState(!!initialAnswer);
   const [isSaved, setIsSaved] = React.useState(false);
   const [showBengali, setShowBengali] = React.useState(false);
   const [ruleModalOpen, setRuleModalOpen] = React.useState(false);
@@ -52,8 +56,8 @@ export function InteractiveQuestionCard({
   const [prevQuestionId, setPrevQuestionId] = React.useState(question.id);
   if (prevQuestionId !== question.id) {
     setPrevQuestionId(question.id);
-    setSelectedOptionId(null);
-    setIsAnswerChecked(false);
+    setSelectedOptionId(initialAnswer?.selectedOptionId || null);
+    setIsAnswerChecked(!!initialAnswer);
     setShowBengali(false);
     setCalibrationResult(null);
     setActiveTierTab('simple');
@@ -84,6 +88,7 @@ export function InteractiveQuestionCard({
       confidence,
     });
     setCalibrationResult(result);
+    onAnswered?.({ questionId: question.id, selectedOptionId, isCorrect });
 
     if (isCorrect) {
       try {

@@ -1,0 +1,457 @@
+[
+  {
+    "id": 6643,
+    "serial": "INV-0001",
+    "topicSerial": 1,
+    "topic": "Inversion of Verb",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "What do you prefer most?",
+      "What do you prefer?",
+      "What do you prefer more?",
+      "What do you prefer best?"
+    ]
+  },
+  {
+    "id": 6644,
+    "serial": "INV-0002",
+    "topicSerial": 2,
+    "topic": "Inversion of Verb",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Repeat it again",
+      "Repeat it",
+      "Repeat it again and again",
+      "Repeat it once again"
+    ]
+  },
+  {
+    "id": 6645,
+    "serial": "INV-0003",
+    "topicSerial": 3,
+    "topic": "Inversion of Verb",
+    "question": "Do not repeat the mistake ----. [100 (8) 05.96)]",
+    "options": [
+      "once again",
+      "again",
+      "against",
+      "no word or phrase needed"
+    ]
+  },
+  {
+    "id": 6646,
+    "serial": "INV-0004",
+    "topicSerial": 4,
+    "topic": "Inversion of Verb",
+    "question": "Select the correct sentence. [ATEO-05, CU 09-10, RU 09-10, (A7) 12-13, JKKNIU 16-17]",
+    "options": [
+      "This is a fact",
+      "This are fact",
+      "This is fact",
+      "This is a true fact"
+    ]
+  },
+  {
+    "id": 6647,
+    "serial": "INV-0005",
+    "topicSerial": 5,
+    "topic": "Inversion of Verb",
+    "question": "He tried _ to win the prize.",
+    "options": [
+      "heart and soul",
+      "with heart and soul",
+      "on heart and soul",
+      "about heart and soul"
+    ]
+  },
+  {
+    "id": 6648,
+    "serial": "INV-0006",
+    "topicSerial": 6,
+    "topic": "Inversion of Verb",
+    "question": "Which is the correct sentence with ‘bag and baggage’? তল্পিতল্পাসহ/মালপত্রসহ স্থানটি ত্যাগ করছে",
+    "options": [
+      "He leaves the place bag and baggage",
+      "He leaves the place with bag and baggage",
+      "He leaves the place for bag and baggage",
+      "He leaves for bag and baggage"
+    ]
+  },
+  {
+    "id": 6649,
+    "serial": "INV-0007",
+    "topicSerial": 7,
+    "topic": "Inversion of Verb",
+    "question": "Never — heard of such a thing.",
+    "options": [
+      "I have",
+      "have I",
+      "I did",
+      "did I"
+    ]
+  },
+  {
+    "id": 6650,
+    "serial": "INV-0008",
+    "topicSerial": 8,
+    "topic": "Inversion of Verb",
+    "question": "Rarely —— anyone using typewriters now-a-days.",
+    "options": [
+      "you see",
+      "will you see",
+      "you will see",
+      "you have seen"
+    ]
+  },
+  {
+    "id": 6651,
+    "serial": "INV-0009",
+    "topicSerial": 9,
+    "topic": "Inversion of Verb",
+    "question": "Rarely — seen from water.",
+    "options": [
+      "spotted frogs",
+      "spotted frogs have",
+      "have spotted frogs",
+      "are spotted frogs"
+    ]
+  },
+  {
+    "id": 6652,
+    "serial": "INV-0010",
+    "topicSerial": 10,
+    "topic": "Inversion of Verb",
+    "question": "— stay in that hotel.",
+    "options": [
+      "Never again will they",
+      "Never again they will",
+      "Again never they will",
+      "Again they will never"
+    ]
+  },
+  {
+    "id": 6653,
+    "serial": "INV-0011",
+    "topicSerial": 11,
+    "topic": "Inversion of Verb",
+    "question": "— received law degrees as today.",
+    "options": [
+      "Never so many women have",
+      "Never have so many women",
+      "The women aren’t ever",
+      "Women who have never"
+    ]
+  },
+  {
+    "id": 6654,
+    "serial": "INV-0012",
+    "topicSerial": 12,
+    "topic": "Inversion of Verb",
+    "question": ".........so many people been out of work as today.",
+    "options": [
+      "More than ever before",
+      "Never before have",
+      "In the past, there never have",
+      "Formerly, there never were"
+    ]
+  },
+  {
+    "id": 6655,
+    "serial": "INV-0013",
+    "topicSerial": 13,
+    "topic": "Inversion of Verb",
+    "question": "— received MBA degrees as today.",
+    "options": [
+      "Never so many students have",
+      "Never have so many students",
+      "The students aren’t ever",
+      "Students who have never"
+    ]
+  },
+  {
+    "id": 6656,
+    "serial": "INV-0014",
+    "topicSerial": 14,
+    "topic": "Inversion of Verb",
+    "question": "‘Never before has any student scored so high in the test as she did this year.’ means—",
+    "options": [
+      "She always scored high marks",
+      "Other students scored higher than her",
+      "She scored more than some student",
+      "She scored the highest among all the test-takers"
+    ]
+  },
+  {
+    "id": 6657,
+    "serial": "INV-0015",
+    "topicSerial": 15,
+    "topic": "Inversion of Verb",
+    "question": "Hardly — entered the office when he realized that he had forgotten his wallet.)!",
+    "options": [
+      "he had",
+      "he was",
+      "had he",
+      "did he"
+    ]
+  },
+  {
+    "id": 6658,
+    "serial": "INV-0016",
+    "topicSerial": 16,
+    "topic": "Inversion of Verb",
+    "question": "Never before —— in an earnest attempt to resolve their differences. -",
+    "options": [
+      "have the leaders of the country met",
+      "the leaders of the country have met",
+      "met the leaders of the country",
+      "the leaders of the country had met"
+    ]
+  },
+  {
+    "id": 6659,
+    "serial": "INV-0017",
+    "topicSerial": 17,
+    "topic": "Inversion of Verb",
+    "question": "— are the juice and pulp of the grape useful, but various products are made from the skins and seeds.",
+    "options": [
+      "Not that they",
+      "They never",
+      "Neither",
+      "Not only"
+    ]
+  },
+  {
+    "id": 6660,
+    "serial": "INV-0018",
+    "topicSerial": 18,
+    "topic": "Inversion of Verb",
+    "question": "Not only — among the largest animals that ever lived, but they also among the most intelligent.",
+    "options": [
+      "are whales",
+      "whales",
+      "some whales",
+      "they are whales"
+    ]
+  },
+  {
+    "id": 6661,
+    "serial": "INV-0019",
+    "topicSerial": 19,
+    "topic": "Inversion of Verb",
+    "question": "————, but also it filters out harmful sun rays.",
+    "options": [
+      "The atmosphere gives us air to breathe",
+      "Not only the atmosphere gives us air to breathe",
+      "The atmosphere which gives us air to breathe",
+      "Not only does the atmosphere give us air to breathe"
+    ]
+  },
+  {
+    "id": 6662,
+    "serial": "INV-0020",
+    "topicSerial": 20,
+    "topic": "Inversion of Verb",
+    "question": "\"Not once has our neighbour invited us into his house.\" means- [32nd BCS]",
+    "options": [
+      "Our neighbour has invited us into his house not once but many times",
+      "Our neighbour has never invited us into his house",
+      "Occasionally our neighbour has invited us into his house",
+      "Our neighbour has not always invited us into his house"
+    ]
+  },
+  {
+    "id": 6663,
+    "serial": "INV-0021",
+    "topicSerial": 21,
+    "topic": "Inversion of Verb",
+    "question": "Not until the Triassic Period-",
+    "options": [
+      "the first primitive mammals did develop",
+      "did the first primitive mammals develop",
+      "did develop the first primitive mammals",
+      "the first primitive mammals develop"
+    ]
+  },
+  {
+    "id": 6664,
+    "serial": "INV-0022",
+    "topicSerial": 22,
+    "topic": "Inversion of Verb",
+    "question": "Only by chance — that she had been stealing from us.",
+    "options": [
+      "did I discover",
+      "I discovered",
+      "discovered",
+      "ought I to discover"
+    ]
+  },
+  {
+    "id": 6665,
+    "serial": "INV-0023",
+    "topicSerial": 23,
+    "topic": "Inversion of Verb",
+    "question": "— will Mr. Millon be able to regain control over the company. — will Mr. Forbes be able to regain control over the company.",
+    "options": [
+      "With hard only work",
+      "In spite of his hard work",
+      "Only if he works hardly",
+      "Only with hard work"
+    ]
+  },
+  {
+    "id": 6666,
+    "serial": "INV-0024",
+    "topicSerial": 24,
+    "topic": "Inversion of Verb",
+    "question": "— did Arthur realize that there was danger.",
+    "options": [
+      "Upon entering the store",
+      "When he entered the store",
+      "After he had entered the store",
+      "Only after entering the store"
+    ]
+  },
+  {
+    "id": 6667,
+    "serial": "INV-0025",
+    "topicSerial": 25,
+    "topic": "Inversion of Verb",
+    "question": "Only after watering the saplings -----------,",
+    "options": [
+      "Mina could have a magnificent garden",
+      "Could Mina had a magnificent garden",
+      "Mina could had a magnificent garden",
+      "could Mina have a magnificent garden"
+    ]
+  },
+  {
+    "id": 6668,
+    "serial": "INV-0026",
+    "topicSerial": 26,
+    "topic": "Inversion of Verb",
+    "question": "Only after doing M.B.A. -----------,",
+    "options": [
+      "didn’t Mina qualify for the BCS Exam",
+      "did Mina qualify for the BCS Exam",
+      "had Mina qualify for the BCS Exam",
+      "Mina qualified for the BCS Exam"
+    ]
+  },
+  {
+    "id": 6669,
+    "serial": "INV-0027",
+    "topicSerial": 27,
+    "topic": "Inversion of Verb",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Only rarely an accident has occurred",
+      "Only rarely an accident has occur",
+      "Only rarely has an accident occurred",
+      "Only rarely an accident had occurred"
+    ]
+  },
+  {
+    "id": 6670,
+    "serial": "INV-0028",
+    "topicSerial": 28,
+    "topic": "Inversion of Verb",
+    "question": "In no way ———.",
+    "options": [
+      "we can justify militancy",
+      "we cannot justify militancy",
+      "can we justified militancy",
+      "can we justify militancy"
+    ]
+  },
+  {
+    "id": 6671,
+    "serial": "INV-0029",
+    "topicSerial": 29,
+    "topic": "Inversion of Verb",
+    "question": "— no circumstances should you leave your luggage unattended.",
+    "options": [
+      "Under",
+      "At",
+      "On",
+      "Over"
+    ]
+  },
+  {
+    "id": 6672,
+    "serial": "INV-0030",
+    "topicSerial": 30,
+    "topic": "Inversion of Verb",
+    "question": "So quickly — he reached home on time.",
+    "options": [
+      "he ran as",
+      "he ran that",
+      "did he run that",
+      "would he run that"
+    ]
+  },
+  {
+    "id": 6673,
+    "serial": "INV-0031",
+    "topicSerial": 31,
+    "topic": "Inversion of Verb",
+    "question": "——— that Nowin was able to retire early.",
+    "options": [
+      "So profitable her investment",
+      "So profitable her investment was",
+      "So profitable was her investment",
+      "her investment so profiting"
+    ]
+  },
+  {
+    "id": 6674,
+    "serial": "INV-0032",
+    "topicSerial": 32,
+    "topic": "Inversion of Verb",
+    "question": "So complicated ------ that consumers who use a product are seldom aware of where all its components come from.",
+    "options": [
+      "today trade is international",
+      "today international trade is",
+      "is international trade today",
+      "international trade is today"
+    ]
+  },
+  {
+    "id": 6675,
+    "serial": "INV-0033",
+    "topicSerial": 33,
+    "topic": "Inversion of Verb",
+    "question": "Not until a monkey is several years old, — to exhibit signs of independence from its mother.",
+    "options": [
+      "it begins",
+      "does it begin",
+      "and begin",
+      "beginning"
+    ]
+  },
+  {
+    "id": 6676,
+    "serial": "INV-0034",
+    "topicSerial": 34,
+    "topic": "Inversion of Verb",
+    "question": "Not until a student has mastered algebra, --- the principles of geometry, trigonometry and physics.",
+    "options": [
+      "he can begin to understand",
+      "can he begin to understand",
+      "he begins to understand",
+      "begins to understand"
+    ]
+  },
+  {
+    "id": 6677,
+    "serial": "INV-0035",
+    "topicSerial": 35,
+    "topic": "Inversion of Verb",
+    "question": "Only after food has been dried or canned ----",
+    "options": [
+      "that it should be stored for later consumption",
+      "should be stored for later consumption",
+      "should it be stored for later consumption",
+      "it should be stored for later consumption"
+    ]
+  }
+]

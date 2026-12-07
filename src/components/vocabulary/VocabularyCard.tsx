@@ -10,15 +10,17 @@ import { toggleSaveWord } from '@/lib/store';
 interface VocabularyCardProps {
   item: VocabularyItem;
   isSavedInitial?: boolean;
+  onSavedChange?: (wordId: string, isSaved: boolean) => void;
 }
 
-export function VocabularyCard({ item, isSavedInitial = false }: VocabularyCardProps) {
+export function VocabularyCard({ item, isSavedInitial = false, onSavedChange }: VocabularyCardProps) {
   const [isSaved, setIsSaved] = React.useState(isSavedInitial);
 
   const handleToggleSave = (e: React.MouseEvent) => {
     e.stopPropagation();
     const saved = toggleSaveWord(item.id);
     setIsSaved(saved);
+    onSavedChange?.(item.id, saved);
   };
 
   return (
@@ -47,6 +49,7 @@ export function VocabularyCard({ item, isSavedInitial = false }: VocabularyCardP
           </Badge>
 
           <button
+            type="button"
             onClick={handleToggleSave}
             className="h-10 w-10 flex items-center justify-center rounded-lg text-muted-foreground hover:text-foreground hover:bg-secondary transition-colors cursor-pointer"
             aria-label={isSaved ? `Remove ${item.word} from saved words` : `Save ${item.word}`}

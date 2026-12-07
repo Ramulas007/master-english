@@ -2,7 +2,7 @@
 
 import * as React from 'react';
 import { useRouter } from 'next/navigation';
-import { Search, BookOpen, HelpCircle, FileText, ArrowRight } from 'lucide-react';
+import { Search, BookOpen, HelpCircle, FileText, ArrowRight, Award } from 'lucide-react';
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { TOPICS, QUESTIONS, VOCABULARY } from '@/lib/mock-data';
 
@@ -48,7 +48,8 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
     );
   }, [trimmed]);
 
-  const totalResults = matchingTopics.length + matchingQuestions.length + matchingVocab.length;
+  const showExamResult = ['exam', 'mcq', 'question bank', 'mock test'].some((term) => trimmed.includes(term));
+  const totalResults = matchingTopics.length + matchingQuestions.length + matchingVocab.length + (showExamResult ? 1 : 0);
 
   const handleSelectTopic = (slug: string) => {
     onOpenChange(false);
@@ -77,7 +78,8 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
           <Search className="h-5 w-5 text-muted-foreground mr-3 shrink-0" />
           <input
             type="text"
-            placeholder="Search grammar, vocabulary, rules, questions..."
+            aria-label="Search lessons, practice questions, vocabulary, and exams"
+            placeholder="Search lessons, vocabulary, questions, or exams..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             className="w-full bg-transparent text-sm focus:outline-none placeholder:text-muted-foreground text-foreground"
@@ -85,6 +87,8 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
           />
           {query && (
             <button
+              type="button"
+              aria-label="Clear search"
               onClick={() => setQuery('')}
               className="text-xs text-muted-foreground hover:text-foreground font-medium px-1.5 py-0.5 rounded bg-secondary cursor-pointer"
             >
@@ -207,6 +211,33 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
                       </button>
                     ))}
                   </div>
+                </div>
+              )}
+
+              {showExamResult && (
+                <div className="space-y-2">
+                  <span className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block">
+                    Exams
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      onOpenChange(false);
+                      router.push('/exams');
+                    }}
+                    className="w-full text-left p-2.5 rounded-xl hover:bg-secondary/70 flex items-center justify-between group transition-colors"
+                  >
+                    <span className="flex items-center gap-3">
+                      <span className="h-8 w-8 rounded-lg bg-violet-500/10 text-violet-600 flex items-center justify-center">
+                        <Award className="h-4 w-4" />
+                      </span>
+                      <span>
+                        <span className="block text-sm font-bold text-foreground">Exam center and MCQ question bank</span>
+                        <span className="block text-xs text-muted-foreground">Choose a timed model test or build an MCQ mock test</span>
+                      </span>
+                    </span>
+                    <ArrowRight className="h-4 w-4 text-muted-foreground" />
+                  </button>
                 </div>
               )}
             </>

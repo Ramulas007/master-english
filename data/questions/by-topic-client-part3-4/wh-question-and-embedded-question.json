@@ -1,0 +1,977 @@
+[
+  {
+    "id": 7141,
+    "serial": "WHQ-0001",
+    "topicSerial": 1,
+    "topic": "WH Question & Embedded Question",
+    "question": "Choose the Correct tag question for the sentence. “It has been a long time since you?ve seen him, ---- ?” . :",
+    "options": [
+      "hasn’t it",
+      "isn’ tit",
+      "haven’t they",
+      "hasn’the"
+    ]
+  },
+  {
+    "id": 7142,
+    "serial": "WHQ-0002",
+    "topicSerial": 2,
+    "topic": "WH Question & Embedded Question",
+    "question": "i Which of the following constructions is not correct? .",
+    "options": [
+      "He is your brother, isn’t he?",
+      "Are you the new secretary, aren’t you?",
+      "Open the window, would you?",
+      "This is not a party, is it?"
+    ]
+  },
+  {
+    "id": 7143,
+    "serial": "WHQ-0003",
+    "topicSerial": 3,
+    "topic": "WH Question & Embedded Question",
+    "question": "Which of the following sentences is correct? —",
+    "options": [
+      "Why you have done this?",
+      "Why did you have done this?",
+      "Why have you done this?",
+      "Why you had done this?"
+    ]
+  },
+  {
+    "id": 7144,
+    "serial": "WHQ-0004",
+    "topicSerial": 4,
+    "topic": "WH Question & Embedded Question",
+    "question": "Choose the correct interrogative:",
+    "options": [
+      "Where you come from?",
+      "Where you came from?",
+      "Where do you come from?",
+      "Where from you come?"
+    ]
+  },
+  {
+    "id": 7145,
+    "serial": "WHQ-0005",
+    "topicSerial": 5,
+    "topic": "WH Question & Embedded Question",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "He asked me why did I go there",
+      "He asked me why have you gone there",
+      "He asked me why I had done it",
+      "He asked me why I had do it"
+    ]
+  },
+  {
+    "id": 7146,
+    "serial": "WHQ-0006",
+    "topicSerial": 6,
+    "topic": "WH Question & Embedded Question",
+    "question": "Why — done this? |",
+    "options": [
+      "you have",
+      "did you have",
+      "have you",
+      "you had"
+    ]
+  },
+  {
+    "id": 7147,
+    "serial": "WHQ-0007",
+    "topicSerial": 7,
+    "topic": "WH Question & Embedded Question",
+    "question": "Choose the correet sentence, (fife erst or cat",
+    "options": [
+      "Do you know where does he live?",
+      "Do you know where he lives?",
+      "Do you know where does he lives?",
+      "Do you know does he lives where?"
+    ]
+  },
+  {
+    "id": 7148,
+    "serial": "WHQ-0008",
+    "topicSerial": 8,
+    "topic": "WH Question & Embedded Question",
+    "question": "Select the correct sentence.",
+    "options": [
+      "Where have you born?",
+      "Where were you born?",
+      "Where had you born?",
+      "Where are you born?"
+    ]
+  },
+  {
+    "id": 7149,
+    "serial": "WHQ-0009",
+    "topicSerial": 9,
+    "topic": "WH Question & Embedded Question",
+    "question": "We don’t know how did the thief made an escape.",
+    "options": [
+      "how the thief did make",
+      "how the thief does make",
+      "how the thief made",
+      "how was the thief made"
+    ]
+  },
+  {
+    "id": 7150,
+    "serial": "WHQ-0010",
+    "topicSerial": 10,
+    "topic": "WH Question & Embedded Question",
+    "question": "Iwish you would tell me —.",
+    "options": [
+      "who is being lived next door",
+      "who does live next door",
+      "who lives next door",
+      "who was living next door"
+    ]
+  },
+  {
+    "id": 7151,
+    "serial": "WHQ-0011",
+    "topicSerial": 11,
+    "topic": "WH Question & Embedded Question",
+    "question": "| Would you please tell us —",
+    "options": [
+      "when the next bus comes",
+      "when comes the next bus",
+      "when does the next bus come",
+      "when the next bus does come ~~"
+    ]
+  },
+  {
+    "id": 7152,
+    "serial": "WHQ-0012",
+    "topicSerial": 12,
+    "topic": "WH Question & Embedded Question",
+    "question": "Why — angry with me yesterday? :",
+    "options": [
+      "were you",
+      "was you",
+      "you were",
+      "have you been"
+    ]
+  },
+  {
+    "id": 7153,
+    "serial": "WHQ-0013",
+    "topicSerial": 13,
+    "topic": "WH Question & Embedded Question",
+    "question": "- Do you know conn?",
+    "options": [
+      "who I am?",
+      "who",
+      "who] was?",
+      "who I shall"
+    ]
+  },
+  {
+    "id": 7154,
+    "serial": "WHQ-0014",
+    "topicSerial": 14,
+    "topic": "WH Question & Embedded Question",
+    "question": "Lasked him ----,",
+    "options": [
+      "what is his name",
+      "what was his name BonerT",
+      "what his name is",
+      "what his name was"
+    ]
+  },
+  {
+    "id": 7155,
+    "serial": "WHQ-0015",
+    "topicSerial": 15,
+    "topic": "WH Question & Embedded Question",
+    "question": "What you (to do) last night?",
+    "options": [
+      "What did you do last night?",
+      "What you did last night?",
+      "What had you done last night?",
+      "What have you done last night?"
+    ]
+  },
+  {
+    "id": 7156,
+    "serial": "WHQ-0016",
+    "topicSerial": 16,
+    "topic": "WH Question & Embedded Question",
+    "question": "Select the correct sentence.",
+    "options": [
+      "Do you know who are you talking to?",
+      "c= whom",
+      "Do you know whom you are talking to? who (informal)",
+      "Do you know you are talking to who? OIA Fat AT"
+    ]
+  },
+  {
+    "id": 7157,
+    "serial": "WHQ-0017",
+    "topicSerial": 17,
+    "topic": "WH Question & Embedded Question",
+    "question": "Nobody knows why ---- postponed until next week.",
+    "options": [
+      "the meeting",
+      "was the meeting",
+      "did the meeting",
+      "the meeting was"
+    ]
+  },
+  {
+    "id": 7158,
+    "serial": "WHQ-0018",
+    "topicSerial": 18,
+    "topic": "WH Question & Embedded Question",
+    "question": "Nobody knows why — postponed until next week.",
+    "options": [
+      "is the meeting",
+      "was the meeting | '",
+      "did the meeting",
+      "the meeting was"
+    ]
+  },
+  {
+    "id": 7159,
+    "serial": "WHQ-0019",
+    "topicSerial": 19,
+    "topic": "WH Question & Embedded Question",
+    "question": "When —- to her? a",
+    "options": [
+      "you talked",
+      "talked you",
+      "did you talk",
+      "did you talked"
+    ]
+  },
+  {
+    "id": 7160,
+    "serial": "WHQ-0020",
+    "topicSerial": 20,
+    "topic": "WH Question & Embedded Question",
+    "question": "Where —--? io de",
+    "options": [
+      "were you born",
+      "are you born WMA Hibs -o¢",
+      "have you been bom",
+      "did you born ieee Choose the correct"
+    ]
+  },
+  {
+    "id": 7161,
+    "serial": "WHQ-0021",
+    "topicSerial": 21,
+    "topic": "WH Question & Embedded Question",
+    "question": "Which of the following sentences is not correct?",
+    "options": [
+      "Where did he went?",
+      "What does he want?",
+      "What are they doing?",
+      "What do they do?"
+    ]
+  },
+  {
+    "id": 7162,
+    "serial": "WHQ-0022",
+    "topicSerial": 22,
+    "topic": "WH Question & Embedded Question",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Who belongs to the book? ~",
+      "Whom does the book belong?",
+      "To who the book belongs?",
+      "Who does the book belong to?"
+    ]
+  },
+  {
+    "id": 7163,
+    "serial": "WHQ-0023",
+    "topicSerial": 23,
+    "topic": "WH Question & Embedded Question",
+    "question": "Which.one is the sentence?",
+    "options": [
+      "What happened there?",
+      "What was happened there?",
+      "What did happen there?",
+      "Did anything happened there?"
+    ]
+  },
+  {
+    "id": 7164,
+    "serial": "WHQ-0024",
+    "topicSerial": 24,
+    "topic": "WH Question & Embedded Question",
+    "question": "What surprised me the most was how — and reacted exactly like you, said the banker tome",
+    "options": [
+      "Did he look",
+      "does he look",
+      "he looked",
+      "could he look"
+    ]
+  },
+  {
+    "id": 7165,
+    "serial": "WHQ-0025",
+    "topicSerial": 25,
+    "topic": "WH Question & Embedded Question",
+    "question": "Please let me know why — the class.",
+    "options": [
+      "you didn’t attend",
+      "didn’t you attend",
+      "you didn’t attend to",
+      "you didn’t go"
+    ]
+  },
+  {
+    "id": 7166,
+    "serial": "WHQ-0026",
+    "topicSerial": 26,
+    "topic": "WH Question & Embedded Question",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Whose does the house belong to?",
+      "To whom does the house belong to?",
+      "Who does the house belong to?",
+      "Who belongs to the house?"
+    ]
+  },
+  {
+    "id": 7167,
+    "serial": "WHQ-0027",
+    "topicSerial": 27,
+    "topic": "WH Question & Embedded Question",
+    "question": "Idon’t remember ------ -",
+    "options": [
+      "what is her name",
+      "her name is what",
+      "what her name is",
+      "is what her name"
+    ]
+  },
+  {
+    "id": 7168,
+    "serial": "WHQ-0028",
+    "topicSerial": 28,
+    "topic": "WH Question & Embedded Question",
+    "question": "When — here? Faq Area ST FAT AAC ACT?",
+    "options": [
+      "BJ have you get",
+      "did you get",
+      "you get",
+      "had you get"
+    ]
+  },
+  {
+    "id": 7169,
+    "serial": "WHQ-0029",
+    "topicSerial": 29,
+    "topic": "WH Question & Embedded Question",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "What you passed your BA examination?",
+      "Please tell me why have you come to me",
+      "What time did you go to bed last evening?",
+      "Why you are angry with your brother?"
+    ]
+  },
+  {
+    "id": 7170,
+    "serial": "WHQ-0030",
+    "topicSerial": 30,
+    "topic": "WH Question & Embedded Question",
+    "question": "Choose the correct sentence from the following.",
+    "options": [
+      "Where you think this story took place?",
+      "Where did you think did this story take place?",
+      "Where do you think this story took place?",
+      "Where do you think this story take place?"
+    ]
+  },
+  {
+    "id": 7171,
+    "serial": "WHQ-0031",
+    "topicSerial": 31,
+    "topic": "WH Question & Embedded Question",
+    "question": "Could you tell me ——?",
+    "options": [
+      "where is the bus stop",
+      "the bus stop is where",
+      "where the bus stop is",
+      "is where the bus stop"
+    ]
+  },
+  {
+    "id": 7172,
+    "serial": "WHQ-0032",
+    "topicSerial": 32,
+    "topic": "WH Question & Embedded Question",
+    "question": "Which sentence is correct?",
+    "options": [
+      "Where did it happen?",
+      "Where it happened?",
+      "Where was it happened?",
+      "Where happened it?"
+    ]
+  },
+  {
+    "id": 7173,
+    "serial": "WHQ-0033",
+    "topicSerial": 33,
+    "topic": "WH Question & Embedded Question",
+    "question": "Which one is the correct sentence?",
+    "options": [
+      "Tell me why have you done this?",
+      "Tell me why you have done this. we",
+      "Tell me why did you done this?",
+      "Tell me why do done this you?"
+    ]
+  },
+  {
+    "id": 7174,
+    "serial": "WHQ-0034",
+    "topicSerial": 34,
+    "topic": "WH Question & Embedded Question",
+    "question": "i Which one is correct?",
+    "options": [
+      "Can you tell me what the time of his arrival?",
+      "Can you tell me what is the time he will arrive?",
+      "Can you tell me what the time of his arrival is?",
+      "Can you tell me what is the time of his arrival?"
+    ]
+  },
+  {
+    "id": 7175,
+    "serial": "WHQ-0035",
+    "topicSerial": 35,
+    "topic": "WH Question & Embedded Question",
+    "question": "What (to speak) to her about last night? (‘teatea >I f prenca Sat safer?)",
+    "options": [
+      "What have you spoken to her about last night?",
+      "What you spoke to her about last night?",
+      "What did you speak to her about last night?",
+      "Had you spoken to her about last night? ‘"
+    ]
+  },
+  {
+    "id": 7176,
+    "serial": "WHQ-0036",
+    "topicSerial": 36,
+    "topic": "WH Question & Embedded Question",
+    "question": "Choose the sentence.",
+    "options": [
+      "Tell me how are you?",
+      "Tell me how you are?",
+      "Tell me how you are",
+      "How are you tell me"
+    ]
+  },
+  {
+    "id": 7177,
+    "serial": "WHQ-0037",
+    "topicSerial": 37,
+    "topic": "WH Question & Embedded Question",
+    "question": "Which one is incorrect sentence?",
+    "options": [
+      "Why do you do it?",
+      "Why did . '",
+      "Why will you do it?",
+      "Why you do it?"
+    ]
+  },
+  {
+    "id": 7178,
+    "serial": "WHQ-0038",
+    "topicSerial": 38,
+    "topic": "WH Question & Embedded Question",
+    "question": "A:Do you know ——?",
+    "options": [
+      "who aw",
+      "whohe’s",
+      "who’she",
+      "who he is"
+    ]
+  },
+  {
+    "id": 7179,
+    "serial": "WHQ-0039",
+    "topicSerial": 39,
+    "topic": "WH Question & Embedded Question",
+    "question": "Between whom —?",
+    "options": [
+      "the battle fought",
+      "the battle was fighting",
+      "the battle was fought",
+      "was the battle fought"
+    ]
+  },
+  {
+    "id": 7180,
+    "serial": "WHQ-0040",
+    "topicSerial": 40,
+    "topic": "WH Question & Embedded Question",
+    "question": "Can you tell me ——--——----?",
+    "options": [
+      "when he is coming",
+      "when is he coming ‘",
+      "when does he come",
+      "when did he come"
+    ]
+  },
+  {
+    "id": 7181,
+    "serial": "WHQ-0041",
+    "topicSerial": 41,
+    "topic": "WH Question & Embedded Question",
+    "question": "Do you know when - = |",
+    "options": [
+      "the results will publish?",
+      "will the results publish?",
+      "the results will be published?",
+      "are the results published?"
+    ]
+  },
+  {
+    "id": 7182,
+    "serial": "WHQ-0042",
+    "topicSerial": 42,
+    "topic": "WH Question & Embedded Question",
+    "question": "Do you know ---- at night?",
+    "options": [
+      "how often does the bus run",
+      "how often do the buses running",
+      "how often will the bus run",
+      "how often the bus runs"
+    ]
+  },
+  {
+    "id": 7183,
+    "serial": "WHQ-0043",
+    "topicSerial": 43,
+    "topic": "WH Question & Embedded Question",
+    "question": "Which sentence is correct?",
+    "options": [
+      "Can you tell what is his name?",
+      "Can you tell me what is his name?",
+      "Can you tell me what his name is?",
+      "Can you tell me what name is his?"
+    ]
+  },
+  {
+    "id": 7184,
+    "serial": "WHQ-0044",
+    "topicSerial": 44,
+    "topic": "WH Question & Embedded Question",
+    "question": "This highway patrol stopped our car and asked us where —. This police officer stopped us and asked us where --.",
+    "options": [
+      "were we going",
+      "are we going",
+      "we are going",
+      "we were going"
+    ]
+  },
+  {
+    "id": 7185,
+    "serial": "WHQ-0045",
+    "topicSerial": 45,
+    "topic": "WH Question & Embedded Question",
+    "question": "I‘ve no iden, a",
+    "options": [
+      "where did he go",
+      "if he did go",
+      "did he go?",
+      "where he went"
+    ]
+  },
+  {
+    "id": 7186,
+    "serial": "WHQ-0046",
+    "topicSerial": 46,
+    "topic": "WH Question & Embedded Question",
+    "question": "have no idea how long-",
+    "options": [
+      "does the interview take",
+      "will the interview take '",
+      "takes the interview",
+      "the interview will take"
+    ]
+  },
+  {
+    "id": 7187,
+    "serial": "WHQ-0047",
+    "topicSerial": 47,
+    "topic": "WH Question & Embedded Question",
+    "question": "Can you tell me when -----? a",
+    "options": [
+      "does the train leave",
+      "the train leaves",
+      "leaves the train",
+      "will the train have left"
+    ]
+  },
+  {
+    "id": 7188,
+    "serial": "WHQ-0048",
+    "topicSerial": 48,
+    "topic": "WH Question & Embedded Question",
+    "question": "Heasked me---.",
+    "options": [
+      "when did I go there",
+      "when went I there",
+      "when I went there",
+      "that when I did go there"
+    ]
+  },
+  {
+    "id": 7189,
+    "serial": "WHQ-0049",
+    "topicSerial": 49,
+    "topic": "WH Question & Embedded Question",
+    "question": "Could you tell me -—--?",
+    "options": [
+      "what’s the time",
+      "what time is it",
+      "what it is time \\",
+      "what time it is"
+    ]
+  },
+  {
+    "id": 7190,
+    "serial": "WHQ-0050",
+    "topicSerial": 50,
+    "topic": "WH Question & Embedded Question",
+    "question": ": Find out the correct sentence,",
+    "options": [
+      "What time it is?",
+      "What time is it?",
+      "Is what time now?",
+      "It's what time now?"
+    ]
+  },
+  {
+    "id": 7191,
+    "serial": "WHQ-0051",
+    "topicSerial": 51,
+    "topic": "WH Question & Embedded Question",
+    "question": "—_ Find out the correct sentence. —",
+    "options": [
+      "When have the programme start?",
+      "When is the programme going to start?",
+      "When the programme start?",
+      "When the programme going to start?"
+    ]
+  },
+  {
+    "id": 7192,
+    "serial": "WHQ-0052",
+    "topicSerial": 52,
+    "topic": "WH Question & Embedded Question",
+    "question": "med Choose the correct option.",
+    "options": [
+      "What means this word?",
+      "What does mean this word?",
+      "What does this word mean?",
+      "What is this word mean?"
+    ]
+  },
+  {
+    "id": 7193,
+    "serial": "WHQ-0053",
+    "topicSerial": 53,
+    "topic": "WH Question & Embedded Question",
+    "question": "What — at ten o'clock when I Phoned?",
+    "options": [
+      "did you do",
+      "you were doing",
+      "were you doing",
+      "did you"
+    ]
+  },
+  {
+    "id": 7194,
+    "serial": "WHQ-0054",
+    "topicSerial": 54,
+    "topic": "WH Question & Embedded Question",
+    "question": "He asked me -----—------_..-",
+    "options": [
+      "what is your name",
+      "what was your name",
+      "what your name was",
+      "what my name was"
+    ]
+  },
+  {
+    "id": 7195,
+    "serial": "WHQ-0055",
+    "topicSerial": 55,
+    "topic": "WH Question & Embedded Question",
+    "question": "; He asked me why --——-. «=",
+    "options": [
+      "I speak",
+      "did I speak",
+      "I spoke",
+      "dol speak"
+    ]
+  },
+  {
+    "id": 7196,
+    "serial": "WHQ-0056",
+    "topicSerial": 56,
+    "topic": "WH Question & Embedded Question",
+    "question": "Do you know where -----?",
+    "options": [
+      "is it",
+      "was it",
+      "has it",
+      "It is"
+    ]
+  },
+  {
+    "id": 7197,
+    "serial": "WHQ-0057",
+    "topicSerial": 57,
+    "topic": "WH Question & Embedded Question",
+    "question": "John has not been able to recall where —. im : im . my . il",
+    "options": [
+      "does she live",
+      "she lives",
+      "did she lived",
+      "lived the girl"
+    ]
+  },
+  {
+    "id": 7198,
+    "serial": "WHQ-0058",
+    "topicSerial": 58,
+    "topic": "WH Question & Embedded Question",
+    "question": "I’m trying to calculate ----.",
+    "options": [
+      "how many money you owe me",
+      "you owe me how much money",
+      "you owe me how many money",
+      "how much money you owe me"
+    ]
+  },
+  {
+    "id": 7199,
+    "serial": "WHQ-0059",
+    "topicSerial": 59,
+    "topic": "WH Question & Embedded Question",
+    "question": "Idon’t know-. |",
+    "options": [
+      "whom he will marry",
+      "whom will he marry",
+      "who he will marry ?",
+      "who will he marry"
+    ]
+  },
+  {
+    "id": 7200,
+    "serial": "WHQ-0060",
+    "topicSerial": 60,
+    "topic": "WH Question & Embedded Question",
+    "question": "Idon’t know-.",
+    "options": [
+      "when will he come",
+      "when he came",
+      "where does he go",
+      "where did he go"
+    ]
+  },
+  {
+    "id": 7201,
+    "serial": "WHQ-0061",
+    "topicSerial": 61,
+    "topic": "WH Question & Embedded Question",
+    "question": "Identify the correct sentence.",
+    "options": [
+      "Which colour you prefer, the red or the blue?",
+      "Which colour do you prefer, the red or the blue?",
+      "Which colour you prefer, the red or blue?",
+      "Which colour you prefer more, the red or the blue?"
+    ]
+  },
+  {
+    "id": 7202,
+    "serial": "WHQ-0062",
+    "topicSerial": 62,
+    "topic": "WH Question & Embedded Question",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "How the servant does the work?",
+      "How do the servant does the work?",
+      "How does the servant the work?",
+      "How does the servant do the work?"
+    ]
+  },
+  {
+    "id": 7203,
+    "serial": "WHQ-0063",
+    "topicSerial": 63,
+    "topic": "WH Question & Embedded Question",
+    "question": "Find the correct sentence, (i for a aT",
+    "options": [
+      "How much the cost is of ten eges?",
+      "How much the ten eggs is costing?",
+      "How much is the cost of ten eges",
+      "How much the ten eggs cost?"
+    ]
+  },
+  {
+    "id": 7204,
+    "serial": "WHQ-0064",
+    "topicSerial": 64,
+    "topic": "WH Question & Embedded Question",
+    "question": "When —_ ?",
+    "options": [
+      "does he think the war will end",
+      "does he think will the war end",
+      "he thinks the war will end",
+      "he thinks will the war end"
+    ]
+  },
+  {
+    "id": 7205,
+    "serial": "WHQ-0065",
+    "topicSerial": 65,
+    "topic": "WH Question & Embedded Question",
+    "question": "What time —?",
+    "options": [
+      "does the train leave",
+      "the train leaves MBSTU (D)",
+      "the train is leaving",
+      "leaves the train"
+    ]
+  },
+  {
+    "id": 7206,
+    "serial": "WHQ-0066",
+    "topicSerial": 66,
+    "topic": "WH Question & Embedded Question",
+    "question": "Could you please tell me when ------ ? The missing words are: Can you tell me when --—-- ?",
+    "options": [
+      "does the train leave",
+      "the train leaves",
+      "leaves the train",
+      "does leave the train"
+    ]
+  },
+  {
+    "id": 7207,
+    "serial": "WHQ-0067",
+    "topicSerial": 67,
+    "topic": "WH Question & Embedded Question",
+    "question": "Can anybody tell me —",
+    "options": [
+      "How tall does she look?",
+      "How tall she looks?",
+      "How tall is she look?",
+      "How tall is she looking?"
+    ]
+  },
+  {
+    "id": 7208,
+    "serial": "WHQ-0068",
+    "topicSerial": 68,
+    "topic": "WH Question & Embedded Question",
+    "question": "Could you tell me =",
+    "options": [
+      "who has won the prize yesterday?",
+      "who did win the prize yesterday?",
+      "who won the prize yesterday?",
+      "who did won the prize yesterday?"
+    ]
+  },
+  {
+    "id": 7209,
+    "serial": "WHQ-0069",
+    "topicSerial": 69,
+    "topic": "WH Question & Embedded Question",
+    "question": "We have to decide when — submit the proposal. a",
+    "options": [
+      "do we have to",
+      "we have to ° we do to",
+      "do we to",
+      "to we have"
+    ]
+  },
+  {
+    "id": 7210,
+    "serial": "WHQ-0070",
+    "topicSerial": 70,
+    "topic": "WH Question & Embedded Question",
+    "question": "Could you tell me ----------?",
+    "options": [
+      "where did you go",
+      "where you went",
+      "where did you went",
+      "where are you go ‘"
+    ]
+  },
+  {
+    "id": 7211,
+    "serial": "WHQ-0071",
+    "topicSerial": 71,
+    "topic": "WH Question & Embedded Question",
+    "question": "Do you happen to",
+    "options": [
+      "why has he left the office?",
+      "why did he leave the office?",
+      "why he has left the office?",
+      "why had he left the office?"
+    ]
+  },
+  {
+    "id": 7212,
+    "serial": "WHQ-0072",
+    "topicSerial": 72,
+    "topic": "WH Question & Embedded Question",
+    "question": "The English Translation of “qoatt cotety acofer?”",
+    "options": [
+      "Where happened the accident?",
+      "Where was the accident happened?",
+      "Where the accident happen?",
+      "Where did the accident happen?"
+    ]
+  },
+  {
+    "id": 7213,
+    "serial": "WHQ-0073",
+    "topicSerial": 73,
+    "topic": "WH Question & Embedded Question",
+    "question": "Choose the correct interrogative form? |",
+    "options": [
+      "When did you passed you HSC?",
+      "When did you pass you HSC?",
+      "When are you pass you HSC?",
+      "When have you pass you HSC?"
+    ]
+  },
+  {
+    "id": 7214,
+    "serial": "WHQ-0074",
+    "topicSerial": 74,
+    "topic": "WH Question & Embedded Question",
+    "question": "Dhaka is famous for mosque. The correct question to this sentence is ?",
+    "options": [
+      "What for is Dhaka famous?",
+      "For what is Dhaka famous?",
+      "Why is Dhaka famous for?",
+      "What is Dhaka famous for?"
+    ]
+  },
+  {
+    "id": 7215,
+    "serial": "WHQ-0075",
+    "topicSerial": 75,
+    "topic": "WH Question & Embedded Question",
+    "question": "Do you know when ----?",
+    "options": [
+      "the class starts",
+      "does the class start",
+      "will the class start",
+      "is the class start"
+    ]
+  }
+]

@@ -1,0 +1,366 @@
+[
+  {
+    "id": 6386,
+    "serial": "SEQ-TENSE-0001",
+    "topicSerial": 1,
+    "topic": "Sequence of Tense",
+    "question": "He said that he — be unable to come. He said that he — be faithful to his promise.",
+    "options": [
+      "will",
+      "may",
+      "would",
+      "wants"
+    ]
+  },
+  {
+    "id": 6387,
+    "serial": "SEQ-TENSE-0002",
+    "topicSerial": 2,
+    "topic": "Sequence of Tense",
+    "question": "As the sun —, I decided to go out.",
+    "options": [
+      "has shone",
+      "shine",
+      "shines",
+      "was shining"
+    ]
+  },
+  {
+    "id": 6388,
+    "serial": "SEQ-TENSE-0003",
+    "topicSerial": 3,
+    "topic": "Sequence of Tense",
+    "question": "He promised that he — come next Monday.",
+    "options": [
+      "will",
+      "should",
+      "can",
+      "would"
+    ]
+  },
+  {
+    "id": 6389,
+    "serial": "SEQ-TENSE-0004",
+    "topicSerial": 4,
+    "topic": "Sequence of Tense",
+    "question": "Nobody knew that he — face a crisis.",
+    "options": [
+      "can",
+      "may",
+      "will",
+      "would"
+    ]
+  },
+  {
+    "id": 6390,
+    "serial": "SEQ-TENSE-0005",
+    "topicSerial": 5,
+    "topic": "Sequence of Tense",
+    "question": "He said that he (go) home the next day.",
+    "options": [
+      "will go",
+      "goes",
+      "has go",
+      "would go"
+    ]
+  },
+  {
+    "id": 6391,
+    "serial": "SEQ-TENSE-0006",
+    "topicSerial": 6,
+    "topic": "Sequence of Tense",
+    "question": "He said that —.",
+    "options": [
+      "he will not come at five",
+      "he may not come at five",
+      "he could not come at five",
+      "he cannot come at five"
+    ]
+  },
+  {
+    "id": 6392,
+    "serial": "SEQ-TENSE-0007",
+    "topicSerial": 7,
+    "topic": "Sequence of Tense",
+    "question": "TL could not even imagine ———. The missing clause is:",
+    "options": [
+      "that you deceive me",
+      "that you will deceive me",
+      "that you would deceive me",
+      "that I will deceive you"
+    ]
+  },
+  {
+    "id": 6393,
+    "serial": "SEQ-TENSE-0008",
+    "topicSerial": 8,
+    "topic": "Sequence of Tense",
+    "question": "We hoped that she — able to return in time.",
+    "options": [
+      "will be",
+      "would be",
+      "can be",
+      "likely to be"
+    ]
+  },
+  {
+    "id": 6394,
+    "serial": "SEQ-TENSE-0009",
+    "topicSerial": 9,
+    "topic": "Sequence of Tense",
+    "question": "Father told me that he ----.",
+    "options": [
+      "will help me",
+      "would be help me",
+      "will be helping me",
+      "would help me"
+    ]
+  },
+  {
+    "id": 6395,
+    "serial": "SEQ-TENSE-0010",
+    "topicSerial": 10,
+    "topic": "Sequence of Tense",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "He thought that it is raining",
+      "He thought that it will be raining,",
+      "He thought that it will rain",
+      "He thought that it would rain"
+    ]
+  },
+  {
+    "id": 6396,
+    "serial": "SEQ-TENSE-0011",
+    "topicSerial": 11,
+    "topic": "Sequence of Tense",
+    "question": "I never thought I — you again.",
+    "options": [
+      "will see",
+      "may see",
+      "would see",
+      "might see"
+    ]
+  },
+  {
+    "id": 6397,
+    "serial": "SEQ-TENSE-0012",
+    "topicSerial": 12,
+    "topic": "Sequence of Tense",
+    "question": "We prayed that she — able to return in time.",
+    "options": [
+      "will be",
+      "may be",
+      "would be",
+      "being"
+    ]
+  },
+  {
+    "id": 6398,
+    "serial": "SEQ-TENSE-0013",
+    "topicSerial": 13,
+    "topic": "Sequence of Tense",
+    "question": "Did you buy any fruit when you — shopping?",
+    "options": [
+      "go",
+      "gone",
+      "were going",
+      "went"
+    ]
+  },
+  {
+    "id": 6399,
+    "serial": "SEQ-TENSE-0014",
+    "topicSerial": 14,
+    "topic": "Sequence of Tense",
+    "question": "I thought that the grass _ cutting.",
+    "options": [
+      "needed",
+      "needs",
+      "need",
+      "had need"
+    ]
+  },
+  {
+    "id": 6400,
+    "serial": "SEQ-TENSE-0015",
+    "topicSerial": 15,
+    "topic": "Sequence of Tense",
+    "question": "We knew he — be angry if we did not finish the work. ' * <",
+    "options": [
+      "would",
+      "can",
+      "will",
+      "ought to"
+    ]
+  },
+  {
+    "id": 6401,
+    "serial": "SEQ-TENSE-0016",
+    "topicSerial": 16,
+    "topic": "Sequence of Tense",
+    "question": "We thought that she — the job.",
+    "options": [
+      "gets",
+      "is getting",
+      "will get",
+      "would get"
+    ]
+  },
+  {
+    "id": 6402,
+    "serial": "SEQ-TENSE-0017",
+    "topicSerial": 17,
+    "topic": "Sequence of Tense",
+    "question": "As we walked, he — the meaning of the book.",
+    "options": [
+      "explaining",
+      "explain",
+      "explained",
+      "explanation"
+    ]
+  },
+  {
+    "id": 6403,
+    "serial": "SEQ-TENSE-0018",
+    "topicSerial": 18,
+    "topic": "Sequence of Tense",
+    "question": "I asked her if she — before she started to school.",
+    "options": [
+      "could read",
+      "reads",
+      "can read",
+      "is reading"
+    ]
+  },
+  {
+    "id": 6404,
+    "serial": "SEQ-TENSE-0019",
+    "topicSerial": 19,
+    "topic": "Sequence of Tense",
+    "question": "He said that he —.",
+    "options": [
+      "is going",
+      "has gone",
+      "was going",
+      "has been going"
+    ]
+  },
+  {
+    "id": 6405,
+    "serial": "SEQ-TENSE-0020",
+    "topicSerial": 20,
+    "topic": "Sequence of Tense",
+    "question": "When 1 saw her leaving in a hurry, J — her where she was going.",
+    "options": [
+      "have asked",
+      "was asking",
+      "asked",
+      "had asked"
+    ]
+  },
+  {
+    "id": 6406,
+    "serial": "SEQ-TENSE-0021",
+    "topicSerial": 21,
+    "topic": "Sequence of Tense",
+    "question": "Those (be) costly items, she bought. They — expensive combs, she knew. I knew that they — horribly expensive.",
+    "options": [
+      "were",
+      "are",
+      "have been",
+      "had been"
+    ]
+  },
+  {
+    "id": 6407,
+    "serial": "SEQ-TENSE-0022",
+    "topicSerial": 22,
+    "topic": "Sequence of Tense",
+    "question": "Which one of the following is correct?",
+    "options": [
+      "I thought he loves me",
+      "I thought he loved me.",
+      "I thought he will love me",
+      "I thought he may love me"
+    ]
+  },
+  {
+    "id": 6408,
+    "serial": "SEQ-TENSE-0023",
+    "topicSerial": 23,
+    "topic": "Sequence of Tense",
+    "question": "It seemed that —.",
+    "options": [
+      "the day will never end",
+      "the day would never end",
+      "the day never ends",
+      "the day never ended"
+    ]
+  },
+  {
+    "id": 6409,
+    "serial": "SEQ-TENSE-0024",
+    "topicSerial": 24,
+    "topic": "Sequence of Tense",
+    "question": "Ancient people believed that -- with a sun and a moon rotating around it.",
+    "options": [
+      "the earth was the center of the universe",
+      "the earth is the center of the universe",
+      "the center of the universe is earth",
+      "the universe has earth at the center"
+    ]
+  },
+  {
+    "id": 6410,
+    "serial": "SEQ-TENSE-0025",
+    "topicSerial": 25,
+    "topic": "Sequence of Tense",
+    "question": "Which one is the correct sentence?",
+    "options": [
+      "He said that the earth goes round the sun",
+      "He said that the earth went round the sun",
+      "He said that the earth had gone round the sun",
+      "He had said that the earth had been going round the sun"
+    ]
+  },
+  {
+    "id": 6411,
+    "serial": "SEQ-TENSE-0026",
+    "topicSerial": 26,
+    "topic": "Sequence of Tense",
+    "question": "He did not know that the earth (move) around the sun.",
+    "options": [
+      "is move",
+      "moves",
+      "moved",
+      "has moved"
+    ]
+  },
+  {
+    "id": 6412,
+    "serial": "SEQ-TENSE-0027",
+    "topicSerial": 27,
+    "topic": "Sequence of Tense",
+    "question": "Galileo taught that the earth — around the sun.",
+    "options": [
+      "revolves",
+      "revolved",
+      "will be revolving",
+      "have been revolving"
+    ]
+  },
+  {
+    "id": 6413,
+    "serial": "SEQ-TENSE-0028",
+    "topicSerial": 28,
+    "topic": "Sequence of Tense",
+    "question": "Galileo discovered that the earth — the sun.",
+    "options": [
+      "moved round",
+      "moves round",
+      "had moved round",
+      "would move round"
+    ]
+  }
+]

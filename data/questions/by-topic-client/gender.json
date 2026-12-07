@@ -1,0 +1,1315 @@
+[
+  {
+    "id": 504,
+    "serial": "GEN-0001",
+    "topicSerial": 1,
+    "topic": "Gender",
+    "question": "How many types of gender are existed?",
+    "options": [
+      "One type",
+      "Two types",
+      "Three types",
+      "Four types"
+    ]
+  },
+  {
+    "id": 505,
+    "serial": "GEN-0002",
+    "topicSerial": 2,
+    "topic": "Gender",
+    "question": "Which one is not a kind of gender?",
+    "options": [
+      "Masculine",
+      "Feminine",
+      "Neutral",
+      "Abstract"
+    ]
+  },
+  {
+    "id": 506,
+    "serial": "GEN-0003",
+    "topicSerial": 3,
+    "topic": "Gender",
+    "question": "The Feminine of ‘Ram’ is –",
+    "options": [
+      "Ewe",
+      "Hind",
+      "Mare",
+      "Sow"
+    ]
+  },
+  {
+    "id": 507,
+    "serial": "GEN-0004",
+    "topicSerial": 4,
+    "topic": "Gender",
+    "question": "Find out the masculine gender.",
+    "options": [
+      "Drake",
+      "Princess",
+      "Ewe",
+      "Niece"
+    ]
+  },
+  {
+    "id": 508,
+    "serial": "GEN-0005",
+    "topicSerial": 5,
+    "topic": "Gender",
+    "question": "Select the feminine gender.",
+    "options": [
+      "Nun",
+      "Bishop",
+      "Clergy",
+      "Hare"
+    ]
+  },
+  {
+    "id": 509,
+    "serial": "GEN-0006",
+    "topicSerial": 6,
+    "topic": "Gender",
+    "question": "Select the masculine gender.",
+    "options": [
+      "Bitch",
+      "Witch",
+      "Doe",
+      "Drake"
+    ]
+  },
+  {
+    "id": 510,
+    "serial": "GEN-0007",
+    "topicSerial": 7,
+    "topic": "Gender",
+    "question": "What is the feminine gender of ‘swain’?",
+    "options": [
+      "swainess",
+      "witch",
+      "nymph",
+      "bitch"
+    ]
+  },
+  {
+    "id": 511,
+    "serial": "GEN-0008",
+    "topicSerial": 8,
+    "topic": "Gender",
+    "question": "Find out the masculine gender?",
+    "options": [
+      "witch",
+      "drone",
+      "nun",
+      "mare"
+    ]
+  },
+  {
+    "id": 512,
+    "serial": "GEN-0009",
+    "topicSerial": 9,
+    "topic": "Gender",
+    "question": "Identify the feminine gender?",
+    "options": [
+      "buck",
+      "bitch",
+      "groom",
+      "actor"
+    ]
+  },
+  {
+    "id": 513,
+    "serial": "GEN-0010",
+    "topicSerial": 10,
+    "topic": "Gender",
+    "question": "Feminine gender of ‘Wizard’ is-",
+    "options": [
+      "Wizardess",
+      "Witch",
+      "Acrobat",
+      "Female wizard"
+    ]
+  },
+  {
+    "id": 514,
+    "serial": "GEN-0011",
+    "topicSerial": 11,
+    "topic": "Gender",
+    "question": "Which one of the following words is different from the others?",
+    "options": [
+      "stag",
+      "vixen",
+      "mare",
+      "witch"
+    ]
+  },
+  {
+    "id": 515,
+    "serial": "GEN-0012",
+    "topicSerial": 12,
+    "topic": "Gender",
+    "question": "What is the feminine gender of Nephew?",
+    "options": [
+      "Niece",
+      "Nice",
+      "Nephews",
+      "Nisei"
+    ]
+  },
+  {
+    "id": 516,
+    "serial": "GEN-0013",
+    "topicSerial": 13,
+    "topic": "Gender",
+    "question": "Opposite gender of 'lady' is —",
+    "options": [
+      "baroness",
+      "lord",
+      "duchess",
+      "laddie"
+    ]
+  },
+  {
+    "id": 517,
+    "serial": "GEN-0014",
+    "topicSerial": 14,
+    "topic": "Gender",
+    "question": "Which one of the following is a masculine gender?",
+    "options": [
+      "Cob",
+      "Doe",
+      "Roe",
+      "Vixen"
+    ]
+  },
+  {
+    "id": 518,
+    "serial": "GEN-0015",
+    "topicSerial": 15,
+    "topic": "Gender",
+    "question": "Which one of the following is in feminine form?",
+    "options": [
+      "mare",
+      "boar",
+      "drone",
+      "emperor"
+    ]
+  },
+  {
+    "id": 519,
+    "serial": "GEN-0016",
+    "topicSerial": 16,
+    "topic": "Gender",
+    "question": "What is the feminine gender of the word ‘earl’?",
+    "options": [
+      "lady",
+      "queen",
+      "countess",
+      "heroine"
+    ]
+  },
+  {
+    "id": 520,
+    "serial": "GEN-0017",
+    "topicSerial": 17,
+    "topic": "Gender",
+    "question": "Which one of the following is a neuter gender?",
+    "options": [
+      "student",
+      "chairman",
+      "vixen",
+      "table"
+    ]
+  },
+  {
+    "id": 521,
+    "serial": "GEN-0018",
+    "topicSerial": 18,
+    "topic": "Gender",
+    "question": "Which of the following is in feminine gender?",
+    "options": [
+      "host",
+      "cock",
+      "mare",
+      "drake"
+    ]
+  },
+  {
+    "id": 522,
+    "serial": "GEN-0019",
+    "topicSerial": 19,
+    "topic": "Gender",
+    "question": "Which one of the following is a feminine gender?",
+    "options": [
+      "hen",
+      "chairman",
+      "book",
+      "table"
+    ]
+  },
+  {
+    "id": 523,
+    "serial": "GEN-0020",
+    "topicSerial": 20,
+    "topic": "Gender",
+    "question": "The feminine of the word ‘Man’:",
+    "options": [
+      "Girl",
+      "Lady",
+      "Woman",
+      "Baby"
+    ]
+  },
+  {
+    "id": 524,
+    "serial": "GEN-0021",
+    "topicSerial": 21,
+    "topic": "Gender",
+    "question": "The feminine of the word ‘boy’ is:",
+    "options": [
+      "Girl",
+      "Women",
+      "Lady",
+      "Baby"
+    ]
+  },
+  {
+    "id": 525,
+    "serial": "GEN-0022",
+    "topicSerial": 22,
+    "topic": "Gender",
+    "question": "Feminine gender of ‘cock’ is:",
+    "options": [
+      "cocks",
+      "hen",
+      "crow",
+      "he-cocks"
+    ]
+  },
+  {
+    "id": 526,
+    "serial": "GEN-0023",
+    "topicSerial": 23,
+    "topic": "Gender",
+    "question": "Select the masculine gender.",
+    "options": [
+      "duck",
+      "ewe",
+      "ram",
+      "mare"
+    ]
+  },
+  {
+    "id": 527,
+    "serial": "GEN-0024",
+    "topicSerial": 24,
+    "topic": "Gender",
+    "question": "Which one is in feminine form?",
+    "options": [
+      "nun",
+      "boar",
+      "drone",
+      "emperor"
+    ]
+  },
+  {
+    "id": 528,
+    "serial": "GEN-0025",
+    "topicSerial": 25,
+    "topic": "Gender",
+    "question": "The masculine gender of the word ‘spinster’ is–.",
+    "options": [
+      "unattached",
+      "single",
+      "bachelor",
+      "free"
+    ]
+  },
+  {
+    "id": 529,
+    "serial": "GEN-0026",
+    "topicSerial": 26,
+    "topic": "Gender",
+    "question": "The feminine gender of ‘drone’ is –",
+    "options": [
+      "Goose",
+      "Hind",
+      "Ewe",
+      "Bee"
+    ]
+  },
+  {
+    "id": 530,
+    "serial": "GEN-0027",
+    "topicSerial": 27,
+    "topic": "Gender",
+    "question": "What is the masculine form of ‘Bee’? [IU (B) 13-14, CU (A) 02-03, (F) 13-14]",
+    "options": [
+      "Hart",
+      "Drone",
+      "Stag",
+      "Colt"
+    ]
+  },
+  {
+    "id": 531,
+    "serial": "GEN-0028",
+    "topicSerial": 28,
+    "topic": "Gender",
+    "question": "The female of a horse is called —",
+    "options": [
+      "a stallion",
+      "a buck",
+      "a doe",
+      "a mare"
+    ]
+  },
+  {
+    "id": 532,
+    "serial": "GEN-0029",
+    "topicSerial": 29,
+    "topic": "Gender",
+    "question": "What is the opposite/masculine gender of ‘Mare’? [34th BCS, RU 14-15, 18-19]",
+    "options": [
+      "Mermaid",
+      "Stallion",
+      "Bear",
+      "Dog"
+    ]
+  },
+  {
+    "id": 533,
+    "serial": "GEN-0030",
+    "topicSerial": 30,
+    "topic": "Gender",
+    "question": "Which one is masculine gender?",
+    "options": [
+      "Cow",
+      "Ox",
+      "Bitch",
+      "Hen/Nun"
+    ]
+  },
+  {
+    "id": 534,
+    "serial": "GEN-0031",
+    "topicSerial": 31,
+    "topic": "Gender",
+    "question": "Which one is the opposite gender of ‘lad’?",
+    "options": [
+      "boy",
+      "girl",
+      "guy",
+      "lady"
+    ]
+  },
+  {
+    "id": 535,
+    "serial": "GEN-0032",
+    "topicSerial": 32,
+    "topic": "Gender",
+    "question": "Which one is in feminine gender?",
+    "options": [
+      "Colt",
+      "Hart",
+      "Friar",
+      "Nun"
+    ]
+  },
+  {
+    "id": 536,
+    "serial": "GEN-0033",
+    "topicSerial": 33,
+    "topic": "Gender",
+    "question": "Which one is in masculine form?",
+    "options": [
+      "mare",
+      "nymph",
+      "stag",
+      "heiress"
+    ]
+  },
+  {
+    "id": 537,
+    "serial": "GEN-0034",
+    "topicSerial": 34,
+    "topic": "Gender",
+    "question": "কোনটি পুংলিঙ্গ?",
+    "options": [
+      "Girl",
+      "Goose",
+      "Man",
+      "Mare"
+    ]
+  },
+  {
+    "id": 538,
+    "serial": "GEN-0035",
+    "topicSerial": 35,
+    "topic": "Gender",
+    "question": "Which one is Masculine Gender?",
+    "options": [
+      "Heir",
+      "Cow",
+      "Niece",
+      "Bee"
+    ]
+  },
+  {
+    "id": 539,
+    "serial": "GEN-0036",
+    "topicSerial": 36,
+    "topic": "Gender",
+    "question": "Which one is in feminine form?",
+    "options": [
+      "Deer",
+      "Bull",
+      "Horse",
+      "Doe"
+    ]
+  },
+  {
+    "id": 540,
+    "serial": "GEN-0037",
+    "topicSerial": 37,
+    "topic": "Gender",
+    "question": "Gender কত প্রকার?",
+    "options": [
+      "চার প্রকারে",
+      "নয় প্রকারে",
+      "দুই প্রকারে",
+      "পাঁচ প্রকারে"
+    ]
+  },
+  {
+    "id": 541,
+    "serial": "GEN-0038",
+    "topicSerial": 38,
+    "topic": "Gender",
+    "question": "Which is in masculine form?",
+    "options": [
+      "Roe",
+      "Mare",
+      "Niece",
+      "Drake"
+    ]
+  },
+  {
+    "id": 542,
+    "serial": "GEN-0039",
+    "topicSerial": 39,
+    "topic": "Gender",
+    "question": "Which of the following is a masculine gender?",
+    "options": [
+      "Stag",
+      "Doe",
+      "Roe",
+      "Vixen"
+    ]
+  },
+  {
+    "id": 543,
+    "serial": "GEN-0040",
+    "topicSerial": 40,
+    "topic": "Gender",
+    "question": "Which one the opposite gender of doctor?",
+    "options": [
+      "lady doctor",
+      "doctress",
+      "nurse",
+      "doctorex"
+    ]
+  },
+  {
+    "id": 544,
+    "serial": "GEN-0041",
+    "topicSerial": 41,
+    "topic": "Gender",
+    "question": "The opposite gender of ‘Fox’ is–",
+    "options": [
+      "foxy",
+      "female fox",
+      "bitch",
+      "vixen"
+    ]
+  },
+  {
+    "id": 545,
+    "serial": "GEN-0042",
+    "topicSerial": 42,
+    "topic": "Gender",
+    "question": "Which one denotes a feminine gender?",
+    "options": [
+      "rooster",
+      "dog",
+      "gander",
+      "doe"
+    ]
+  },
+  {
+    "id": 546,
+    "serial": "GEN-0043",
+    "topicSerial": 43,
+    "topic": "Gender",
+    "question": "The masculine gender of ‘Duck’ is –",
+    "options": [
+      "cob",
+      "drake",
+      "gander",
+      "duckling"
+    ]
+  },
+  {
+    "id": 547,
+    "serial": "GEN-0044",
+    "topicSerial": 44,
+    "topic": "Gender",
+    "question": "The feminine form of ‘tailor’ is –.",
+    "options": [
+      "seamstress",
+      "tailoress",
+      "tailorix",
+      "she-tailor"
+    ]
+  },
+  {
+    "id": 548,
+    "serial": "GEN-0045",
+    "topicSerial": 45,
+    "topic": "Gender",
+    "question": "Which of the following is feminine gender?",
+    "options": [
+      "Drone",
+      "Sow",
+      "Fox",
+      "Hart"
+    ]
+  },
+  {
+    "id": 549,
+    "serial": "GEN-0046",
+    "topicSerial": 46,
+    "topic": "Gender",
+    "question": "Opposite gender of \"bitch'-",
+    "options": [
+      "calf",
+      "fox",
+      "dog",
+      "lion"
+    ]
+  },
+  {
+    "id": 550,
+    "serial": "GEN-0047",
+    "topicSerial": 47,
+    "topic": "Gender",
+    "question": "What is the feminine of ‘monk’?",
+    "options": [
+      "duchess",
+      "nun",
+      "friar",
+      "madam"
+    ]
+  },
+  {
+    "id": 551,
+    "serial": "GEN-0048",
+    "topicSerial": 48,
+    "topic": "Gender",
+    "question": "The feminine gender of ‘Don’ is-",
+    "options": [
+      "donne",
+      "donna",
+      "donni",
+      "dona"
+    ]
+  },
+  {
+    "id": 552,
+    "serial": "GEN-0049",
+    "topicSerial": 49,
+    "topic": "Gender",
+    "question": "Which of the following is a feminine gender?",
+    "options": [
+      "Puppy",
+      "Mare",
+      "Drone",
+      "Lion"
+    ]
+  },
+  {
+    "id": 553,
+    "serial": "GEN-0050",
+    "topicSerial": 50,
+    "topic": "Gender",
+    "question": "An unmarried woman is called— A woman who has never been married —",
+    "options": [
+      "seamstress",
+      "bachelor",
+      "nurse",
+      "spinster"
+    ]
+  },
+  {
+    "id": 554,
+    "serial": "GEN-0051",
+    "topicSerial": 51,
+    "topic": "Gender",
+    "question": "The feminine form of the word 'Author' is:",
+    "options": [
+      "Authoress",
+      "Authores",
+      "Authors",
+      "Authorss"
+    ]
+  },
+  {
+    "id": 555,
+    "serial": "GEN-0052",
+    "topicSerial": 52,
+    "topic": "Gender",
+    "question": "The opposite gender of ‘Emperor’ is —",
+    "options": [
+      "Emperori",
+      "Empress",
+      "Empros",
+      "Emprossi"
+    ]
+  },
+  {
+    "id": 556,
+    "serial": "GEN-0053",
+    "topicSerial": 53,
+    "topic": "Gender",
+    "question": "Masculine gender of 'abbot' is —",
+    "options": [
+      "abess",
+      "abbes",
+      "abbess",
+      "abbotess"
+    ]
+  },
+  {
+    "id": 557,
+    "serial": "GEN-0054",
+    "topicSerial": 54,
+    "topic": "Gender",
+    "question": "‘Duchess’ is the feminine of—",
+    "options": [
+      "Earl",
+      "Dutchman",
+      "Duke",
+      "Chess"
+    ]
+  },
+  {
+    "id": 558,
+    "serial": "GEN-0055",
+    "topicSerial": 55,
+    "topic": "Gender",
+    "question": "What is the opposite gender of ‘poet’?",
+    "options": [
+      "Poetess",
+      "Female poet",
+      "Poet",
+      "Poetress"
+    ]
+  },
+  {
+    "id": 559,
+    "serial": "GEN-0056",
+    "topicSerial": 56,
+    "topic": "Gender",
+    "question": "What is feminine gender of ‘Tiger’?",
+    "options": [
+      "trigren",
+      "tigress",
+      "tigeri",
+      "tigerian"
+    ]
+  },
+  {
+    "id": 560,
+    "serial": "GEN-0057",
+    "topicSerial": 57,
+    "topic": "Gender",
+    "question": "Which one is the correct masculine form of ‘she-ass’",
+    "options": [
+      "He-ass",
+      "Pea-ass",
+      "Jack-ass",
+      "Jhone-ass"
+    ]
+  },
+  {
+    "id": 561,
+    "serial": "GEN-0058",
+    "topicSerial": 58,
+    "topic": "Gender",
+    "question": "The masculine gender of ‘Bride’ is =",
+    "options": [
+      "Husband",
+      "Bridegroom",
+      "Brider",
+      "Bride"
+    ]
+  },
+  {
+    "id": 562,
+    "serial": "GEN-0059",
+    "topicSerial": 59,
+    "topic": "Gender",
+    "question": "The feminine form of ‘Prosecutor’ is=",
+    "options": [
+      "Prosecutrix",
+      "Prosecutress",
+      "Prosecutora",
+      "Prosecuter"
+    ]
+  },
+  {
+    "id": 563,
+    "serial": "GEN-0060",
+    "topicSerial": 60,
+    "topic": "Gender",
+    "question": "The feminine gender of the word ‘John’ is =",
+    "options": [
+      "Jane",
+      "June",
+      "Jun",
+      "Junee"
+    ]
+  },
+  {
+    "id": 564,
+    "serial": "GEN-0061",
+    "topicSerial": 61,
+    "topic": "Gender",
+    "question": "The feminine gender of ‘Signor’ is =",
+    "options": [
+      "signora",
+      "signoff",
+      "signoress",
+      "signorer"
+    ]
+  },
+  {
+    "id": 565,
+    "serial": "GEN-0062",
+    "topicSerial": 62,
+    "topic": "Gender",
+    "question": "Which one is the opposite gender of the word ‘Administrator’?",
+    "options": [
+      "Administratrix",
+      "Administratee",
+      "Administratess",
+      "Female administrator"
+    ]
+  },
+  {
+    "id": 566,
+    "serial": "GEN-0063",
+    "topicSerial": 63,
+    "topic": "Gender",
+    "question": "Which one is feminine noun?",
+    "options": [
+      "abbot",
+      "enchanter",
+      "pea-cock",
+      "executrix"
+    ]
+  },
+  {
+    "id": 567,
+    "serial": "GEN-0064",
+    "topicSerial": 64,
+    "topic": "Gender",
+    "question": "Which one is masculine gender?",
+    "options": [
+      "nurse",
+      "judge",
+      "virgin",
+      "shrew"
+    ]
+  },
+  {
+    "id": 568,
+    "serial": "GEN-0065",
+    "topicSerial": 65,
+    "topic": "Gender",
+    "question": "Which of the following is always feminine?",
+    "options": [
+      "fowl",
+      "foal",
+      "spouse",
+      "shrew"
+    ]
+  },
+  {
+    "id": 569,
+    "serial": "GEN-0066",
+    "topicSerial": 66,
+    "topic": "Gender",
+    "question": "Which one is masculine noun?",
+    "options": [
+      "Miss",
+      "Spring",
+      "Liberty",
+      "Death"
+    ]
+  },
+  {
+    "id": 570,
+    "serial": "GEN-0067",
+    "topicSerial": 67,
+    "topic": "Gender",
+    "question": "Which of the following nouns is used in the masculine form?",
+    "options": [
+      "autumn",
+      "moon",
+      "peace",
+      "time"
+    ]
+  },
+  {
+    "id": 571,
+    "serial": "GEN-0068",
+    "topicSerial": 68,
+    "topic": "Gender",
+    "question": "Which of the noun is used in the feminine form?",
+    "options": [
+      "anger",
+      "time",
+      "moon",
+      "none"
+    ]
+  },
+  {
+    "id": 572,
+    "serial": "GEN-0069",
+    "topicSerial": 69,
+    "topic": "Gender",
+    "question": "‘The moon has hidden her face behind the cloud.’ Here the moon is --- gender?",
+    "options": [
+      "masculine",
+      "feminine",
+      "common",
+      "None"
+    ]
+  },
+  {
+    "id": 573,
+    "serial": "GEN-0070",
+    "topicSerial": 70,
+    "topic": "Gender",
+    "question": "Which gender is the word ‘Orphan’?",
+    "options": [
+      "neuter",
+      "feminine",
+      "common",
+      "masculine"
+    ]
+  },
+  {
+    "id": 574,
+    "serial": "GEN-0071",
+    "topicSerial": 71,
+    "topic": "Gender",
+    "question": "Which of the following is a common gender?",
+    "options": [
+      "king",
+      "sovereign",
+      "emperor",
+      "queeen"
+    ]
+  },
+  {
+    "id": 575,
+    "serial": "GEN-0072",
+    "topicSerial": 72,
+    "topic": "Gender",
+    "question": "The word 'sibling ' means-",
+    "options": [
+      "a brother",
+      "a sister",
+      "an infant",
+      "a brother or sister"
+    ]
+  },
+  {
+    "id": 576,
+    "serial": "GEN-0073",
+    "topicSerial": 73,
+    "topic": "Gender",
+    "question": "Which of the following is the Masculine gender of ‘Deer’?",
+    "options": [
+      "mate",
+      "duck",
+      "doe",
+      "buck"
+    ]
+  },
+  {
+    "id": 577,
+    "serial": "GEN-0074",
+    "topicSerial": 74,
+    "topic": "Gender",
+    "question": "The word ‘parent’ means-",
+    "options": [
+      "father",
+      "mother",
+      "father and mother",
+      "father or mother"
+    ]
+  },
+  {
+    "id": 578,
+    "serial": "GEN-0075",
+    "topicSerial": 75,
+    "topic": "Gender",
+    "question": "Which one of the following is a common gender?",
+    "options": [
+      "Teacher",
+      "Book",
+      "Boy",
+      "Madam"
+    ]
+  },
+  {
+    "id": 579,
+    "serial": "GEN-0076",
+    "topicSerial": 76,
+    "topic": "Gender",
+    "question": "Which of the following is a neutral gender?",
+    "options": [
+      "Rooster",
+      "Server",
+      "Stallion",
+      "Waiter"
+    ]
+  },
+  {
+    "id": 580,
+    "serial": "GEN-0077",
+    "topicSerial": 77,
+    "topic": "Gender",
+    "question": "Which of the following word can be used as both masculine and feminine?",
+    "options": [
+      "actor",
+      "gander",
+      "spinster",
+      "spouse"
+    ]
+  },
+  {
+    "id": 581,
+    "serial": "GEN-0078",
+    "topicSerial": 78,
+    "topic": "Gender",
+    "question": "What does ‘spouse’ mean?",
+    "options": [
+      "family member",
+      "Parents",
+      "Husband",
+      "Husband or wife"
+    ]
+  },
+  {
+    "id": 582,
+    "serial": "GEN-0079",
+    "topicSerial": 79,
+    "topic": "Gender",
+    "question": "Which of the following is a common gender?",
+    "options": [
+      "orphan",
+      "gander",
+      "cock",
+      "pea-hen"
+    ]
+  },
+  {
+    "id": 583,
+    "serial": "GEN-0080",
+    "topicSerial": 80,
+    "topic": "Gender",
+    "question": "Which one is common gender?",
+    "options": [
+      "Baby",
+      "Girl",
+      "Man",
+      "Boy"
+    ]
+  },
+  {
+    "id": 584,
+    "serial": "GEN-0081",
+    "topicSerial": 81,
+    "topic": "Gender",
+    "question": "The opposite gender of ‘teacher’ is —",
+    "options": [
+      "Miss",
+      "Madam",
+      "Sir",
+      "None"
+    ]
+  },
+  {
+    "id": 585,
+    "serial": "GEN-0082",
+    "topicSerial": 82,
+    "topic": "Gender",
+    "question": "The horse fell and broke — legs.",
+    "options": [
+      "it",
+      "her",
+      "its",
+      "his"
+    ]
+  },
+  {
+    "id": 586,
+    "serial": "GEN-0083",
+    "topicSerial": 83,
+    "topic": "Gender",
+    "question": "The committee has met and ----------------.",
+    "options": [
+      "they have reached a decision",
+      "has formulated themselves some opinions",
+      "took their decision",
+      "it has reached a decision"
+    ]
+  },
+  {
+    "id": 587,
+    "serial": "GEN-0084",
+    "topicSerial": 84,
+    "topic": "Gender",
+    "question": "A noun that denotes a thing that is neither male or female is called-",
+    "options": [
+      "masculine gender",
+      "feminine gender",
+      "neuter gender",
+      "none"
+    ]
+  },
+  {
+    "id": 588,
+    "serial": "GEN-0085",
+    "topicSerial": 85,
+    "topic": "Gender",
+    "question": "Identify masculine gender.",
+    "options": [
+      "Spinster",
+      "Ewe",
+      "Sow",
+      "Stag"
+    ]
+  },
+  {
+    "id": 589,
+    "serial": "GEN-0086",
+    "topicSerial": 86,
+    "topic": "Gender",
+    "question": "Which one of the following is a masculine?",
+    "options": [
+      "mare",
+      "lad",
+      "pillow",
+      "pony"
+    ]
+  },
+  {
+    "id": 590,
+    "serial": "GEN-0087",
+    "topicSerial": 87,
+    "topic": "Gender",
+    "question": "Which one of the following words is an odd to the others?",
+    "options": [
+      "Joey",
+      "Filly",
+      "Vixen",
+      "Calf"
+    ]
+  },
+  {
+    "id": 591,
+    "serial": "GEN-0088",
+    "topicSerial": 88,
+    "topic": "Gender",
+    "question": "Which one is the opposite gender of deer?",
+    "options": [
+      "Goose",
+      "Doe",
+      "Pea hen",
+      "Hare"
+    ]
+  },
+  {
+    "id": 592,
+    "serial": "GEN-0089",
+    "topicSerial": 89,
+    "topic": "Gender",
+    "question": "A female ‘administrator’ is called ——.",
+    "options": [
+      "an administratoress",
+      "an administress",
+      "an administratrix",
+      "an administrer"
+    ]
+  },
+  {
+    "id": 593,
+    "serial": "GEN-0090",
+    "topicSerial": 90,
+    "topic": "Gender",
+    "question": "Find out the feminine gender.",
+    "options": [
+      "Tutor",
+      "Duck",
+      "Bachelor",
+      "Prince"
+    ]
+  },
+  {
+    "id": 594,
+    "serial": "GEN-0091",
+    "topicSerial": 91,
+    "topic": "Gender",
+    "question": "Which of the following is not used as a dual gender?",
+    "options": [
+      "Professor",
+      "Doctor",
+      "Steward",
+      "Cook"
+    ]
+  },
+  {
+    "id": 595,
+    "serial": "GEN-0092",
+    "topicSerial": 92,
+    "topic": "Gender",
+    "question": "Which of the following one is a common gender?",
+    "options": [
+      "prince",
+      "ewe",
+      "spouse",
+      "mare"
+    ]
+  },
+  {
+    "id": 596,
+    "serial": "GEN-0093",
+    "topicSerial": 93,
+    "topic": "Gender",
+    "question": "Which of the following is a feminine gender?",
+    "options": [
+      "Spinster",
+      "Bachelor",
+      "Duke",
+      "Count"
+    ]
+  },
+  {
+    "id": 597,
+    "serial": "GEN-0094",
+    "topicSerial": 94,
+    "topic": "Gender",
+    "question": "Which one of the following is a masculine gender?",
+    "options": [
+      "doe",
+      "wizard",
+      "testatrix",
+      "friend"
+    ]
+  },
+  {
+    "id": 598,
+    "serial": "GEN-0095",
+    "topicSerial": 95,
+    "topic": "Gender",
+    "question": "Identify the masculine gender.",
+    "options": [
+      "The Sun",
+      "The Moon",
+      "The Earth",
+      "Spring"
+    ]
+  },
+  {
+    "id": 599,
+    "serial": "GEN-0096",
+    "topicSerial": 96,
+    "topic": "Gender",
+    "question": "What is the Feminine gender of ‘Duke’?",
+    "options": [
+      "Duck",
+      "Duchies",
+      "Dukies",
+      "Duchess"
+    ]
+  },
+  {
+    "id": 600,
+    "serial": "GEN-0097",
+    "topicSerial": 97,
+    "topic": "Gender",
+    "question": "Masculine form of ‘sow’ is –",
+    "options": [
+      "bull",
+      "fox",
+      "hart",
+      "boar"
+    ]
+  },
+  {
+    "id": 601,
+    "serial": "GEN-0098",
+    "topicSerial": 98,
+    "topic": "Gender",
+    "question": "The masculine gender of the word ‘lady’?",
+    "options": [
+      "lord",
+      "lad",
+      "man",
+      "husband"
+    ]
+  },
+  {
+    "id": 602,
+    "serial": "GEN-0099",
+    "topicSerial": 99,
+    "topic": "Gender",
+    "question": "The feminine gender of the word ‘horse’ is —",
+    "options": [
+      "Bitch",
+      "Mare",
+      "Stallion",
+      "Vixen"
+    ]
+  },
+  {
+    "id": 603,
+    "serial": "GEN-0100",
+    "topicSerial": 100,
+    "topic": "Gender",
+    "question": "Which of the following is a common gender?",
+    "options": [
+      "calf",
+      "ram",
+      "boar",
+      "sow"
+    ]
+  },
+  {
+    "id": 604,
+    "serial": "GEN-0101",
+    "topicSerial": 101,
+    "topic": "Gender",
+    "question": "A gander is a male -",
+    "options": [
+      "goose",
+      "horse",
+      "duck",
+      "rhinoceros"
+    ]
+  }
+]

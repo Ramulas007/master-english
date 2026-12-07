@@ -1,0 +1,2238 @@
+[
+  {
+    "id": 6414,
+    "serial": "COND-0001",
+    "topicSerial": 1,
+    "topic": "Conditional Sentence",
+    "question": "Which one of the following uses zero conditional?",
+    "options": [
+      "If he came, I would go",
+      "If he come, I will go",
+      "If you hit ice, it melts",
+      "If he had come, I would go"
+    ]
+  },
+  {
+    "id": 6415,
+    "serial": "COND-0002",
+    "topicSerial": 2,
+    "topic": "Conditional Sentence",
+    "question": "If he has time, he — us next Friday.",
+    "options": [
+      "visits",
+      "would",
+      "have gone",
+      "was gone"
+    ]
+  },
+  {
+    "id": 6416,
+    "serial": "COND-0003",
+    "topicSerial": 3,
+    "topic": "Conditional Sentence",
+    "question": "If you buy one t-shirt, you — the second one free.",
+    "options": [
+      "would get",
+      "get",
+      "got",
+      "will have gotten"
+    ]
+  },
+  {
+    "id": 6417,
+    "serial": "COND-0004",
+    "topicSerial": 4,
+    "topic": "Conditional Sentence",
+    "question": "If you stay too long in the sun, your skin -----,",
+    "options": [
+      "burn",
+      "burnt",
+      "burned",
+      "burns"
+    ]
+  },
+  {
+    "id": 6418,
+    "serial": "COND-0005",
+    "topicSerial": 5,
+    "topic": "Conditional Sentence",
+    "question": "If it is winter, it (feel) cool. If it is summer, it (feel) hot.",
+    "options": [
+      "felt",
+      "would feel",
+      "feels",
+      "will feel"
+    ]
+  },
+  {
+    "id": 6419,
+    "serial": "COND-0006",
+    "topicSerial": 6,
+    "topic": "Conditional Sentence",
+    "question": "If Alex — me, I will email the documents.",
+    "options": [
+      "asks",
+      "will ask",
+      "has asked",
+      "will tell"
+    ]
+  },
+  {
+    "id": 6420,
+    "serial": "COND-0007",
+    "topicSerial": 7,
+    "topic": "Conditional Sentence",
+    "question": "————,, We won’t have much to talk about.",
+    "options": [
+      "If he not comes",
+      "Unless he comes",
+      "If he came",
+      "If he didn’t come"
+    ]
+  },
+  {
+    "id": 6421,
+    "serial": "COND-0008",
+    "topicSerial": 8,
+    "topic": "Conditional Sentence",
+    "question": "If a ruby is heated, it — temporarily lose its colour. [18th BCS, CU 10-11, PUST (C) 14-15, RU (B-Law) 14-15, BSMRSTU (F) 18-19]",
+    "options": [
+      "will",
+      "would",
+      "does",
+      "has"
+    ]
+  },
+  {
+    "id": 6422,
+    "serial": "COND-0009",
+    "topicSerial": 9,
+    "topic": "Conditional Sentence",
+    "question": "If the parliamentary body —, the bill will be placed in the parliament.",
+    "options": [
+      "approved",
+      "had approved",
+      "approves",
+      "has approved"
+    ]
+  },
+  {
+    "id": 6423,
+    "serial": "COND-0010",
+    "topicSerial": 10,
+    "topic": "Conditional Sentence",
+    "question": "He won't pass his exam unless he — much harder.",
+    "options": [
+      "studies",
+      "study",
+      "will study",
+      "may study"
+    ]
+  },
+  {
+    "id": 6424,
+    "serial": "COND-0011",
+    "topicSerial": 11,
+    "topic": "Conditional Sentence",
+    "question": "If it rains, we — ludo.",
+    "options": [
+      "would play",
+      "will play",
+      "played",
+      "would have played"
+    ]
+  },
+  {
+    "id": 6425,
+    "serial": "COND-0012",
+    "topicSerial": 12,
+    "topic": "Conditional Sentence",
+    "question": "If you make delay, you — the train.",
+    "options": [
+      "would miss",
+      "should miss",
+      "shall miss",
+      "will miss"
+    ]
+  },
+  {
+    "id": 6426,
+    "serial": "COND-0013",
+    "topicSerial": 13,
+    "topic": "Conditional Sentence",
+    "question": "If forests are destroyed, wild animals _ their natural inhabitation.",
+    "options": [
+      "loses",
+      "lost",
+      "will lose",
+      "will have lost"
+    ]
+  },
+  {
+    "id": 6427,
+    "serial": "COND-0014",
+    "topicSerial": 14,
+    "topic": "Conditional Sentence",
+    "question": "If he runs fast, he — win the prize.",
+    "options": [
+      "would",
+      "will",
+      "can",
+      "could"
+    ]
+  },
+  {
+    "id": 6428,
+    "serial": "COND-0015",
+    "topicSerial": 15,
+    "topic": "Conditional Sentence",
+    "question": "If he has time, he — us next Friday.",
+    "options": [
+      "visit",
+      "visited",
+      "will visit",
+      "will have visit"
+    ]
+  },
+  {
+    "id": 6429,
+    "serial": "COND-0016",
+    "topicSerial": 16,
+    "topic": "Conditional Sentence",
+    "question": "If you paint that picture well, they — it in the exhibition.",
+    "options": [
+      "will hang",
+      "would hang",
+      "hung",
+      "will have hung"
+    ]
+  },
+  {
+    "id": 6430,
+    "serial": "COND-0017",
+    "topicSerial": 17,
+    "topic": "Conditional Sentence",
+    "question": "Rokeya— from her post if she is late again.",
+    "options": [
+      "is dismissed",
+      "has been dismissed",
+      "will be dismissed",
+      "will dismissed"
+    ]
+  },
+  {
+    "id": 6431,
+    "serial": "COND-0018",
+    "topicSerial": 18,
+    "topic": "Conditional Sentence",
+    "question": "If the price is low, the demand —. দাম কমলে চাহিদা বাড়বে)",
+    "options": [
+      "is increased",
+      "will be increased",
+      "would be increased",
+      "will increase"
+    ]
+  },
+  {
+    "id": 6432,
+    "serial": "COND-0019",
+    "topicSerial": 19,
+    "topic": "Conditional Sentence",
+    "question": "If I.... a millionaire, I.... help every worth cause.",
+    "options": [
+      "be, should",
+      "was, could",
+      "were, would",
+      "on, may"
+    ]
+  },
+  {
+    "id": 6433,
+    "serial": "COND-0020",
+    "topicSerial": 20,
+    "topic": "Conditional Sentence",
+    "question": "The boy —— unless he apologized sincerely.",
+    "options": [
+      "not be forgiven",
+      "have not be forgiven",
+      "has not forgiven",
+      "would not be forgiven"
+    ]
+  },
+  {
+    "id": 6434,
+    "serial": "COND-0021",
+    "topicSerial": 21,
+    "topic": "Conditional Sentence",
+    "question": "If your sister —, She would come.",
+    "options": [
+      "invited",
+      "inviting",
+      "invites",
+      "were invited"
+    ]
+  },
+  {
+    "id": 6435,
+    "serial": "COND-0022",
+    "topicSerial": 22,
+    "topic": "Conditional Sentence",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "If I had a camera, I would have taken some photographs",
+      "If I had a camera, I would taken some photographs",
+      "If I had a camera, I would take some photographs",
+      "If I had a camera, I took some photographs"
+    ]
+  },
+  {
+    "id": 6436,
+    "serial": "COND-0023",
+    "topicSerial": 23,
+    "topic": "Conditional Sentence",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "If I found a bag in the street, I will take it to the police",
+      "If I found a bag in the street, I would take it to the police",
+      "If I found a bag in the street, I took it to the police",
+      "If I found a bag in the street, I will be taking it to the police"
+    ]
+  },
+  {
+    "id": 6437,
+    "serial": "COND-0024",
+    "topicSerial": 24,
+    "topic": "Conditional Sentence",
+    "question": "It would be pleasant/ better if we — where to go.",
+    "options": [
+      "know",
+      "known",
+      "knew",
+      "had known"
+    ]
+  },
+  {
+    "id": 6438,
+    "serial": "COND-0025",
+    "topicSerial": 25,
+    "topic": "Conditional Sentence",
+    "question": "If I were you, I — anyone about this.",
+    "options": [
+      "wouldn't told",
+      "wouldn’t have told",
+      "wouldn’t be telling",
+      "wouldn’t tell"
+    ]
+  },
+  {
+    "id": 6439,
+    "serial": "COND-0026",
+    "topicSerial": 26,
+    "topic": "Conditional Sentence",
+    "question": "I could go for a drive if today — Saturday. If the party was on Friday, we could go.",
+    "options": [
+      "was",
+      "is",
+      "were",
+      "could be"
+    ]
+  },
+  {
+    "id": 6440,
+    "serial": "COND-0027",
+    "topicSerial": 27,
+    "topic": "Conditional Sentence",
+    "question": "If we had a boat, we — the river.",
+    "options": [
+      "will be crossing",
+      "will cross",
+      "would cross",
+      "would make cross"
+    ]
+  },
+  {
+    "id": 6441,
+    "serial": "COND-0028",
+    "topicSerial": 28,
+    "topic": "Conditional Sentence",
+    "question": "If i knew the answer, — tell you.",
+    "options": [
+      "I’ll",
+      "I’d",
+      "I must",
+      "I can"
+    ]
+  },
+  {
+    "id": 6442,
+    "serial": "COND-0029",
+    "topicSerial": 29,
+    "topic": "Conditional Sentence",
+    "question": "I would tell you the answer if I — what it was. =",
+    "options": [
+      "know",
+      "had known",
+      "knew",
+      "have known"
+    ]
+  },
+  {
+    "id": 6443,
+    "serial": "COND-0030",
+    "topicSerial": 30,
+    "topic": "Conditional Sentence",
+    "question": "If the oxygen supply in the atmosphere _ not replaced by plants, it would soon be exhausted.",
+    "options": [
+      "is",
+      "was",
+      "were",
+      "had been"
+    ]
+  },
+  {
+    "id": 6444,
+    "serial": "COND-0031",
+    "topicSerial": 31,
+    "topic": "Conditional Sentence",
+    "question": "If teaching — more, fewer teachers/students would leave the profession.",
+    "options": [
+      "had paid",
+      "is paying",
+      "paid",
+      "has paid"
+    ]
+  },
+  {
+    "id": 6445,
+    "serial": "COND-0032",
+    "topicSerial": 32,
+    "topic": "Conditional Sentence",
+    "question": "I—quiet if I were you.",
+    "options": [
+      "shall keep",
+      "keep",
+      "should keep",
+      "was keeping"
+    ]
+  },
+  {
+    "id": 6446,
+    "serial": "COND-0033",
+    "topicSerial": 33,
+    "topic": "Conditional Sentence",
+    "question": "If i lived near my office, — in time for work.",
+    "options": [
+      "I would be",
+      "I shall be",
+      "I will be",
+      "I were"
+    ]
+  },
+  {
+    "id": 6447,
+    "serial": "COND-0034",
+    "topicSerial": 34,
+    "topic": "Conditional Sentence",
+    "question": "If you were in my position, what — you do? If he had the money, he — buy a car.",
+    "options": [
+      "could",
+      "would",
+      "should",
+      "would have"
+    ]
+  },
+  {
+    "id": 6448,
+    "serial": "COND-0035",
+    "topicSerial": 35,
+    "topic": "Conditional Sentence",
+    "question": "If my father were richer, I —to have a car.",
+    "options": [
+      "will be allowed",
+      "would allow",
+      "allowed",
+      "would be allowed"
+    ]
+  },
+  {
+    "id": 6449,
+    "serial": "COND-0036",
+    "topicSerial": 36,
+    "topic": "Conditional Sentence",
+    "question": "If I found a lost dog, I — it to its owner.",
+    "options": [
+      "will returning",
+      "will return",
+      "would return",
+      "will have returned"
+    ]
+  },
+  {
+    "id": 6450,
+    "serial": "COND-0037",
+    "topicSerial": 37,
+    "topic": "Conditional Sentence",
+    "question": "The ‘if clause’ of a sentence is ‘If he came’ Now determine its correct principal clause",
+    "options": [
+      "I went",
+      "I had gone",
+      "I would go",
+      "I shall have gone"
+    ]
+  },
+  {
+    "id": 6451,
+    "serial": "COND-0038",
+    "topicSerial": 38,
+    "topic": "Conditional Sentence",
+    "question": "If the sun didn’t shine, fruits —.",
+    "options": [
+      "wouldn’t ripen",
+      "did not ripen",
+      "will not ripen",
+      "has not ripen"
+    ]
+  },
+  {
+    "id": 6452,
+    "serial": "COND-0039",
+    "topicSerial": 39,
+    "topic": "Conditional Sentence",
+    "question": "If motorists were to drive more carefully, they — fewer accidents.",
+    "options": [
+      "will be having",
+      "would have",
+      "will have",
+      "would have had"
+    ]
+  },
+  {
+    "id": 6453,
+    "serial": "COND-0040",
+    "topicSerial": 40,
+    "topic": "Conditional Sentence",
+    "question": "If I — you, I would never do it. If I — a prince, I would not know what sorrow is. If I — you, I wouldn’t mention it to her. If I — rich, I’d give you much money. If I — rich, I would travel around the world. If I — millionaire, I would have removed poverty.",
+    "options": [
+      "was",
+      "were",
+      "had been",
+      "have been"
+    ]
+  },
+  {
+    "id": 6454,
+    "serial": "COND-0041",
+    "topicSerial": 41,
+    "topic": "Conditional Sentence",
+    "question": "What would you do if you — ten lakh taka?",
+    "options": [
+      "win",
+      "won",
+      "will won",
+      "have won"
+    ]
+  },
+  {
+    "id": 6455,
+    "serial": "COND-0042",
+    "topicSerial": 42,
+    "topic": "Conditional Sentence",
+    "question": "If1—a millionaire, 1— help every worthy cause.",
+    "options": [
+      "be, should",
+      "was, could",
+      "were, would",
+      "am, may"
+    ]
+  },
+  {
+    "id": 6456,
+    "serial": "COND-0043",
+    "topicSerial": 43,
+    "topic": "Conditional Sentence",
+    "question": "If i were you, I (handle) the situation more carefully.",
+    "options": [
+      "would handle",
+      "will handle",
+      "handle",
+      "would have handled"
+    ]
+  },
+  {
+    "id": 6457,
+    "serial": "COND-0044",
+    "topicSerial": 44,
+    "topic": "Conditional Sentence",
+    "question": "If cigarettes were banned, life ---.",
+    "options": [
+      "will be healthier",
+      "becomes healthier",
+      "should become healthier",
+      "would become healthier"
+    ]
+  },
+  {
+    "id": 6458,
+    "serial": "COND-0045",
+    "topicSerial": 45,
+    "topic": "Conditional Sentence",
+    "question": "This could have worked if I — been more cautious. This could have worked if I — been more far- sighted.",
+    "options": [
+      "had",
+      "might",
+      "have",
+      "would"
+    ]
+  },
+  {
+    "id": 6459,
+    "serial": "COND-0046",
+    "topicSerial": 46,
+    "topic": "Conditional Sentence",
+    "question": "— better, the team would have been able to defeat the opponent.",
+    "options": [
+      "If it prepares",
+      "If prepares",
+      "Preparing",
+      "Had it prepared"
+    ]
+  },
+  {
+    "id": 6460,
+    "serial": "COND-0047",
+    "topicSerial": 47,
+    "topic": "Conditional Sentence",
+    "question": "Had I seen him there —",
+    "options": [
+      "I would talk to him",
+      "I would have talked to him",
+      "I would talked to him",
+      "I will talk to him"
+    ]
+  },
+  {
+    "id": 6461,
+    "serial": "COND-0048",
+    "topicSerial": 48,
+    "topic": "Conditional Sentence",
+    "question": "What would have happened if —?",
+    "options": [
+      "The bridge is broken",
+      "The bridge would break",
+      "The bridge had broken",
+      "The bridge had been broken"
+    ]
+  },
+  {
+    "id": 6462,
+    "serial": "COND-0049",
+    "topicSerial": 49,
+    "topic": "Conditional Sentence",
+    "question": "He— arrested if he had tried to leave the country.",
+    "options": [
+      "would have",
+      "could be",
+      "must be",
+      "would have been"
+    ]
+  },
+  {
+    "id": 6463,
+    "serial": "COND-0050",
+    "topicSerial": 50,
+    "topic": "Conditional Sentence",
+    "question": "If he had tried to leave the country, he — stopped at the frontier.",
+    "options": [
+      "would have",
+      "may have",
+      ")will have",
+      "would have been"
+    ]
+  },
+  {
+    "id": 6464,
+    "serial": "COND-0051",
+    "topicSerial": 51,
+    "topic": "Conditional Sentence",
+    "question": "‘If you had brushed your teeth carefully, you — fewer cavities.’",
+    "options": [
+      "would have had",
+      "would have",
+      "would had",
+      "will have"
+    ]
+  },
+  {
+    "id": 6465,
+    "serial": "COND-0052",
+    "topicSerial": 52,
+    "topic": "Conditional Sentence",
+    "question": "If i had known Rifat was coming —. If I had known you were coming —. [23\" BCS, InU (8) 07-08, RU 09-10, TU 08) 10-11, (BBA) 13-14, IKKNIU) 12-13, KU (BBA) 13-14, 0.) 14-15]",
+    "options": [
+      "I would go to the station",
+      "I would have gone to the station",
+      "I had gone to the station",
+      "I would be going to the station"
+    ]
+  },
+  {
+    "id": 6466,
+    "serial": "COND-0053",
+    "topicSerial": 53,
+    "topic": "Conditional Sentence",
+    "question": "Shahin would never have taken the job if ---- what great demands it would make on his time. 125% BCS]",
+    "options": [
+      "he knew",
+      "he had been knowing",
+      "he had known",
+      "he was knowing"
+    ]
+  },
+  {
+    "id": 6467,
+    "serial": "COND-0054",
+    "topicSerial": 54,
+    "topic": "Conditional Sentence",
+    "question": "If Napoleon had not invaded Russia, he --- the rest of Europe.",
+    "options": [
+      "had conquered",
+      "would conquered",
+      "would have conquered",
+      "conquered"
+    ]
+  },
+  {
+    "id": 6468,
+    "serial": "COND-0055",
+    "topicSerial": 55,
+    "topic": "Conditional Sentence",
+    "question": "Had I been in your situation, — the offer.",
+    "options": [
+      "I would not accept",
+      "I would accept",
+      "I had accepted",
+      "I would have accepted"
+    ]
+  },
+  {
+    "id": 6469,
+    "serial": "COND-0056",
+    "topicSerial": 56,
+    "topic": "Conditional Sentence",
+    "question": "I would have picked you up from the airport if I — that you had planned to arrive today.",
+    "options": [
+      "knew",
+      "would know",
+      "had known",
+      "would have known"
+    ]
+  },
+  {
+    "id": 6470,
+    "serial": "COND-0057",
+    "topicSerial": 57,
+    "topic": "Conditional Sentence",
+    "question": "Had I been a millionaire, I (establish) hospital.",
+    "options": [
+      "established",
+      "would have established",
+      "would established",
+      "would have been established"
+    ]
+  },
+  {
+    "id": 6471,
+    "serial": "COND-0058",
+    "topicSerial": 58,
+    "topic": "Conditional Sentence",
+    "question": "-----, I would have been able to read for a while before bedtime.",
+    "options": [
+      "If the room was brighter",
+      "If the room would have been brighter",
+      "If the room could have been brighter",
+      "If the room had been brighter"
+    ]
+  },
+  {
+    "id": 6472,
+    "serial": "COND-0059",
+    "topicSerial": 59,
+    "topic": "Conditional Sentence",
+    "question": "If the police had come earlier, they — the burglar.",
+    "options": [
+      "could arrest",
+      "could be arrested",
+      "could be arrest",
+      "could have arrested"
+    ]
+  },
+  {
+    "id": 6473,
+    "serial": "COND-0060",
+    "topicSerial": 60,
+    "topic": "Conditional Sentence",
+    "question": "——, he would have been able to pass the examination.",
+    "options": [
+      "If he studied more",
+      "Had he studied more",
+      "Studying more",
+      "If he were studying more"
+    ]
+  },
+  {
+    "id": 6474,
+    "serial": "COND-0061",
+    "topicSerial": 61,
+    "topic": "Conditional Sentence",
+    "question": "No one —— in the accident if all the passengers had been wearing safety belt.",
+    "options": [
+      "would be hurt",
+      "had been hurt",
+      "will be being hurt",
+      "would have been hurt"
+    ]
+  },
+  {
+    "id": 6475,
+    "serial": "COND-0062",
+    "topicSerial": 62,
+    "topic": "Conditional Sentence",
+    "question": "If I — a camera with me, I would have taken some photographs. We would have bought a new stero system if we — enough money.",
+    "options": [
+      "have had",
+      "had",
+      "had had",
+      "have"
+    ]
+  },
+  {
+    "id": 6476,
+    "serial": "COND-0063",
+    "topicSerial": 63,
+    "topic": "Conditional Sentence",
+    "question": "— resigned, we would have been forced to sack him.",
+    "options": [
+      "Had he not",
+      "He had",
+      "Has he",
+      "If he has not"
+    ]
+  },
+  {
+    "id": 6477,
+    "serial": "COND-0064",
+    "topicSerial": 64,
+    "topic": "Conditional Sentence",
+    "question": "He would have been arrested, if he — to leave the country.",
+    "options": [
+      "would try",
+      "could be",
+      "must be",
+      "had tried"
+    ]
+  },
+  {
+    "id": 6478,
+    "serial": "COND-0065",
+    "topicSerial": 65,
+    "topic": "Conditional Sentence",
+    "question": "She — to death last night if a passer-by had not seen the flames in the downstairs room.",
+    "options": [
+      "will be burned",
+      "had burned",
+      "burned",
+      "would have been burned"
+    ]
+  },
+  {
+    "id": 6479,
+    "serial": "COND-0066",
+    "topicSerial": 66,
+    "topic": "Conditional Sentence",
+    "question": "He would not have joined the army if he — that they would send him abroad. Cora err তাকে বিদেশে পাঠানো হবে ভেবে সে সেনাবাহিনীতে যোগ দিত না ETT FT)",
+    "options": [
+      "would know",
+      "had known",
+      "was knowing",
+      "knew"
+    ]
+  },
+  {
+    "id": 6480,
+    "serial": "COND-0067",
+    "topicSerial": 67,
+    "topic": "Conditional Sentence",
+    "question": "He would have been able to pass the admission test if he ——.",
+    "options": [
+      "studied more",
+      "had studied more",
+      "studies more",
+      "would study more"
+    ]
+  },
+  {
+    "id": 6481,
+    "serial": "COND-0068",
+    "topicSerial": 68,
+    "topic": "Conditional Sentence",
+    "question": "No one would have ———_",
+    "options": [
+      "attended the lecture if you",
+      "told",
+      "the truth about the",
+      "guest speaker"
+    ]
+  },
+  {
+    "id": 6482,
+    "serial": "COND-0069",
+    "topicSerial": 69,
+    "topic": "Conditional Sentence",
+    "question": "Had I been rich, I (help) 1067",
+    "options": [
+      "would have help",
+      "will help",
+      "would have helped",
+      "will have helped"
+    ]
+  },
+  {
+    "id": 6483,
+    "serial": "COND-0070",
+    "topicSerial": 70,
+    "topic": "Conditional Sentence",
+    "question": "Had I been in your shoes, —— the job.",
+    "options": [
+      "I would not accept",
+      "I would accept",
+      "I had accepted",
+      "I would have gone for"
+    ]
+  },
+  {
+    "id": 6484,
+    "serial": "COND-0071",
+    "topicSerial": 71,
+    "topic": "Conditional Sentence",
+    "question": "If I had not intervened at the right moment, Jim — arrested.",
+    "options": [
+      "may have been",
+      "can have been",
+      "might have been",
+      "could have"
+    ]
+  },
+  {
+    "id": 6485,
+    "serial": "COND-0072",
+    "topicSerial": 72,
+    "topic": "Conditional Sentence",
+    "question": "—,Vm sure he would have eaten it.",
+    "options": [
+      "Unless he had been hungry",
+      "Had he not been hungry",
+      "As if he had been hungry",
+      "Had he been hungry"
+    ]
+  },
+  {
+    "id": 6486,
+    "serial": "COND-0073",
+    "topicSerial": 73,
+    "topic": "Conditional Sentence",
+    "question": "——.,, he would have signed his name in the corner.",
+    "options": [
+      "If he painted that picture",
+      "If he paints that picture",
+      "If he had painted that picture",
+      "If he would have painted that picture"
+    ]
+  },
+  {
+    "id": 6487,
+    "serial": "COND-0074",
+    "topicSerial": 74,
+    "topic": "Conditional Sentence",
+    "question": "Put the correct verb form “If the driver had been more careful, the accident --.”",
+    "options": [
+      "would be averted",
+      "might be averted",
+      "would have been averted",
+      "would have averted"
+    ]
+  },
+  {
+    "id": 6488,
+    "serial": "COND-0075",
+    "topicSerial": 75,
+    "topic": "Conditional Sentence",
+    "question": "Which is the correct conditional sentence?",
+    "options": [
+      "If you had played well, you would have won",
+      "If you played well, you would have won",
+      "If you had played well, you would win",
+      "Had you played well, you would win"
+    ]
+  },
+  {
+    "id": 6489,
+    "serial": "COND-0076",
+    "topicSerial": 76,
+    "topic": "Conditional Sentence",
+    "question": "If I — a bird, I would have flown in the sky. If I — millionaire, I would have removed proverty.",
+    "options": [
+      "become",
+      "was",
+      "were",
+      "had"
+    ]
+  },
+  {
+    "id": 6490,
+    "serial": "COND-0077",
+    "topicSerial": 77,
+    "topic": "Conditional Sentence",
+    "question": "If I — you, I would not have done this.",
+    "options": [
+      "was",
+      "am",
+      "were",
+      "are"
+    ]
+  },
+  {
+    "id": 6491,
+    "serial": "COND-0078",
+    "topicSerial": 78,
+    "topic": "Conditional Sentence",
+    "question": "Complete the sentence: If I were you, I— take the money. rt",
+    "options": [
+      "shall",
+      "will",
+      "would",
+      "may"
+    ]
+  },
+  {
+    "id": 6492,
+    "serial": "COND-0079",
+    "topicSerial": 79,
+    "topic": "Conditional Sentence",
+    "question": "Had I known in advance, I — enough money.",
+    "options": [
+      "would take",
+      "took",
+      "will take",
+      "would have taken"
+    ]
+  },
+  {
+    "id": 6493,
+    "serial": "COND-0080",
+    "topicSerial": 80,
+    "topic": "Conditional Sentence",
+    "question": "If you had come earlier, you would -— found a good seat.",
+    "options": [
+      "have",
+      "has",
+      "had",
+      "was"
+    ]
+  },
+  {
+    "id": 6494,
+    "serial": "COND-0081",
+    "topicSerial": 81,
+    "topic": "Conditional Sentence",
+    "question": "Select the sentence with appropriate form:",
+    "options": [
+      "If Selina had the money, she would buy a fast car",
+      "If I know the answer, I would tell you",
+      "If I was you, I would put your jacket on",
+      "It would be nice if the weather is better"
+    ]
+  },
+  {
+    "id": 6495,
+    "serial": "COND-0082",
+    "topicSerial": 82,
+    "topic": "Conditional Sentence",
+    "question": "Ifwe-near Cox’s Bazar, we would go there more often.",
+    "options": [
+      "have lived",
+      "by had lived",
+      "were living",
+      "lived"
+    ]
+  },
+  {
+    "id": 6496,
+    "serial": "COND-0083",
+    "topicSerial": 83,
+    "topic": "Conditional Sentence",
+    "question": "If you had invited me —,",
+    "options": [
+      "I would go",
+      "I might go",
+      "I would have gone",
+      "I had gone"
+    ]
+  },
+  {
+    "id": 6497,
+    "serial": "COND-0084",
+    "topicSerial": 84,
+    "topic": "Conditional Sentence",
+    "question": "Had I the land —",
+    "options": [
+      "I would have set upon school",
+      "I would set up a school",
+      "I will set up a school",
+      "I will have set up a school"
+    ]
+  },
+  {
+    "id": 6498,
+    "serial": "COND-0085",
+    "topicSerial": 85,
+    "topic": "Conditional Sentence",
+    "question": "Had I known her, I — her.",
+    "options": [
+      "would meet",
+      "would have met",
+      "would had meet",
+      "would met"
+    ]
+  },
+  {
+    "id": 6499,
+    "serial": "COND-0086",
+    "topicSerial": 86,
+    "topic": "Conditional Sentence",
+    "question": "Choose the right sentence.",
+    "options": [
+      "If you run in the rain, you may be catch cold",
+      "If you run in the rain, you may have caught cold",
+      "If you run in the rain, you will catch cold",
+      "If you run in the rain, you will be catching cold"
+    ]
+  },
+  {
+    "id": 6500,
+    "serial": "COND-0087",
+    "topicSerial": 87,
+    "topic": "Conditional Sentence",
+    "question": "Ha dl known you were waiting outside, I -----",
+    "options": [
+      "had invited you to come in",
+      "would invite you to come in",
+      "would be inviting you to come in",
+      "would have invited you to come in"
+    ]
+  },
+  {
+    "id": 6501,
+    "serial": "COND-0088",
+    "topicSerial": 88,
+    "topic": "Conditional Sentence",
+    "question": "I — caught the bus if I had hurried.",
+    "options": [
+      "could have",
+      "can have",
+      "cannot have",
+      "could not have"
+    ]
+  },
+  {
+    "id": 6502,
+    "serial": "COND-0089",
+    "topicSerial": 89,
+    "topic": "Conditional Sentence",
+    "question": "When water —, it transforms into ice.",
+    "options": [
+      "would freeze",
+      "will freeze",
+      "freezes",
+      "froze"
+    ]
+  },
+  {
+    "id": 6503,
+    "serial": "COND-0090",
+    "topicSerial": 90,
+    "topic": "Conditional Sentence",
+    "question": "If he—- thought of the danger earlier, he would have avoided the disaster.",
+    "options": [
+      "had",
+      "can",
+      "could",
+      "has"
+    ]
+  },
+  {
+    "id": 6504,
+    "serial": "COND-0091",
+    "topicSerial": 91,
+    "topic": "Conditional Sentence",
+    "question": "If he —— his first draft, he would have received a better grade. [JU (E-2) 13-14]",
+    "options": [
+      "had revised",
+      "could revised",
+      "could have revised",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 6505,
+    "serial": "COND-0092",
+    "topicSerial": 92,
+    "topic": "Conditional Sentence",
+    "question": "I would have lent you my laptop if you — me.",
+    "options": [
+      "could ask",
+      "would have asked",
+      "could of asked",
+      "had asked"
+    ]
+  },
+  {
+    "id": 6506,
+    "serial": "COND-0093",
+    "topicSerial": 93,
+    "topic": "Conditional Sentence",
+    "question": "To complete the sentence ‘Had I been there, ————’ We have to use:",
+    "options": [
+      "I would support him",
+      "I would have supported him",
+      "I could support him",
+      "I shall have supported him"
+    ]
+  },
+  {
+    "id": 6507,
+    "serial": "COND-0094",
+    "topicSerial": 94,
+    "topic": "Conditional Sentence",
+    "question": "If you had lost your job, —?",
+    "options": [
+      "what will you be doing",
+      "what would you have done",
+      "what would you do",
+      "what will you do"
+    ]
+  },
+  {
+    "id": 6508,
+    "serial": "COND-0095",
+    "topicSerial": 95,
+    "topic": "Conditional Sentence",
+    "question": "If you had informed me before, I ----- you.",
+    "options": [
+      "will have met",
+      "would met",
+      "would meet",
+      "would have met"
+    ]
+  },
+  {
+    "id": 6509,
+    "serial": "COND-0096",
+    "topicSerial": 96,
+    "topic": "Conditional Sentence",
+    "question": "If I had another pen, I — you.",
+    "options": [
+      "would have helped",
+      "could help",
+      "helped",
+      "had helped"
+    ]
+  },
+  {
+    "id": 6510,
+    "serial": "COND-0097",
+    "topicSerial": 97,
+    "topic": "Conditional Sentence",
+    "question": "“If the driver had been more careful, the accident —— occurred».",
+    "options": [
+      "might not have",
+      "would not be",
+      "might not have been",
+      "might not"
+    ]
+  },
+  {
+    "id": 6511,
+    "serial": "COND-0098",
+    "topicSerial": 98,
+    "topic": "Conditional Sentence",
+    "question": "If I had seen him, —",
+    "options": [
+      "I would tell him the matter",
+      "I might tell him the matter",
+      "I will have told him the matter",
+      "I might have told him the matter"
+    ]
+  },
+  {
+    "id": 6512,
+    "serial": "COND-0099",
+    "topicSerial": 99,
+    "topic": "Conditional Sentence",
+    "question": "Had I been a king, 1 ——",
+    "options": [
+      "had helped the poor",
+      "would have helped the poor",
+      "have helped the poor",
+      "helped the poor"
+    ]
+  },
+  {
+    "id": 6513,
+    "serial": "COND-0100",
+    "topicSerial": 100,
+    "topic": "Conditional Sentence",
+    "question": "If he hadn’t been so tired, he — asleep so quickly.",
+    "options": [
+      "didn’t fall",
+      "hadn’t fallen",
+      "wouldn’t fallen",
+      "wouldn’t have fallen"
+    ]
+  },
+  {
+    "id": 6514,
+    "serial": "COND-0101",
+    "topicSerial": 101,
+    "topic": "Conditional Sentence",
+    "question": "If I had much money, I —.,",
+    "options": [
+      "will help the distressed people",
+      "would help the distressed people",
+      "would have helped the distressed people",
+      "would have been helped the distressed people"
+    ]
+  },
+  {
+    "id": 6515,
+    "serial": "COND-0102",
+    "topicSerial": 102,
+    "topic": "Conditional Sentence",
+    "question": "——, he would have succeeded.",
+    "options": [
+      "If he were sincere",
+      "If he had study",
+      "If he studied regularly",
+      "Had he studied regularly"
+    ]
+  },
+  {
+    "id": 6516,
+    "serial": "COND-0103",
+    "topicSerial": 103,
+    "topic": "Conditional Sentence",
+    "question": "If you wanted, I (help) you.",
+    "options": [
+      "helped",
+      "would help",
+      "will helped",
+      "can help"
+    ]
+  },
+  {
+    "id": 6517,
+    "serial": "COND-0104",
+    "topicSerial": 104,
+    "topic": "Conditional Sentence",
+    "question": "If had a typewriter, I (type) myself.",
+    "options": [
+      "typed",
+      "was typed",
+      "would type",
+      "was typing"
+    ]
+  },
+  {
+    "id": 6518,
+    "serial": "COND-0105",
+    "topicSerial": 105,
+    "topic": "Conditional Sentence",
+    "question": "Had I the wings of a bird —.",
+    "options": [
+      "I flew in the sky",
+      "I could fly in the sky",
+      "I fly in the sky",
+      "I would have flown in the sky"
+    ]
+  },
+  {
+    "id": 6519,
+    "serial": "COND-0106",
+    "topicSerial": 106,
+    "topic": "Conditional Sentence",
+    "question": "If we practised speaking English, we — speak better.",
+    "options": [
+      "could",
+      "could have",
+      "can",
+      "would have"
+    ]
+  },
+  {
+    "id": 6520,
+    "serial": "COND-0107",
+    "topicSerial": 107,
+    "topic": "Conditional Sentence",
+    "question": "If she — her identity card, she — in trouble.",
+    "options": [
+      "lose, would be",
+      "loses, will be",
+      "will lose",
+      "loses, would be"
+    ]
+  },
+  {
+    "id": 6521,
+    "serial": "COND-0108",
+    "topicSerial": 108,
+    "topic": "Conditional Sentence",
+    "question": "If the roof —, we all — die.",
+    "options": [
+      "fell, would",
+      "fall, would",
+      "fallen, would",
+      "loses, would be"
+    ]
+  },
+  {
+    "id": 6522,
+    "serial": "COND-0109",
+    "topicSerial": 109,
+    "topic": "Conditional Sentence",
+    "question": "111 - going to enter the competition, I would have done so by now.",
+    "options": [
+      "am",
+      "would be",
+      "would been",
+      "were"
+    ]
+  },
+  {
+    "id": 6523,
+    "serial": "COND-0110",
+    "topicSerial": 110,
+    "topic": "Conditional Sentence",
+    "question": "If my brother were there, he _ what to do.",
+    "options": [
+      "will",
+      "will known",
+      "would know",
+      "know"
+    ]
+  },
+  {
+    "id": 6524,
+    "serial": "COND-0111",
+    "topicSerial": 111,
+    "topic": "Conditional Sentence",
+    "question": "What would happen if the bridge -.",
+    "options": [
+      "have broken",
+      "broke",
+      "will break",
+      "breaks"
+    ]
+  },
+  {
+    "id": 6525,
+    "serial": "COND-0112",
+    "topicSerial": 112,
+    "topic": "Conditional Sentence",
+    "question": "If the people were a little more tolerant, our world — a better place.",
+    "options": [
+      "will become",
+      "would be",
+      "will be",
+      "would have been"
+    ]
+  },
+  {
+    "id": 6526,
+    "serial": "COND-0113",
+    "topicSerial": 113,
+    "topic": "Conditional Sentence",
+    "question": "We would never have had the accident if you — so fast",
+    "options": [
+      "haven’t driven",
+      "were not driving",
+      "did not drive",
+      "hadn’t driven"
+    ]
+  },
+  {
+    "id": 6527,
+    "serial": "COND-0114",
+    "topicSerial": 114,
+    "topic": "Conditional Sentence",
+    "question": "If I had seen you, I (call) you.",
+    "options": [
+      "would call you",
+      "would be calling",
+      "would have called",
+      "would have been called"
+    ]
+  },
+  {
+    "id": 6528,
+    "serial": "COND-0115",
+    "topicSerial": 115,
+    "topic": "Conditional Sentence",
+    "question": "If I were you I — that coat. It’s too much expensive.",
+    "options": [
+      "will not buy",
+      "shall not buy",
+      "would not buy",
+      "am not going to buy"
+    ]
+  },
+  {
+    "id": 6529,
+    "serial": "COND-0116",
+    "topicSerial": 116,
+    "topic": "Conditional Sentence",
+    "question": "I decided to stay at home last night. I would have gone out if I — so tired. [আইন, বিচার ও সংসদ বিষয়ক মন্ত্রণালয়ের সহকারী সচিব-০৫]",
+    "options": [
+      "wasn't",
+      "weren’t",
+      "hadn’t been",
+      "wouldn’t have been"
+    ]
+  },
+  {
+    "id": 6530,
+    "serial": "COND-0117",
+    "topicSerial": 117,
+    "topic": "Conditional Sentence",
+    "question": "If we eat low sodium food, our general health — better.",
+    "options": [
+      "is",
+      "be",
+      "will be",
+      "would be"
+    ]
+  },
+  {
+    "id": 6531,
+    "serial": "COND-0118",
+    "topicSerial": 118,
+    "topic": "Conditional Sentence",
+    "question": "The street would be wet, if it —.!",
+    "options": [
+      "rains",
+      "rained",
+      "has rained",
+      "had rained"
+    ]
+  },
+  {
+    "id": 6532,
+    "serial": "COND-0119",
+    "topicSerial": 119,
+    "topic": "Conditional Sentence",
+    "question": "You would succeed if you --- again. কর্মসংস্থান ব্যাংক অ্যাসিস্ট্যান্ট অফিসার-০১]",
+    "options": [
+      "try",
+      "tried",
+      "had tried",
+      "will try"
+    ]
+  },
+  {
+    "id": 6533,
+    "serial": "COND-0121",
+    "topicSerial": 121,
+    "topic": "Conditional Sentence",
+    "question": "If I — the trick with my own eyes I would never have believed it possible.",
+    "options": [
+      "have not been seeing",
+      "hadn’t seen",
+      "didn’t see",
+      "wouldn’t have been"
+    ]
+  },
+  {
+    "id": 6534,
+    "serial": "COND-0122",
+    "topicSerial": 122,
+    "topic": "Conditional Sentence",
+    "question": "If water is heated to 100°C, it — as steam.",
+    "options": [
+      "will boil and escape",
+      "would boil and escape",
+      "boils and escape",
+      "is boiling and escaping"
+    ]
+  },
+  {
+    "id": 6535,
+    "serial": "COND-0123",
+    "topicSerial": 123,
+    "topic": "Conditional Sentence",
+    "question": "If you studied well, youn———- 7 os",
+    "options": [
+      "may pass",
+      "will pass",
+      "would pass",
+      "may have passed"
+    ]
+  },
+  {
+    "id": 6536,
+    "serial": "COND-0124",
+    "topicSerial": 124,
+    "topic": "Conditional Sentence",
+    "question": "If you had lent me some money, —.",
+    "options": [
+      "I would be grateful to you",
+      "I was grateful to you",
+      "I shall be grateful to you",
+      "I would have been grateful to you"
+    ]
+  },
+  {
+    "id": 6537,
+    "serial": "COND-0125",
+    "topicSerial": 125,
+    "topic": "Conditional Sentence",
+    "question": "Which one is correct?",
+    "options": [
+      "Had he known anything, he would have told me",
+      "Had he knowing anything, he would have told me",
+      "Had he knew anything, he would have told me",
+      "Had he know anything, he would have told me"
+    ]
+  },
+  {
+    "id": 6538,
+    "serial": "COND-0126",
+    "topicSerial": 126,
+    "topic": "Conditional Sentence",
+    "question": "If I were you, I — for the just cause. _",
+    "options": [
+      "should fight",
+      "will fight",
+      "would fight",
+      "must fight"
+    ]
+  },
+  {
+    "id": 6539,
+    "serial": "COND-0127",
+    "topicSerial": 127,
+    "topic": "Conditional Sentence",
+    "question": "Unless the weather changes, —",
+    "options": [
+      "this year’s harvest will be adversely affected",
+      "the harvest, this year, will be adverse affected",
+      "this year will adversely affect the harvest",
+      "the harvest will adversely affect this year"
+    ]
+  },
+  {
+    "id": 6540,
+    "serial": "COND-0128",
+    "topicSerial": 128,
+    "topic": "Conditional Sentence",
+    "question": "If you had studied harder, you — in the admission test. If I had studied harder, you —— for admission.",
+    "options": [
+      "qualified",
+      "would have qualified",
+      "would qualify",
+      "will qualify"
+    ]
+  },
+  {
+    "id": 6541,
+    "serial": "COND-0129",
+    "topicSerial": 129,
+    "topic": "Conditional Sentence",
+    "question": "If he had not been driving so fast, he — have hit the motorcyclist.",
+    "options": [
+      "wouldn’t",
+      "hadn’t",
+      "didn’t",
+      "hasn’t"
+    ]
+  },
+  {
+    "id": 6542,
+    "serial": "COND-0130",
+    "topicSerial": 130,
+    "topic": "Conditional Sentence",
+    "question": "If the politicians had kept their words, our country —a suitable place to live in.",
+    "options": [
+      "was",
+      "would be",
+      "will be",
+      "would have been"
+    ]
+  },
+  {
+    "id": 6543,
+    "serial": "COND-0131",
+    "topicSerial": 131,
+    "topic": "Conditional Sentence",
+    "question": "—, he would have passed the admission test.",
+    "options": [
+      "If he studied more",
+      "If he had studied more",
+      "Having studied",
+      "Studied more"
+    ]
+  },
+  {
+    "id": 6544,
+    "serial": "COND-0132",
+    "topicSerial": 132,
+    "topic": "Conditional Sentence",
+    "question": "If they had waited another month, they could probably — a better price for their HOUSE.",
+    "options": [
+      "would get",
+      "had got",
+      "could get",
+      "have got"
+    ]
+  },
+  {
+    "id": 6545,
+    "serial": "COND-0133",
+    "topicSerial": 133,
+    "topic": "Conditional Sentence",
+    "question": "If they — arrive late, they will have to get their meal.",
+    "options": [
+      "had",
+      "should",
+      "do",
+      "would"
+    ]
+  },
+  {
+    "id": 6546,
+    "serial": "COND-0134",
+    "topicSerial": 134,
+    "topic": "Conditional Sentence",
+    "question": "If had enough time I (wait) for you.",
+    "options": [
+      "would be waiting",
+      "would have wait",
+      "would have been waiting",
+      "would wait"
+    ]
+  },
+  {
+    "id": 6547,
+    "serial": "COND-0135",
+    "topicSerial": 135,
+    "topic": "Conditional Sentence",
+    "question": "If only he were not so stubborn —.",
+    "options": [
+      "he agreed with us",
+      "he would agree with us",
+      "he will agree with us",
+      "he should agree with us"
+    ]
+  },
+  {
+    "id": 6548,
+    "serial": "COND-0136",
+    "topicSerial": 136,
+    "topic": "Conditional Sentence",
+    "question": "Rakib would certainly have attended the proceedings —.",
+    "options": [
+      "if he didn’t get a flat tire",
+      "if the flat tire hadn’t happened",
+      "had he not had a flat tire",
+      "had the tire not flattened itself"
+    ]
+  },
+  {
+    "id": 6549,
+    "serial": "COND-0137",
+    "topicSerial": 137,
+    "topic": "Conditional Sentence",
+    "question": "Select the right form of the underlined verb: If he works hard, he shine in life.",
+    "options": [
+      "should shine",
+      "will shine",
+      "has shine",
+      "shines"
+    ]
+  },
+  {
+    "id": 6550,
+    "serial": "COND-0138",
+    "topicSerial": 138,
+    "topic": "Conditional Sentence",
+    "question": "If you lent me some money, —.",
+    "options": [
+      "I was grateful to you",
+      "I shall be grateful to you",
+      "I would be grateful to you",
+      "I were grateful to you"
+    ]
+  },
+  {
+    "id": 6551,
+    "serial": "COND-0139",
+    "topicSerial": 139,
+    "topic": "Conditional Sentence",
+    "question": "If I knew about it before, I — a decision.",
+    "options": [
+      "could take",
+      "could",
+      "would take",
+      "can have taken"
+    ]
+  },
+  {
+    "id": 6552,
+    "serial": "COND-0140",
+    "topicSerial": 140,
+    "topic": "Conditional Sentence",
+    "question": "If you — you would have won.",
+    "options": [
+      "had tried",
+      "tried",
+      "did try",
+      "have tried"
+    ]
+  },
+  {
+    "id": 6553,
+    "serial": "COND-0141",
+    "topicSerial": 141,
+    "topic": "Conditional Sentence",
+    "question": "— more help, I could call my neighbour.",
+    "options": [
+      "Needed",
+      "Should I need",
+      "I have needed",
+      "I should need"
+    ]
+  },
+  {
+    "id": 6554,
+    "serial": "COND-0142",
+    "topicSerial": 142,
+    "topic": "Conditional Sentence",
+    "question": "If someone had not mentioned her name, I hardly think I — her.",
+    "options": [
+      "recognize",
+      "recognized",
+      "would recognize",
+      "would have recognized"
+    ]
+  },
+  {
+    "id": 6555,
+    "serial": "COND-0143",
+    "topicSerial": 143,
+    "topic": "Conditional Sentence",
+    "question": "If you had forbidden, I (not to do) — this.",
+    "options": [
+      "didn’t do",
+      "won’t do",
+      "wouldn’t have done",
+      "would never do"
+    ]
+  },
+  {
+    "id": 6556,
+    "serial": "COND-0144",
+    "topicSerial": 144,
+    "topic": "Conditional Sentence",
+    "question": "Had I heard the weather report, I — an umbrella.",
+    "options": [
+      "would have taken",
+      "would take",
+      "took",
+      "would have been taking"
+    ]
+  },
+  {
+    "id": 6557,
+    "serial": "COND-0145",
+    "topicSerial": 145,
+    "topic": "Conditional Sentence",
+    "question": "If Rahim (to decide) — to go to a university, I would recommend that he go to Khulna University.",
+    "options": [
+      "had to decide",
+      "decided",
+      "decides",
+      "were to decide"
+    ]
+  },
+  {
+    "id": 6558,
+    "serial": "COND-0146",
+    "topicSerial": 146,
+    "topic": "Conditional Sentence",
+    "question": "if] had much money I() you some.",
+    "options": [
+      "would give",
+      "give",
+      "gave",
+      "would have given"
+    ]
+  },
+  {
+    "id": 6559,
+    "serial": "COND-0147",
+    "topicSerial": 147,
+    "topic": "Conditional Sentence",
+    "question": "You might have had a windfall ———",
+    "options": [
+      "if you had had an opportunity",
+      "if you had an opportunity",
+      "if you have had an opportunity",
+      "if you hadn’t have an opportunity"
+    ]
+  },
+  {
+    "id": 6560,
+    "serial": "COND-0148",
+    "topicSerial": 148,
+    "topic": "Conditional Sentence",
+    "question": "If I had known he was in trouble, I —— helped. If I had know the exact location of the office, I — given him the address.",
+    "options": [
+      "would",
+      "would have",
+      "should have",
+      "have had"
+    ]
+  },
+  {
+    "id": 6561,
+    "serial": "COND-0149",
+    "topicSerial": 149,
+    "topic": "Conditional Sentence",
+    "question": "If I had known you were in my town, I — to visit you.",
+    "options": [
+      "would have gone",
+      "would go",
+      "went to",
+      "have gone"
+    ]
+  },
+  {
+    "id": 6562,
+    "serial": "COND-0150",
+    "topicSerial": 150,
+    "topic": "Conditional Sentence",
+    "question": "If he — earlier, he could have come in time.",
+    "options": [
+      "started",
+      "would start",
+      "had started",
+      "would have started"
+    ]
+  },
+  {
+    "id": 6563,
+    "serial": "COND-0151",
+    "topicSerial": 151,
+    "topic": "Conditional Sentence",
+    "question": "If I had seen you, I —— you the letter.",
+    "options": [
+      "would give",
+      "had given",
+      "would given",
+      "would have given"
+    ]
+  },
+  {
+    "id": 6564,
+    "serial": "COND-0152",
+    "topicSerial": 152,
+    "topic": "Conditional Sentence",
+    "question": "———, the woman wouldn’t have experienced so much trouble. মহিলাটির স্বামী যদি তাকে ঠিকমতো সাহায্য করতেন তবে তাকে এত সমস্যায় ভুগতে হতো না",
+    "options": [
+      "Hadn’t her spouse helped her adequately",
+      "Had her spouse helped her adequately",
+      "If her spouse didn’t help her adequately",
+      "If her spouse helped her adequately"
+    ]
+  },
+  {
+    "id": 6565,
+    "serial": "COND-0153",
+    "topicSerial": 153,
+    "topic": "Conditional Sentence",
+    "question": "———, the leakage of question papers will not be stopped.",
+    "options": [
+      "Unless the miscreants are not awarded exemplary punishment",
+      "If the miscreants are awarded exemplary punishment",
+      "Unless the miscreants awarded exemplary punishment",
+      "Unless the miscreants are awarded exemplary punishment"
+    ]
+  },
+  {
+    "id": 6566,
+    "serial": "COND-0154",
+    "topicSerial": 154,
+    "topic": "Conditional Sentence",
+    "question": "If Americans ate fewer foods with sugar and salt, their general health — better.",
+    "options": [
+      "be",
+      "will be",
+      "is",
+      "would be"
+    ]
+  },
+  {
+    "id": 6567,
+    "serial": "COND-0155",
+    "topicSerial": 155,
+    "topic": "Conditional Sentence",
+    "question": "Unless I tried my best, I — the chance.",
+    "options": [
+      "could miss",
+      "missed",
+      "was missed",
+      "could missed"
+    ]
+  },
+  {
+    "id": 6568,
+    "serial": "COND-0156",
+    "topicSerial": 156,
+    "topic": "Conditional Sentence",
+    "question": "If 1— hungry, I would have had an early breakfast.",
+    "options": [
+      "has been",
+      "have been",
+      "had been",
+      "had being"
+    ]
+  },
+  {
+    "id": 6569,
+    "serial": "COND-0157",
+    "topicSerial": 157,
+    "topic": "Conditional Sentence",
+    "question": "He- the case if his witness had not recanted his original statement.",
+    "options": [
+      "would be winning",
+      "was won",
+      "would win",
+      "would have won"
+    ]
+  },
+  {
+    "id": 6570,
+    "serial": "COND-0158",
+    "topicSerial": 158,
+    "topic": "Conditional Sentence",
+    "question": "If i fail my exams, my parents — let me go to Cox’s Bazar this summer.",
+    "options": [
+      "would not have",
+      "wouldn’t",
+      "were not",
+      "won't"
+    ]
+  },
+  {
+    "id": 6571,
+    "serial": "COND-0159",
+    "topicSerial": 159,
+    "topic": "Conditional Sentence",
+    "question": "If there had been a concert today, —.",
+    "options": [
+      "I would certainly go",
+      "I have certainly gone",
+      "I would certainly have gone",
+      "I will certainly go"
+    ]
+  },
+  {
+    "id": 6572,
+    "serial": "COND-0160",
+    "topicSerial": 160,
+    "topic": "Conditional Sentence",
+    "question": "——,, she could have topped the position.",
+    "options": [
+      "Had she studied hard",
+      "If she studied hard",
+      "If she has studied hard",
+      "Has she studied hard"
+    ]
+  },
+  {
+    "id": 6573,
+    "serial": "COND-0161",
+    "topicSerial": 161,
+    "topic": "Conditional Sentence",
+    "question": "Nusrat would have avoided the accident if she —— earlier.",
+    "options": [
+      "set out",
+      "started",
+      "had set out",
+      "have set out"
+    ]
+  },
+  {
+    "id": 6574,
+    "serial": "COND-0162",
+    "topicSerial": 162,
+    "topic": "Conditional Sentence",
+    "question": "If he had not helped me, I —— in danger.",
+    "options": [
+      "would be",
+      "were",
+      "wastobe",
+      "would have been"
+    ]
+  },
+  {
+    "id": 6575,
+    "serial": "COND-0163",
+    "topicSerial": 163,
+    "topic": "Conditional Sentence",
+    "question": "He would have gone to England if his visa ——.",
+    "options": [
+      "had issued",
+      "had been issued",
+      "was issued",
+      "was being issued"
+    ]
+  },
+  {
+    "id": 6576,
+    "serial": "COND-0164",
+    "topicSerial": 164,
+    "topic": "Conditional Sentence",
+    "question": "He would have gone if he — asked.",
+    "options": [
+      "had been",
+      "were",
+      "was",
+      "has been"
+    ]
+  },
+  {
+    "id": 6577,
+    "serial": "COND-0165",
+    "topicSerial": 165,
+    "topic": "Conditional Sentence",
+    "question": "If there were a concert today, —.",
+    "options": [
+      "I would go",
+      "I would be gone",
+      "I would be going",
+      "I would have gone"
+    ]
+  },
+  {
+    "id": 6578,
+    "serial": "COND-0166",
+    "topicSerial": 166,
+    "topic": "Conditional Sentence",
+    "question": "If you help me, I — grateful.",
+    "options": [
+      "am remaining",
+      "would remains",
+      "shall remain",
+      "would remain"
+    ]
+  },
+  {
+    "id": 6579,
+    "serial": "COND-0167",
+    "topicSerial": 167,
+    "topic": "Conditional Sentence",
+    "question": "If she —— science before, she would not have found the scientific terminology so difficult to understand.",
+    "options": [
+      "study",
+      "studied",
+      "had studied",
+      "studying"
+    ]
+  },
+  {
+    "id": 6580,
+    "serial": "COND-0168",
+    "topicSerial": 168,
+    "topic": "Conditional Sentence",
+    "question": "He would go mad if he — that.",
+    "options": [
+      "hears",
+      "would hear",
+      "has heard",
+      "heard"
+    ]
+  },
+  {
+    "id": 6581,
+    "serial": "COND-0169",
+    "topicSerial": 169,
+    "topic": "Conditional Sentence",
+    "question": "If we had not lost our way, ——.",
+    "options": [
+      "we should have arrived sooner",
+      "we would not have arrived sooner",
+      "we would have arrived sooner",
+      "we should have been arrived sooner"
+    ]
+  },
+  {
+    "id": 6582,
+    "serial": "COND-0170",
+    "topicSerial": 170,
+    "topic": "Conditional Sentence",
+    "question": "Had he — anything, he would have told me.",
+    "options": [
+      "known",
+      "knowing",
+      "knew",
+      "knowledge"
+    ]
+  },
+  {
+    "id": 6846,
+    "serial": "COND-0171",
+    "topicSerial": 171,
+    "topic": "Conditional Sentence",
+    "question": "If he — on telling lies nobody will believe a word he says.",
+    "options": [
+      "go",
+      "continues",
+      "goes",
+      "will go"
+    ]
+  },
+  {
+    "id": 6847,
+    "serial": "COND-0172",
+    "topicSerial": 172,
+    "topic": "Conditional Sentence",
+    "question": "He _ to see us if he had been able to.",
+    "options": [
+      "had come",
+      "came",
+      "is coming",
+      "would have come"
+    ]
+  },
+  {
+    "id": 6848,
+    "serial": "COND-0173",
+    "topicSerial": 173,
+    "topic": "Conditional Sentence",
+    "question": "if she ——— that picture, she would have signed in the corner.",
+    "options": [
+      "painted",
+      "paints",
+      "had painted",
+      "would have painted"
+    ]
+  }
+]

@@ -1,0 +1,2745 @@
+[
+  {
+    "id": 8308,
+    "serial": "ANT-0001",
+    "topicSerial": 1,
+    "topic": "Antonym",
+    "question": "What is the antonym of the word ‘unwitting? ;",
+    "options": [
+      "stupid",
+      "intentional",
+      "unintentional",
+      "clever"
+    ]
+  },
+  {
+    "id": 8309,
+    "serial": "ANT-0002",
+    "topicSerial": 2,
+    "topic": "Antonym",
+    "question": "Antonym of the word ‘Repudiate’ | ;",
+    "options": [
+      "Disown",
+      "Admit",
+      "Deny",
+      "Reject"
+    ]
+  },
+  {
+    "id": 8310,
+    "serial": "ANT-0003",
+    "topicSerial": 3,
+    "topic": "Antonym",
+    "question": "~ What is the antonym of Heat?",
+    "options": [
+      "Coldness",
+      "Cold",
+      "Warm",
+      "Warmth"
+    ]
+  },
+  {
+    "id": 8311,
+    "serial": "ANT-0004",
+    "topicSerial": 4,
+    "topic": "Antonym",
+    "question": "The antonym of ‘pure?",
+    "options": [
+      "hard",
+      "rough",
+      "adulterated",
+      "acule"
+    ]
+  },
+  {
+    "id": 8312,
+    "serial": "ANT-0005",
+    "topicSerial": 5,
+    "topic": "Antonym",
+    "question": "Select the antonym for ‘pride’",
+    "options": [
+      "cgo",
+      "dignity",
+      "self-esteem",
+      "humility"
+    ]
+  },
+  {
+    "id": 8313,
+    "serial": "ANT-0006",
+    "topicSerial": 6,
+    "topic": "Antonym",
+    "question": "‘Bright’ synonym cate?",
+    "options": [
+      "luminous",
+      "vivid",
+      "vibrant",
+      "glance"
+    ]
+  },
+  {
+    "id": 8314,
+    "serial": "ANT-0007",
+    "topicSerial": 7,
+    "topic": "Antonym",
+    "question": "Choose the closest opposite meaning: She is indeed human. ‘",
+    "options": [
+      "universal",
+      "devilish",
+      "divine",
+      "terrestrial"
+    ]
+  },
+  {
+    "id": 8315,
+    "serial": "ANT-0008",
+    "topicSerial": 8,
+    "topic": "Antonym",
+    "question": "The antonym of ‘supernatural’ is",
+    "options": [
+      "genuine",
+      "fake",
+      "false",
+      "ordinary"
+    ]
+  },
+  {
+    "id": 8316,
+    "serial": "ANT-0009",
+    "topicSerial": 9,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘withdraw’ is-",
+    "options": [
+      "draw",
+      "cut",
+      "interfere",
+      "impose"
+    ]
+  },
+  {
+    "id": 8317,
+    "serial": "ANT-0010",
+    "topicSerial": 10,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘relinquish’?",
+    "options": [
+      "relax",
+      "retain",
+      "noble",
+      "close"
+    ]
+  },
+  {
+    "id": 8318,
+    "serial": "ANT-0011",
+    "topicSerial": 11,
+    "topic": "Antonym",
+    "question": "An antonym of the word ‘rebellious’ is-",
+    "options": [
+      "Loyal",
+      "Unruly",
+      "Frantic",
+      "Bold"
+    ]
+  },
+  {
+    "id": 8319,
+    "serial": "ANT-0012",
+    "topicSerial": 12,
+    "topic": "Antonym",
+    "question": "Which one means the opposite of ‘bold’?",
+    "options": [
+      "modest",
+      "meek",
+      "mild",
+      "timid a) Flexible b) Hard Inferiority _d) Short z Sus"
+    ]
+  },
+  {
+    "id": 8320,
+    "serial": "ANT-0013",
+    "topicSerial": 13,
+    "topic": "Antonym",
+    "question": "Antonym of ‘Obscure’ is -.",
+    "options": [
+      "Hazy",
+      "Gloomy",
+      "Lucid",
+      "Concealed"
+    ]
+  },
+  {
+    "id": 8321,
+    "serial": "ANT-0014",
+    "topicSerial": 14,
+    "topic": "Antonym",
+    "question": "- The opposite of ‘subsequent’ is-",
+    "options": [
+      "previous",
+      "later",
+      "early",
+      "frequent"
+    ]
+  },
+  {
+    "id": 8322,
+    "serial": "ANT-0015",
+    "topicSerial": 15,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘rigorous’ is- !",
+    "options": [
+      "dynamic",
+      "likeable",
+      "lovely",
+      "meticulous"
+    ]
+  },
+  {
+    "id": 8323,
+    "serial": "ANT-0016",
+    "topicSerial": 16,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘antonym’? _",
+    "options": [
+      "synonym",
+      "opposition",
+      "different",
+      "animosity"
+    ]
+  },
+  {
+    "id": 8324,
+    "serial": "ANT-0017",
+    "topicSerial": 17,
+    "topic": "Antonym",
+    "question": "Which of the following words means nearly the opposite of ‘shrewd",
+    "options": [
+      "cunning",
+      "crafty stupid",
+      "sagacious",
+      "shrewd/astute-cte', ROFT, q"
+    ]
+  },
+  {
+    "id": 8325,
+    "serial": "ANT-0018",
+    "topicSerial": 18,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘theoretical’ is-",
+    "options": [
+      "experimental",
+      "bookish",
+      "logical",
+      "impractical"
+    ]
+  },
+  {
+    "id": 8326,
+    "serial": "ANT-0019",
+    "topicSerial": 19,
+    "topic": "Antonym",
+    "question": "Identify the correct antonym for the word ‘peace’.",
+    "options": [
+      "happiness",
+      "contentment",
+      "violence",
+      "satisfaction"
+    ]
+  },
+  {
+    "id": 8327,
+    "serial": "ANT-0020",
+    "topicSerial": 20,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘Eternal’ is —",
+    "options": [
+      "Permanent",
+      "Essential",
+      "Temporary",
+      "Unnecessary"
+    ]
+  },
+  {
+    "id": 8328,
+    "serial": "ANT-0021",
+    "topicSerial": 21,
+    "topic": "Antonym",
+    "question": "Antonym of ALLY is»",
+    "options": [
+      "Friend",
+      "Child",
+      "Congested",
+      "Enemy"
+    ]
+  },
+  {
+    "id": 8329,
+    "serial": "ANT-0022",
+    "topicSerial": 22,
+    "topic": "Antonym",
+    "question": "Antonym of ‘fertile’ is-",
+    "options": [
+      "useful",
+      "barren",
+      "strong",
+      "unfavourable"
+    ]
+  },
+  {
+    "id": 8330,
+    "serial": "ANT-0023",
+    "topicSerial": 23,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘Private’",
+    "options": [
+      "Covert",
+      "Personal",
+      "Public",
+      "Concealed"
+    ]
+  },
+  {
+    "id": 8331,
+    "serial": "ANT-0024",
+    "topicSerial": 24,
+    "topic": "Antonym",
+    "question": "The proper meaning of the word ‘forgo’ is-",
+    "options": [
+      "to runaway",
+      "do without",
+      "safeguard",
+      "precede"
+    ]
+  },
+  {
+    "id": 8332,
+    "serial": "ANT-0025",
+    "topicSerial": 25,
+    "topic": "Antonym",
+    "question": "Which word is opposite to ‘contraction’?",
+    "options": [
+      "Connection",
+      "Expansion",
+      "Opposite",
+      "Shrinking"
+    ]
+  },
+  {
+    "id": 8333,
+    "serial": "ANT-0026",
+    "topicSerial": 26,
+    "topic": "Antonym",
+    "question": "What is the synonym of the word ‘active’?",
+    "options": [
+      "able",
+      "up and doing",
+      "energetic",
+      "forceful"
+    ]
+  },
+  {
+    "id": 8334,
+    "serial": "ANT-0027",
+    "topicSerial": 27,
+    "topic": "Antonym",
+    "question": "FLAVOUR (Synonym)",
+    "options": [
+      "Active",
+      "Poverty",
+      "Taste",
+      "Kind"
+    ]
+  },
+  {
+    "id": 8335,
+    "serial": "ANT-0028",
+    "topicSerial": 28,
+    "topic": "Antonym",
+    "question": "‘Excess’ means",
+    "options": [
+      "Durable",
+      "Exploit",
+      "Continuous",
+      "Surplus"
+    ]
+  },
+  {
+    "id": 8336,
+    "serial": "ANT-0029",
+    "topicSerial": 29,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘abduct (4727 Fay’?",
+    "options": [
+      "Take away unlawfully",
+      "Kidnap",
+      "Restore",
+      "None of them a) active b) nimble ©) lively d) lazy at"
+    ]
+  },
+  {
+    "id": 8337,
+    "serial": "ANT-0030",
+    "topicSerial": 30,
+    "topic": "Antonym",
+    "question": "The opposite of accidental is —. _ =",
+    "options": [
+      "intentional",
+      "occupational",
+      "sensational",
+      "chaotic"
+    ]
+  },
+  {
+    "id": 8338,
+    "serial": "ANT-0031",
+    "topicSerial": 31,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘prodigal’ is- _",
+    "options": [
+      "Strange",
+      "Amity",
+      "Peculiar",
+      "Thrifty"
+    ]
+  },
+  {
+    "id": 8339,
+    "serial": "ANT-0032",
+    "topicSerial": 32,
+    "topic": "Antonym",
+    "question": "| ARTICULATE = _ (INU",
+    "options": [
+      "Friendship",
+      "Clearly",
+      "Enunciate",
+      "Mumble"
+    ]
+  },
+  {
+    "id": 8340,
+    "serial": "ANT-0033",
+    "topicSerial": 33,
+    "topic": "Antonym",
+    "question": "The opposite word of ‘virtuous is :",
+    "options": [
+      "sinful",
+      "dishonest",
+      "coward",
+      "hypocrite"
+    ]
+  },
+  {
+    "id": 8341,
+    "serial": "ANT-0034",
+    "topicSerial": 34,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘hurt’ is :",
+    "options": [
+      "sad",
+      "stricken",
+      "cured",
+      "mauled"
+    ]
+  },
+  {
+    "id": 8342,
+    "serial": "ANT-0035",
+    "topicSerial": 35,
+    "topic": "Antonym",
+    "question": "The antonym of ‘fatal’ is : (",
+    "options": [
+      "Constructive",
+      "Calamitous",
+      "Deadly",
+      "Disgusting"
+    ]
+  },
+  {
+    "id": 8343,
+    "serial": "ANT-0036",
+    "topicSerial": 36,
+    "topic": "Antonym",
+    "question": "Antonym of the word ‘Restrict ’ is :",
+    "options": [
+      "Allow",
+      "Follow",
+      "Protect",
+      "Reject"
+    ]
+  },
+  {
+    "id": 8344,
+    "serial": "ANT-0037",
+    "topicSerial": 37,
+    "topic": "Antonym",
+    "question": "What is the correct antonym of the word ‘Autocratic ’?",
+    "options": [
+      "Authentic",
+      "Democratic",
+      "Bureaucratic",
+      "Despotic"
+    ]
+  },
+  {
+    "id": 8345,
+    "serial": "ANT-0038",
+    "topicSerial": 38,
+    "topic": "Antonym",
+    "question": "The word ‘Hypocritical’ is the antonym of:",
+    "options": [
+      "Considerate",
+      "Cunning",
+      "Sincere",
+      "Wise"
+    ]
+  },
+  {
+    "id": 8346,
+    "serial": "ANT-0039",
+    "topicSerial": 39,
+    "topic": "Antonym",
+    "question": "What is the antonym of the word ‘clarity’?",
+    "options": [
+      "Confusion",
+      "Profusion",
+      "Fusion",
+      "Diffusion"
+    ]
+  },
+  {
+    "id": 8347,
+    "serial": "ANT-0040",
+    "topicSerial": 40,
+    "topic": "Antonym",
+    "question": "Antonym of the word ‘tabloid’ is -",
+    "options": [
+      "little magazine",
+      "paperback",
+      "paparazzi",
+      "broadsheet"
+    ]
+  },
+  {
+    "id": 8348,
+    "serial": "ANT-0041",
+    "topicSerial": 41,
+    "topic": "Antonym",
+    "question": "Antonym of ‘humble’ is-",
+    "options": [
+      "arrogant",
+      "modest",
+      "meck",
+      "honourable"
+    ]
+  },
+  {
+    "id": 8349,
+    "serial": "ANT-0042",
+    "topicSerial": 42,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘acquaintance’?",
+    "options": [
+      "Hostile",
+      "Indifferent",
+      "Ignorance",
+      "Familiar"
+    ]
+  },
+  {
+    "id": 8350,
+    "serial": "ANT-0043",
+    "topicSerial": 43,
+    "topic": "Antonym",
+    "question": "The antonym of the word",
+    "options": [
+      "despise",
+      "glorify",
+      "pacify",
+      "undermine"
+    ]
+  },
+  {
+    "id": 8351,
+    "serial": "ANT-0044",
+    "topicSerial": 44,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘posterior’ is — '",
+    "options": [
+      "anterior",
+      "superior",
+      "inferior",
+      "poster"
+    ]
+  },
+  {
+    "id": 8352,
+    "serial": "ANT-0045",
+    "topicSerial": 45,
+    "topic": "Antonym",
+    "question": ": What is the antonym of ‘Pale’? |",
+    "options": [
+      "Relax",
+      "Joyful",
+      "Clean",
+      "Zealous"
+    ]
+  },
+  {
+    "id": 8353,
+    "serial": "ANT-0046",
+    "topicSerial": 46,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘smooth’ is —",
+    "options": [
+      "hard",
+      "rough",
+      "sharp",
+      "plain"
+    ]
+  },
+  {
+    "id": 8354,
+    "serial": "ANT-0047",
+    "topicSerial": 47,
+    "topic": "Antonym",
+    "question": "i Which one of the following is not the synonym of ‘friendly’? ‘",
+    "options": [
+      "amicable",
+      "intimate",
+      "hostile",
+      "close"
+    ]
+  },
+  {
+    "id": 8355,
+    "serial": "ANT-0048",
+    "topicSerial": 48,
+    "topic": "Antonym",
+    "question": "The opposite of ‘Bustle’ is-",
+    "options": [
+      "hurry",
+      "tumult",
+      "calm",
+      "scald"
+    ]
+  },
+  {
+    "id": 8356,
+    "serial": "ANT-0049",
+    "topicSerial": 49,
+    "topic": "Antonym",
+    "question": "The antonym of ‘Dynamic’ is-",
+    "options": [
+      "Stagnant",
+      "Alternating",
+      "Regressive",
+      "Traditional"
+    ]
+  },
+  {
+    "id": 8357,
+    "serial": "ANT-0050",
+    "topicSerial": 50,
+    "topic": "Antonym",
+    "question": "The antonym of ‘recollect?",
+    "options": [
+      "forget",
+      "misplace",
+      "compromise",
+      "settle"
+    ]
+  },
+  {
+    "id": 8358,
+    "serial": "ANT-0051",
+    "topicSerial": 51,
+    "topic": "Antonym",
+    "question": "n What is the antonym of ‘assuage’? _ ( ‘",
+    "options": [
+      "mitigate",
+      "inflame",
+      "inhibit",
+      "conciliate"
+    ]
+  },
+  {
+    "id": 8359,
+    "serial": "ANT-0052",
+    "topicSerial": 52,
+    "topic": "Antonym",
+    "question": "The opposite to ‘solemn’",
+    "options": [
+      "deep",
+      "dignified",
+      "festive",
+      "somber"
+    ]
+  },
+  {
+    "id": 8360,
+    "serial": "ANT-0053",
+    "topicSerial": 53,
+    "topic": "Antonym",
+    "question": "- Antonym of the term ‘Parallelism’ is-",
+    "options": [
+      "Cruelty",
+      "Anxiety",
+      "Disparity",
+      "Coolness"
+    ]
+  },
+  {
+    "id": 8361,
+    "serial": "ANT-0054",
+    "topicSerial": 54,
+    "topic": "Antonym",
+    "question": "The antonym of ‘grotesque’ is - a The palace was indeed grotesque.",
+    "options": [
+      "good",
+      "filthy",
+      "decent",
+      "congruous"
+    ]
+  },
+  {
+    "id": 8362,
+    "serial": "ANT-0055",
+    "topicSerial": 55,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘Thrive’ is: E",
+    "options": [
+      "Accomplish",
+      "Flourish",
+      "Plummet",
+      "Stagnate"
+    ]
+  },
+  {
+    "id": 8363,
+    "serial": "ANT-0056",
+    "topicSerial": 56,
+    "topic": "Antonym",
+    "question": "What is the antonym of the word ‘spinster’?",
+    "options": [
+      "married",
+      "twist",
+      "loyal",
+      "criminal"
+    ]
+  },
+  {
+    "id": 8364,
+    "serial": "ANT-0057",
+    "topicSerial": 57,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘Abandon’ is-",
+    "options": [
+      "Retain",
+      "Abdicate",
+      "Detain",
+      "Couture"
+    ]
+  },
+  {
+    "id": 8365,
+    "serial": "ANT-0058",
+    "topicSerial": 58,
+    "topic": "Antonym",
+    "question": "Select the word that is the most closely opposite in meaning to the capitalized word:",
+    "options": [
+      "toxic",
+      "spurious",
+      "harmless",
+      "lethal"
+    ]
+  },
+  {
+    "id": 8366,
+    "serial": "ANT-0059",
+    "topicSerial": 59,
+    "topic": "Antonym",
+    "question": "What is the antonym of the word ‘torpid’?",
+    "options": [
+      "idle",
+      "indolent",
+      "active",
+      "lazy"
+    ]
+  },
+  {
+    "id": 8367,
+    "serial": "ANT-0060",
+    "topicSerial": 60,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘flexible’ is --",
+    "options": [
+      "hard",
+      "elastic",
+      "changeable",
+      "ductile"
+    ]
+  },
+  {
+    "id": 8368,
+    "serial": "ANT-0061",
+    "topicSerial": 61,
+    "topic": "Antonym",
+    "question": "Antonym of ‘beauty’ is-",
+    "options": [
+      "profitable",
+      "vindicate",
+      "repulsive",
+      "splendour"
+    ]
+  },
+  {
+    "id": 8369,
+    "serial": "ANT-0062",
+    "topicSerial": 62,
+    "topic": "Antonym",
+    "question": "Which of the following is the synonym of ‘benefit’? =",
+    "options": [
+      "Basement",
+      "Favour",
+      "Drawback",
+      "Injury"
+    ]
+  },
+  {
+    "id": 8370,
+    "serial": "ANT-0063",
+    "topicSerial": 63,
+    "topic": "Antonym",
+    "question": "Find out the antonym of ‘assist'",
+    "options": [
+      "hinder",
+      "aid",
+      "support",
+      "co-operate"
+    ]
+  },
+  {
+    "id": 8371,
+    "serial": "ANT-0064",
+    "topicSerial": 64,
+    "topic": "Antonym",
+    "question": "What is the antonym for ‘turbulence’? :",
+    "options": [
+      "tranquility",
+      "disorder",
+      "disturbance",
+      "rupture"
+    ]
+  },
+  {
+    "id": 8372,
+    "serial": "ANT-0065",
+    "topicSerial": 65,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘gloomy ’?",
+    "options": [
+      "Dark",
+      "Bright",
+      "Grey",
+      "Pale"
+    ]
+  },
+  {
+    "id": 8373,
+    "serial": "ANT-0066",
+    "topicSerial": 66,
+    "topic": "Antonym",
+    "question": "| The antonym of ‘order’ is:",
+    "options": [
+      "regular",
+      "sequence",
+      "discipline",
+      "disorder"
+    ]
+  },
+  {
+    "id": 8374,
+    "serial": "ANT-0067",
+    "topicSerial": 67,
+    "topic": "Antonym",
+    "question": "duty The opposite of ‘desirable’ is:",
+    "options": [
+      "nondesirable",
+      "undesirable",
+      "indesirable",
+      "disdesirable"
+    ]
+  },
+  {
+    "id": 8375,
+    "serial": "ANT-0068",
+    "topicSerial": 68,
+    "topic": "Antonym",
+    "question": "‘ What is the antonym of ‘motion’?",
+    "options": [
+      "quietness",
+      "immobility",
+      "lethargy",
+      "restless"
+    ]
+  },
+  {
+    "id": 8376,
+    "serial": "ANT-0069",
+    "topicSerial": 69,
+    "topic": "Antonym",
+    "question": "The antonym of ‘Foremost’ is-",
+    "options": [
+      "Hindmost",
+      "Unimportant",
+      "Disposed",
+      "Mature"
+    ]
+  },
+  {
+    "id": 8377,
+    "serial": "ANT-0070",
+    "topicSerial": 70,
+    "topic": "Antonym",
+    "question": "The opposite of the",
+    "options": [
+      "Harmless",
+      "Harmful",
+      "Kind",
+      "Honest"
+    ]
+  },
+  {
+    "id": 8378,
+    "serial": "ANT-0071",
+    "topicSerial": 71,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘malignant’?",
+    "options": [
+      "Harmful",
+      "Vindictive",
+      "Benign",
+      "Morose"
+    ]
+  },
+  {
+    "id": 8379,
+    "serial": "ANT-0072",
+    "topicSerial": 72,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘discreet? is :",
+    "options": [
+      "undiscreet",
+      "nondiscreet",
+      "indiscreet",
+      "discreetless"
+    ]
+  },
+  {
+    "id": 8380,
+    "serial": "ANT-0073",
+    "topicSerial": 73,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘professional’?",
+    "options": [
+      "amateur",
+      "skeptic",
+      "slumber",
+      "provisional"
+    ]
+  },
+  {
+    "id": 8381,
+    "serial": "ANT-0074",
+    "topicSerial": 74,
+    "topic": "Antonym",
+    "question": "Choose the correct antonym of the word ‘Synthetic’.",
+    "options": [
+      "Cosmetics",
+      "Affable",
+      "Natural",
+      "Apathetic"
+    ]
+  },
+  {
+    "id": 8382,
+    "serial": "ANT-0075",
+    "topicSerial": 75,
+    "topic": "Antonym",
+    "question": "Amalgamate is the antonym of-",
+    "options": [
+      "Generate",
+      "Repair",
+      "Materialize",
+      "Separate"
+    ]
+  },
+  {
+    "id": 8383,
+    "serial": "ANT-0076",
+    "topicSerial": 76,
+    "topic": "Antonym",
+    "question": "Which of the following is an antonym of ‘amalgamate’",
+    "options": [
+      "Equip",
+      "Gather",
+      "Segregated",
+      "Generate"
+    ]
+  },
+  {
+    "id": 8384,
+    "serial": "ANT-0077",
+    "topicSerial": 77,
+    "topic": "Antonym",
+    "question": "The antonym of ‘frequently’ is:",
+    "options": [
+      "habitually",
+      "seldom",
+      "usually",
+      "typically"
+    ]
+  },
+  {
+    "id": 8385,
+    "serial": "ANT-0078",
+    "topicSerial": 78,
+    "topic": "Antonym",
+    "question": "The antonym of ‘indulge’ is.",
+    "options": [
+      "Entertain",
+      "Nourish",
+      "Pamper",
+      "Abstain"
+    ]
+  },
+  {
+    "id": 8386,
+    "serial": "ANT-0079",
+    "topicSerial": 79,
+    "topic": "Antonym",
+    "question": "Antonym of ‘Consume’ is-",
+    "options": [
+      "spend",
+      "preserve",
+      "loss",
+      "extinct"
+    ]
+  },
+  {
+    "id": 8387,
+    "serial": "ANT-0080",
+    "topicSerial": 80,
+    "topic": "Antonym",
+    "question": "‘Zealot’ is a synonym of-",
+    "options": [
+      "fanatic",
+      "murderer",
+      "fan",
+      "patrol"
+    ]
+  },
+  {
+    "id": 8388,
+    "serial": "ANT-0081",
+    "topicSerial": 81,
+    "topic": "Antonym",
+    "question": "The antonym of the word <sombre/somber? is- —_",
+    "options": [
+      "sleepy",
+      "dismal",
+      "drab",
+      "bright"
+    ]
+  },
+  {
+    "id": 8389,
+    "serial": "ANT-0082",
+    "topicSerial": 82,
+    "topic": "Antonym",
+    "question": "The antonym of ‘Delete’ is-",
+    "options": [
+      "injure",
+      "insert",
+      "delay",
+      "trap"
+    ]
+  },
+  {
+    "id": 8390,
+    "serial": "ANT-0083",
+    "topicSerial": 83,
+    "topic": "Antonym",
+    "question": "Antonym for the word ‘abundant’ is - =",
+    "options": [
+      "wrong",
+      "accidental",
+      "wide",
+      "scarce"
+    ]
+  },
+  {
+    "id": 8391,
+    "serial": "ANT-0084",
+    "topicSerial": 84,
+    "topic": "Antonym",
+    "question": "Antonym of ‘abundant’ is - ;",
+    "options": [
+      "enough",
+      "scant",
+      "ample",
+      "sufficient"
+    ]
+  },
+  {
+    "id": 8392,
+    "serial": "ANT-0085",
+    "topicSerial": 85,
+    "topic": "Antonym",
+    "question": "Antonym of ‘Desolate’ is --",
+    "options": [
+      "Populous",
+      "Isolated",
+      "Abandoned",
+      "Disfigured {fage }"
+    ]
+  },
+  {
+    "id": 8393,
+    "serial": "ANT-0086",
+    "topicSerial": 86,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘Repulsion’",
+    "options": [
+      "aversion",
+      "attraction",
+      "destitution",
+      "petulance"
+    ]
+  },
+  {
+    "id": 8394,
+    "serial": "ANT-0087",
+    "topicSerial": 87,
+    "topic": "Antonym",
+    "question": "The antonym of ‘Repulse’ is - _ Re-aere areata Fee Barcer/ ete Frat Peo",
+    "options": [
+      "Reside",
+      "Emphasize",
+      "Impulse",
+      "Attract"
+    ]
+  },
+  {
+    "id": 8395,
+    "serial": "ANT-0088",
+    "topicSerial": 88,
+    "topic": "Antonym",
+    "question": "igh the opposite of ‘black’?",
+    "options": [
+      "bright ae) BY ae",
+      "grey (B%-ael)",
+      "white",
+      "none of theses"
+    ]
+  },
+  {
+    "id": 8396,
+    "serial": "ANT-0089",
+    "topicSerial": 89,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘Prior’?",
+    "options": [
+      "Posterior",
+      "Precedence",
+      "Next one",
+      "None"
+    ]
+  },
+  {
+    "id": 8397,
+    "serial": "ANT-0090",
+    "topicSerial": 90,
+    "topic": "Antonym",
+    "question": "COMPLIANCE (Antonym)",
+    "options": [
+      "disobedience",
+      "disturbance",
+      "curse",
+      "power"
+    ]
+  },
+  {
+    "id": 8398,
+    "serial": "ANT-0091",
+    "topicSerial": 91,
+    "topic": "Antonym",
+    "question": "BIASED (Antonym)",
+    "options": [
+      "nefarious",
+      "neutral",
+      "nepotism",
+      "depressed"
+    ]
+  },
+  {
+    "id": 8399,
+    "serial": "ANT-0092",
+    "topicSerial": 92,
+    "topic": "Antonym",
+    "question": "The jury returned a non-guilty verdict, defying the judge’s order for a conviction. (synonym)",
+    "options": [
+      "altering",
+      "disregarding",
+      "defecting",
+      "defending"
+    ]
+  },
+  {
+    "id": 8400,
+    "serial": "ANT-0093",
+    "topicSerial": 93,
+    "topic": "Antonym",
+    "question": "Antonym of ‘facilitate’ is ----",
+    "options": [
+      "hallow",
+      "hide",
+      "hamper",
+      "hold"
+    ]
+  },
+  {
+    "id": 8401,
+    "serial": "ANT-0094",
+    "topicSerial": 94,
+    "topic": "Antonym",
+    "question": "Find out the antonym of ‘facilitate’.",
+    "options": [
+      "face",
+      "ease",
+      "obstruct facilitate/ease",
+      "Fat, FAs es"
+    ]
+  },
+  {
+    "id": 8402,
+    "serial": "ANT-0095",
+    "topicSerial": 95,
+    "topic": "Antonym",
+    "question": "= The antonym of ‘booming? is -- = _ r",
+    "options": [
+      "Explosive",
+      "Shrinking",
+      "Peaking",
+      "Sliming : ‘"
+    ]
+  },
+  {
+    "id": 8403,
+    "serial": "ANT-0096",
+    "topicSerial": 96,
+    "topic": "Antonym",
+    "question": "Opposite of the word Shamper’ is- ime",
+    "options": [
+      "interfere",
+      "prohibit",
+      "facilitate a struct afScae Bar, IMT GABTT: interfere",
+      "Fra"
+    ]
+  },
+  {
+    "id": 8404,
+    "serial": "ANT-0097",
+    "topicSerial": 97,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘Recaleitrant? is- a",
+    "options": [
+      "compliant",
+      "passive",
+      "indifferent",
+      "careful ' ' Safe"
+    ]
+  },
+  {
+    "id": 8405,
+    "serial": "ANT-0098",
+    "topicSerial": 98,
+    "topic": "Antonym",
+    "question": "The opposite of ‘inflation’ is- ’",
+    "options": [
+      "strangulation",
+      "stagflation",
+      "depression",
+      "deflation"
+    ]
+  },
+  {
+    "id": 8406,
+    "serial": "ANT-0099",
+    "topicSerial": 99,
+    "topic": "Antonym",
+    "question": "i) Choose the antonym of the word ‘gentle’?",
+    "options": [
+      "Harsh",
+      "Clever",
+      "Modest",
+      "Rude"
+    ]
+  },
+  {
+    "id": 8407,
+    "serial": "ANT-0100",
+    "topicSerial": 100,
+    "topic": "Antonym",
+    "question": "; What is the antonym of ‘scanty’?",
+    "options": [
+      "unlimited",
+      "limited",
+      "inflation",
+      "continuous"
+    ]
+  },
+  {
+    "id": 8408,
+    "serial": "ANT-0101",
+    "topicSerial": 101,
+    "topic": "Antonym",
+    "question": "What is the antonym of the word ‘monotonous’ is - a",
+    "options": [
+      "Excess",
+      "Interesting",
+      "Monopoly",
+      "Critical"
+    ]
+  },
+  {
+    "id": 8409,
+    "serial": "ANT-0102",
+    "topicSerial": 102,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘barren’ is -",
+    "options": [
+      "waste/worst",
+      "sterile",
+      "plain",
+      "fertile"
+    ]
+  },
+  {
+    "id": 8410,
+    "serial": "ANT-0103",
+    "topicSerial": 103,
+    "topic": "Antonym",
+    "question": "What is the antonym of 'humble'? g",
+    "options": [
+      "wild",
+      "violent",
+      "rude",
+      "calm"
+    ]
+  },
+  {
+    "id": 8411,
+    "serial": "ANT-0104",
+    "topicSerial": 104,
+    "topic": "Antonym",
+    "question": "Perilous (Antonym)",
+    "options": [
+      "Risky",
+      "Greedy",
+      "Curative",
+      "Secure Dire —_ Perfect (Antonym)"
+    ]
+  },
+  {
+    "id": 8412,
+    "serial": "ANT-0105",
+    "topicSerial": 105,
+    "topic": "Antonym",
+    "question": "What is a proper antonym for ‘waver’?",
+    "options": [
+      "determine",
+      "sway",
+      "vary",
+      "develop"
+    ]
+  },
+  {
+    "id": 8413,
+    "serial": "ANT-0106",
+    "topicSerial": 106,
+    "topic": "Antonym",
+    "question": "Which one is the antonym of ‘Precise’?",
+    "options": [
+      "Incorrect",
+      "Indecent",
+      "Indistinct",
+      "Vague"
+    ]
+  },
+  {
+    "id": 8414,
+    "serial": "ANT-0107",
+    "topicSerial": 107,
+    "topic": "Antonym",
+    "question": "The antonym of ‘Dissolve’ is -",
+    "options": [
+      "Hidden",
+      "Easy",
+      "Expose",
+      "Tough"
+    ]
+  },
+  {
+    "id": 8415,
+    "serial": "ANT-0108",
+    "topicSerial": 108,
+    "topic": "Antonym",
+    "question": "Antonym for ‘depressed? is -",
+    "options": [
+      "distressed",
+      "encouraged",
+      "crestfallen",
+      "impressed"
+    ]
+  },
+  {
+    "id": 8416,
+    "serial": "ANT-0109",
+    "topicSerial": 109,
+    "topic": "Antonym",
+    "question": "The antonym of IMITATE _",
+    "options": [
+      "alter",
+      "distort",
+      "diverge",
+      "impersonate"
+    ]
+  },
+  {
+    "id": 8417,
+    "serial": "ANT-0110",
+    "topicSerial": 110,
+    "topic": "Antonym",
+    "question": "The antonym of MEEK",
+    "options": [
+      "mild",
+      "gentle",
+      "savage",
+      "domesticated"
+    ]
+  },
+  {
+    "id": 8418,
+    "serial": "ANT-0111",
+    "topicSerial": 111,
+    "topic": "Antonym",
+    "question": "The antonym of OBSOLETE =",
+    "options": [
+      "venerable",
+      "modern",
+      "out of date",
+      "antiquated"
+    ]
+  },
+  {
+    "id": 8419,
+    "serial": "ANT-0112",
+    "topicSerial": 112,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘Quiescent’ is - ;",
+    "options": [
+      "active",
+      "asleep",
+      "deactivated",
+      "fallow"
+    ]
+  },
+  {
+    "id": 8420,
+    "serial": "ANT-0113",
+    "topicSerial": 113,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘Meager ? is -",
+    "options": [
+      "cnough",
+      "miser",
+      "little",
+      "scant ] ) ardent b) serious flippant d) sincere"
+    ]
+  },
+  {
+    "id": 8421,
+    "serial": "ANT-0114",
+    "topicSerial": 114,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘weal’?",
+    "options": [
+      "wary",
+      "woe",
+      "war",
+      "wither"
+    ]
+  },
+  {
+    "id": 8422,
+    "serial": "ANT-0115",
+    "topicSerial": 115,
+    "topic": "Antonym",
+    "question": "=a The antonym of ‘migrant’ is - f,",
+    "options": [
+      "expatriate",
+      "gypsy",
+      "native",
+      "nomad"
+    ]
+  },
+  {
+    "id": 8423,
+    "serial": "ANT-0116",
+    "topicSerial": 116,
+    "topic": "Antonym",
+    "question": "Repeal (Antonym)",
+    "options": [
+      "Abolish",
+      "Enact",
+      "Annul i",
+      "Nullify"
+    ]
+  },
+  {
+    "id": 8424,
+    "serial": "ANT-0117",
+    "topicSerial": 117,
+    "topic": "Antonym",
+    "question": "‘Castigate’ is most nearly opposite in meaning to —",
+    "options": [
+      "incarcerate",
+      "extol",
+      "flatter",
+      "change"
+    ]
+  },
+  {
+    "id": 8425,
+    "serial": "ANT-0118",
+    "topicSerial": 118,
+    "topic": "Antonym",
+    "question": "‘Apathy’ is most opposite in meaning to -",
+    "options": [
+      "enemy (hi)",
+      "attention",
+      "concern",
+      "courteous"
+    ]
+  },
+  {
+    "id": 8426,
+    "serial": "ANT-0119",
+    "topicSerial": 119,
+    "topic": "Antonym",
+    "question": "‘Sloth’ is the antonym of -",
+    "options": [
+      "Activity",
+      "Idleness",
+      "Laziness",
+      "Indolence"
+    ]
+  },
+  {
+    "id": 8427,
+    "serial": "ANT-0120",
+    "topicSerial": 120,
+    "topic": "Antonym",
+    "question": "The antonym of ‘Colossal’ is —-",
+    "options": [
+      "Great",
+      "Gigantic",
+      "Tiny",
+      "Poor"
+    ]
+  },
+  {
+    "id": 8428,
+    "serial": "ANT-0121",
+    "topicSerial": 121,
+    "topic": "Antonym",
+    "question": "The antonym for the word ‘resemblance’?",
+    "options": [
+      "similarity",
+      "dissembling",
+      "difference",
+      "identity"
+    ]
+  },
+  {
+    "id": 8429,
+    "serial": "ANT-0122",
+    "topicSerial": 122,
+    "topic": "Antonym",
+    "question": "The antonym of ‘prosperity’ is - a",
+    "options": [
+      "diversity",
+      "adversity",
+      "property",
+      "posterity"
+    ]
+  },
+  {
+    "id": 8430,
+    "serial": "ANT-0123",
+    "topicSerial": 123,
+    "topic": "Antonym",
+    "question": "er What is the antonym of ‘copious’ is -",
+    "options": [
+      "a lot of",
+      "abundant",
+      "sufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "id": 8431,
+    "serial": "ANT-0124",
+    "topicSerial": 124,
+    "topic": "Antonym",
+    "question": "The antonym of ‘hale’ is :",
+    "options": [
+      "healthy",
+      "unhealthy",
+      "hearty",
+      "strong"
+    ]
+  },
+  {
+    "id": 8432,
+    "serial": "ANT-0125",
+    "topicSerial": 125,
+    "topic": "Antonym",
+    "question": "The antonym of ‘prodigal’ is-",
+    "options": [
+      "gentle",
+      "mean",
+      "frugal",
+      "lazy"
+    ]
+  },
+  {
+    "id": 8433,
+    "serial": "ANT-0126",
+    "topicSerial": 126,
+    "topic": "Antonym",
+    "question": "The antonym for ‘Extravagant’ is-",
+    "options": [
+      "wasteful",
+      "frugal",
+      "impudent",
+      "lavish"
+    ]
+  },
+  {
+    "id": 8434,
+    "serial": "ANT-0127",
+    "topicSerial": 127,
+    "topic": "Antonym",
+    "question": "The plaintiff lost the case. The antonym of ‘plaintiff’ is -",
+    "options": [
+      "contending",
+      "accuser",
+      "opponent",
+      "complainant"
+    ]
+  },
+  {
+    "id": 8435,
+    "serial": "ANT-0128",
+    "topicSerial": 128,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘Pardon’ is -",
+    "options": [
+      "mercy",
+      "amnesty",
+      "clemency",
+      "punishment"
+    ]
+  },
+  {
+    "id": 8436,
+    "serial": "ANT-0129",
+    "topicSerial": 129,
+    "topic": "Antonym",
+    "question": "s, The opposite of ‘optimism’ is-",
+    "options": [
+      "pessimism",
+      "opulence",
+      "pestilence",
+      "Opportunities ~~"
+    ]
+  },
+  {
+    "id": 8437,
+    "serial": "ANT-0130",
+    "topicSerial": 130,
+    "topic": "Antonym",
+    "question": "Anantonym of the word, ‘forward’ is -",
+    "options": [
+      "mature",
+      "advanced",
+      "backward",
+      "behind (P*at\")"
+    ]
+  },
+  {
+    "id": 8438,
+    "serial": "ANT-0131",
+    "topicSerial": 131,
+    "topic": "Antonym",
+    "question": "Dextrous (Antonym)",
+    "options": [
+      "maladroit",
+      "malign",
+      "malcontent",
+      "malnourished"
+    ]
+  },
+  {
+    "id": 8439,
+    "serial": "ANT-0132",
+    "topicSerial": 132,
+    "topic": "Antonym",
+    "question": "The opposite of the word ‘gratify’ is -",
+    "options": [
+      "displease",
+      "waste",
+      "argue",
+      "acknowledge"
+    ]
+  },
+  {
+    "id": 8440,
+    "serial": "ANT-0133",
+    "topicSerial": 133,
+    "topic": "Antonym",
+    "question": "The antonym of ‘utopia’ is",
+    "options": [
+      "dystopia",
+      "systopia",
+      "anarchy",
+      "Eden"
+    ]
+  },
+  {
+    "id": 8441,
+    "serial": "ANT-0134",
+    "topicSerial": 134,
+    "topic": "Antonym",
+    "question": "His actions had dire consequences. (Choose the opposite word)",
+    "options": [
+      "involved",
+      "dreadful",
+      "unimportant",
+      "humiliating"
+    ]
+  },
+  {
+    "id": 8442,
+    "serial": "ANT-0135",
+    "topicSerial": 135,
+    "topic": "Antonym",
+    "question": "Which one is the antonym of ‘adjacent’?",
+    "options": [
+      "close",
+      "near",
+      "far",
+      "remote"
+    ]
+  },
+  {
+    "id": 8443,
+    "serial": "ANT-0136",
+    "topicSerial": 136,
+    "topic": "Antonym",
+    "question": "LIABILITY (Antonym)",
+    "options": [
+      "Treasure",
+      "Debt",
+      "Assets",
+      "Property"
+    ]
+  },
+  {
+    "id": 8444,
+    "serial": "ANT-0137",
+    "topicSerial": 137,
+    "topic": "Antonym",
+    "question": "What is the opposite word of ‘ally ? ?",
+    "options": [
+      "wane",
+      "bottom",
+      "west",
+      "enemy"
+    ]
+  },
+  {
+    "id": 8445,
+    "serial": "ANT-0138",
+    "topicSerial": 138,
+    "topic": "Antonym",
+    "question": "Antonym of ‘dogma is:",
+    "options": [
+      "doctrine",
+      "principle",
+      "tenet",
+      "unbelief"
+    ]
+  },
+  {
+    "id": 8446,
+    "serial": "ANT-0139",
+    "topicSerial": 139,
+    "topic": "Antonym",
+    "question": "The antonym of ‘robust? is",
+    "options": [
+      "weak",
+      "pleasant",
+      "quiet @ vigorous",
+      "obvious"
+    ]
+  },
+  {
+    "id": 8447,
+    "serial": "ANT-0140",
+    "topicSerial": 140,
+    "topic": "Antonym",
+    "question": "She would always pamper the child.",
+    "options": [
+      "please",
+      "scold",
+      "coddle",
+      "diaper"
+    ]
+  },
+  {
+    "id": 8448,
+    "serial": "ANT-0141",
+    "topicSerial": 141,
+    "topic": "Antonym",
+    "question": "Which is the antonym of the word ‘apropos’?",
+    "options": [
+      "Apt",
+      "Irrelevant",
+      "proposal",
+      "suitable"
+    ]
+  },
+  {
+    "id": 8449,
+    "serial": "ANT-0142",
+    "topicSerial": 142,
+    "topic": "Antonym",
+    "question": "HATE (Antonym)",
+    "options": [
+      "Admire",
+      "Abhor",
+      "Concem",
+      "Loathe"
+    ]
+  },
+  {
+    "id": 8450,
+    "serial": "ANT-0143",
+    "topicSerial": 143,
+    "topic": "Antonym",
+    "question": "at Antonym of ‘tolerance’ is- '",
+    "options": [
+      "forbearance",
+      "patient",
+      "fortitude i) restlessness tolerance/ forbearance",
+      "Aft ; patient (CS) adj. COIs, ARH n"
+    ]
+  },
+  {
+    "id": 8451,
+    "serial": "ANT-0144",
+    "topicSerial": 144,
+    "topic": "Antonym",
+    "question": "Antonym of ‘Adept’ is-",
+    "options": [
+      "inept",
+      "skilled By sharp",
+      "professional y Jad, Find theantonym",
+      "Lengthen b) Hallow Exonerate d) Saturate"
+    ]
+  },
+  {
+    "id": 8452,
+    "serial": "ANT-0145",
+    "topicSerial": 145,
+    "topic": "Antonym",
+    "question": "The antonym of ‘spiritual’ is -",
+    "options": [
+      "divine",
+      "metaphysical",
+      "sacred",
+      "fleshly"
+    ]
+  },
+  {
+    "id": 8453,
+    "serial": "ANT-0146",
+    "topicSerial": 146,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘Malicious ’?",
+    "options": [
+      "boastful",
+      "indifferent",
+      "kind",
+      "energetic"
+    ]
+  },
+  {
+    "id": 8454,
+    "serial": "ANT-0147",
+    "topicSerial": 147,
+    "topic": "Antonym",
+    "question": "Antonym of the word ‘symmetry ’ is-",
+    "options": [
+      "asymmetry",
+      "non-symetry",
+      "not-symmetry",
+      "none"
+    ]
+  },
+  {
+    "id": 8455,
+    "serial": "ANT-0148",
+    "topicSerial": 148,
+    "topic": "Antonym",
+    "question": "A close antonym of ‘acquire’ is-",
+    "options": [
+      "obtain",
+      "relinquish",
+      "receive",
+      "get"
+    ]
+  },
+  {
+    "id": 8456,
+    "serial": "ANT-0149",
+    "topicSerial": 149,
+    "topic": "Antonym",
+    "question": "The antonym of ‘indictment? is-",
+    "options": [
+      "harangue",
+      "eulogy",
+      "tirade",
+      "punishment"
+    ]
+  },
+  {
+    "id": 8457,
+    "serial": "ANT-0150",
+    "topicSerial": 150,
+    "topic": "Antonym",
+    "question": "The antonym of ‘scarcity’ is- A",
+    "options": [
+      "free",
+      "freedom",
+      "independent",
+      "busy"
+    ]
+  },
+  {
+    "id": 8458,
+    "serial": "ANT-0151",
+    "topicSerial": 151,
+    "topic": "Antonym",
+    "question": "An antonym for ‘mobile’ is-",
+    "options": [
+      "fixed",
+      "moving",
+      "portable",
+      "divided"
+    ]
+  },
+  {
+    "id": 8459,
+    "serial": "ANT-0152",
+    "topicSerial": 152,
+    "topic": "Antonym",
+    "question": "The antonym of ‘juvenile is --—~",
+    "options": [
+      "mature",
+      "adult",
+      "old",
+      "young"
+    ]
+  },
+  {
+    "id": 8460,
+    "serial": "ANT-0153",
+    "topicSerial": 153,
+    "topic": "Antonym",
+    "question": "' Opposite word Diversity is:",
+    "options": [
+      "Variegate",
+      "Similarity",
+      "Deflect",
+      "Variation"
+    ]
+  },
+  {
+    "id": 8461,
+    "serial": "ANT-0154",
+    "topicSerial": 154,
+    "topic": "Antonym",
+    "question": "vel The antonym of Amplify is — n",
+    "options": [
+      "distract",
+      "infer",
+      "decrease",
+      "fruitful"
+    ]
+  },
+  {
+    "id": 8462,
+    "serial": "ANT-0155",
+    "topicSerial": 155,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘Hackneyed’ is-",
+    "options": [
+      "Timely",
+      "carried",
+      "banned",
+      "original"
+    ]
+  },
+  {
+    "id": 8463,
+    "serial": "ANT-0156",
+    "topicSerial": 156,
+    "topic": "Antonym",
+    "question": "The antonym of ‘Piquant’ is-",
+    "options": [
+      "Biting",
+      "Insipid",
+      "Keen",
+      "Sharp"
+    ]
+  },
+  {
+    "id": 8464,
+    "serial": "ANT-0157",
+    "topicSerial": 157,
+    "topic": "Antonym",
+    "question": "Antonym of ‘grandeur ’ is —",
+    "options": [
+      "vastness",
+      "splendor",
+      "smallness",
+      "shabbiness"
+    ]
+  },
+  {
+    "id": 8465,
+    "serial": "ANT-0158",
+    "topicSerial": 158,
+    "topic": "Antonym",
+    "question": "The antonym for ‘cacophony’ is-",
+    "options": [
+      "irony",
+      "euphony",
+      "telephony",
+      "symphony"
+    ]
+  },
+  {
+    "id": 8466,
+    "serial": "ANT-0159",
+    "topicSerial": 159,
+    "topic": "Antonym",
+    "question": "An antonym for ‘weary (S&atff)’ is-",
+    "options": [
+      "tired",
+      "angry",
+      "fresh",
+      "smooth"
+    ]
+  },
+  {
+    "id": 8467,
+    "serial": "ANT-0160",
+    "topicSerial": 160,
+    "topic": "Antonym",
+    "question": "An antonym of CONCRETE is -",
+    "options": [
+      "Cement",
+      "Abstract",
+      "Alloy",
+      "Refrain"
+    ]
+  },
+  {
+    "id": 8468,
+    "serial": "ANT-0161",
+    "topicSerial": 161,
+    "topic": "Antonym",
+    "question": "The antonym of ‘opaque’ is-",
+    "options": [
+      "transparent",
+      "dark",
+      "hazy",
+      "obscure"
+    ]
+  },
+  {
+    "id": 8469,
+    "serial": "ANT-0162",
+    "topicSerial": 162,
+    "topic": "Antonym",
+    "question": "‘Panacea’ means) =~=~=~S~SCS*~*~*~CS i re ase,",
+    "options": [
+      "widespread disease",
+      "gland",
+      "fresh",
+      "cure all"
+    ]
+  },
+  {
+    "id": 8470,
+    "serial": "ANT-0163",
+    "topicSerial": 163,
+    "topic": "Antonym",
+    "question": "The correct antonym of the word ‘ominous’ is-",
+    "options": [
+      "auspicious",
+      "portent",
+      "unlucky",
+      "spacious"
+    ]
+  },
+  {
+    "id": 8471,
+    "serial": "ANT-0164",
+    "topicSerial": 164,
+    "topic": "Antonym",
+    "question": "Choose the antonym for the word ‘reckless’",
+    "options": [
+      "careful",
+      "thoughtless",
+      "submissive",
+      "provocative"
+    ]
+  },
+  {
+    "id": 8472,
+    "serial": "ANT-0165",
+    "topicSerial": 165,
+    "topic": "Antonym",
+    "question": "The antonym of ‘plaintiff? is- |",
+    "options": [
+      "complainant",
+      "defendant",
+      "sorrowful",
+      "witness"
+    ]
+  },
+  {
+    "id": 8473,
+    "serial": "ANT-0166",
+    "topicSerial": 166,
+    "topic": "Antonym",
+    "question": "Choose the word that is opposite of ‘relaxed’",
+    "options": [
+      "tensed",
+      "easy going",
+      "happy",
+      "contented"
+    ]
+  },
+  {
+    "id": 8474,
+    "serial": "ANT-0167",
+    "topicSerial": 167,
+    "topic": "Antonym",
+    "question": "The correct antonym of the word ‘shrivel’ is:",
+    "options": [
+      "embrace",
+      "expand",
+      "explode",
+      "enslave"
+    ]
+  },
+  {
+    "id": 8475,
+    "serial": "ANT-0168",
+    "topicSerial": 168,
+    "topic": "Antonym",
+    "question": "The correct antonym of the word ‘amazing’ is-",
+    "options": [
+      "deceitful",
+      "clever",
+      "ordinary",
+      "shocking"
+    ]
+  },
+  {
+    "id": 8476,
+    "serial": "ANT-0169",
+    "topicSerial": 169,
+    "topic": "Antonym",
+    "question": "Identify the correct antonym of the word ‘reticent’.",
+    "options": [
+      "reserved",
+      "a person who talks less",
+      "dumb",
+      "talkative"
+    ]
+  },
+  {
+    "id": 8477,
+    "serial": "ANT-0170",
+    "topicSerial": 170,
+    "topic": "Antonym",
+    "question": "The correct antonym for ‘superficial is ----",
+    "options": [
+      "careless",
+      "indifferent",
+      "sufficient",
+      "deep"
+    ]
+  },
+  {
+    "id": 8478,
+    "serial": "ANT-0171",
+    "topicSerial": 171,
+    "topic": "Antonym",
+    "question": "Find the correct antonym of ‘Superficial ’",
+    "options": [
+      "artificial",
+      "sufficient",
+      "indifferent",
+      "deep"
+    ]
+  },
+  {
+    "id": 8479,
+    "serial": "ANT-0172",
+    "topicSerial": 172,
+    "topic": "Antonym",
+    "question": "Choose the word that is opposite in meaning to the word ‘irreversible’? —",
+    "options": [
+      "temporary",
+      "occasional changeable",
+      "permanent",
+      "irrevocable"
+    ]
+  },
+  {
+    "id": 8480,
+    "serial": "ANT-0173",
+    "topicSerial": 173,
+    "topic": "Antonym",
+    "question": "The antonym of Retreat’",
+    "options": [
+      "Return",
+      "Advance —_‘",
+      "Treat",
+      "Go"
+    ]
+  },
+  {
+    "id": 8481,
+    "serial": "ANT-0174",
+    "topicSerial": 174,
+    "topic": "Antonym",
+    "question": "The antonym of ‘apostate’ is—",
+    "options": [
+      "loyal",
+      "poverty",
+      "tumcoat",
+      "false"
+    ]
+  },
+  {
+    "id": 8482,
+    "serial": "ANT-0175",
+    "topicSerial": 175,
+    "topic": "Antonym",
+    "question": "What is the opposite to ‘affectation’?",
+    "options": [
+      "Artifice",
+      "Hypocrisy",
+      "Naturalness",
+      "Pretence"
+    ]
+  },
+  {
+    "id": 8483,
+    "serial": "ANT-0176",
+    "topicSerial": 176,
+    "topic": "Antonym",
+    "question": "What is the antonym of the word 'eminent'?",
+    "options": [
+      "Famous",
+      "Sad",
+      "Happy",
+      "Unknown"
+    ]
+  },
+  {
+    "id": 8484,
+    "serial": "ANT-0177",
+    "topicSerial": 177,
+    "topic": "Antonym",
+    "question": "The antonym of bless is -",
+    "options": [
+      "blame",
+      "abuse",
+      "curse",
+      "scold"
+    ]
+  },
+  {
+    "id": 8485,
+    "serial": "ANT-0178",
+    "topicSerial": 178,
+    "topic": "Antonym",
+    "question": "ADULTERATED (Antonym) \"",
+    "options": [
+      "pure",
+      "solid",
+      "deviation",
+      "delay"
+    ]
+  },
+  {
+    "id": 8486,
+    "serial": "ANT-0179",
+    "topicSerial": 179,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘unco’? i",
+    "options": [
+      "unusual",
+      "natural",
+      "clumsy",
+      "boorish"
+    ]
+  },
+  {
+    "id": 8487,
+    "serial": "ANT-0180",
+    "topicSerial": 180,
+    "topic": "Antonym",
+    "question": "’, The opposite ‘lovely’ is — ;",
+    "options": [
+      "hideous",
+      "exquisite",
+      "enchanting",
+      "pleasing"
+    ]
+  },
+  {
+    "id": 8488,
+    "serial": "ANT-0181",
+    "topicSerial": 181,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘specific’?",
+    "options": [
+      "Definite",
+      "Precise",
+      "General",
+      "Natural"
+    ]
+  },
+  {
+    "id": 8489,
+    "serial": "ANT-0182",
+    "topicSerial": 182,
+    "topic": "Antonym",
+    "question": "Antonym of ‘Exacerbate ’ is-",
+    "options": [
+      "bewilder",
+      "alleviate",
+      "intimate",
+      "contemplate"
+    ]
+  },
+  {
+    "id": 8490,
+    "serial": "ANT-0183",
+    "topicSerial": 183,
+    "topic": "Antonym",
+    "question": "DIVISIVE (Antonym)",
+    "options": [
+      "Multiplying",
+      "Derisive",
+      "Forseeing",
+      "Unifying"
+    ]
+  },
+  {
+    "id": 8491,
+    "serial": "ANT-0184",
+    "topicSerial": 184,
+    "topic": "Antonym",
+    "question": "VIRTUOUS",
+    "options": [
+      "moral",
+      "courageous",
+      "dauntless",
+      "evil (7841)"
+    ]
+  },
+  {
+    "id": 8492,
+    "serial": "ANT-0185",
+    "topicSerial": 185,
+    "topic": "Antonym",
+    "question": "The antonym of ‘organize’ is —",
+    "options": [
+      "gathering",
+      "scattering",
+      "dispersing",
+      "disorganize"
+    ]
+  },
+  {
+    "id": 8493,
+    "serial": "ANT-0186",
+    "topicSerial": 186,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘cease",
+    "options": [
+      "start/initiate",
+      "attractive",
+      "withdraw",
+      "sure"
+    ]
+  },
+  {
+    "id": 8494,
+    "serial": "ANT-0187",
+    "topicSerial": 187,
+    "topic": "Antonym",
+    "question": "‘Nude’ *rfes antonym @ --- (arm_arie nee Pre (=A)",
+    "options": [
+      "Naked",
+      "Open",
+      "Concealed",
+      "Exposed"
+    ]
+  },
+  {
+    "id": 8495,
+    "serial": "ANT-0188",
+    "topicSerial": 188,
+    "topic": "Antonym",
+    "question": "‘Natural’ “fos antonym ---",
+    "options": [
+      "Inherent",
+      "Original",
+      "Kindom",
+      "Abnormal"
+    ]
+  },
+  {
+    "id": 8496,
+    "serial": "ANT-0189",
+    "topicSerial": 189,
+    "topic": "Antonym",
+    "question": "Antonym of the word ‘Doctrine’ is -- _ -",
+    "options": [
+      "Belief",
+      "Faith",
+      "Error",
+      "Theory"
+    ]
+  },
+  {
+    "id": 8497,
+    "serial": "ANT-0190",
+    "topicSerial": 190,
+    "topic": "Antonym",
+    "question": "Choose the antonym of the word ‘hygienic’ |",
+    "options": [
+      "inhygienic",
+      "unhygienic",
+      "non-hygienic",
+      "ilhygienic"
+    ]
+  },
+  {
+    "id": 8498,
+    "serial": "ANT-0191",
+    "topicSerial": 191,
+    "topic": "Antonym",
+    "question": "Antonym of ‘legal’ is - ‘",
+    "options": [
+      "true",
+      "inlegal",
+      "unlegal",
+      "illegal"
+    ]
+  },
+  {
+    "id": 8499,
+    "serial": "ANT-0192",
+    "topicSerial": 192,
+    "topic": "Antonym",
+    "question": "Opposite of ‘help’ is-",
+    "options": [
+      "replace",
+      "hinder",
+      "work",
+      "miser"
+    ]
+  },
+  {
+    "id": 8500,
+    "serial": "ANT-0193",
+    "topicSerial": 193,
+    "topic": "Antonym",
+    "question": "An antonym of ‘severity’ is- -",
+    "options": [
+      "security",
+      "celebrity",
+      "mildness",
+      "separation"
+    ]
+  },
+  {
+    "id": 8501,
+    "serial": "ANT-0194",
+    "topicSerial": 194,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘Dexterity’?",
+    "options": [
+      "skill",
+      "knack",
+      "adroitness",
+      "clumsiness"
+    ]
+  },
+  {
+    "id": 8502,
+    "serial": "ANT-0195",
+    "topicSerial": 195,
+    "topic": "Antonym",
+    "question": "What is the antonym of the word ‘violence’?",
+    "options": [
+      "non-violence",
+      "soft",
+      "sympathetic",
+      "caring"
+    ]
+  },
+  {
+    "id": 8503,
+    "serial": "ANT-0196",
+    "topicSerial": 196,
+    "topic": "Antonym",
+    "question": "The antonym of ‘worldly’ is:",
+    "options": [
+      "silly",
+      "spiritual",
+      "callous",
+      "materialistic ) strong b) cruel heavy cold"
+    ]
+  },
+  {
+    "id": 8504,
+    "serial": "ANT-0197",
+    "topicSerial": 197,
+    "topic": "Antonym",
+    "question": "Which one of the antonym of the word ‘grief’?",
+    "options": [
+      "glee",
+      "trouble",
+      "distress",
+      "pain (=!)"
+    ]
+  },
+  {
+    "id": 8505,
+    "serial": "ANT-0198",
+    "topicSerial": 198,
+    "topic": "Antonym",
+    "question": "y Choose the antonym ‘Accept? is : if",
+    "options": [
+      "Teject",
+      "respond",
+      "repudiate",
+      "retort"
+    ]
+  },
+  {
+    "id": 8506,
+    "serial": "ANT-0199",
+    "topicSerial": 199,
+    "topic": "Antonym",
+    "question": "What is the antonym of the word 'Baggy'-",
+    "options": [
+      "Foggy",
+      "Load",
+      "Loose",
+      "Tight"
+    ]
+  },
+  {
+    "id": 8507,
+    "serial": "ANT-0200",
+    "topicSerial": 200,
+    "topic": "Antonym",
+    "question": "Antonym of 'Fantasy' is -",
+    "options": [
+      "Illusion",
+      "Dream",
+      "Fact",
+      "Credit"
+    ]
+  },
+  {
+    "id": 8508,
+    "serial": "ANT-0201",
+    "topicSerial": 201,
+    "topic": "Antonym",
+    "question": "Which is the antonym of ‘Animosity’?",
+    "options": [
+      "Odium",
+      "Pretention",
+      "Love",
+      "Affectation"
+    ]
+  },
+  {
+    "id": 8509,
+    "serial": "ANT-0202",
+    "topicSerial": 202,
+    "topic": "Antonym",
+    "question": "Antonym of ‘agreement? is-",
+    "options": [
+      "union",
+      "discord",
+      "bargain",
+      "consonance"
+    ]
+  },
+  {
+    "id": 8510,
+    "serial": "ANT-0203",
+    "topicSerial": 203,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘spacious’ is- |",
+    "options": [
+      "wide",
+      "roomy",
+      "narrow",
+      "short"
+    ]
+  },
+  {
+    "id": 8511,
+    "serial": "ANT-0204",
+    "topicSerial": 204,
+    "topic": "Antonym",
+    "question": "The antonym of the word ‘meek’ is -",
+    "options": [
+      "lazy",
+      "fierce",
+      "strong",
+      "weak"
+    ]
+  },
+  {
+    "id": 8512,
+    "serial": "ANT-0205",
+    "topicSerial": 205,
+    "topic": "Antonym",
+    "question": "Select the word that means different from the three others. |",
+    "options": [
+      "disinterested",
+      "objective",
+      "impartial",
+      "prejudiced"
+    ]
+  },
+  {
+    "id": 8513,
+    "serial": "ANT-0206",
+    "topicSerial": 206,
+    "topic": "Antonym",
+    "question": "Which is the antonym of ‘Transparent’? |",
+    "options": [
+      "Opaque",
+      "Clear",
+      "Honest",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 8514,
+    "serial": "ANT-0207",
+    "topicSerial": 207,
+    "topic": "Antonym",
+    "question": "What is the antonym of ‘limpid??",
+    "options": [
+      "bright",
+      "transparent",
+      "muddy",
+      "watery"
+    ]
+  },
+  {
+    "id": 8515,
+    "serial": "ANT-0208",
+    "topicSerial": 208,
+    "topic": "Antonym",
+    "question": "Which phrase contains words that are opposite in meaning to each other?",
+    "options": [
+      "war and contention",
+      "bright and shiny",
+      "death and dissolution",
+      "plight and relicf"
+    ]
+  },
+  {
+    "id": 8516,
+    "serial": "ANT-0209",
+    "topicSerial": 209,
+    "topic": "Antonym",
+    "question": "Which phrase contains words opposed to each other in meaning? !",
+    "options": [
+      "hopes and aspirations",
+      "heat and warmth",
+      "reproduction and death",
+      "bullets and bayonets"
+    ]
+  },
+  {
+    "id": 8517,
+    "serial": "ANT-0210",
+    "topicSerial": 210,
+    "topic": "Antonym",
+    "question": "Which phrase contains words opposite to each other in meaning?",
+    "options": [
+      "Hopes and aspirations",
+      "Heat and dust \"",
+      "Reproduction and death",
+      "Emerged and advanced"
+    ]
+  },
+  {
+    "id": 8518,
+    "serial": "ANT-0211",
+    "topicSerial": 211,
+    "topic": "Antonym",
+    "question": "Which phrase contains words that are opposite to each other in meaning?",
+    "options": [
+      "death and dishonour",
+      "beauty and youth",
+      "conflict and resolution",
+      "chastity and purity"
+    ]
+  }
+]

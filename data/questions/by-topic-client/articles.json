@@ -1,0 +1,3018 @@
+[
+  {
+    "id": 1175,
+    "serial": "ART-0001",
+    "topicSerial": 1,
+    "topic": "Articles",
+    "question": "That magnificent — mosque was built by the Arabs. That magnificent — temple was constructed by the Chinese.",
+    "options": [
+      "eight-centuries-old",
+      "eight-century's-old",
+      "old-eight-centuries",
+      "eight-century-old"
+    ]
+  },
+  {
+    "id": 1176,
+    "serial": "ART-0002",
+    "topicSerial": 2,
+    "topic": "Articles",
+    "question": "Which one is correct?",
+    "options": [
+      "He made a five minutes call",
+      "He made five minutes call",
+      "He made a five-minute call",
+      "He made fifth-minute call"
+    ]
+  },
+  {
+    "id": 1177,
+    "serial": "ART-0003",
+    "topicSerial": 3,
+    "topic": "Articles",
+    "question": "A fire in the — building could be a problem for firefighters.",
+    "options": [
+      "ninety-story-tall",
+      "ninety-tall-story",
+      "ninety-stories-tall",
+      "ninety stories"
+    ]
+  },
+  {
+    "id": 1178,
+    "serial": "ART-0004",
+    "topicSerial": 4,
+    "topic": "Articles",
+    "question": "They have a — baby. তাঁদের চার মাস বয়সী একটি বাচ্চা আছে)",
+    "options": [
+      "four-months old",
+      "four-month old",
+      "four-month’s old",
+      "four months old"
+    ]
+  },
+  {
+    "id": 1179,
+    "serial": "ART-0005",
+    "topicSerial": 5,
+    "topic": "Articles",
+    "question": "We took a — course on software development.",
+    "options": [
+      "three-month",
+      "three months",
+      "thrice month",
+      "months"
+    ]
+  },
+  {
+    "id": 1180,
+    "serial": "ART-0006",
+    "topicSerial": 6,
+    "topic": "Articles",
+    "question": "Ahmed completed — degree in Biology.",
+    "options": [
+      "four year",
+      "the four year",
+      "four years",
+      "a four-year"
+    ]
+  },
+  {
+    "id": 1181,
+    "serial": "ART-0007",
+    "topicSerial": 7,
+    "topic": "Articles",
+    "question": "The UN envoy came to Bangladesh on — visit.",
+    "options": [
+      "a three-day",
+      "a three-days",
+      "three-days",
+      "the three-day"
+    ]
+  },
+  {
+    "id": 1182,
+    "serial": "ART-0008",
+    "topicSerial": 8,
+    "topic": "Articles",
+    "question": "As a safety precaution, all city cab drivers carry only enough money to make change for a — bill.",
+    "options": [
+      "ten–dollar",
+      "ten–dollars",
+      "tens–dollars",
+      "the ten–dollars"
+    ]
+  },
+  {
+    "id": 1183,
+    "serial": "ART-0009",
+    "topicSerial": 9,
+    "topic": "Articles",
+    "question": "A, An and The are ------------",
+    "options": [
+      "Adverb",
+      "Demonstrative Adverb",
+      "Demonstrative Adjective",
+      "Preposition"
+    ]
+  },
+  {
+    "id": 1184,
+    "serial": "ART-0010",
+    "topicSerial": 10,
+    "topic": "Articles",
+    "question": "'A' and 'An' are –",
+    "options": [
+      "Definite articles",
+      "Indefinite articles",
+      "Both",
+      "None"
+    ]
+  },
+  {
+    "id": 1185,
+    "serial": "ART-0011",
+    "topicSerial": 11,
+    "topic": "Articles",
+    "question": "The article ‘the’ is used — _",
+    "options": [
+      "to make something specific",
+      "to make things general",
+      "has no use or meaning",
+      "to make a thing real"
+    ]
+  },
+  {
+    "id": 1186,
+    "serial": "ART-0012",
+    "topicSerial": 12,
+    "topic": "Articles",
+    "question": "Article is used based on – / Article is used based on depending on –",
+    "options": [
+      "Spelling",
+      "Sound",
+      "Pronunciation",
+      "Meaning"
+    ]
+  },
+  {
+    "id": 1187,
+    "serial": "ART-0013",
+    "topicSerial": 13,
+    "topic": "Articles",
+    "question": "Nasim is — university student. She is now a student of — university.",
+    "options": [
+      "a",
+      "the",
+      "reading",
+      "an"
+    ]
+  },
+  {
+    "id": 1188,
+    "serial": "ART-0014",
+    "topicSerial": 14,
+    "topic": "Articles",
+    "question": "England — European country.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1189,
+    "serial": "ART-0015",
+    "topicSerial": 15,
+    "topic": "Articles",
+    "question": "— needle is — useful thing.",
+    "options": [
+      "The, the",
+      "A, the",
+      "The, an",
+      "A, a"
+    ]
+  },
+  {
+    "id": 1190,
+    "serial": "ART-0016",
+    "topicSerial": 16,
+    "topic": "Articles",
+    "question": "Iron is — useful metal. The cow is — useful animal. A needle is — useful thing.",
+    "options": [
+      "on",
+      "a",
+      "an",
+      "the"
+    ]
+  },
+  {
+    "id": 1191,
+    "serial": "ART-0017",
+    "topicSerial": 17,
+    "topic": "Articles",
+    "question": "Meter is — unit of length.",
+    "options": [
+      "the",
+      "an",
+      "a",
+      "none"
+    ]
+  },
+  {
+    "id": 1192,
+    "serial": "ART-0018",
+    "topicSerial": 18,
+    "topic": "Articles",
+    "question": "This is — oasis. He maintains — office.",
+    "options": [
+      "an",
+      "the",
+      "a",
+      "no article"
+    ]
+  },
+  {
+    "id": 1193,
+    "serial": "ART-0019",
+    "topicSerial": 19,
+    "topic": "Articles",
+    "question": "I saw — one-eyed man when I was walking on the road. I saw — one-eyed man begging in the street. I saw — one-eyed man. Give me — one taka note.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "none of them"
+    ]
+  },
+  {
+    "id": 1194,
+    "serial": "ART-0020",
+    "topicSerial": 20,
+    "topic": "Articles",
+    "question": "Which of the following will have 'a' before it?",
+    "options": [
+      "F.R.C.S",
+      "M.ED",
+      "B.ED",
+      "L.M.F"
+    ]
+  },
+  {
+    "id": 1195,
+    "serial": "ART-0021",
+    "topicSerial": 21,
+    "topic": "Articles",
+    "question": "I'll be with you in —.",
+    "options": [
+      "one quarter of an hour",
+      "a quarter of an hour",
+      "a quarter of one hour",
+      "quarter of hour"
+    ]
+  },
+  {
+    "id": 1196,
+    "serial": "ART-0022",
+    "topicSerial": 22,
+    "topic": "Articles",
+    "question": "He is — BBA student.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "none"
+    ]
+  },
+  {
+    "id": 1197,
+    "serial": "ART-0023",
+    "topicSerial": 23,
+    "topic": "Articles",
+    "question": "He is — M.B.B.S. Jalal is — M.Sc. in Botany",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1198,
+    "serial": "ART-0024",
+    "topicSerial": 24,
+    "topic": "Articles",
+    "question": "He is — M.A. in English. My elder brother is — M.A. This man has — LL.B. degree. My uncle is — LL.B.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "none"
+    ]
+  },
+  {
+    "id": 1199,
+    "serial": "ART-0025",
+    "topicSerial": 25,
+    "topic": "Articles",
+    "question": "He is — F.R.C.S./FRCS.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1200,
+    "serial": "ART-0026",
+    "topicSerial": 26,
+    "topic": "Articles",
+    "question": "I can do it in — hour and — half. They will do it in — hour and — half.",
+    "options": [
+      "the, a",
+      "a, a",
+      "a, an",
+      "an, a"
+    ]
+  },
+  {
+    "id": 1201,
+    "serial": "ART-0027",
+    "topicSerial": 27,
+    "topic": "Articles",
+    "question": "This is — heroic action.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "one"
+    ]
+  },
+  {
+    "id": 1202,
+    "serial": "ART-0028",
+    "topicSerial": 28,
+    "topic": "Articles",
+    "question": "Benares is — holy city. 'Sunday is not — holiday for us.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1203,
+    "serial": "ART-0029",
+    "topicSerial": 29,
+    "topic": "Articles",
+    "question": "The king left — heir.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "none"
+    ]
+  },
+  {
+    "id": 1204,
+    "serial": "ART-0030",
+    "topicSerial": 30,
+    "topic": "Articles",
+    "question": "He is — honours graduate. He was — honorary Magistrate. Mr. Rahim is — honorable man.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1205,
+    "serial": "ART-0031",
+    "topicSerial": 31,
+    "topic": "Articles",
+    "question": "I am standing here for — hour.",
+    "options": [
+      "the",
+      "an",
+      "a",
+      "two"
+    ]
+  },
+  {
+    "id": 1206,
+    "serial": "ART-0032",
+    "topicSerial": 32,
+    "topic": "Articles",
+    "question": "It was — honour for me when I was made the secretary of our association. He is — honour to his profession.",
+    "options": [
+      "the",
+      "an",
+      "a",
+      "none"
+    ]
+  },
+  {
+    "id": 1207,
+    "serial": "ART-0033",
+    "topicSerial": 33,
+    "topic": "Articles",
+    "question": "He is — heir of the property.",
+    "options": [
+      "an",
+      "the",
+      "a",
+      "none"
+    ]
+  },
+  {
+    "id": 1208,
+    "serial": "ART-0034",
+    "topicSerial": 34,
+    "topic": "Articles",
+    "question": "He is — heir to his father's property.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1209,
+    "serial": "ART-0035",
+    "topicSerial": 35,
+    "topic": "Articles",
+    "question": "An orange is round. means-",
+    "options": [
+      "Just one orange",
+      "Any specific orange",
+      "Not an orange, something else",
+      "All oranges of the world"
+    ]
+  },
+  {
+    "id": 1210,
+    "serial": "ART-0036",
+    "topicSerial": 36,
+    "topic": "Articles",
+    "question": "An orange contains vitamin C. The sentence can be correctly rewritten as",
+    "options": [
+      "The oranges contain vitamin C",
+      "Oranges contain vitamin C",
+      "Few oranges contain vitamin C",
+      "A few oranges contain vitamin C"
+    ]
+  },
+  {
+    "id": 1211,
+    "serial": "ART-0037",
+    "topicSerial": 37,
+    "topic": "Articles",
+    "question": "— child needs love.",
+    "options": [
+      "The",
+      "A",
+      "One",
+      "All"
+    ]
+  },
+  {
+    "id": 1212,
+    "serial": "ART-0038",
+    "topicSerial": 38,
+    "topic": "Articles",
+    "question": "We are moved not by the fall of — great man but the elevation to heroism of what. we had taken to be — little man.",
+    "options": [
+      "a, the",
+      "the, the",
+      "a, a",
+      "none of the above"
+    ]
+  },
+  {
+    "id": 1213,
+    "serial": "ART-0039",
+    "topicSerial": 39,
+    "topic": "Articles",
+    "question": "You will receive — SMS, if you are eligible for — subject in E unit.",
+    "options": [
+      "no article,a",
+      "a, a",
+      "an, no article",
+      "an, a"
+    ]
+  },
+  {
+    "id": 1214,
+    "serial": "ART-0040",
+    "topicSerial": 40,
+    "topic": "Articles",
+    "question": "I am awarded — gold metal.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "no article"
+    ]
+  },
+  {
+    "id": 1215,
+    "serial": "ART-0041",
+    "topicSerial": 41,
+    "topic": "Articles",
+    "question": "This is — easy task. This is — easy question.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "one"
+    ]
+  },
+  {
+    "id": 1216,
+    "serial": "ART-0042",
+    "topicSerial": 42,
+    "topic": "Articles",
+    "question": "He lives — comfortable life.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "no article"
+    ]
+  },
+  {
+    "id": 1217,
+    "serial": "ART-0043",
+    "topicSerial": 43,
+    "topic": "Articles",
+    "question": "The English are — wise nation. The English are — nation.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1218,
+    "serial": "ART-0044",
+    "topicSerial": 44,
+    "topic": "Articles",
+    "question": "It is— quarter to six.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "that"
+    ]
+  },
+  {
+    "id": 1219,
+    "serial": "ART-0045",
+    "topicSerial": 45,
+    "topic": "Articles",
+    "question": "— sun is — star.",
+    "options": [
+      "the, a",
+      "a, the",
+      "the, an",
+      "the, the"
+    ]
+  },
+  {
+    "id": 1220,
+    "serial": "ART-0046",
+    "topicSerial": 46,
+    "topic": "Articles",
+    "question": "The sun is — star. I need — visa to go abroad. Bob Collins has recently become — minister in the new government.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "None of these"
+    ]
+  },
+  {
+    "id": 1221,
+    "serial": "ART-0047",
+    "topicSerial": 47,
+    "topic": "Articles",
+    "question": "I'd like you to meet Cathy Parker, — novelist.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "none"
+    ]
+  },
+  {
+    "id": 1222,
+    "serial": "ART-0048",
+    "topicSerial": 48,
+    "topic": "Articles",
+    "question": "— Mr. Karim has been arrested.",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "None"
+    ]
+  },
+  {
+    "id": 1223,
+    "serial": "ART-0049",
+    "topicSerial": 49,
+    "topic": "Articles",
+    "question": "You are — Messi, I see. You are — Nazrul, I see. He thinks he is — Rabindranath. He wants to be — Shakespeare.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1224,
+    "serial": "ART-0050",
+    "topicSerial": 50,
+    "topic": "Articles",
+    "question": "I talked to — Dalai Lama.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "none"
+    ]
+  },
+  {
+    "id": 1225,
+    "serial": "ART-0051",
+    "topicSerial": 51,
+    "topic": "Articles",
+    "question": "He saw — most wonderful sight. He leads — most unhappy life.",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "all"
+    ]
+  },
+  {
+    "id": 1226,
+    "serial": "ART-0052",
+    "topicSerial": 52,
+    "topic": "Articles",
+    "question": "The king went — hunting.",
+    "options": [
+      "the",
+      "a",
+      "by",
+      "no need"
+    ]
+  },
+  {
+    "id": 1227,
+    "serial": "ART-0053",
+    "topicSerial": 53,
+    "topic": "Articles",
+    "question": "He lost — few books he had. Choose the right option for the gap.",
+    "options": [
+      "the",
+      "a",
+      "some",
+      "one"
+    ]
+  },
+  {
+    "id": 1228,
+    "serial": "ART-0054",
+    "topicSerial": 54,
+    "topic": "Articles",
+    "question": "He made — few mistakes.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1229,
+    "serial": "ART-0055",
+    "topicSerial": 55,
+    "topic": "Articles",
+    "question": "I want only — little sugar in my tea, please.",
+    "options": [
+      "some",
+      "few",
+      "a",
+      "such"
+    ]
+  },
+  {
+    "id": 1230,
+    "serial": "ART-0056",
+    "topicSerial": 56,
+    "topic": "Articles",
+    "question": "— great many students attended the test.",
+    "options": [
+      "The",
+      "An",
+      "A",
+      "none of them"
+    ]
+  },
+  {
+    "id": 1231,
+    "serial": "ART-0057",
+    "topicSerial": 57,
+    "topic": "Articles",
+    "question": "Many — good boy failed. Many — man was present.",
+    "options": [
+      "the",
+      "an",
+      "a",
+      "none"
+    ]
+  },
+  {
+    "id": 1232,
+    "serial": "ART-0058",
+    "topicSerial": 58,
+    "topic": "Articles",
+    "question": "Choose the correct sentence.;",
+    "options": [
+      "He is temper",
+      "He is in tempers",
+      "He is in a temper",
+      "He is in the temper"
+    ]
+  },
+  {
+    "id": 1233,
+    "serial": "ART-0059",
+    "topicSerial": 59,
+    "topic": "Articles",
+    "question": "He struck me on the head. Here the word 'the' is the - 'He struck me on the head.' Here 'the' is used as -",
+    "options": [
+      "familiar 'the'",
+      "generalizing 'the'",
+      "defining 'the'",
+      "possessive 'the'"
+    ]
+  },
+  {
+    "id": 1234,
+    "serial": "ART-0060",
+    "topicSerial": 60,
+    "topic": "Articles",
+    "question": "The more, the merrier. Underlined ‘the’s are —",
+    "options": [
+      "Instrumental ‘the’",
+      "Familiar ‘the’",
+      "Defining ‘the’",
+      "Generalizing ‘the’"
+    ]
+  },
+  {
+    "id": 1235,
+    "serial": "ART-0061",
+    "topicSerial": 61,
+    "topic": "Articles",
+    "question": "The soup is horrible; I am going to complain to — restaurant's owner. The charge for — excess luggage is Tk.600 per Kilo.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1236,
+    "serial": "ART-0062",
+    "topicSerial": 62,
+    "topic": "Articles",
+    "question": "Where is — boy? He is in — garden.",
+    "options": [
+      "a, a",
+      "a, the",
+      "the, a",
+      "the, the"
+    ]
+  },
+  {
+    "id": 1237,
+    "serial": "ART-0063",
+    "topicSerial": 63,
+    "topic": "Articles",
+    "question": "The house has a beautiful garden. Let us sit in — garden.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1238,
+    "serial": "ART-0064",
+    "topicSerial": 64,
+    "topic": "Articles",
+    "question": "There is always discrimination between — rich and — poor.",
+    "options": [
+      "no article",
+      "a, a",
+      "an, an",
+      "the, the"
+    ]
+  },
+  {
+    "id": 1239,
+    "serial": "ART-0065",
+    "topicSerial": 65,
+    "topic": "Articles",
+    "question": "— virtuous are always happy.",
+    "options": [
+      "A",
+      "The",
+      "An",
+      "No article"
+    ]
+  },
+  {
+    "id": 1240,
+    "serial": "ART-0066",
+    "topicSerial": 66,
+    "topic": "Articles",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Airport is busy place",
+      "The Airport is busy place",
+      "The Airport is a busy place",
+      "Airport is a busy place"
+    ]
+  },
+  {
+    "id": 1241,
+    "serial": "ART-0067",
+    "topicSerial": 67,
+    "topic": "Articles",
+    "question": "Indicate the correct sentence.",
+    "options": [
+      "An ant is the intelligent insect",
+      "The ant is an intelligent insect",
+      "A ant is the intelligent insect",
+      "An ant is a intelligent insect"
+    ]
+  },
+  {
+    "id": 1242,
+    "serial": "ART-0068",
+    "topicSerial": 68,
+    "topic": "Articles",
+    "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+    "options": [
+      "A Lion is ferocious animal",
+      "The Lion is ferocious animal",
+      "The Lion is a ferocious animal",
+      "Lion is a ferocious animal"
+    ]
+  },
+  {
+    "id": 1243,
+    "serial": "ART-0069",
+    "topicSerial": 69,
+    "topic": "Articles",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "The cow is an useful animal",
+      "A cow is an useful animal",
+      "The cow is a useful animal",
+      "A cow is useful animal"
+    ]
+  },
+  {
+    "id": 1244,
+    "serial": "ART-0070",
+    "topicSerial": 70,
+    "topic": "Articles",
+    "question": "—ant is— industrious creature.",
+    "options": [
+      "the, a",
+      "an, an",
+      "the, the",
+      "no article, an"
+    ]
+  },
+  {
+    "id": 1245,
+    "serial": "ART-0071",
+    "topicSerial": 71,
+    "topic": "Articles",
+    "question": "'—cat has -—tail.' Complete the sentence.",
+    "options": [
+      "The, a",
+      "The, an",
+      "A, a",
+      "A, an"
+    ]
+  },
+  {
+    "id": 1246,
+    "serial": "ART-0072",
+    "topicSerial": 72,
+    "topic": "Articles",
+    "question": "Choose the best answer.",
+    "options": [
+      "The man is mortal",
+      "Man is mortal",
+      "A man is mortal",
+      "None"
+    ]
+  },
+  {
+    "id": 1247,
+    "serial": "ART-0073",
+    "topicSerial": 73,
+    "topic": "Articles",
+    "question": "The Amazon in Brazil is — longest river in—South America.",
+    "options": [
+      "the, no article",
+      "no article, the",
+      "the, the",
+      "the, an"
+    ]
+  },
+  {
+    "id": 1248,
+    "serial": "ART-0074",
+    "topicSerial": 74,
+    "topic": "Articles",
+    "question": "Dhaka is — largest city in Bangladesh. Which is — largest river in our country?",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "to"
+    ]
+  },
+  {
+    "id": 1249,
+    "serial": "ART-0075",
+    "topicSerial": 75,
+    "topic": "Articles",
+    "question": "Choose the correct article: Rakib is — finest young player now.",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "none of these"
+    ]
+  },
+  {
+    "id": 1250,
+    "serial": "ART-0076",
+    "topicSerial": 76,
+    "topic": "Articles",
+    "question": "Articles: Honesty is — best policy.",
+    "options": [
+      "the",
+      "one",
+      "a",
+      "an"
+    ]
+  },
+  {
+    "id": 1251,
+    "serial": "ART-0077",
+    "topicSerial": 77,
+    "topic": "Articles",
+    "question": "Which of the following sentences is incorrect?",
+    "options": [
+      "The sky is blue",
+      "The earth is round",
+      "The moon shines at night",
+      "A sky is blue"
+    ]
+  },
+  {
+    "id": 1252,
+    "serial": "ART-0078",
+    "topicSerial": 78,
+    "topic": "Articles",
+    "question": "Education is a must for all human beings to know their position in — universe.",
+    "options": [
+      "an",
+      "a",
+      "this",
+      "the"
+    ]
+  },
+  {
+    "id": 1253,
+    "serial": "ART-0079",
+    "topicSerial": 79,
+    "topic": "Articles",
+    "question": "Do you see — blue sky?",
+    "options": [
+      "a",
+      "an",
+      "one",
+      "the"
+    ]
+  },
+  {
+    "id": 1254,
+    "serial": "ART-0080",
+    "topicSerial": 80,
+    "topic": "Articles",
+    "question": "— earth moves around the sun. He is tired of — world. — earth is round.",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "None"
+    ]
+  },
+  {
+    "id": 1255,
+    "serial": "ART-0081",
+    "topicSerial": 81,
+    "topic": "Articles",
+    "question": "He pulled — boy by _ ear.",
+    "options": [
+      "a, a",
+      "a, an",
+      "the, the",
+      "an, a"
+    ]
+  },
+  {
+    "id": 1256,
+    "serial": "ART-0082",
+    "topicSerial": 82,
+    "topic": "Articles",
+    "question": "I struck him on - cheek. He caught me by — neck.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "an or a"
+    ]
+  },
+  {
+    "id": 1257,
+    "serial": "ART-0083",
+    "topicSerial": 83,
+    "topic": "Articles",
+    "question": "Kamal broke - in the accident.",
+    "options": [
+      "this leg",
+      "the leg",
+      "his leg",
+      "both"
+    ]
+  },
+  {
+    "id": 1258,
+    "serial": "ART-0084",
+    "topicSerial": 84,
+    "topic": "Articles",
+    "question": "I pulled the cat by — tail.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1259,
+    "serial": "ART-0085",
+    "topicSerial": 85,
+    "topic": "Articles",
+    "question": "I caught him by — hand.",
+    "options": [
+      "my",
+      "his",
+      "the",
+      "a"
+    ]
+  },
+  {
+    "id": 1260,
+    "serial": "ART-0086",
+    "topicSerial": 86,
+    "topic": "Articles",
+    "question": "Sports medicine experts agree that ice should be applied immediately when an athlete suffers an injury to — leg.",
+    "options": [
+      "an",
+      "his",
+      "its",
+      "the"
+    ]
+  },
+  {
+    "id": 1261,
+    "serial": "ART-0087",
+    "topicSerial": 87,
+    "topic": "Articles",
+    "question": "He joined — army.",
+    "options": [
+      "in",
+      "of",
+      "in the",
+      "the"
+    ]
+  },
+  {
+    "id": 1262,
+    "serial": "ART-0088",
+    "topicSerial": 88,
+    "topic": "Articles",
+    "question": "‘The’ article is used before:",
+    "options": [
+      "China",
+      "Indonesia",
+      "Malaysia",
+      "Philippines"
+    ]
+  },
+  {
+    "id": 1263,
+    "serial": "ART-0089",
+    "topicSerial": 89,
+    "topic": "Articles",
+    "question": "Last summer we visited ---",
+    "options": [
+      "Canada and United States",
+      "Canada and the United States",
+      "the Canada and the United States",
+      "the Canada and United States"
+    ]
+  },
+  {
+    "id": 1264,
+    "serial": "ART-0090",
+    "topicSerial": 90,
+    "topic": "Articles",
+    "question": "He will leave for — USA. I am going to — USA. He visited — USA last year. My uncle lives in — USA.",
+    "options": [
+      "the",
+      "an",
+      "a",
+      "no article"
+    ]
+  },
+  {
+    "id": 1265,
+    "serial": "ART-0091",
+    "topicSerial": 91,
+    "topic": "Articles",
+    "question": "— Punjab is a province of Pakistan. We visited — Deccan of India last year.",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "No article"
+    ]
+  },
+  {
+    "id": 1266,
+    "serial": "ART-0092",
+    "topicSerial": 92,
+    "topic": "Articles",
+    "question": "— English are industrious. English is a language whereas — English is a nation. He speaks English like — English.",
+    "options": [
+      "The",
+      "An",
+      "Each",
+      "A"
+    ]
+  },
+  {
+    "id": 1267,
+    "serial": "ART-0093",
+    "topicSerial": 93,
+    "topic": "Articles",
+    "question": "‘The English’ means -.",
+    "options": [
+      "The English Language",
+      "The English people",
+      "The English speaking countries",
+      "The English Literature"
+    ]
+  },
+  {
+    "id": 1268,
+    "serial": "ART-0094",
+    "topicSerial": 94,
+    "topic": "Articles",
+    "question": "‘The French’ refers to -",
+    "options": [
+      "the French people",
+      "the French language",
+      "the French manners",
+      "the French society"
+    ]
+  },
+  {
+    "id": 1269,
+    "serial": "ART-0095",
+    "topicSerial": 95,
+    "topic": "Articles",
+    "question": "French is — language of — people of France. Bengali is — language of — people of Bangladesh. English is — language of — people of England.",
+    "options": [
+      "the, the",
+      "the, an",
+      "a, the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1270,
+    "serial": "ART-0096",
+    "topicSerial": 96,
+    "topic": "Articles",
+    "question": "— English speak English. বাক্যের শূন্যস্থানে সঠিক শব্দ-",
+    "options": [
+      "Only",
+      "A",
+      "An",
+      "The"
+    ]
+  },
+  {
+    "id": 1271,
+    "serial": "ART-0097",
+    "topicSerial": 97,
+    "topic": "Articles",
+    "question": "— Bangladeshis are proud of their glorious past. — Bangladesh are a brave nation.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "No article"
+    ]
+  },
+  {
+    "id": 1272,
+    "serial": "ART-0098",
+    "topicSerial": 98,
+    "topic": "Articles",
+    "question": "This is — better of — two.",
+    "options": [
+      "a, an",
+      "a, a",
+      "the, the",
+      "×, the"
+    ]
+  },
+  {
+    "id": 1273,
+    "serial": "ART-0099",
+    "topicSerial": 99,
+    "topic": "Articles",
+    "question": "Of — two girls she is the better.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "No aricle"
+    ]
+  },
+  {
+    "id": 1274,
+    "serial": "ART-0100",
+    "topicSerial": 100,
+    "topic": "Articles",
+    "question": "--- earlier, the better.",
+    "options": [
+      "The",
+      "A",
+      "Good",
+      "An"
+    ]
+  },
+  {
+    "id": 1275,
+    "serial": "ART-0101",
+    "topicSerial": 101,
+    "topic": "Articles",
+    "question": "He is – man of the match/series.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "none"
+    ]
+  },
+  {
+    "id": 1276,
+    "serial": "ART-0102",
+    "topicSerial": 102,
+    "topic": "Articles",
+    "question": "– Mount Everest is the highest peak in the Himalayas.",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "No article"
+    ]
+  },
+  {
+    "id": 1277,
+    "serial": "ART-0103",
+    "topicSerial": 103,
+    "topic": "Articles",
+    "question": "—Sandwip is a big island.",
+    "options": [
+      "The",
+      "an",
+      "a",
+      "no article"
+    ]
+  },
+  {
+    "id": 1278,
+    "serial": "ART-0104",
+    "topicSerial": 104,
+    "topic": "Articles",
+    "question": "—Nelson is a British warship.",
+    "options": [
+      "A",
+      "The",
+      "No article",
+      "An"
+    ]
+  },
+  {
+    "id": 1279,
+    "serial": "ART-0105",
+    "topicSerial": 105,
+    "topic": "Articles",
+    "question": "I read — Quran.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "×"
+    ]
+  },
+  {
+    "id": 1280,
+    "serial": "ART-0106",
+    "topicSerial": 106,
+    "topic": "Articles",
+    "question": "– Andamans are in – Indian ocean.",
+    "options": [
+      "the, the",
+      "the, a",
+      "the, an",
+      "a, the"
+    ]
+  },
+  {
+    "id": 1281,
+    "serial": "ART-0107",
+    "topicSerial": 107,
+    "topic": "Articles",
+    "question": "I read — Prothom Alo, which is — very popular newspaper in our country.",
+    "options": [
+      "the, the",
+      "the, a",
+      "the, an",
+      "a, an"
+    ]
+  },
+  {
+    "id": 1282,
+    "serial": "ART-0108",
+    "topicSerial": 108,
+    "topic": "Articles",
+    "question": "I lived in – Netherlands for two years.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "no article"
+    ]
+  },
+  {
+    "id": 1283,
+    "serial": "ART-0109",
+    "topicSerial": 109,
+    "topic": "Articles",
+    "question": "Which one is incorrect?",
+    "options": [
+      "The Bay of Bengal",
+      "The Indian Ocean",
+      "An Alps",
+      "The Himalayas"
+    ]
+  },
+  {
+    "id": 1284,
+    "serial": "ART-0110",
+    "topicSerial": 110,
+    "topic": "Articles",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Padma is a big river",
+      "A Padma is a big river",
+      "The Padma is a big river",
+      "The Padma is big river"
+    ]
+  },
+  {
+    "id": 1285,
+    "serial": "ART-0111",
+    "topicSerial": 111,
+    "topic": "Articles",
+    "question": "Which one is correct?",
+    "options": [
+      "The Lake Chilka is in Orissa",
+      "The Lake Chilka is in the Orissa",
+      "Lake Chilka is in Orissa",
+      "Lake Chilka is in the Orissa"
+    ]
+  },
+  {
+    "id": 1286,
+    "serial": "ART-0112",
+    "topicSerial": 112,
+    "topic": "Articles",
+    "question": "– father in him arose to see – child.",
+    "options": [
+      "A, the",
+      "The, the",
+      "The, a",
+      "A, a"
+    ]
+  },
+  {
+    "id": 1287,
+    "serial": "ART-0113",
+    "topicSerial": 113,
+    "topic": "Articles",
+    "question": "At the scence, — mother arose in her. Check – beast in you. – mother rose in her. Seeing the baby – mother rose in her.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1288,
+    "serial": "ART-0114",
+    "topicSerial": 114,
+    "topic": "Articles",
+    "question": "Louis – fourteenth was – benevolent king.",
+    "options": [
+      "the, a",
+      "the, the",
+      "the, no article",
+      "both a+ b"
+    ]
+  },
+  {
+    "id": 1289,
+    "serial": "ART-0115",
+    "topicSerial": 115,
+    "topic": "Articles",
+    "question": "I will meet – man also who came here yesterday. – apple you ate was rotten. – beef we had dinner last night was excellent. – lunch my mother served was excellent.",
+    "options": [
+      "The",
+      "A",
+      "An",
+      "No article"
+    ]
+  },
+  {
+    "id": 1290,
+    "serial": "ART-0116",
+    "topicSerial": 116,
+    "topic": "Articles",
+    "question": "This book is — one I was looking for.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1291,
+    "serial": "ART-0117",
+    "topicSerial": 117,
+    "topic": "Articles",
+    "question": "— big book on — table is for my history class.",
+    "options": [
+      "a---a",
+      "The -------a",
+      "The----- the",
+      "A----- the"
+    ]
+  },
+  {
+    "id": 1292,
+    "serial": "ART-0118",
+    "topicSerial": 118,
+    "topic": "Articles",
+    "question": "I want to buy – piano, but I can't play – piano.",
+    "options": [
+      "the, the",
+      "a, the",
+      "a, a",
+      "a,an"
+    ]
+  },
+  {
+    "id": 1293,
+    "serial": "ART-0119",
+    "topicSerial": 119,
+    "topic": "Articles",
+    "question": "He is playing — piano. I can play – flute. I can't play – piano.",
+    "options": [
+      "an",
+      "the",
+      "a",
+      "no article needed"
+    ]
+  },
+  {
+    "id": 1294,
+    "serial": "ART-0120",
+    "topicSerial": 120,
+    "topic": "Articles",
+    "question": "– AIDS virus infection is incurable.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1295,
+    "serial": "ART-0121",
+    "topicSerial": 121,
+    "topic": "Articles",
+    "question": "No article is needed/used before —",
+    "options": [
+      "an adjective",
+      "a pronoun",
+      "a noun",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 1296,
+    "serial": "ART-0122",
+    "topicSerial": 122,
+    "topic": "Articles",
+    "question": "No article is used before ---",
+    "options": [
+      "common noun",
+      "collective noun",
+      "material noun",
+      "noun of multitude"
+    ]
+  },
+  {
+    "id": 1297,
+    "serial": "ART-0123",
+    "topicSerial": 123,
+    "topic": "Articles",
+    "question": "– water of this lake is pure. – water of this pond is clear. Use article",
+    "options": [
+      "the",
+      "a",
+      "no article",
+      "an"
+    ]
+  },
+  {
+    "id": 1298,
+    "serial": "ART-0124",
+    "topicSerial": 124,
+    "topic": "Articles",
+    "question": "— salt tastes salty, and — pepper tastes hot.",
+    "options": [
+      "A, a",
+      "no article",
+      "The, the",
+      "The, a"
+    ]
+  },
+  {
+    "id": 1299,
+    "serial": "ART-0125",
+    "topicSerial": 125,
+    "topic": "Articles",
+    "question": "— honesty of Rahim is enviable.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "no article"
+    ]
+  },
+  {
+    "id": 1300,
+    "serial": "ART-0126",
+    "topicSerial": 126,
+    "topic": "Articles",
+    "question": "My neighbour is – photographer; let's ask him for – advice about colour films.",
+    "options": [
+      "a, no article",
+      "the, an",
+      "no article, an",
+      "a, the"
+    ]
+  },
+  {
+    "id": 1301,
+    "serial": "ART-0127",
+    "topicSerial": 127,
+    "topic": "Articles",
+    "question": "I can't forget – kindness with which he treated me.",
+    "options": [
+      "no article",
+      "a",
+      "an",
+      "the"
+    ]
+  },
+  {
+    "id": 1302,
+    "serial": "ART-0128",
+    "topicSerial": 128,
+    "topic": "Articles",
+    "question": "– Agriculture is – important activity in Bangladesh.",
+    "options": [
+      "no article, the",
+      "no article, an",
+      "An, an",
+      "The, an"
+    ]
+  },
+  {
+    "id": 1303,
+    "serial": "ART-0129",
+    "topicSerial": 129,
+    "topic": "Articles",
+    "question": "It is a pleasure to do — business with such — efficient organization.",
+    "options": [
+      "no article, an",
+      "a, the",
+      "no article, the",
+      "a, an"
+    ]
+  },
+  {
+    "id": 1304,
+    "serial": "ART-0130",
+    "topicSerial": 130,
+    "topic": "Articles",
+    "question": "The child likes – yellow of an egg.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "none"
+    ]
+  },
+  {
+    "id": 1305,
+    "serial": "ART-0131",
+    "topicSerial": 131,
+    "topic": "Articles",
+    "question": "I have read – Rabindranath. I have read – Shakespeare.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "no article"
+    ]
+  },
+  {
+    "id": 1306,
+    "serial": "ART-0132",
+    "topicSerial": 132,
+    "topic": "Articles",
+    "question": "She reads — Nazrul's Agnibina./Rina reads — Homer's Iliad.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "None"
+    ]
+  },
+  {
+    "id": 1307,
+    "serial": "ART-0133",
+    "topicSerial": 133,
+    "topic": "Articles",
+    "question": "– telephone has had – enormous impact on how we communicate.",
+    "options": [
+      "a, a",
+      "None, an",
+      "the, an",
+      "a, an"
+    ]
+  },
+  {
+    "id": 1308,
+    "serial": "ART-0134",
+    "topicSerial": 134,
+    "topic": "Articles",
+    "question": "“We have — breakfast at 7 A.M.’ Fill in the blank.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1309,
+    "serial": "ART-0135",
+    "topicSerial": 135,
+    "topic": "Articles",
+    "question": "What did you eat for – breakfast this morning?",
+    "options": [
+      "the",
+      "a",
+      "a or the",
+      "None"
+    ]
+  },
+  {
+    "id": 1310,
+    "serial": "ART-0136",
+    "topicSerial": 136,
+    "topic": "Articles",
+    "question": "His fame is on – wane.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "none"
+    ]
+  },
+  {
+    "id": 1311,
+    "serial": "ART-0137",
+    "topicSerial": 137,
+    "topic": "Articles",
+    "question": "He is in – wrong.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "this"
+    ]
+  },
+  {
+    "id": 1312,
+    "serial": "ART-0138",
+    "topicSerial": 138,
+    "topic": "Articles",
+    "question": "Always speak — truth and never tell — lie.",
+    "options": [
+      "the, the",
+      "a, the",
+      "the, an",
+      "the, a"
+    ]
+  },
+  {
+    "id": 1313,
+    "serial": "ART-0139",
+    "topicSerial": 139,
+    "topic": "Articles",
+    "question": "At last the beast in him got – upper hand.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1314,
+    "serial": "ART-0140",
+    "topicSerial": 140,
+    "topic": "Articles",
+    "question": "He took — bull by — horns.",
+    "options": [
+      "a, the",
+      "the, an",
+      "the, the",
+      "no article, the"
+    ]
+  },
+  {
+    "id": 1315,
+    "serial": "ART-0141",
+    "topicSerial": 141,
+    "topic": "Articles",
+    "question": "I am not in – know of the things.",
+    "options": [
+      "a",
+      "an",
+      "one",
+      "the"
+    ]
+  },
+  {
+    "id": 1316,
+    "serial": "ART-0142",
+    "topicSerial": 142,
+    "topic": "Articles",
+    "question": "We called him – fool.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1317,
+    "serial": "ART-0143",
+    "topicSerial": 143,
+    "topic": "Articles",
+    "question": "Mr. Sen became – Principal of the college.",
+    "options": [
+      "an",
+      "a",
+      "no article",
+      "the"
+    ]
+  },
+  {
+    "id": 1318,
+    "serial": "ART-0144",
+    "topicSerial": 144,
+    "topic": "Articles",
+    "question": "Rahim went to – hospital as a patient.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "no article"
+    ]
+  },
+  {
+    "id": 1319,
+    "serial": "ART-0145",
+    "topicSerial": 145,
+    "topic": "Articles",
+    "question": "He went to – hospital because he had – heart attack.",
+    "options": [
+      "no article, an",
+      "a, an",
+      "the, no article",
+      "no article, a"
+    ]
+  },
+  {
+    "id": 1320,
+    "serial": "ART-0146",
+    "topicSerial": 146,
+    "topic": "Articles",
+    "question": "Every day — begins at 9 O’clock and ends at 3 O'clock.",
+    "options": [
+      "college",
+      "a college",
+      "the college",
+      "colleges"
+    ]
+  },
+  {
+    "id": 1321,
+    "serial": "ART-0147",
+    "topicSerial": 147,
+    "topic": "Articles",
+    "question": "I met Lisa who is a doctor in — hospital.",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "no article"
+    ]
+  },
+  {
+    "id": 1322,
+    "serial": "ART-0148",
+    "topicSerial": 148,
+    "topic": "Articles",
+    "question": "Vegetables are delivered to — prison twice a week.",
+    "options": [
+      "the",
+      "no article",
+      "a",
+      "a + b"
+    ]
+  },
+  {
+    "id": 1323,
+    "serial": "ART-0149",
+    "topicSerial": 149,
+    "topic": "Articles",
+    "question": "Mina’s mother has gone to — school to see her.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1324,
+    "serial": "ART-0150",
+    "topicSerial": 150,
+    "topic": "Articles",
+    "question": "— physicist, Gabriel Fahrenheit, invented the mercury thermometer.",
+    "options": [
+      "There is",
+      "It is",
+      "The",
+      "It is the"
+    ]
+  },
+  {
+    "id": 1325,
+    "serial": "ART-0151",
+    "topicSerial": 151,
+    "topic": "Articles",
+    "question": "'No horizon' was directed by — Steve Calan, only two years before his death.",
+    "options": [
+      "late",
+      "the late",
+      "a late",
+      "of late"
+    ]
+  },
+  {
+    "id": 1326,
+    "serial": "ART-0152",
+    "topicSerial": 152,
+    "topic": "Articles",
+    "question": "Do you prefer – town or – country?",
+    "options": [
+      "the, the",
+      "a, a",
+      "an, an",
+      "none"
+    ]
+  },
+  {
+    "id": 1327,
+    "serial": "ART-0153",
+    "topicSerial": 153,
+    "topic": "Articles",
+    "question": "Draw – picture of – owl.",
+    "options": [
+      "the, a",
+      "an, the",
+      "an, a",
+      "a, an অথবা the, an"
+    ]
+  },
+  {
+    "id": 1328,
+    "serial": "ART-0154",
+    "topicSerial": 154,
+    "topic": "Articles",
+    "question": "I heard – knock on – door.",
+    "options": [
+      "a, an",
+      "a, the",
+      "the, an",
+      "no article, the"
+    ]
+  },
+  {
+    "id": 1329,
+    "serial": "ART-0155",
+    "topicSerial": 155,
+    "topic": "Articles",
+    "question": "Bangabandhu Sheikh Mujibur Rahman Memorial Museum stands as – symbol not only of the greatest moments in our history but also as evidence of the darkest moment in — history of this land.",
+    "options": [
+      "the, a",
+      "a, no article",
+      "a, the",
+      "the, no article"
+    ]
+  },
+  {
+    "id": 1330,
+    "serial": "ART-0156",
+    "topicSerial": 156,
+    "topic": "Articles",
+    "question": "One of Akbar's most vigorous opponents during his lifetime had been – outstanding scholar Sheikh Ahmad and, like Akbar, he was also venerated as – Perfect Man by his own disciples.",
+    "options": [
+      "the, the",
+      "an, a",
+      "an, the",
+      "the, a"
+    ]
+  },
+  {
+    "id": 1331,
+    "serial": "ART-0157",
+    "topicSerial": 157,
+    "topic": "Articles",
+    "question": "He has — red and white horse. The Syeds will establish — school after their grandmother's name.",
+    "options": [
+      "a",
+      "an",
+      "no article",
+      "the"
+    ]
+  },
+  {
+    "id": 1332,
+    "serial": "ART-0158",
+    "topicSerial": 158,
+    "topic": "Articles",
+    "question": "He went to — and —.",
+    "options": [
+      "the Canada, USA",
+      "Canada, the USA",
+      "the Canada, the USA",
+      "Canada, USA"
+    ]
+  },
+  {
+    "id": 1333,
+    "serial": "ART-0159",
+    "topicSerial": 159,
+    "topic": "Articles",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The students have gone to see the Himalaya",
+      "The students have gone to see the Himalayas",
+      "The students have gone to see Himalaya",
+      "The students have gone to see Himalayas"
+    ]
+  },
+  {
+    "id": 1334,
+    "serial": "ART-0160",
+    "topicSerial": 160,
+    "topic": "Articles",
+    "question": "The correct sentence of the following.",
+    "options": [
+      "The Padma is longest river in Bangladesh",
+      "The Padma is longest river in the Bangladesh",
+      "Padma is longest river in Bangladesh",
+      "The Padma is the longest river in Bangladesh"
+    ]
+  },
+  {
+    "id": 1335,
+    "serial": "ART-0161",
+    "topicSerial": 161,
+    "topic": "Articles",
+    "question": "I know he is – honest man. She is – unknown woman here.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1336,
+    "serial": "ART-0162",
+    "topicSerial": 162,
+    "topic": "Articles",
+    "question": "I saw – beggar.",
+    "options": [
+      "an one-eyed",
+      "an one-eye",
+      "a one-eye",
+      "a one-eyed"
+    ]
+  },
+  {
+    "id": 1337,
+    "serial": "ART-0163",
+    "topicSerial": 163,
+    "topic": "Articles",
+    "question": "My mother gave me – one-taka note.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1338,
+    "serial": "ART-0164",
+    "topicSerial": 164,
+    "topic": "Articles",
+    "question": "Sohana is – European lady. Put an article in the blank. He prefers – European country for spending his vacation. Denmark is – European nation. He is — European.",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "no article"
+    ]
+  },
+  {
+    "id": 1339,
+    "serial": "ART-0165",
+    "topicSerial": 165,
+    "topic": "Articles",
+    "question": "We made – fire. She works six days – week.",
+    "options": [
+      "a",
+      "the",
+      "on",
+      "of"
+    ]
+  },
+  {
+    "id": 1340,
+    "serial": "ART-0166",
+    "topicSerial": 166,
+    "topic": "Articles",
+    "question": "'This book is — one I was seriously looking for.' I found – old lady came to our house.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1341,
+    "serial": "ART-0167",
+    "topicSerial": 167,
+    "topic": "Articles",
+    "question": "He has — M.A. from Public University.",
+    "options": [
+      "an",
+      "the",
+      "a",
+      "of"
+    ]
+  },
+  {
+    "id": 1342,
+    "serial": "ART-0168",
+    "topicSerial": 168,
+    "topic": "Articles",
+    "question": "The Meghna falls into — Bay of Bengal.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "no article"
+    ]
+  },
+  {
+    "id": 1343,
+    "serial": "ART-0169",
+    "topicSerial": 169,
+    "topic": "Articles",
+    "question": "Which one of the following sentences is correct?",
+    "options": [
+      "Dhaka is on Buriganga",
+      "Dhaka is on a Buriganga",
+      "Dhaka is on the Buriganga",
+      "The Dhaka is on the Buriganga"
+    ]
+  },
+  {
+    "id": 1344,
+    "serial": "ART-0170",
+    "topicSerial": 170,
+    "topic": "Articles",
+    "question": "There is — cow in the field.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "no article"
+    ]
+  },
+  {
+    "id": 1345,
+    "serial": "ART-0171",
+    "topicSerial": 171,
+    "topic": "Articles",
+    "question": "He received – wound.",
+    "options": [
+      "a",
+      "an",
+      "one",
+      "the"
+    ]
+  },
+  {
+    "id": 1346,
+    "serial": "ART-0172",
+    "topicSerial": 172,
+    "topic": "Articles",
+    "question": "Industry is – mother of goodluck.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1347,
+    "serial": "ART-0173",
+    "topicSerial": 173,
+    "topic": "Articles",
+    "question": "Birds of – feather flock together.",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "no article"
+    ]
+  },
+  {
+    "id": 1348,
+    "serial": "ART-0174",
+    "topicSerial": 174,
+    "topic": "Articles",
+    "question": "Mr. Robert lives in – Hague.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "no article"
+    ]
+  },
+  {
+    "id": 1349,
+    "serial": "ART-0175",
+    "topicSerial": 175,
+    "topic": "Articles",
+    "question": "My friend holds – unique position. It was – unique sight. This is – unique problem. This is – unique oppotunity. It is – unique picture.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1350,
+    "serial": "ART-0176",
+    "topicSerial": 176,
+    "topic": "Articles",
+    "question": "– Germans are very enterprising.",
+    "options": [
+      "No",
+      "The",
+      "An",
+      "A"
+    ]
+  },
+  {
+    "id": 1351,
+    "serial": "ART-0177",
+    "topicSerial": 177,
+    "topic": "Articles",
+    "question": "Which of the following sentences is correct?",
+    "options": [
+      "It is a must",
+      "It is the must",
+      "It is must",
+      "It is an must"
+    ]
+  },
+  {
+    "id": 1352,
+    "serial": "ART-0178",
+    "topicSerial": 178,
+    "topic": "Articles",
+    "question": "He is – most famous teacher of this college. Dhaka is – biggest city in Bangladesh.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "to"
+    ]
+  },
+  {
+    "id": 1353,
+    "serial": "ART-0179",
+    "topicSerial": 179,
+    "topic": "Articles",
+    "question": "Which one is correct?",
+    "options": [
+      "The Sunderban",
+      "Sundarbans",
+      "Sundarban",
+      "The Sunderbans"
+    ]
+  },
+  {
+    "id": 1354,
+    "serial": "ART-0180",
+    "topicSerial": 180,
+    "topic": "Articles",
+    "question": "কোনটিতে article এর সঠিক প্র য়োগ নই?",
+    "options": [
+      "An university",
+      "Men",
+      "The earth",
+      "An hour"
+    ]
+  },
+  {
+    "id": 1355,
+    "serial": "ART-0181",
+    "topicSerial": 181,
+    "topic": "Articles",
+    "question": "Man এর পূ বর্ম কোন article বসালে মানবজাতি বোঝায়?",
+    "options": [
+      "The",
+      "A",
+      "An",
+      "কোনটিই নয়"
+    ]
+  },
+  {
+    "id": 1356,
+    "serial": "ART-0182",
+    "topicSerial": 182,
+    "topic": "Articles",
+    "question": "Choose the right sentence.",
+    "options": [
+      "Gold is a precious metal",
+      "Gold is precious metal",
+      "The gold is a precious metal",
+      "A gold is a precious metal"
+    ]
+  },
+  {
+    "id": 1357,
+    "serial": "ART-0183",
+    "topicSerial": 183,
+    "topic": "Articles",
+    "question": "None but – brave deserves – fair.",
+    "options": [
+      "the, the",
+      "a, the",
+      "an, the",
+      "the, a"
+    ]
+  },
+  {
+    "id": 1358,
+    "serial": "ART-0184",
+    "topicSerial": 184,
+    "topic": "Articles",
+    "question": "I know someone who wrote a book about — life of Bangabandhu Sheikh Rahman.",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "no article"
+    ]
+  },
+  {
+    "id": 1359,
+    "serial": "ART-0185",
+    "topicSerial": 185,
+    "topic": "Articles",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Omar Khayyam is rarely born",
+      "An Omar Khayyam is rarely born",
+      "A Omar Khayyam is rarely born",
+      "The Omar Khayyam is rarely born"
+    ]
+  },
+  {
+    "id": 1360,
+    "serial": "ART-0186",
+    "topicSerial": 186,
+    "topic": "Articles",
+    "question": "Find out the correct sentence.",
+    "options": [
+      "Bangalees are a brave nation",
+      "The Bangalees are a brave nation",
+      "The Bangalee is a brave nation",
+      "Bangalees are brave nation"
+    ]
+  },
+  {
+    "id": 1361,
+    "serial": "ART-0187",
+    "topicSerial": 187,
+    "topic": "Articles",
+    "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+    "options": [
+      "Lion is beast of prey",
+      "A lion is beast of prey",
+      "The lion is a beast of prey",
+      "The lion is beast of prey"
+    ]
+  },
+  {
+    "id": 1362,
+    "serial": "ART-0188",
+    "topicSerial": 188,
+    "topic": "Articles",
+    "question": "Which is the correct sentence?",
+    "options": [
+      "Forgiveness is the great virtue",
+      "Forgiveness is great virtue",
+      "Forgiveness is greater virtue",
+      "Forgiveness is a great virtue"
+    ]
+  },
+  {
+    "id": 1363,
+    "serial": "ART-0189",
+    "topicSerial": 189,
+    "topic": "Articles",
+    "question": "Find out the correct sentence.",
+    "options": [
+      "The nature is looking beautiful in the spring",
+      "Nature looks beautiful in the spring",
+      "The nature looks like beautiful in spring",
+      "The nature is beautiful in spring"
+    ]
+  },
+  {
+    "id": 1364,
+    "serial": "ART-0190",
+    "topicSerial": 190,
+    "topic": "Articles",
+    "question": "All applicants must possess —.",
+    "options": [
+      "a university degree",
+      "an university degree",
+      "the university degree",
+      "university degree"
+    ]
+  },
+  {
+    "id": 1365,
+    "serial": "ART-0191",
+    "topicSerial": 191,
+    "topic": "Articles",
+    "question": "Which of the following is a correct sentence?",
+    "options": [
+      "He earns hundred taka a day",
+      "He earns a hundred taka a day",
+      "He earned a hundred taka a day",
+      "None"
+    ]
+  },
+  {
+    "id": 1366,
+    "serial": "ART-0192",
+    "topicSerial": 192,
+    "topic": "Articles",
+    "question": "Choose the right use of article in the following sentences.",
+    "options": [
+      "Who is woman in a red sari?",
+      "Who is the woman in red sari?",
+      "Who is the woman in a red sari?",
+      "Who is the woman in the red sari?"
+    ]
+  },
+  {
+    "id": 1367,
+    "serial": "ART-0193",
+    "topicSerial": 193,
+    "topic": "Articles",
+    "question": "Choose the right article.",
+    "options": [
+      "What chilly day it was!",
+      "What the chilly day it was!",
+      "What a chilly day it was!",
+      "What an chilly day it was!"
+    ]
+  },
+  {
+    "id": 1368,
+    "serial": "ART-0194",
+    "topicSerial": 194,
+    "topic": "Articles",
+    "question": "Sugar is nice in — cup of tea.",
+    "options": [
+      "some",
+      "the",
+      "a",
+      "an"
+    ]
+  },
+  {
+    "id": 1369,
+    "serial": "ART-0195",
+    "topicSerial": 195,
+    "topic": "Articles",
+    "question": "Man is – architect of his own fate.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "No article"
+    ]
+  },
+  {
+    "id": 1370,
+    "serial": "ART-0196",
+    "topicSerial": 196,
+    "topic": "Articles",
+    "question": "The dress was designed by — famous Italian artist.",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "one"
+    ]
+  },
+  {
+    "id": 1371,
+    "serial": "ART-0197",
+    "topicSerial": 197,
+    "topic": "Articles",
+    "question": "This is rather — difficult question. The correct article is-",
+    "options": [
+      "the",
+      "no article",
+      "an",
+      "a"
+    ]
+  },
+  {
+    "id": 1372,
+    "serial": "ART-0198",
+    "topicSerial": 198,
+    "topic": "Articles",
+    "question": "– Iqbal is not born in every age.",
+    "options": [
+      "a",
+      "the",
+      "this",
+      "an"
+    ]
+  },
+  {
+    "id": 1373,
+    "serial": "ART-0199",
+    "topicSerial": 199,
+    "topic": "Articles",
+    "question": "There is – boy on – bicycle.",
+    "options": [
+      "a, the",
+      "an, the",
+      "a, an",
+      "a, a"
+    ]
+  },
+  {
+    "id": 1374,
+    "serial": "ART-0200",
+    "topicSerial": 200,
+    "topic": "Articles",
+    "question": "I want to play — guitar. The best article is Adiba is learning to play — piano.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "none"
+    ]
+  },
+  {
+    "id": 1375,
+    "serial": "ART-0201",
+    "topicSerial": 201,
+    "topic": "Articles",
+    "question": "– actor is the life of a play.",
+    "options": [
+      "The",
+      "An",
+      "A",
+      "None"
+    ]
+  },
+  {
+    "id": 1376,
+    "serial": "ART-0202",
+    "topicSerial": 202,
+    "topic": "Articles",
+    "question": "May I ask you – question? Helen works eight hours — day. Twelve inches make — foot.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1377,
+    "serial": "ART-0203",
+    "topicSerial": 203,
+    "topic": "Articles",
+    "question": "Do you know the name of — artist who painted this portrait?",
+    "options": [
+      "a",
+      "no article",
+      "an",
+      "the"
+    ]
+  },
+  {
+    "id": 1378,
+    "serial": "ART-0204",
+    "topicSerial": 204,
+    "topic": "Articles",
+    "question": "He left — room in — fit of anger.",
+    "options": [
+      "no article, the",
+      "the, no article",
+      "the, a",
+      "the, an"
+    ]
+  },
+  {
+    "id": 1379,
+    "serial": "ART-0205",
+    "topicSerial": 205,
+    "topic": "Articles",
+    "question": "— Miles is a popular band in Bangladesh.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1380,
+    "serial": "ART-0206",
+    "topicSerial": 206,
+    "topic": "Articles",
+    "question": "Los Angeles has — ideal climate. Put – 'h' here.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1381,
+    "serial": "ART-0207",
+    "topicSerial": 207,
+    "topic": "Articles",
+    "question": "A moonlit night is – remarkable occasion for a beauty seeker.",
+    "options": [
+      "the",
+      "an",
+      "a",
+      "in"
+    ]
+  },
+  {
+    "id": 1382,
+    "serial": "ART-0208",
+    "topicSerial": 208,
+    "topic": "Articles",
+    "question": "— man is — best creature.",
+    "options": [
+      "A, an",
+      "A, the",
+      "The, the",
+      "no article, the"
+    ]
+  },
+  {
+    "id": 1383,
+    "serial": "ART-0209",
+    "topicSerial": 209,
+    "topic": "Articles",
+    "question": "— love is such — beautiful thing.",
+    "options": [
+      "no article, a",
+      "a, no article",
+      "the, a",
+      "a, the"
+    ]
+  },
+  {
+    "id": 1384,
+    "serial": "ART-0210",
+    "topicSerial": 210,
+    "topic": "Articles",
+    "question": "Outside the bright primary rainbow, — much fainter secondary rainbow may be visible.",
+    "options": [
+      "so",
+      "still",
+      "a",
+      "as"
+    ]
+  },
+  {
+    "id": 1385,
+    "serial": "ART-0211",
+    "topicSerial": 211,
+    "topic": "Articles",
+    "question": "Venus is a beautiful planet, perhaps — most beautiful of all planets.",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "no article needed"
+    ]
+  },
+  {
+    "id": 1386,
+    "serial": "ART-0212",
+    "topicSerial": 212,
+    "topic": "Articles",
+    "question": "Suman has — terrible headache.",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "no article needed"
+    ]
+  },
+  {
+    "id": 1387,
+    "serial": "ART-0213",
+    "topicSerial": 213,
+    "topic": "Articles",
+    "question": "Someone, please call — policeman to catch the thief.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1388,
+    "serial": "ART-0214",
+    "topicSerial": 214,
+    "topic": "Articles",
+    "question": "I didn’t realize how rich he was until I heard that he owns — Picasso.",
+    "options": [
+      "the",
+      "an",
+      "no ariticle",
+      "a"
+    ]
+  },
+  {
+    "id": 1389,
+    "serial": "ART-0215",
+    "topicSerial": 215,
+    "topic": "Articles",
+    "question": "I would like to have — piano.",
+    "options": [
+      "the",
+      "no article",
+      "an",
+      "a"
+    ]
+  },
+  {
+    "id": 1390,
+    "serial": "ART-0216",
+    "topicSerial": 216,
+    "topic": "Articles",
+    "question": "Which one is correct?",
+    "options": [
+      "What kind of a man is he?",
+      "What kind of man is he?",
+      "What kind of man he is?",
+      "What a kind of man he is?"
+    ]
+  },
+  {
+    "id": 1391,
+    "serial": "ART-0217",
+    "topicSerial": 217,
+    "topic": "Articles",
+    "question": "He began – successful career in London as – actor, writer, and part owner of – playing company.",
+    "options": [
+      "a, an, the",
+      "the, an, an",
+      "a, an, a",
+      "a, a, an"
+    ]
+  },
+  {
+    "id": 1392,
+    "serial": "ART-0218",
+    "topicSerial": 218,
+    "topic": "Articles",
+    "question": "We must do more to protect – environment. We must fight for the liberty of – press.",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "no article"
+    ]
+  },
+  {
+    "id": 1393,
+    "serial": "ART-0219",
+    "topicSerial": 219,
+    "topic": "Articles",
+    "question": "I am learning – English. It's late. Let's go – home. Do you ever have your breakfast in – bed?",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ]
+  },
+  {
+    "id": 1394,
+    "serial": "ART-0220",
+    "topicSerial": 220,
+    "topic": "Articles",
+    "question": "He went on — expensive holiday to — Bahamas.",
+    "options": [
+      "the, the",
+      "an, a",
+      "an, the",
+      "a, an"
+    ]
+  },
+  {
+    "id": 1395,
+    "serial": "ART-0221",
+    "topicSerial": 221,
+    "topic": "Articles",
+    "question": "It is – pleasure to do business with such an efficient organization. Last summer we went on – cruise in the Sundarbans.",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "none"
+    ]
+  },
+  {
+    "id": 1396,
+    "serial": "ART-0222",
+    "topicSerial": 222,
+    "topic": "Articles",
+    "question": "As – nation Bangladeshis are — religious-minded but not zealots.",
+    "options": [
+      "a, no article",
+      "a, the",
+      "the, a",
+      "the, no article"
+    ]
+  },
+  {
+    "id": 1397,
+    "serial": "ART-0223",
+    "topicSerial": 223,
+    "topic": "Articles",
+    "question": "Their car goes 150 miles — hour.",
+    "options": [
+      "the",
+      "an",
+      "a",
+      "no article"
+    ]
+  },
+  {
+    "id": 1398,
+    "serial": "ART-0224",
+    "topicSerial": 224,
+    "topic": "Articles",
+    "question": "Last year we went on — cruise in the Caribbean. Among — Islands we visited Bermuda and the Bahamas.",
+    "options": [
+      "an, the",
+      "a, the",
+      "the, an",
+      "the, the"
+    ]
+  },
+  {
+    "id": 1399,
+    "serial": "ART-0225",
+    "topicSerial": 225,
+    "topic": "Articles",
+    "question": "It was a beautiful day. There wasn’t — cloud in the sky.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "No article"
+    ]
+  },
+  {
+    "id": 1400,
+    "serial": "ART-0226",
+    "topicSerial": 226,
+    "topic": "Articles",
+    "question": "Kazi Nazrul is — Shelley of Bangladesh.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "no article"
+    ]
+  },
+  {
+    "id": 1401,
+    "serial": "ART-0227",
+    "topicSerial": 227,
+    "topic": "Articles",
+    "question": "I think – man is very unfriendly.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "no article"
+    ]
+  },
+  {
+    "id": 1402,
+    "serial": "ART-0228",
+    "topicSerial": 228,
+    "topic": "Articles",
+    "question": "Dairy farming is — leading agricultural activity in Australia.",
+    "options": [
+      "then",
+      "at",
+      "a",
+      "none"
+    ]
+  },
+  {
+    "id": 1403,
+    "serial": "ART-0229",
+    "topicSerial": 229,
+    "topic": "Articles",
+    "question": "Find out the correct sentence.",
+    "options": [
+      "A flower is gift of nature",
+      "Flowers are a gift of nature",
+      "A flower is a gift of nature",
+      "The flower is a gift of nature"
+    ]
+  },
+  {
+    "id": 1404,
+    "serial": "ART-0230",
+    "topicSerial": 230,
+    "topic": "Articles",
+    "question": "Choose the incorrect sentence.",
+    "options": [
+      "His father is an LMF",
+      "Nazrul is the Shelly of Bangladesh",
+      "The man speaks English like the English",
+      "Who is more beautiful of the two girls?"
+    ]
+  },
+  {
+    "id": 1405,
+    "serial": "ART-0231",
+    "topicSerial": 231,
+    "topic": "Articles",
+    "question": "Do you have — dictionary? I don’t have one, and I need to look up — word.",
+    "options": [
+      "a, an",
+      "an, the",
+      "a, a",
+      "the, the"
+    ]
+  },
+  {
+    "id": 1406,
+    "serial": "ART-0232",
+    "topicSerial": 232,
+    "topic": "Articles",
+    "question": "I like — blue T-shirt over there better than — red one. She dropped – can into – grass. He is – best player in – team.",
+    "options": [
+      "a, an",
+      "an, the",
+      "the, a",
+      "the, the"
+    ]
+  }
+]

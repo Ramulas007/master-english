@@ -1,0 +1,1666 @@
+[
+  {
+    "id": 1888,
+    "serial": "ID-POS-0001",
+    "topicSerial": 1,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘heartening’ is a/an-",
+    "options": [
+      "adverb",
+      "noun",
+      "verb",
+      "adjective"
+    ]
+  },
+  {
+    "id": 1889,
+    "serial": "ID-POS-0002",
+    "topicSerial": 2,
+    "topic": "Identification of Parts of Speech",
+    "question": "Perfectly is:",
+    "options": [
+      "Noun",
+      "Adverb",
+      "Verb",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 1890,
+    "serial": "ID-POS-0003",
+    "topicSerial": 3,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the following is a noun?",
+    "options": [
+      "widespread",
+      "disaster",
+      "deadliest",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 1891,
+    "serial": "ID-POS-0004",
+    "topicSerial": 4,
+    "topic": "Identification of Parts of Speech",
+    "question": "‘Water’ is an example of-",
+    "options": [
+      "adverb",
+      "preposition",
+      "verb",
+      "conjunction"
+    ]
+  },
+  {
+    "id": 1892,
+    "serial": "ID-POS-0005",
+    "topicSerial": 5,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is the verb form?",
+    "options": [
+      "identity",
+      "identify",
+      "identified",
+      "identification"
+    ]
+  },
+  {
+    "id": 1893,
+    "serial": "ID-POS-0006",
+    "topicSerial": 6,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is an adjective?",
+    "options": [
+      "organic",
+      "orgasm",
+      "organise",
+      "organically"
+    ]
+  },
+  {
+    "id": 1894,
+    "serial": "ID-POS-0007",
+    "topicSerial": 7,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is the noun form?",
+    "options": [
+      "horrible",
+      "horror",
+      "horrify",
+      "horribly"
+    ]
+  },
+  {
+    "id": 1895,
+    "serial": "ID-POS-0008",
+    "topicSerial": 8,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘Productivity’ is a/an-",
+    "options": [
+      "adjective",
+      "verb",
+      "adverb",
+      "noun"
+    ]
+  },
+  {
+    "id": 1896,
+    "serial": "ID-POS-0009",
+    "topicSerial": 9,
+    "topic": "Identification of Parts of Speech",
+    "question": "Goodwill কোন part of speech?",
+    "options": [
+      "Pronoun",
+      "Noun",
+      "Verb",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 1897,
+    "serial": "ID-POS-0010",
+    "topicSerial": 10,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘practice’ is a/an-",
+    "options": [
+      "verb",
+      "noun",
+      "adjective",
+      "adverb"
+    ]
+  },
+  {
+    "id": 1898,
+    "serial": "ID-POS-0011",
+    "topicSerial": 11,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘wisdom’ is a -",
+    "options": [
+      "noun",
+      "pronoun",
+      "verb",
+      "adverb"
+    ]
+  },
+  {
+    "id": 1899,
+    "serial": "ID-POS-0012",
+    "topicSerial": 12,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is not an adjective?",
+    "options": [
+      "Intelligent",
+      "Poor",
+      "Brevity",
+      "Cunning"
+    ]
+  },
+  {
+    "id": 1900,
+    "serial": "ID-POS-0013",
+    "topicSerial": 13,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is an adjective?",
+    "options": [
+      "Clever",
+      "Briefly",
+      "Simplicity",
+      "Importance"
+    ]
+  },
+  {
+    "id": 1901,
+    "serial": "ID-POS-0014",
+    "topicSerial": 14,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is the noun?",
+    "options": [
+      "Poverty",
+      "Simple",
+      "Important",
+      "Rich"
+    ]
+  },
+  {
+    "id": 1902,
+    "serial": "ID-POS-0015",
+    "topicSerial": 15,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is the verb?",
+    "options": [
+      "Openly",
+      "Reopen",
+      "Openness",
+      "Closely"
+    ]
+  },
+  {
+    "id": 1903,
+    "serial": "ID-POS-0016",
+    "topicSerial": 16,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is the adverb?",
+    "options": [
+      "Slow",
+      "Slowly",
+      "Weak",
+      "Weakness"
+    ]
+  },
+  {
+    "id": 1904,
+    "serial": "ID-POS-0017",
+    "topicSerial": 17,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the following is a verb?",
+    "options": [
+      "Probable",
+      "Enact",
+      "Fortunate",
+      "Loud"
+    ]
+  },
+  {
+    "id": 1905,
+    "serial": "ID-POS-0018",
+    "topicSerial": 18,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘reproduction’ is –",
+    "options": [
+      "an adjective",
+      "a verb",
+      "an adverb",
+      "a noun"
+    ]
+  },
+  {
+    "id": 1906,
+    "serial": "ID-POS-0019",
+    "topicSerial": 19,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which is adjective? a",
+    "options": [
+      "special",
+      "laugh",
+      "crime",
+      "miser"
+    ]
+  },
+  {
+    "id": 1907,
+    "serial": "ID-POS-0020",
+    "topicSerial": 20,
+    "topic": "Identification of Parts of Speech",
+    "question": "Choose the adjective form of the following words.",
+    "options": [
+      "Excitement",
+      "Exciting",
+      "Excite",
+      "Excitingly"
+    ]
+  },
+  {
+    "id": 1908,
+    "serial": "ID-POS-0021",
+    "topicSerial": 21,
+    "topic": "Identification of Parts of Speech",
+    "question": "‘Quickly’ is an example of-",
+    "options": [
+      "adverb",
+      "adjective",
+      "noun",
+      "verb"
+    ]
+  },
+  {
+    "id": 1909,
+    "serial": "ID-POS-0022",
+    "topicSerial": 22,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the following words can be used as a verb? [35th BCS, IU (C) 15-16, NSTU (D) 15-16]",
+    "options": [
+      "Mister",
+      "Mistress",
+      "Master",
+      "Mastery"
+    ]
+  },
+  {
+    "id": 1910,
+    "serial": "ID-POS-0023",
+    "topicSerial": 23,
+    "topic": "Identification of Parts of Speech",
+    "question": "What is the adjective form of the word ‘home’?",
+    "options": [
+      "home-like",
+      "homeful",
+      "homely",
+      "homage"
+    ]
+  },
+  {
+    "id": 1911,
+    "serial": "ID-POS-0024",
+    "topicSerial": 24,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is noun?",
+    "options": [
+      "nostalgic",
+      "no st al gi cal",
+      "nostalgia",
+      "no st al gi ca"
+    ]
+  },
+  {
+    "id": 1912,
+    "serial": "ID-POS-0025",
+    "topicSerial": 25,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘beautiful’ is –– Beautiful কোন parts of speech? ‘Beautiful’ is an example of-",
+    "options": [
+      "Noun",
+      "Verb",
+      "Adjective",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 1913,
+    "serial": "ID-POS-0026",
+    "topicSerial": 26,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is verb-adverb?",
+    "options": [
+      "hear-say",
+      "hold-all",
+      "make-up",
+      "know-how"
+    ]
+  },
+  {
+    "id": 1914,
+    "serial": "ID-POS-0027",
+    "topicSerial": 27,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the following word is not a verb?",
+    "options": [
+      "threaten",
+      "worsen",
+      "bound en",
+      "flatten"
+    ]
+  },
+  {
+    "id": 1915,
+    "serial": "ID-POS-0028",
+    "topicSerial": 28,
+    "topic": "Identification of Parts of Speech",
+    "question": "Find out the parts of speech of the following word ‘Equity’",
+    "options": [
+      "Pronoun",
+      "Noun",
+      "Adjective",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 1916,
+    "serial": "ID-POS-0029",
+    "topicSerial": 29,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘Prolific’ is-",
+    "options": [
+      "verb",
+      "adjective",
+      "noun",
+      "none"
+    ]
+  },
+  {
+    "id": 1917,
+    "serial": "ID-POS-0030",
+    "topicSerial": 30,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘Substantiate’ is a/an —",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Verb",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 1918,
+    "serial": "ID-POS-0031",
+    "topicSerial": 31,
+    "topic": "Identification of Parts of Speech",
+    "question": "‘Genocide’ is-",
+    "options": [
+      "a verb",
+      "a preposition",
+      "a noun",
+      "an adjective"
+    ]
+  },
+  {
+    "id": 1919,
+    "serial": "ID-POS-0032",
+    "topicSerial": 32,
+    "topic": "Identification of Parts of Speech",
+    "question": "‘Frequency’ is —",
+    "options": [
+      "Adjective",
+      "Noun",
+      "Adverb",
+      "Verb"
+    ]
+  },
+  {
+    "id": 1920,
+    "serial": "ID-POS-0033",
+    "topicSerial": 33,
+    "topic": "Identification of Parts of Speech",
+    "question": "Differentiate is-",
+    "options": [
+      "noun",
+      "adjective",
+      "adverb",
+      "verb"
+    ]
+  },
+  {
+    "id": 1921,
+    "serial": "ID-POS-0034",
+    "topicSerial": 34,
+    "topic": "Identification of Parts of Speech",
+    "question": "‘Adversity’ is -",
+    "options": [
+      "a pronoun",
+      "a verb",
+      "a noun",
+      "an adjective"
+    ]
+  },
+  {
+    "id": 1922,
+    "serial": "ID-POS-0035",
+    "topicSerial": 35,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘hopeful’ is a/an-",
+    "options": [
+      "verb",
+      "noun",
+      "adjective",
+      "adverb"
+    ]
+  },
+  {
+    "id": 1923,
+    "serial": "ID-POS-0036",
+    "topicSerial": 36,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is adjective?",
+    "options": [
+      "Search",
+      "Production",
+      "Eligible",
+      "Enhance"
+    ]
+  },
+  {
+    "id": 1924,
+    "serial": "ID-POS-0037",
+    "topicSerial": 37,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the following is not used as an adverb?",
+    "options": [
+      "Friendly",
+      "Traditionally",
+      "Similarly",
+      "Obviously"
+    ]
+  },
+  {
+    "id": 1925,
+    "serial": "ID-POS-0038",
+    "topicSerial": 38,
+    "topic": "Identification of Parts of Speech",
+    "question": "Compulsive শব্দটি একটি-",
+    "options": [
+      "Noun",
+      "Adverb",
+      "টি Adjective",
+      "Preposition"
+    ]
+  },
+  {
+    "id": 1926,
+    "serial": "ID-POS-0039",
+    "topicSerial": 39,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which part of speech is ‘Book’?",
+    "options": [
+      "noun",
+      "verb",
+      "adjective",
+      "both noun and verb"
+    ]
+  },
+  {
+    "id": 1927,
+    "serial": "ID-POS-0040",
+    "topicSerial": 40,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘slowly’ is a/an",
+    "options": [
+      "adjective",
+      "adverb",
+      "টি verb",
+      "conjunction"
+    ]
+  },
+  {
+    "id": 1928,
+    "serial": "ID-POS-0041",
+    "topicSerial": 41,
+    "topic": "Identification of Parts of Speech",
+    "question": "Find out the noun from the following.",
+    "options": [
+      "Wonderful",
+      "Wonderfully",
+      "Wondering",
+      "Wonder"
+    ]
+  },
+  {
+    "id": 1929,
+    "serial": "ID-POS-0042",
+    "topicSerial": 42,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which part of speech is the word ‘obstinacy’?",
+    "options": [
+      "pronoun",
+      "adjective",
+      "noun",
+      "adverb"
+    ]
+  },
+  {
+    "id": 1930,
+    "serial": "ID-POS-0043",
+    "topicSerial": 43,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which word can be used as both verb and noun?",
+    "options": [
+      "waste",
+      "ear",
+      "pretend",
+      "famous"
+    ]
+  },
+  {
+    "id": 1931,
+    "serial": "ID-POS-0044",
+    "topicSerial": 44,
+    "topic": "Identification of Parts of Speech",
+    "question": "Identify the part of speech of the word ‘vivid’",
+    "options": [
+      "adverb",
+      "noun",
+      "verb",
+      "adjective"
+    ]
+  },
+  {
+    "id": 1932,
+    "serial": "ID-POS-0045",
+    "topicSerial": 45,
+    "topic": "Identification of Parts of Speech",
+    "question": "What kind of parts of speech is ‘unparalleled’?",
+    "options": [
+      "Noun",
+      "Verb",
+      "Adjective",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 1933,
+    "serial": "ID-POS-0046",
+    "topicSerial": 46,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one of the following is an adverb?",
+    "options": [
+      "Somebody",
+      "Something",
+      "Someone",
+      "Seldom"
+    ]
+  },
+  {
+    "id": 1934,
+    "serial": "ID-POS-0047",
+    "topicSerial": 47,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which word is a noun?",
+    "options": [
+      "Assure",
+      "Assurance",
+      "Assured",
+      "Assuredly"
+    ]
+  },
+  {
+    "id": 1935,
+    "serial": "ID-POS-0048",
+    "topicSerial": 48,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘independence’ is -",
+    "options": [
+      "a verb",
+      "a noun",
+      "a preposition",
+      "an adjective"
+    ]
+  },
+  {
+    "id": 1936,
+    "serial": "ID-POS-0049",
+    "topicSerial": 49,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘Infectious ’ is- The word ‘propitious ’ is- The word ‘contemporaneous’ is-",
+    "options": [
+      "a noun",
+      "a verb",
+      "an adjective",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 1937,
+    "serial": "ID-POS-0050",
+    "topicSerial": 50,
+    "topic": "Identification of Parts of Speech",
+    "question": "‘Legal’ is –",
+    "options": [
+      "an adjective",
+      "a pronoun",
+      "a verb",
+      "a noun"
+    ]
+  },
+  {
+    "id": 1938,
+    "serial": "ID-POS-0051",
+    "topicSerial": 51,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘symphathise’ is-",
+    "options": [
+      "an adjective",
+      "a verb",
+      "a noun",
+      "a preposition"
+    ]
+  },
+  {
+    "id": 1939,
+    "serial": "ID-POS-0052",
+    "topicSerial": 52,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘empower’ is -",
+    "options": [
+      "an adjective",
+      "a verb",
+      "an adverb",
+      "a noun"
+    ]
+  },
+  {
+    "id": 1940,
+    "serial": "ID-POS-0053",
+    "topicSerial": 53,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which is the adjective form of the word ‘Heaven’?",
+    "options": [
+      "Heaven ness",
+      "Heavinity",
+      "cj Heavenly",
+      "Heavned"
+    ]
+  },
+  {
+    "id": 1941,
+    "serial": "ID-POS-0054",
+    "topicSerial": 54,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘vital’ is:",
+    "options": [
+      "a noun",
+      "an adverb",
+      "tS} an adjective",
+      "a verb"
+    ]
+  },
+  {
+    "id": 1942,
+    "serial": "ID-POS-0055",
+    "topicSerial": 55,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘orphanage ’ is -",
+    "options": [
+      "a verb",
+      "by an adjective",
+      "a noun",
+      "a adverb"
+    ]
+  },
+  {
+    "id": 1943,
+    "serial": "ID-POS-0056",
+    "topicSerial": 56,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘Gravity’ is -",
+    "options": [
+      "a noun",
+      "an adverb",
+      "an adjective",
+      "a verb"
+    ]
+  },
+  {
+    "id": 1944,
+    "serial": "ID-POS-0057",
+    "topicSerial": 57,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘beautify’ is - The word ‘clarify’ is-",
+    "options": [
+      "a noun",
+      "a verb",
+      "an adverb",
+      "an adjective"
+    ]
+  },
+  {
+    "id": 1945,
+    "serial": "ID-POS-0058",
+    "topicSerial": 58,
+    "topic": "Identification of Parts of Speech",
+    "question": "What part of speech is the word ‘manly’?",
+    "options": [
+      "Noun",
+      "Verb",
+      "Adjective",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 1946,
+    "serial": "ID-POS-0059",
+    "topicSerial": 59,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘friendly’ is a/an-",
+    "options": [
+      "noun",
+      "adjective",
+      "টি adverb",
+      "verb"
+    ]
+  },
+  {
+    "id": 1947,
+    "serial": "ID-POS-0060",
+    "topicSerial": 60,
+    "topic": "Identification of Parts of Speech",
+    "question": "Homely শব্দটি কোন Parts of speech? The word ‘homely’ is a/an ------",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Verb",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 1948,
+    "serial": "ID-POS-0061",
+    "topicSerial": 61,
+    "topic": "Identification of Parts of Speech",
+    "question": "Adjective form of ‘miser ’ is -",
+    "options": [
+      "miserly",
+      "miser",
+      "misery",
+      "me as er ly"
+    ]
+  },
+  {
+    "id": 1949,
+    "serial": "ID-POS-0062",
+    "topicSerial": 62,
+    "topic": "Identification of Parts of Speech",
+    "question": "Coward শব্দটির adjective হচ্ছে-",
+    "options": [
+      "Cerocious",
+      "Coward",
+      "Cowardly",
+      "Cowardeous"
+    ]
+  },
+  {
+    "id": 1950,
+    "serial": "ID-POS-0063",
+    "topicSerial": 63,
+    "topic": "Identification of Parts of Speech",
+    "question": "‘Jealousy ’ is -",
+    "options": [
+      "an adjective",
+      "a pronoun",
+      "a verb",
+      "a noun"
+    ]
+  },
+  {
+    "id": 1951,
+    "serial": "ID-POS-0064",
+    "topicSerial": 64,
+    "topic": "Identification of Parts of Speech",
+    "question": "Advice is a – ‘Kindness’ is a –",
+    "options": [
+      "verb",
+      "noun",
+      "adjective",
+      "proverb"
+    ]
+  },
+  {
+    "id": 1952,
+    "serial": "ID-POS-0065",
+    "topicSerial": 65,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘tormentor’ is -",
+    "options": [
+      "a noun",
+      "an adjective",
+      "a verb",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 1953,
+    "serial": "ID-POS-0066",
+    "topicSerial": 66,
+    "topic": "Identification of Parts of Speech",
+    "question": "Our teachers are very friendly and scholarly. Here the underlined words are ——",
+    "options": [
+      "Adjectives",
+      "Nouns",
+      "Adverbs",
+      "Prepositions"
+    ]
+  },
+  {
+    "id": 1954,
+    "serial": "ID-POS-0067",
+    "topicSerial": 67,
+    "topic": "Identification of Parts of Speech",
+    "question": "Scholarly and friendly professors are considered to be effective pedagogues. Here the two underlined words are ——",
+    "options": [
+      "nouns",
+      "adverbs",
+      "determiners",
+      "adjectives"
+    ]
+  },
+  {
+    "id": 1955,
+    "serial": "ID-POS-0068",
+    "topicSerial": 68,
+    "topic": "Identification of Parts of Speech",
+    "question": "He actually wanted to have motherly affection from her. We are to consider his fatherly affection. 'Fatherly' is a/an -",
+    "options": [
+      "noun",
+      "adjective",
+      "adverb",
+      "none of these"
+    ]
+  },
+  {
+    "id": 1956,
+    "serial": "ID-POS-0069",
+    "topicSerial": 69,
+    "topic": "Identification of Parts of Speech",
+    "question": "Their friendly behaviour pleased the guest. Here ‘friendly’ is -",
+    "options": [
+      "an adverb",
+      "a noun",
+      "an adjective",
+      "a conjunction"
+    ]
+  },
+  {
+    "id": 1957,
+    "serial": "ID-POS-0070",
+    "topicSerial": 70,
+    "topic": "Identification of Parts of Speech",
+    "question": "What part of speech is ‘readiness’?",
+    "options": [
+      "Verb",
+      "Adjective",
+      "Adverb",
+      "Noun"
+    ]
+  },
+  {
+    "id": 1958,
+    "serial": "ID-POS-0071",
+    "topicSerial": 71,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one of the followings is both a noun and a verb?",
+    "options": [
+      "Advice",
+      "Practice",
+      "Belief",
+      "Study"
+    ]
+  },
+  {
+    "id": 1959,
+    "serial": "ID-POS-0072",
+    "topicSerial": 72,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which word can be used as both verb and noun?",
+    "options": [
+      "boy",
+      "master",
+      "cattle",
+      "none"
+    ]
+  },
+  {
+    "id": 1960,
+    "serial": "ID-POS-0073",
+    "topicSerial": 73,
+    "topic": "Identification of Parts of Speech",
+    "question": "Extraordinary কোন Parts of speech?",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Noun",
+      "Pronoun"
+    ]
+  },
+  {
+    "id": 1961,
+    "serial": "ID-POS-0074",
+    "topicSerial": 74,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the following is a noun?",
+    "options": [
+      "beautification",
+      "beautify",
+      "beautifully",
+      "be a ut io us"
+    ]
+  },
+  {
+    "id": 1962,
+    "serial": "ID-POS-0075",
+    "topicSerial": 75,
+    "topic": "Identification of Parts of Speech",
+    "question": "I find it very unlikely. Which part of speech is the underlined word?",
+    "options": [
+      "adjective",
+      "adverb",
+      "noun",
+      "Pronoun"
+    ]
+  },
+  {
+    "id": 1963,
+    "serial": "ID-POS-0076",
+    "topicSerial": 76,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘propel’ is-",
+    "options": [
+      "a noun",
+      "a verb",
+      "an adjective",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 1964,
+    "serial": "ID-POS-0077",
+    "topicSerial": 77,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘neutral’ is —",
+    "options": [
+      "An adverb",
+      "A noun",
+      "An adjective",
+      "A verb"
+    ]
+  },
+  {
+    "id": 1965,
+    "serial": "ID-POS-0078",
+    "topicSerial": 78,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the following words is not an adjective?",
+    "options": [
+      "hostile",
+      "metallic",
+      "defend",
+      "educational"
+    ]
+  },
+  {
+    "id": 1966,
+    "serial": "ID-POS-0079",
+    "topicSerial": 79,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘Proportionate’ is-",
+    "options": [
+      "a noun",
+      "an adverb",
+      "an adjective",
+      "a verb"
+    ]
+  },
+  {
+    "id": 1967,
+    "serial": "ID-POS-0080",
+    "topicSerial": 80,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is an adverb?",
+    "options": [
+      "dirty",
+      "ugly",
+      "wisely",
+      "holy"
+    ]
+  },
+  {
+    "id": 1968,
+    "serial": "ID-POS-0081",
+    "topicSerial": 81,
+    "topic": "Identification of Parts of Speech",
+    "question": "What parts of speech is ‘rare ’?",
+    "options": [
+      "adverb",
+      "noun",
+      "adjective",
+      "preposition"
+    ]
+  },
+  {
+    "id": 1969,
+    "serial": "ID-POS-0082",
+    "topicSerial": 82,
+    "topic": "Identification of Parts of Speech",
+    "question": "What parts of speech is ‘outgrow’?",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Verb",
+      "Preposition"
+    ]
+  },
+  {
+    "id": 1970,
+    "serial": "ID-POS-0083",
+    "topicSerial": 83,
+    "topic": "Identification of Parts of Speech",
+    "question": "What parts of speech is ‘magnificent’?",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Preposition",
+      "Noun"
+    ]
+  },
+  {
+    "id": 1971,
+    "serial": "ID-POS-0084",
+    "topicSerial": 84,
+    "topic": "Identification of Parts of Speech",
+    "question": "What is the meaning of the verb ‘live’ when it is used as an adjective?",
+    "options": [
+      "living",
+      "life-long",
+      "lively",
+      "not recorded and edited"
+    ]
+  },
+  {
+    "id": 1972,
+    "serial": "ID-POS-0085",
+    "topicSerial": 85,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘idolize’ is —",
+    "options": [
+      "a noun",
+      "a verb",
+      "an adverb",
+      "an adjective"
+    ]
+  },
+  {
+    "id": 1973,
+    "serial": "ID-POS-0086",
+    "topicSerial": 86,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the following is noun?",
+    "options": [
+      "invite",
+      "tight",
+      "mite",
+      "write"
+    ]
+  },
+  {
+    "id": 1974,
+    "serial": "ID-POS-0087",
+    "topicSerial": 87,
+    "topic": "Identification of Parts of Speech",
+    "question": "What part of speech is ‘perhaps ’?",
+    "options": [
+      "adjective",
+      "conjunction",
+      "adverb",
+      "preposition"
+    ]
+  },
+  {
+    "id": 1975,
+    "serial": "ID-POS-0088",
+    "topicSerial": 88,
+    "topic": "Identification of Parts of Speech",
+    "question": "What parts of speech is ‘alive ”?",
+    "options": [
+      "adjective",
+      "adverb",
+      "verb",
+      "noun"
+    ]
+  },
+  {
+    "id": 1976,
+    "serial": "ID-POS-0089",
+    "topicSerial": 89,
+    "topic": "Identification of Parts of Speech",
+    "question": "The adjective form of ‘priest ’ is -",
+    "options": [
+      "priestcraft",
+      "priestly",
+      "priesthood",
+      "pr i es ty"
+    ]
+  },
+  {
+    "id": 1977,
+    "serial": "ID-POS-0090",
+    "topicSerial": 90,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘desperation’ is a/an-",
+    "options": [
+      "adjective",
+      "verb",
+      "adverb",
+      "noun"
+    ]
+  },
+  {
+    "id": 1978,
+    "serial": "ID-POS-0091",
+    "topicSerial": 91,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘unparallel ’ is –",
+    "options": [
+      "a noun",
+      "an adjective",
+      "a verb",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 1979,
+    "serial": "ID-POS-0092",
+    "topicSerial": 92,
+    "topic": "Identification of Parts of Speech",
+    "question": "The adjective of the word ‘mother’ is—",
+    "options": [
+      "motherly",
+      "motherhood",
+      "mothering",
+      "mother-in-law"
+    ]
+  },
+  {
+    "id": 1980,
+    "serial": "ID-POS-0093",
+    "topicSerial": 93,
+    "topic": "Identification of Parts of Speech",
+    "question": "The adjective of the word ‘brother’ is —",
+    "options": [
+      "brotherly",
+      "brethren",
+      "brotherhood",
+      "brother-in-law"
+    ]
+  },
+  {
+    "id": 1981,
+    "serial": "ID-POS-0094",
+    "topicSerial": 94,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is the adjective of ‘world’?",
+    "options": [
+      "worldly",
+      "world i ly",
+      "world ness",
+      "worldwide"
+    ]
+  },
+  {
+    "id": 1982,
+    "serial": "ID-POS-0095",
+    "topicSerial": 95,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘Accommodation’ is-",
+    "options": [
+      "Preposition",
+      "adverb",
+      "noun",
+      "adjective"
+    ]
+  },
+  {
+    "id": 1983,
+    "serial": "ID-POS-0096",
+    "topicSerial": 96,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the following is noun?",
+    "options": [
+      "practise",
+      "advise",
+      "guise",
+      "advertise"
+    ]
+  },
+  {
+    "id": 1984,
+    "serial": "ID-POS-0097",
+    "topicSerial": 97,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘accessory’ is-",
+    "options": [
+      "a noun",
+      "an adverb",
+      "a preposition",
+      "a verb"
+    ]
+  },
+  {
+    "id": 1985,
+    "serial": "ID-POS-0098",
+    "topicSerial": 98,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is noun?/ Find out noun.",
+    "options": [
+      "Speech",
+      "Speak",
+      "Say",
+      "Tell"
+    ]
+  },
+  {
+    "id": 1986,
+    "serial": "ID-POS-0099",
+    "topicSerial": 99,
+    "topic": "Identification of Parts of Speech",
+    "question": "কোন শব্দটি noun?",
+    "options": [
+      "Sing",
+      "Song",
+      "Feed",
+      "Tell"
+    ]
+  },
+  {
+    "id": 1987,
+    "serial": "ID-POS-0100",
+    "topicSerial": 100,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is a noun?",
+    "options": [
+      "Cute",
+      "Acute",
+      "Flute",
+      "Mute"
+    ]
+  },
+  {
+    "id": 1988,
+    "serial": "ID-POS-0101",
+    "topicSerial": 101,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the following is a noun?",
+    "options": [
+      "ordain",
+      "imprimatur",
+      "pontificate",
+      "ricochet"
+    ]
+  },
+  {
+    "id": 1989,
+    "serial": "ID-POS-0102",
+    "topicSerial": 102,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is adjective?",
+    "options": [
+      "pain",
+      "break",
+      "mortal",
+      "hour"
+    ]
+  },
+  {
+    "id": 1990,
+    "serial": "ID-POS-0103",
+    "topicSerial": 103,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which is the adjective among the following words?",
+    "options": [
+      "Diploma",
+      "Diplomacy",
+      "Diplomatic",
+      "Diplomat"
+    ]
+  },
+  {
+    "id": 1991,
+    "serial": "ID-POS-0104",
+    "topicSerial": 104,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the following is a verb?",
+    "options": [
+      "retitude",
+      "retch",
+      "retardant",
+      "reconnoire"
+    ]
+  },
+  {
+    "id": 1992,
+    "serial": "ID-POS-0105",
+    "topicSerial": 105,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the following word is an adjective? 1",
+    "options": [
+      "Freedom",
+      "Cheerful",
+      "Beautify",
+      "Attentively"
+    ]
+  },
+  {
+    "id": 1993,
+    "serial": "ID-POS-0106",
+    "topicSerial": 106,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the follwing words is an adjective?",
+    "options": [
+      "hogwash",
+      "hokum",
+      "hoki",
+      "hoity-toity"
+    ]
+  },
+  {
+    "id": 1994,
+    "serial": "ID-POS-0107",
+    "topicSerial": 107,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one of the following words is a verb?",
+    "options": [
+      "Penance",
+      "Penetrate",
+      "Pensive",
+      "Pendant"
+    ]
+  },
+  {
+    "id": 1995,
+    "serial": "ID-POS-0108",
+    "topicSerial": 108,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘Tyranny ’ is-",
+    "options": [
+      "Noun",
+      "Verb",
+      "Adjective",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 1996,
+    "serial": "ID-POS-0109",
+    "topicSerial": 109,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one of the following is not an adjective?",
+    "options": [
+      "humble",
+      "humane",
+      "humid",
+      "humour"
+    ]
+  },
+  {
+    "id": 1997,
+    "serial": "ID-POS-0110",
+    "topicSerial": 110,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which word is not an adjective?",
+    "options": [
+      "Solar",
+      "Polar",
+      "Linear",
+      "Hammer"
+    ]
+  },
+  {
+    "id": 1998,
+    "serial": "ID-POS-0111",
+    "topicSerial": 111,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘diabetic’ is –",
+    "options": [
+      "a noun adjective",
+      "an adjective",
+      "a noun",
+      "both a noun and an adjective"
+    ]
+  },
+  {
+    "id": 1999,
+    "serial": "ID-POS-0112",
+    "topicSerial": 112,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is adjective?",
+    "options": [
+      "Immigration",
+      "Meritorious",
+      "Abroad",
+      "Sensation"
+    ]
+  },
+  {
+    "id": 2000,
+    "serial": "ID-POS-0113",
+    "topicSerial": 113,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one of the following words is not a verb:",
+    "options": [
+      "beauty",
+      "vary",
+      "verify",
+      "glory"
+    ]
+  },
+  {
+    "id": 2001,
+    "serial": "ID-POS-0114",
+    "topicSerial": 114,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is a verb:",
+    "options": [
+      "advise",
+      "dream",
+      "beautify",
+      "all of these"
+    ]
+  },
+  {
+    "id": 2002,
+    "serial": "ID-POS-0115",
+    "topicSerial": 115,
+    "topic": "Identification of Parts of Speech",
+    "question": "‘Isolate’ is -",
+    "options": [
+      "adverb",
+      "pronoun",
+      "verb",
+      "noun"
+    ]
+  },
+  {
+    "id": 2003,
+    "serial": "ID-POS-0116",
+    "topicSerial": 116,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the following is a verb? [Medical 10-11, HSTU A 14-15, RU 15-16, IU (C) 17-18]",
+    "options": [
+      "Joyously",
+      "Glorify",
+      "Horrible",
+      "Idiocy"
+    ]
+  },
+  {
+    "id": 2004,
+    "serial": "ID-POS-0117",
+    "topicSerial": 117,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘paralyse’ is-",
+    "options": [
+      "verb",
+      "noun",
+      "adjective",
+      "pronoun"
+    ]
+  },
+  {
+    "id": 2005,
+    "serial": "ID-POS-0118",
+    "topicSerial": 118,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘telephone’ is used as —",
+    "options": [
+      "a noun",
+      "an adjective",
+      "a verb",
+      "both a verb and a noun"
+    ]
+  },
+  {
+    "id": 2006,
+    "serial": "ID-POS-0119",
+    "topicSerial": 119,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the following is a verb?",
+    "options": [
+      "misleading",
+      "lacklustere",
+      "jab",
+      "dealer"
+    ]
+  },
+  {
+    "id": 2007,
+    "serial": "ID-POS-0120",
+    "topicSerial": 120,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which one is verb?",
+    "options": [
+      "Cloth",
+      "Blood",
+      "Food",
+      "Feed"
+    ]
+  },
+  {
+    "id": 2008,
+    "serial": "ID-POS-0121",
+    "topicSerial": 121,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which word is not noun?",
+    "options": [
+      "Articulation",
+      "Simulation",
+      "Defame",
+      "Indemnity"
+    ]
+  },
+  {
+    "id": 2009,
+    "serial": "ID-POS-0122",
+    "topicSerial": 122,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the following is a verb?",
+    "options": [
+      "economize",
+      "economy",
+      "economical",
+      "economic"
+    ]
+  },
+  {
+    "id": 2010,
+    "serial": "ID-POS-0123",
+    "topicSerial": 123,
+    "topic": "Identification of Parts of Speech",
+    "question": "The word ‘massacre ’ is --",
+    "options": [
+      "Noun",
+      "Verb",
+      "টি] Adjective",
+      "Both noun and verb"
+    ]
+  },
+  {
+    "id": 2011,
+    "serial": "ID-POS-0124",
+    "topicSerial": 124,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which word is both a noun and a verb?",
+    "options": [
+      "believe",
+      "water",
+      "advise",
+      "maker"
+    ]
+  },
+  {
+    "id": 2012,
+    "serial": "ID-POS-0125",
+    "topicSerial": 125,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which word can be used as noun and verb?",
+    "options": [
+      "furniture",
+      "information",
+      "book",
+      "today"
+    ]
+  },
+  {
+    "id": 2013,
+    "serial": "ID-POS-0126",
+    "topicSerial": 126,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which word is both a noun and a verb?",
+    "options": [
+      "advice",
+      "practice",
+      "belief",
+      "brush"
+    ]
+  },
+  {
+    "id": 2014,
+    "serial": "ID-POS-0127",
+    "topicSerial": 127,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which word is verb?",
+    "options": [
+      "Dance",
+      "Some",
+      "Little",
+      "Rose"
+    ]
+  },
+  {
+    "id": 2015,
+    "serial": "ID-POS-0128",
+    "topicSerial": 128,
+    "topic": "Identification of Parts of Speech",
+    "question": "Which of the following words is a verb?",
+    "options": [
+      "Intention",
+      "Intellect",
+      "Interim",
+      "Interest"
+    ]
+  }
+]

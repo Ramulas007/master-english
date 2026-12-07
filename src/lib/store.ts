@@ -9,7 +9,9 @@ import {
   MistakeRecord,
   Question,
 } from './types';
-import { QUESTIONS } from './mock-data';
+import { QUESTIONS, TOPICS } from './mock-data';
+import { getAuthenticatedUser } from './auth';
+import { getExamConfig } from './exam-catalog';
 
 const STORAGE_KEYS = {
   PROFILE: 'english_student_profile',
@@ -21,6 +23,7 @@ const STORAGE_KEYS = {
   MASTERY: 'english_topic_mastery',
   ATTEMPTS: 'english_exam_attempts',
   ACTIVITY: 'english_study_activity',
+  PRACTICE_SESSION: 'english_practice_session',
 };
 
 const DEFAULT_PROFILE: StudentProfile = {
@@ -52,6 +55,66 @@ const DEFAULT_PROFILE: StudentProfile = {
     },
   },
 };
+
+const EMPTY_PROFILE: StudentProfile = {
+  name: 'Student',
+  targetExam: 'Choose a target exam',
+  streakDays: 0,
+  xp: 0,
+  level: 1,
+  overallMastery: 0,
+  totalQuestionsPracticed: 0,
+  totalExamsTaken: 0,
+};
+
+const DEMO_STUDENT_ID = 'usr_demo_student';
+
+function getCurrentUserId(): string | null {
+  return getAuthenticatedUser()?.id ?? null;
+}
+
+export function isDemoStudent(): boolean {
+  return getCurrentUserId() === DEMO_STUDENT_ID;
+}
+
+function readState<T>(key: string, fallback: T): T {
+  if (typeof window === 'undefined') return fallback;
+
+  const userId = getCurrentUserId();
+  if (!userId) return fallback;
+
+  try {
+    const saved = localStorage.getItem(`${key}:${userId}`);
+    if (saved) {
+      const parsed: unknown = JSON.parse(saved);
+      if (
+        parsed === null ||
+        typeof parsed !== 'object' ||
+        Array.isArray(parsed) !== Array.isArray(fallback)
+      ) {
+        throw new TypeError('Stored value has an unexpected JSON shape.');
+      }
+      return parsed as T;
+    }
+  } catch (error) {
+    console.error(`Unable to read student state "${key}".`, error);
+  }
+
+  return fallback;
+}
+
+function writeState<T>(key: string, value: T): void {
+  if (typeof window === 'undefined') return;
+
+  const userId = getCurrentUserId();
+  if (!userId) return;
+
+  try {
+    localStorage.setItem(`${key}:${userId}`, JSON.stringify(value));
+  } catch (error) {
+    console.error(`Unable to save student state "${key}".`, error);
+  }
+}
 
 const DEFAULT_MASTERY: Record<string, number> = {
   'subject-verb-agreement': 78,
@@ -108,23 +171,24 @@ const DEFAULT_CALIBRATED_MISTAKES: Record<string, MistakeRecord> = {
 };
 
 export function getStoredProfile(): StudentProfile {
-  if (typeof window === 'undefined') return DEFAULT_PROFILE;
-  try {
-    const saved = localStorage.getItem(STORAGE_KEYS.PROFILE);
-    if (!saved) return DEFAULT_PROFILE;
-    const parsed = JSON.parse(saved);
-    return { ...DEFAULT_PROFILE, ...parsed, goal: parsed.goal || DEFAULT_PROFILE.goal };
-  } catch {
-    return DEFAULT_PROFILE;
-  }
+  const user = typeof window === 'undefined' ? null : getAuthenticatedUser();
+  const fallback = user?.id === DEMO_STUDENT_ID
+    ? DEFAULT_PROFILE
+    : {
+      ...EMPTY_PROFILE,
+      name: user?.name || EMPTY_PROFILE.name,
+      targetExam: user?.primaryExamGoalId
+        ? getExamConfig(user.primaryExamGoalId).name
+        : EMPTY_PROFILE.targetExam,
+    };
+  const saved = readState<Partial<StudentProfile>>(STORAGE_KEYS.PROFILE, fallback);
+  return { ...fallback, ...saved };
 }
 
 export function updateStoredProfile(updates: Partial<StudentProfile>): StudentProfile {
   const current = getStoredProfile();
   const updated = { ...current, ...updates };
-  if (typeof window !== 'undefined') {
-    localStorage.setItem(STORAGE_KEYS.PROFILE, JSON.stringify(updated));
-  }
+  writeState(STORAGE_KEYS.PROFILE, updated);
   return updated;
 }
 
@@ -137,13 +201,8 @@ export function addXP(amount: number): number {
 }
 
 export function getStoredMastery(): Record<string, number> {
-  if (typeof window === 'undefined') return DEFAULT_MASTERY;
-  try {
-    const saved = localStorage.getItem(STORAGE_KEYS.MASTERY);
-    return saved ? JSON.parse(saved) : DEFAULT_MASTERY;
-  } catch {
-    return DEFAULT_MASTERY;
-  }
+  const fallback = getCurrentUserId() === DEMO_STUDENT_ID ? DEFAULT_MASTERY : {};
+  return readState(STORAGE_KEYS.MASTERY, fallback);
 }
 
 export function updateTopicMastery(topicId: string, delta: number): void {
@@ -151,29 +210,19 @@ export function updateTopicMastery(topicId: string, delta: number): void {
   const current = mastery[topicId] || 50;
   const next = Math.min(100, Math.max(0, current + delta));
   mastery[topicId] = next;
-  if (typeof window !== 'undefined') {
-    localStorage.setItem(STORAGE_KEYS.MASTERY, JSON.stringify(mastery));
-  }
+  writeState(STORAGE_KEYS.MASTERY, mastery);
+  const values = Object.values(mastery);
+  updateStoredProfile({ overallMastery: Math.round(values.reduce((sum, score) => sum + score, 0) / values.length) });
 }
 
 export function getStoredMistakes(): Record<string, { count: number; lastFailedAt: string; resolved: boolean }> {
-  if (typeof window === 'undefined') return DEFAULT_MISTAKES;
-  try {
-    const saved = localStorage.getItem(STORAGE_KEYS.MISTAKES);
-    return saved ? JSON.parse(saved) : DEFAULT_MISTAKES;
-  } catch {
-    return DEFAULT_MISTAKES;
-  }
+  const fallback = getCurrentUserId() === DEMO_STUDENT_ID ? DEFAULT_MISTAKES : {};
+  return readState(STORAGE_KEYS.MISTAKES, fallback);
 }
 
 export function getCalibratedMistakes(): Record<string, MistakeRecord> {
-  if (typeof window === 'undefined') return DEFAULT_CALIBRATED_MISTAKES;
-  try {
-    const saved = localStorage.getItem(STORAGE_KEYS.CALIBRATED_MISTAKES);
-    return saved ? JSON.parse(saved) : DEFAULT_CALIBRATED_MISTAKES;
-  } catch {
-    return DEFAULT_CALIBRATED_MISTAKES;
-  }
+  const fallback = getCurrentUserId() === DEMO_STUDENT_ID ? DEFAULT_CALIBRATED_MISTAKES : {};
+  return readState(STORAGE_KEYS.CALIBRATED_MISTAKES, fallback);
 }
 
 export function confirmStudentErrorReason(
@@ -188,9 +237,7 @@ export function confirmStudentErrorReason(
     } else if (reason === 'unknown_rule') {
       calibratedMistakes[questionId].errorType = 'conceptual';
     }
-    if (typeof window !== 'undefined') {
-      localStorage.setItem(STORAGE_KEYS.CALIBRATED_MISTAKES, JSON.stringify(calibratedMistakes));
-    }
+    writeState(STORAGE_KEYS.CALIBRATED_MISTAKES, calibratedMistakes);
   }
 }
 
@@ -281,15 +328,97 @@ export function recordCalibratedAnswer(params: {
     };
   }
 
-  if (typeof window !== 'undefined') {
-    localStorage.setItem(STORAGE_KEYS.CALIBRATED_MISTAKES, JSON.stringify(calibratedMistakes));
-  }
+  writeState(STORAGE_KEYS.CALIBRATED_MISTAKES, calibratedMistakes);
 
   if (xpGained > 0) {
     addXP(xpGained);
   }
+  recordStudyActivity(isCorrect);
 
   return { xpGained, stabilityMultiplier, recoveryStage: stage };
+}
+
+export interface StudyActivityDay {
+  date: string;
+  questions: number;
+  correct: number;
+}
+
+export interface StoredPracticeSession {
+  topicId: string;
+  difficulty: 'all' | 'easy' | 'medium' | 'hard';
+  questionCount: number;
+  questionIds: string[];
+  currentIndex: number;
+  answers: Record<string, { selectedOptionId: string; isCorrect: boolean }>;
+}
+
+export function getStoredPracticeSession(): StoredPracticeSession | null {
+  return readState<StoredPracticeSession | null>(STORAGE_KEYS.PRACTICE_SESSION, null);
+}
+
+export function savePracticeSession(session: StoredPracticeSession): void {
+  writeState(STORAGE_KEYS.PRACTICE_SESSION, session);
+}
+
+export function clearPracticeSession(): void {
+  const userId = getCurrentUserId();
+  if (typeof window === 'undefined' || !userId) return;
+  try {
+    localStorage.removeItem(`${STORAGE_KEYS.PRACTICE_SESSION}:${userId}`);
+  } catch (error) {
+    console.error('Unable to clear the saved practice session.', error);
+  }
+}
+
+function localDateKey(date: Date): string {
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, '0');
+  const day = String(date.getDate()).padStart(2, '0');
+  return `${year}-${month}-${day}`;
+}
+
+function recordStudyActivity(isCorrect: boolean): void {
+  const today = localDateKey(new Date());
+  const activity = readState<StudyActivityDay[]>(STORAGE_KEYS.ACTIVITY, []);
+  const todayActivity = activity.find((item) => item.date === today);
+
+  if (todayActivity) {
+    todayActivity.questions += 1;
+    todayActivity.correct += isCorrect ? 1 : 0;
+  } else {
+    activity.push({ date: today, questions: 1, correct: isCorrect ? 1 : 0 });
+  }
+
+  writeState(STORAGE_KEYS.ACTIVITY, activity);
+
+  const activeDates = new Set(activity.filter((item) => item.questions > 0).map((item) => item.date));
+  const cursor = new Date();
+  if (!activeDates.has(today)) cursor.setDate(cursor.getDate() - 1);
+  let streakDays = 0;
+  while (activeDates.has(localDateKey(cursor))) {
+    streakDays += 1;
+    cursor.setDate(cursor.getDate() - 1);
+  }
+
+  const profile = getStoredProfile();
+  updateStoredProfile({
+    totalQuestionsPracticed: profile.totalQuestionsPracticed + 1,
+    streakDays,
+  });
+}
+
+export function getStudyActivity(days = 7): StudyActivityDay[] {
+  const activity = readState<StudyActivityDay[]>(STORAGE_KEYS.ACTIVITY, []);
+  const byDate = new Map(activity.map((item) => [item.date, item]));
+  const today = new Date();
+
+  return Array.from({ length: days }, (_, index) => {
+    const date = new Date(today);
+    date.setDate(today.getDate() - (days - index - 1));
+    const key = localDateKey(date);
+    return byDate.get(key) || { date: key, questions: 0, correct: 0 };
+  });
 }
 
 export function recordQuestionMistake(questionId: string): void {
@@ -300,18 +429,14 @@ export function recordQuestionMistake(questionId: string): void {
     lastFailedAt: new Date().toISOString(),
     resolved: false,
   };
-  if (typeof window !== 'undefined') {
-    localStorage.setItem(STORAGE_KEYS.MISTAKES, JSON.stringify(mistakes));
-  }
+  writeState(STORAGE_KEYS.MISTAKES, mistakes);
 }
 
 export function resolveQuestionMistake(questionId: string): void {
   const mistakes = getStoredMistakes();
   if (mistakes[questionId]) {
     mistakes[questionId].resolved = true;
-    if (typeof window !== 'undefined') {
-      localStorage.setItem(STORAGE_KEYS.MISTAKES, JSON.stringify(mistakes));
-    }
+    writeState(STORAGE_KEYS.MISTAKES, mistakes);
   }
 }
 
@@ -344,6 +469,30 @@ export function getPriorityStudyQueue(): PriorityQueueItem[] {
   const unresolved = Object.values(calibrated).filter((m) => !m.resolved);
 
   const items: PriorityQueueItem[] = [];
+
+  if (getCurrentUserId() !== DEMO_STUDENT_ID) {
+    unresolved.slice(0, 3).forEach((mistake) => {
+      const topic = TOPICS.find((item) => item.id === mistake.topicId);
+      items.push({
+        id: `queue-mistake-${mistake.questionId}`,
+        type: 'misconception',
+        title: `Review ${topic?.title || 'a missed question'}`,
+        subtitle: `${mistake.count} previous ${mistake.count === 1 ? 'mistake' : 'mistakes'} recorded`,
+        reason: 'This question is still in your mistake-recovery list.',
+        href: '/practice/mistakes',
+        badge: 'Mistake review',
+        badgeVariant: 'warning',
+        estMinutes: 4,
+        whyAmISeeingThis: {
+          triggerEvent: `Question ${mistake.questionId} was answered incorrectly.`,
+          stabilityMetric: 'No retention score is calculated for this item.',
+          examWeight: topic ? `Topic: ${topic.title}.` : 'Topic weight is not available.',
+          modelVersion: 'local-study-records',
+        },
+      });
+    });
+    return items;
+  }
 
   // 1. Misconception recovery (highest priority)
   const urgentMisconception = unresolved.find((m) => m.confidence === 'sure');
@@ -410,41 +559,26 @@ export function getPriorityStudyQueue(): PriorityQueueItem[] {
 
 
 export function getSavedWordIds(): string[] {
-  if (typeof window === 'undefined') return ['vocab-1', 'vocab-4'];
-  try {
-    const saved = localStorage.getItem(STORAGE_KEYS.SAVED_WORDS);
-    return saved ? JSON.parse(saved) : ['vocab-1', 'vocab-4'];
-  } catch {
-    return ['vocab-1', 'vocab-4'];
-  }
+  const fallback = getCurrentUserId() === DEMO_STUDENT_ID ? ['vocab-1', 'vocab-4'] : [];
+  return readState(STORAGE_KEYS.SAVED_WORDS, fallback);
 }
 
 export function toggleSaveWord(wordId: string): boolean {
   const words = getSavedWordIds();
   const exists = words.includes(wordId);
   const updated = exists ? words.filter((id) => id !== wordId) : [...words, wordId];
-  if (typeof window !== 'undefined') {
-    localStorage.setItem(STORAGE_KEYS.SAVED_WORDS, JSON.stringify(updated));
-  }
+  writeState(STORAGE_KEYS.SAVED_WORDS, updated);
   return !exists;
 }
 
 export function getExamAttempts(): ExamAttempt[] {
-  if (typeof window === 'undefined') return [];
-  try {
-    const saved = localStorage.getItem(STORAGE_KEYS.ATTEMPTS);
-    return saved ? JSON.parse(saved) : [];
-  } catch {
-    return [];
-  }
+  return readState(STORAGE_KEYS.ATTEMPTS, []);
 }
 
 export function recordExamAttempt(attempt: ExamAttempt): void {
   const attempts = getExamAttempts();
   const updated = [attempt, ...attempts];
-  if (typeof window !== 'undefined') {
-    localStorage.setItem(STORAGE_KEYS.ATTEMPTS, JSON.stringify(updated));
-  }
+  writeState(STORAGE_KEYS.ATTEMPTS, updated);
   const profile = getStoredProfile();
   updateStoredProfile({ totalExamsTaken: profile.totalExamsTaken + 1 });
 }

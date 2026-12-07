@@ -17,9 +17,27 @@ export default function ExamsIndexPage() {
           Competitive Exam Center
         </h1>
         <p className="text-sm text-muted-foreground mt-1">
-          Simulate real exam hall pressure with timed mock tests, negative marking, and instant rank percentiles.
+          Prepare with competitive model tests and a separate topic-based MCQ bank. Model tests may use negative marking; MCQ-bank questions carry 1 mark per correct answer with no negative marking.
         </p>
       </div>
+
+      <Card className="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-primary/30 bg-primary/5">
+        <div>
+          <Badge variant="default" className="text-[10px] mb-2 font-bold">
+            Master English MCQ Bank
+          </Badge>
+          <h2 className="text-lg font-bold text-foreground">Build a topic-based exam</h2>
+          <p className="text-sm text-muted-foreground mt-1">
+            Practice from 11,211 questions across 59 topics, delivered one question at a time.
+          </p>
+          <p className="text-xs font-semibold text-primary mt-2">
+            1 mark per correct answer · no negative marking
+          </p>
+        </div>
+        <Button asChild className="font-bold shrink-0">
+          <Link href="/exams/mcq">Browse topics</Link>
+        </Button>
+      </Card>
 
       {/* Goal Selector Cards (Section 19) */}
       <div>

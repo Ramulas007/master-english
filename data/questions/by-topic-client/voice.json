@@ -1,0 +1,3785 @@
+[
+  {
+    "id": 4478,
+    "serial": "VOICE-0001",
+    "topicSerial": 1,
+    "topic": "Voice",
+    "question": "The sentence, ‘I have been doing’ is -",
+    "options": [
+      "Present Indefinite",
+      "Present Continuous",
+      "Present Perfect",
+      "Present Perfect Continuous"
+    ]
+  },
+  {
+    "id": 4479,
+    "serial": "VOICE-0002",
+    "topicSerial": 2,
+    "topic": "Voice",
+    "question": "Could you please help me? Here ‘could’ is used as — ‘Would you mind having a cup of tea’ is a sentence in-",
+    "options": [
+      "Present tense",
+      "Present continuous tense",
+      "past tense",
+      "past continuous tense"
+    ]
+  },
+  {
+    "id": 4480,
+    "serial": "VOICE-0003",
+    "topicSerial": 3,
+    "topic": "Voice",
+    "question": "‘He is known to me’ is an example of-",
+    "options": [
+      "compound sentence",
+      "complex sentence",
+      "active voice",
+      "passive voice"
+    ]
+  },
+  {
+    "id": 4481,
+    "serial": "VOICE-0004",
+    "topicSerial": 4,
+    "topic": "Voice",
+    "question": "Select the active structure: -",
+    "options": [
+      "The tree has been uprooted",
+      "The door should be kept closed",
+      "I have lost my watch",
+      "My suggestion was not accepted"
+    ]
+  },
+  {
+    "id": 4482,
+    "serial": "VOICE-0005",
+    "topicSerial": 5,
+    "topic": "Voice",
+    "question": "‘Tea is liked by common people.’ This is an example of-",
+    "options": [
+      "active voice",
+      "passive voice",
+      "quasi-passive voice",
+      "double passive voice"
+    ]
+  },
+  {
+    "id": 4483,
+    "serial": "VOICE-0006",
+    "topicSerial": 6,
+    "topic": "Voice",
+    "question": "“The work is done by Medha’- This is an example of-",
+    "options": [
+      "active voice",
+      "passive voice",
+      "quasi-passive voice",
+      "not any voice which are mentioned"
+    ]
+  },
+  {
+    "id": 4484,
+    "serial": "VOICE-0007",
+    "topicSerial": 7,
+    "topic": "Voice",
+    "question": "‘Rice sells cheap’ is-",
+    "options": [
+      "Passive voice",
+      "Active voice",
+      "Both",
+      "None"
+    ]
+  },
+  {
+    "id": 4485,
+    "serial": "VOICE-0008",
+    "topicSerial": 8,
+    "topic": "Voice",
+    "question": "The sentence “This school was built in 1971” is-",
+    "options": [
+      "past tense",
+      "past indefinite",
+      "passive",
+      "past perfect"
+    ]
+  },
+  {
+    "id": 4486,
+    "serial": "VOICE-0009",
+    "topicSerial": 9,
+    "topic": "Voice",
+    "question": "‘All his pupils like him.’ বাক্যটির সঠিক passive form হচ্ছে:",
+    "options": [
+      "He is liked by all his pupils",
+      "He was liked by all his pupils",
+      "He is like by all his pupils",
+      "He is being liked by all his pupils"
+    ]
+  },
+  {
+    "id": 4487,
+    "serial": "VOICE-0010",
+    "topicSerial": 10,
+    "topic": "Voice",
+    "question": "‘We read novels’ – passive form voice:",
+    "options": [
+      "Novels is read by us",
+      "Novels are read by us",
+      "Novels is read by we",
+      "Novels are being read by us"
+    ]
+  },
+  {
+    "id": 4488,
+    "serial": "VOICE-0011",
+    "topicSerial": 11,
+    "topic": "Voice",
+    "question": "A race was run by him.",
+    "options": [
+      "He run a race",
+      "He ran a race",
+      "He is to run a race",
+      "He runs a race"
+    ]
+  },
+  {
+    "id": 4489,
+    "serial": "VOICE-0012",
+    "topicSerial": 12,
+    "topic": "Voice",
+    "question": "‘A song was sung by Rupa. (Change the voice)",
+    "options": [
+      "Rupa was sung a song",
+      "Rupa sings a song",
+      "Rupa sang a song",
+      "Rupa sung a song"
+    ]
+  },
+  {
+    "id": 4490,
+    "serial": "VOICE-0013",
+    "topicSerial": 13,
+    "topic": "Voice",
+    "question": "Choose the correct passive voice of ‘BBC broadcast the breaking news.”",
+    "options": [
+      "The breaking news is broadcasted by BBC",
+      "The breaking news were broadcasted by BBC",
+      "The breaking news was broadcasted by BBC",
+      "The breaking news are broadcasted by BBC"
+    ]
+  },
+  {
+    "id": 4491,
+    "serial": "VOICE-0014",
+    "topicSerial": 14,
+    "topic": "Voice",
+    "question": "The best passive form of the sentence: “We don’t like idle people.”",
+    "options": [
+      "We are not liked by idle people",
+      "Idle people are not like us",
+      "Idle people are not liked by us",
+      "Idle people are not of our liking"
+    ]
+  },
+  {
+    "id": 4492,
+    "serial": "VOICE-0015",
+    "topicSerial": 15,
+    "topic": "Voice",
+    "question": "Identify the correct passive form of ‘Fortune favours the brave.’",
+    "options": [
+      "The brave is favoured by fortune",
+      "The brave was favoured by fortune",
+      "The brave were favoured by fortune",
+      "The brave are favoured by fortune"
+    ]
+  },
+  {
+    "id": 4493,
+    "serial": "VOICE-0016",
+    "topicSerial": 16,
+    "topic": "Voice",
+    "question": "\"I don't like puffed rice.’ The passive voice of the sentence is:",
+    "options": [
+      "Puffed rice not liked by me",
+      "Puffed rice did not liked by me",
+      "Puffed rice was not liked by me",
+      "Puffed rice is not liked by me"
+    ]
+  },
+  {
+    "id": 4494,
+    "serial": "VOICE-0017",
+    "topicSerial": 17,
+    "topic": "Voice",
+    "question": "What is the correct passive form of the sentence ‘Shirley paid the bill’?",
+    "options": [
+      "The bill was paid by Shirley",
+      "The bill paid by Shirley",
+      "The bill is being paid by Shirley",
+      "The bill has been paid by Shirley"
+    ]
+  },
+  {
+    "id": 4495,
+    "serial": "VOICE-0018",
+    "topicSerial": 18,
+    "topic": "Voice",
+    "question": "Cats kill mice. Make it passive voice.",
+    "options": [
+      "Mice is killed by cats",
+      "Mice are killed by cats",
+      "Mice have been killed by cats",
+      "Mice are being killed by cats"
+    ]
+  },
+  {
+    "id": 4496,
+    "serial": "VOICE-0019",
+    "topicSerial": 19,
+    "topic": "Voice",
+    "question": "Change into passive: ‘The city planner is making all the arrangements.’",
+    "options": [
+      "The all arrangements have been made by the city planner",
+      "All arrangements are making by the city planner",
+      "The all arrangements had been making by the city planner",
+      "All the arrangements are being made by the city planner"
+    ]
+  },
+  {
+    "id": 4497,
+    "serial": "VOICE-0020",
+    "topicSerial": 20,
+    "topic": "Voice",
+    "question": "Mukti is writing a letter. Make it passive voice.",
+    "options": [
+      "A letter is being written by Mukti",
+      "A letter has been written by Mukti",
+      "A letter was written by Mukti",
+      "A letter has written by Mukti"
+    ]
+  },
+  {
+    "id": 4498,
+    "serial": "VOICE-0021",
+    "topicSerial": 21,
+    "topic": "Voice",
+    "question": "Choose the active form of the sentence – The cheques are being signed by the manager.",
+    "options": [
+      "The manager is signing the cheques",
+      "The manager signed the cheques",
+      "The manager was signing the cheques",
+      "The manager has been signing the cheques"
+    ]
+  },
+  {
+    "id": 4499,
+    "serial": "VOICE-0022",
+    "topicSerial": 22,
+    "topic": "Voice",
+    "question": "The passive form of ‘They were flying kites.’",
+    "options": [
+      "Kites were flown by them",
+      "Kites were being flown by them",
+      "Kites were being flowing by them",
+      "Kites was being flown by them"
+    ]
+  },
+  {
+    "id": 4500,
+    "serial": "VOICE-0023",
+    "topicSerial": 23,
+    "topic": "Voice",
+    "question": "‘I had written the letter.’ বাক্যটির Passive form হবে",
+    "options": [
+      "The letter was written by me",
+      "The letter had been written by me",
+      "The letter was being written by me",
+      "The letter was wrote by me"
+    ]
+  },
+  {
+    "id": 4501,
+    "serial": "VOICE-0024",
+    "topicSerial": 24,
+    "topic": "Voice",
+    "question": "Chapal has made tea. Make it passive voice. f",
+    "options": [
+      "Tea is being made by Chapal",
+      "Tea has been made by Chapal",
+      "Tea was being made by Chapal",
+      "Tea have been made by Chapal"
+    ]
+  },
+  {
+    "id": 4502,
+    "serial": "VOICE-0025",
+    "topicSerial": 25,
+    "topic": "Voice",
+    "question": "A storm has uprooted the tree. (Select the passive form)",
+    "options": [
+      "The tree has been uprooted by a storm",
+      "The tree is uprooted by a storm",
+      "The tree has been uprooted for a storm",
+      "The tree has uprooted himself"
+    ]
+  },
+  {
+    "id": 4503,
+    "serial": "VOICE-0026",
+    "topicSerial": 26,
+    "topic": "Voice",
+    "question": "Change the voice: “He has pulled down the curtain.”",
+    "options": [
+      "The curtain had been pulled down by him",
+      "The curtain has down by him",
+      "The curtain has been pulled down by him",
+      "The curtain pulled down him"
+    ]
+  },
+  {
+    "id": 4504,
+    "serial": "VOICE-0027",
+    "topicSerial": 27,
+    "topic": "Voice",
+    "question": "I had been doing the work for five days. Change the voice.",
+    "options": [
+      "I had been done the work for five days",
+      "The work had been done by me for five days",
+      "The work had been being done by me for five days",
+      "The work had been doing by me for five days"
+    ]
+  },
+  {
+    "id": 4505,
+    "serial": "VOICE-0028",
+    "topicSerial": 28,
+    "topic": "Voice",
+    "question": "‘I shall do the work.’ বাক্যটির Passive form হবে",
+    "options": [
+      "I shall be doing the work",
+      "The work may be done by me",
+      "The work will be done by me",
+      "The work would be done by me"
+    ]
+  },
+  {
+    "id": 4506,
+    "serial": "VOICE-0029",
+    "topicSerial": 29,
+    "topic": "Voice",
+    "question": "‘I shall be teaching him.’ বাক্যটির Passive form হবে",
+    "options": [
+      "He shall be taught by me",
+      "He will be taught by me",
+      "He shall be being taught by me",
+      "He will be being taught by me"
+    ]
+  },
+  {
+    "id": 4507,
+    "serial": "VOICE-0030",
+    "topicSerial": 30,
+    "topic": "Voice",
+    "question": "‘We shall be taking tea.’ বাক্যটির Passive form হবে",
+    "options": [
+      "Tea will be being taken by us",
+      "Tea shall have been taken by us",
+      "Tea should be being taken by us",
+      "Tea should be taken by us"
+    ]
+  },
+  {
+    "id": 4508,
+    "serial": "VOICE-0031",
+    "topicSerial": 31,
+    "topic": "Voice",
+    "question": "He killed himself. What is the passive form?",
+    "options": [
+      "Himself was killed by him",
+      "Himself would be killed by him",
+      "He was killed himself",
+      "He was killed by himself"
+    ]
+  },
+  {
+    "id": 4509,
+    "serial": "VOICE-0032",
+    "topicSerial": 32,
+    "topic": "Voice",
+    "question": "The passive form of the sentence ‘Lila fans herself.’ is —",
+    "options": [
+      "Lila was fanned by herself",
+      "Lila is fanned herself",
+      "Herself is fanned by Lila",
+      "Lila is fanned by herself"
+    ]
+  },
+  {
+    "id": 4510,
+    "serial": "VOICE-0033",
+    "topicSerial": 33,
+    "topic": "Voice",
+    "question": "They love each other. (Find out the correct passive form)",
+    "options": [
+      "Each other are loved by them",
+      "Each other were loved by them",
+      "Each other loved by them",
+      "They are loved by each other"
+    ]
+  },
+  {
+    "id": 4511,
+    "serial": "VOICE-0034",
+    "topicSerial": 34,
+    "topic": "Voice",
+    "question": "They married each other. The passive form is --",
+    "options": [
+      "They were married by each other",
+      "They got married",
+      "They were married each other",
+      "They had been married by each other"
+    ]
+  },
+  {
+    "id": 4512,
+    "serial": "VOICE-0035",
+    "topicSerial": 35,
+    "topic": "Voice",
+    "question": "He has given me a book (into passive voice)",
+    "options": [
+      "A book was given to me by him",
+      "A book has been given to me by him",
+      "A book has given to me by him",
+      "A book had been given me by him"
+    ]
+  },
+  {
+    "id": 4513,
+    "serial": "VOICE-0036",
+    "topicSerial": 36,
+    "topic": "Voice",
+    "question": "Passive form of ‘He gave me a pen’ is —",
+    "options": [
+      "A pen was given to me by him",
+      "A pen is given to me by him",
+      "A pen was being given to me by him",
+      "A pen is being given to me by him"
+    ]
+  },
+  {
+    "id": 4514,
+    "serial": "VOICE-0037",
+    "topicSerial": 37,
+    "topic": "Voice",
+    "question": "‘The cow gives us milk.’ বাক্যটির সঠিক passive হবে-",
+    "options": [
+      "We are being given milk by the cow",
+      "We were given milk by the cow",
+      "Milk is given to us by the cow",
+      "Milk is being given to us by the cow"
+    ]
+  },
+  {
+    "id": 4515,
+    "serial": "VOICE-0038",
+    "topicSerial": 38,
+    "topic": "Voice",
+    "question": "The passive voice of “He made us work.” is —",
+    "options": [
+      "We was made the work by him",
+      "Work was made by him for us",
+      "Work were made by him to us",
+      "We were made the work for him"
+    ]
+  },
+  {
+    "id": 4516,
+    "serial": "VOICE-0039",
+    "topicSerial": 39,
+    "topic": "Voice",
+    "question": "The correct passive voice of ‘He pleases us’ is–",
+    "options": [
+      "We are pleased by him",
+      "We were pleased with him",
+      "We are pleased with him",
+      "We will be pleased by him"
+    ]
+  },
+  {
+    "id": 4517,
+    "serial": "VOICE-0040",
+    "topicSerial": 40,
+    "topic": "Voice",
+    "question": "His behaviour surprised me. (Passive)",
+    "options": [
+      "I surprised at his behaviour",
+      "I was surprised with his behaviour",
+      "I had been surprised at his behaviour",
+      "I was surprised at his behaviour"
+    ]
+  },
+  {
+    "id": 4518,
+    "serial": "VOICE-0041",
+    "topicSerial": 41,
+    "topic": "Voice",
+    "question": "Which is the correct passive form? 'The boy pleased us.'",
+    "options": [
+      "We were pleased by the boy",
+      "We were pleased at the boy",
+      "We were pleased with the boy",
+      "We were pleased to the boy"
+    ]
+  },
+  {
+    "id": 4519,
+    "serial": "VOICE-0042",
+    "topicSerial": 42,
+    "topic": "Voice",
+    "question": "Which one is the correct voice form?;",
+    "options": [
+      "I was charmed at her beauty",
+      "I was charmed by her beauty",
+      "I was charmed for her beauty,",
+      "I was charmed to her beauty"
+    ]
+  },
+  {
+    "id": 4520,
+    "serial": "VOICE-0043",
+    "topicSerial": 43,
+    "topic": "Voice",
+    "question": "He annoyed me. (Select the passive form)",
+    "options": [
+      "I was annoyed by him",
+      "I was annoyed at him",
+      "I was annoyed with him",
+      "I was annoyed against him"
+    ]
+  },
+  {
+    "id": 4521,
+    "serial": "VOICE-0044",
+    "topicSerial": 44,
+    "topic": "Voice",
+    "question": "Change the voice: His conduct annoyed me. Choose the correct form of voice.",
+    "options": [
+      "He annoyed me with conduct",
+      "I was annoyed with his conduct",
+      "I was annoyed from his conduct",
+      "I was annoyed at his conduct"
+    ]
+  },
+  {
+    "id": 4522,
+    "serial": "VOICE-0045",
+    "topicSerial": 45,
+    "topic": "Voice",
+    "question": "Give the correct passive form of “My teacher embodies all the good qualities.”",
+    "options": [
+      "All the good qualities are embodied by my teacher",
+      "All the good qualities are embodied in my teacher",
+      "All the good qualities are embodied to my teacher",
+      "All the good qualities are embodied on my teacher"
+    ]
+  },
+  {
+    "id": 4523,
+    "serial": "VOICE-0046",
+    "topicSerial": 46,
+    "topic": "Voice",
+    "question": "The passive voice of ‘Panic seized me’ is–",
+    "options": [
+      "I was seized with panic",
+      "I was being seized by panic",
+      "I was seized by panic",
+      "I was seized from panic"
+    ]
+  },
+  {
+    "id": 4524,
+    "serial": "VOICE-0047",
+    "topicSerial": 47,
+    "topic": "Voice",
+    "question": "Smoke fills the room. Which is the passive form of the sentence?",
+    "options": [
+      "The room is filled by smoke",
+      "The room is filled in smoke",
+      "The room is filled at smoke",
+      "The room is filled with smoke"
+    ]
+  },
+  {
+    "id": 4525,
+    "serial": "VOICE-0048",
+    "topicSerial": 48,
+    "topic": "Voice",
+    "question": "The correct passive voice of ‘Do you know them’?",
+    "options": [
+      "Is they know by you?",
+      "Are they known to you?",
+      "are they know by you?",
+      "Are they know with you?"
+    ]
+  },
+  {
+    "id": 4526,
+    "serial": "VOICE-0049",
+    "topicSerial": 49,
+    "topic": "Voice",
+    "question": "Choose the correct passive voice: “His behaviour worried us.’",
+    "options": [
+      "We were worried about his behaviour",
+      "We were worried with his behaviour",
+      "We were worried by his behaviour",
+      "We have been worried by his behaviour"
+    ]
+  },
+  {
+    "id": 4527,
+    "serial": "VOICE-0050",
+    "topicSerial": 50,
+    "topic": "Voice",
+    "question": "Choose the voice: “All of his friends laughed at him”",
+    "options": [
+      "He laughed at all of his friends",
+      "He was laughed at by all of his friends",
+      "All his friends had laughed at him",
+      "All his friends were laughed at him"
+    ]
+  },
+  {
+    "id": 4528,
+    "serial": "VOICE-0051",
+    "topicSerial": 51,
+    "topic": "Voice",
+    "question": "The correct sentence of the following:",
+    "options": [
+      "A new cabinet has been sworn in in Dhaka",
+      "A new cabinet has been sworn at Dhaka",
+      "A new cabinet has been sworn by Dhaka",
+      "A new cabinet has sworn in Dhaka"
+    ]
+  },
+  {
+    "id": 4529,
+    "serial": "VOICE-0052",
+    "topicSerial": 52,
+    "topic": "Voice",
+    "question": "The correct passive form of the sentence. ‘Take care of your health.”",
+    "options": [
+      "Let your health taken care",
+      "Let your health be taken care of",
+      "Let your health taken care of",
+      "Health is taken care by you"
+    ]
+  },
+  {
+    "id": 4530,
+    "serial": "VOICE-0053",
+    "topicSerial": 53,
+    "topic": "Voice",
+    "question": "I knew him. Make it passive voice.",
+    "options": [
+      "He is known to me",
+      "He was known to me",
+      "He was known with me",
+      "He was known by me"
+    ]
+  },
+  {
+    "id": 4531,
+    "serial": "VOICE-0054",
+    "topicSerial": 54,
+    "topic": "Voice",
+    "question": "Active voice of ‘They were talked of by us’ is —",
+    "options": [
+      "They were talked of",
+      "Talked to us",
+      "We had been talk of",
+      "We talked of them"
+    ]
+  },
+  {
+    "id": 4532,
+    "serial": "VOICE-0055",
+    "topicSerial": 55,
+    "topic": "Voice",
+    "question": "My uncle looks after me. Passive form is-",
+    "options": [
+      "I was looked after by me uncle",
+      "I am looked after by my uncle",
+      "I am being looked after by my uncle",
+      "I am looking after by my uncle"
+    ]
+  },
+  {
+    "id": 4533,
+    "serial": "VOICE-0056",
+    "topicSerial": 56,
+    "topic": "Voice",
+    "question": "‘He called on me yesterday.’ Passive of the sentence will be-",
+    "options": [
+      "I was called by him yesterday",
+      "I have been called on by him yesterday",
+      "I had been called on by him yesterday",
+      "I was called on by him yesterday"
+    ]
+  },
+  {
+    "id": 4534,
+    "serial": "VOICE-0057",
+    "topicSerial": 57,
+    "topic": "Voice",
+    "question": "The correct passive form of ‘You must shut these doors.",
+    "options": [
+      "These must be shut doors",
+      "Shut the doors you must",
+      "Shut must be the doors",
+      "These doors must be shut"
+    ]
+  },
+  {
+    "id": 4535,
+    "serial": "VOICE-0058",
+    "topicSerial": 58,
+    "topic": "Voice",
+    "question": "We ought to obey our parents. (Change the voice)",
+    "options": [
+      "Our parents are obeyed by us",
+      "Our parents were obeyed by us",
+      "Our parents ought to be obeyed by us",
+      "Our parents was ought to obey by us"
+    ]
+  },
+  {
+    "id": 4536,
+    "serial": "VOICE-0059",
+    "topicSerial": 59,
+    "topic": "Voice",
+    "question": "‘We must listen to his words.’- বাক্যটির সঠিক পরিবর্তিত voice হবে-",
+    "options": [
+      "His words must be listened to",
+      "His words should be listened to",
+      "His words ought to be listened to",
+      "His words may be listened to"
+    ]
+  },
+  {
+    "id": 4537,
+    "serial": "VOICE-0060",
+    "topicSerial": 60,
+    "topic": "Voice",
+    "question": "Change the voice: ‘We will not admit children under ten.’",
+    "options": [
+      "Children under ten will not be admitted by us",
+      "Children under ten will be not admitted by us",
+      "Children under ten would not be admitted by us",
+      "Children under ten shall not be admitted by us"
+    ]
+  },
+  {
+    "id": 4538,
+    "serial": "VOICE-0061",
+    "topicSerial": 61,
+    "topic": "Voice",
+    "question": "Find out the active form of the sentence “Our parents should be respected by us” [KU ভূগোল: স্কুল) 01-02)]",
+    "options": [
+      "We respect our parents",
+      "We should respect our parents",
+      "We should honour our parents",
+      "Parents should be respected by us"
+    ]
+  },
+  {
+    "id": 4539,
+    "serial": "VOICE-0062",
+    "topicSerial": 62,
+    "topic": "Voice",
+    "question": "The correct passive form is:",
+    "options": [
+      "Broken cars are used to repair by them",
+      "Broken cars used to be repaired by them",
+      "Broken cars used to be repair by them",
+      "Broken cars are used to be repaired by them"
+    ]
+  },
+  {
+    "id": 4540,
+    "serial": "VOICE-0063",
+    "topicSerial": 63,
+    "topic": "Voice",
+    "question": "Identify the correct passive form of “He is going to open a shop.”",
+    "options": [
+      "He is being gone to open a shop",
+      "A shop is being gone opened by him",
+      "A shop will be opened by him",
+      "A shop is going to be opened by him"
+    ]
+  },
+  {
+    "id": 4541,
+    "serial": "VOICE-0064",
+    "topicSerial": 64,
+    "topic": "Voice",
+    "question": "The passive form of “The Home office is going to renew my passport” is",
+    "options": [
+      "My passport will be renewed by the Home office",
+      "My passport is to be renewed by the Home office",
+      "My passport is being renewed by the Home office",
+      "My passport is going to be renewed by the Home office"
+    ]
+  },
+  {
+    "id": 4542,
+    "serial": "VOICE-0065",
+    "topicSerial": 65,
+    "topic": "Voice",
+    "question": "What is the correct Passive form?",
+    "options": [
+      "A house is going to be building",
+      "A house is going to be built",
+      "A house is being gone to build",
+      "A house is gone to be built"
+    ]
+  },
+  {
+    "id": 4543,
+    "serial": "VOICE-0066",
+    "topicSerial": 66,
+    "topic": "Voice",
+    "question": "‘He is going to set up a school.’ বাক্যটির সঠিক পরিবর্তিত Voice হবে.",
+    "options": [
+      "A school is going to be set up by him",
+      "A school is being set up by him",
+      "A school is gone to be set up by him",
+      "A school has been going to be set up by him"
+    ]
+  },
+  {
+    "id": 4544,
+    "serial": "VOICE-0067",
+    "topicSerial": 67,
+    "topic": "Voice",
+    "question": "Correct passive form of “I have to do it” is [RU 03-04, DU 05-06, MBSTU (B) 13-14, IU (F) 04-05, (BBA) 15-16]",
+    "options": [
+      "It has to be done by me",
+      "It is to be done by me",
+      "It has to be done to me",
+      "Let it be done by me"
+    ]
+  },
+  {
+    "id": 4545,
+    "serial": "VOICE-0068",
+    "topicSerial": 68,
+    "topic": "Voice",
+    "question": "‘It has to be done by me’ বাক্যটির সঠিক পরিবর্তিত voice হবে-",
+    "options": [
+      "I must do it",
+      "I should do it",
+      "It must have done it",
+      "I have to do it"
+    ]
+  },
+  {
+    "id": 4546,
+    "serial": "VOICE-0069",
+    "topicSerial": 69,
+    "topic": "Voice",
+    "question": "You are to colour this picture. The passive form:",
+    "options": [
+      "This picture has to be coloured by you",
+      "This picture is to be colour by you",
+      "This picture is to be coloured by you",
+      "This picture is being coloured by you"
+    ]
+  },
+  {
+    "id": 4547,
+    "serial": "VOICE-0070",
+    "topicSerial": 70,
+    "topic": "Voice",
+    "question": "The passive form of the sentence 'A child could not have done this mischief.\" is",
+    "options": [
+      "This mischief could not have been done by a child",
+      "This mischief could not been done by a child",
+      "This mischief could not have be done by a child",
+      "This mischief a child could not have been done"
+    ]
+  },
+  {
+    "id": 4548,
+    "serial": "VOICE-0071",
+    "topicSerial": 71,
+    "topic": "Voice",
+    "question": "The correct active form of the sentence “It must have been stolen by him” is—",
+    "options": [
+      "He must have stolen it",
+      "He must have been stolen by it",
+      "It was stolen by them",
+      "They must steal it"
+    ]
+  },
+  {
+    "id": 4549,
+    "serial": "VOICE-0072",
+    "topicSerial": 72,
+    "topic": "Voice",
+    "question": "Choose the correct passive statement of “You should have done it.”",
+    "options": [
+      "You should have done it",
+      "It should have been done by you",
+      "It should have done by you",
+      "It would have been done by you"
+    ]
+  },
+  {
+    "id": 4550,
+    "serial": "VOICE-0073",
+    "topicSerial": 73,
+    "topic": "Voice",
+    "question": "“Obey your parents.” The passive form is —",
+    "options": [
+      "Your parents were obeyed",
+      "Your parents must be obeyed",
+      "Your parents are to be obeyed",
+      "Your parents should be obeyed"
+    ]
+  },
+  {
+    "id": 4551,
+    "serial": "VOICE-0074",
+    "topicSerial": 74,
+    "topic": "Voice",
+    "question": "Change the voice: Shut the door at once.",
+    "options": [
+      "The door be shut at once",
+      "Let the door be shut at once",
+      "Let the door shut at once",
+      "The door be shuted at once"
+    ]
+  },
+  {
+    "id": 4552,
+    "serial": "VOICE-0075",
+    "topicSerial": 75,
+    "topic": "Voice",
+    "question": "Identify the correct passive form ‘Open the window’.",
+    "options": [
+      "The window should be opened",
+      "Let the window be opened",
+      "Let the window be opened by you",
+      "The window must be opened"
+    ]
+  },
+  {
+    "id": 4553,
+    "serial": "VOICE-0076",
+    "topicSerial": 76,
+    "topic": "Voice",
+    "question": "Make the sentence passive: ‘Always speak the truth’",
+    "options": [
+      "Let the truth be spoked always",
+      "Let the truth be spoken always",
+      "Let the truth had spoken always",
+      "Let the truth was spoken always"
+    ]
+  },
+  {
+    "id": 4554,
+    "serial": "VOICE-0077",
+    "topicSerial": 77,
+    "topic": "Voice",
+    "question": "‘Let him be told to go’ change the voice is-",
+    "options": [
+      "Go",
+      "Let you go",
+      "You go",
+      "Tell him to go"
+    ]
+  },
+  {
+    "id": 4555,
+    "serial": "VOICE-0078",
+    "topicSerial": 78,
+    "topic": "Voice",
+    "question": "What is the passive voice “Do away with it”?",
+    "options": [
+      "Let it be done away with",
+      "Let it has been away with",
+      "Let it is to be done away with",
+      "Let it has to do away with"
+    ]
+  },
+  {
+    "id": 4556,
+    "serial": "VOICE-0079",
+    "topicSerial": 79,
+    "topic": "Voice",
+    "question": "The passive form of the sentence “Tell him to go” is-",
+    "options": [
+      "Let him told to go",
+      "Let him be told to go",
+      "Let he be told to go",
+      "Let him tell to be gone"
+    ]
+  },
+  {
+    "id": 4557,
+    "serial": "VOICE-0080",
+    "topicSerial": 80,
+    "topic": "Voice",
+    "question": "The passive form of 'Don't do it' is—",
+    "options": [
+      "Let not it be done",
+      "Let it be not done",
+      "Let it be done not",
+      "Let it not be done"
+    ]
+  },
+  {
+    "id": 4558,
+    "serial": "VOICE-0081",
+    "topicSerial": 81,
+    "topic": "Voice",
+    "question": "Mention the Passive Voice, 'Don’t neglect the poor.'",
+    "options": [
+      "Let the poor be neglected",
+      "Let not the poor be neglected",
+      "Let not the poor neglected",
+      "Poor don't be neglected"
+    ]
+  },
+  {
+    "id": 4559,
+    "serial": "VOICE-0082",
+    "topicSerial": 82,
+    "topic": "Voice",
+    "question": "The passive form of the sentence ‘Do not open the door’ is-",
+    "options": [
+      "Let not the door be opened",
+      "Let not the door open",
+      "Let not the door be open",
+      "Let not the door opened"
+    ]
+  },
+  {
+    "id": 4560,
+    "serial": "VOICE-0083",
+    "topicSerial": 83,
+    "topic": "Voice",
+    "question": "Let her sing a song. Passive form is-",
+    "options": [
+      "Let a song be sung by her",
+      "Let a song be sang by her",
+      "Let a song sing by her",
+      "Let a song sung by her"
+    ]
+  },
+  {
+    "id": 4561,
+    "serial": "VOICE-0084",
+    "topicSerial": 84,
+    "topic": "Voice",
+    "question": "Let me do the work. Its passive form is:",
+    "options": [
+      "Let the work done me",
+      "Let the work be done",
+      "Let me be done the work",
+      "Let the work be done by me"
+    ]
+  },
+  {
+    "id": 4562,
+    "serial": "VOICE-0085",
+    "topicSerial": 85,
+    "topic": "Voice",
+    "question": "Let me write a letter. বাক্যটির Passive হবে-",
+    "options": [
+      "Let a letter be write by me",
+      "Let a letter be written by me",
+      "Let a letter to write by me",
+      "Let a letter is written by me"
+    ]
+  },
+  {
+    "id": 4563,
+    "serial": "VOICE-0086",
+    "topicSerial": 86,
+    "topic": "Voice",
+    "question": "‘Never catch the Jatka.’ Make it passive.",
+    "options": [
+      "Let the Jatka never be caught",
+      "Let not the Jatka ever be caught",
+      "Never the Jatka be caught by you",
+      "The Jatka is caught by you"
+    ]
+  },
+  {
+    "id": 4564,
+    "serial": "VOICE-0087",
+    "topicSerial": 87,
+    "topic": "Voice",
+    "question": "Choose the correct active statement of 'You are requested not to smoke.’",
+    "options": [
+      "No smoking is requested",
+      "Please do not smoke",
+      "You need not smoke",
+      "Smoke not is requested"
+    ]
+  },
+  {
+    "id": 4565,
+    "serial": "VOICE-0088",
+    "topicSerial": 88,
+    "topic": "Voice",
+    "question": "The passive form of the sentence ‘Enter the house by this gate’ is-",
+    "options": [
+      "You are requested to enter the house by this gate",
+      "You should enter the house by this gate",
+      "Let the house be entered by this gate",
+      "Let the house be entered by you by this gate"
+    ]
+  },
+  {
+    "id": 4566,
+    "serial": "VOICE-0089",
+    "topicSerial": 89,
+    "topic": "Voice",
+    "question": "What is active voice of ‘You are requested to give me a cup of tea’?",
+    "options": [
+      "Give me a cup of tea",
+      "Let me give a cup of tea",
+      "Please give me a cup of tea",
+      "none"
+    ]
+  },
+  {
+    "id": 4567,
+    "serial": "VOICE-0090",
+    "topicSerial": 90,
+    "topic": "Voice",
+    "question": "You are requested to go there. Change the voice.",
+    "options": [
+      "Go there",
+      "Go you there",
+      "Go",
+      "Requested to go"
+    ]
+  },
+  {
+    "id": 4568,
+    "serial": "VOICE-0091",
+    "topicSerial": 91,
+    "topic": "Voice",
+    "question": "Choose the correct passive voice of ‘Bring me a pen’",
+    "options": [
+      "Let a pen be brought by me",
+      "Let a pen be brought me",
+      "Let me be brought by a pen",
+      "Let a pen be brought for me"
+    ]
+  },
+  {
+    "id": 4569,
+    "serial": "VOICE-0092",
+    "topicSerial": 92,
+    "topic": "Voice",
+    "question": "The best passive form of 'Give me your watch.' is-",
+    "options": [
+      "Let your watch be given to me",
+      "Let your watch be given for me",
+      "Let your watch is given me",
+      "Let your watch is given to me"
+    ]
+  },
+  {
+    "id": 4570,
+    "serial": "VOICE-0093",
+    "topicSerial": 93,
+    "topic": "Voice",
+    "question": "The passive form of the sentence ‘Pluck me a flower.’",
+    "options": [
+      "Let a flower be plucked me",
+      "Let a flower be plucked to me",
+      "Let a flower be plucked for me",
+      "Let a flower be plucked by me"
+    ]
+  },
+  {
+    "id": 4571,
+    "serial": "VOICE-0094",
+    "topicSerial": 94,
+    "topic": "Voice",
+    "question": "The passive form of ‘Bring me the book’ is-",
+    "options": [
+      "Let the book be brought for me",
+      "Let the book be brought by me",
+      "The book is brought for me",
+      "The book is brought by me"
+    ]
+  },
+  {
+    "id": 4572,
+    "serial": "VOICE-0095",
+    "topicSerial": 95,
+    "topic": "Voice",
+    "question": "‘Spread a mat on it? Passive of it is-",
+    "options": [
+      "A mat should be spread on it",
+      "A mat should have been spread on it by you",
+      "A mat be spread on it",
+      "Have a mat spread on it"
+    ]
+  },
+  {
+    "id": 4573,
+    "serial": "VOICE-0096",
+    "topicSerial": 96,
+    "topic": "Voice",
+    "question": "The passive voice of ‘Did Samira do the work?’ is--",
+    "options": [
+      "Was the work by Samira done?",
+      "Was the work done by Samira?",
+      "Is the work done by Samira?",
+      "Was not the work done by Samira?"
+    ]
+  },
+  {
+    "id": 4574,
+    "serial": "VOICE-0097",
+    "topicSerial": 97,
+    "topic": "Voice",
+    "question": "Does he speak English well? বাক্যটির সঠিক passive হবে-",
+    "options": [
+      "Is English spoke well by him?",
+      "Is English spoken well to him?",
+      "Is English spoken well by him?",
+      "Was English spoke well by him?"
+    ]
+  },
+  {
+    "id": 4575,
+    "serial": "VOICE-0098",
+    "topicSerial": 98,
+    "topic": "Voice",
+    "question": "Changing the voice: Do you want me?",
+    "options": [
+      "Am I wanted to you?",
+      "Am I want by you?",
+      "Am I wanted by you?",
+      "Am I want to you?"
+    ]
+  },
+  {
+    "id": 4576,
+    "serial": "VOICE-0099",
+    "topicSerial": 99,
+    "topic": "Voice",
+    "question": "Choose the passive form of ‘Did you not read the book?’",
+    "options": [
+      "Was the book not read by you?",
+      "Was not the book read by you?",
+      "Did the book not read by you?",
+      "Did not the book read by you?"
+    ]
+  },
+  {
+    "id": 4577,
+    "serial": "VOICE-0100",
+    "topicSerial": 100,
+    "topic": "Voice",
+    "question": "Does he read books?",
+    "options": [
+      "Does books read by him?",
+      "Books are read by him?",
+      "Are books read by him?",
+      "Is books read by him"
+    ]
+  },
+  {
+    "id": 4578,
+    "serial": "VOICE-0101",
+    "topicSerial": 101,
+    "topic": "Voice",
+    "question": "‘Did you eat the mango?’ The Passive form is-",
+    "options": [
+      "The mango was eaten by you?",
+      "Was the mango eaten by you?",
+      "By you was the mango eaten?",
+      "Was the mango by you eaten?"
+    ]
+  },
+  {
+    "id": 4579,
+    "serial": "VOICE-0102",
+    "topicSerial": 102,
+    "topic": "Voice",
+    "question": "‘Is he eating fruit?’ বাক্যটির সঠিক passive হবে-",
+    "options": [
+      "Is fruit eaten by him?",
+      "Is fruit being eaten by him?",
+      "Is fruit eating by him?",
+      "Is fruit be eating by him?"
+    ]
+  },
+  {
+    "id": 4580,
+    "serial": "VOICE-0103",
+    "topicSerial": 103,
+    "topic": "Voice",
+    "question": "The passive of \"Who taught you French?\" is—",
+    "options": [
+      "By whom you were taught French?",
+      "By whom French was taught you?",
+      "French was taught you by whom?",
+      "By whom were you taught French?"
+    ]
+  },
+  {
+    "id": 4581,
+    "serial": "VOICE-0104",
+    "topicSerial": 104,
+    "topic": "Voice",
+    "question": "Passive of “Who taught you English?” is —",
+    "options": [
+      "By whom you were taught English?",
+      "By whom English was to taught you?",
+      "English was taught to you by whom?",
+      "By whom were you taught English?"
+    ]
+  },
+  {
+    "id": 4582,
+    "serial": "VOICE-0105",
+    "topicSerial": 105,
+    "topic": "Voice",
+    "question": "Passive of ‘Who gave you this pen’ is –",
+    "options": [
+      "By whom were you got this pen",
+      "By whom were you given this pen",
+      "By whom have you been given this pen",
+      "By whom was you given this pen"
+    ]
+  },
+  {
+    "id": 4583,
+    "serial": "VOICE-0106",
+    "topicSerial": 106,
+    "topic": "Voice",
+    "question": "Passive form of “Who will do the work?’ is - [24th BCS, KU 05-06, BRUR (D) 14-15, RU (C) 16-17, JnU (C) 16-17, MBSTU (D) 16-17]",
+    "options": [
+      "Who will done the work?",
+      "Who will be done the work?",
+      "By whom will the work be done?",
+      "By whom the work will be done?"
+    ]
+  },
+  {
+    "id": 4584,
+    "serial": "VOICE-0107",
+    "topicSerial": 107,
+    "topic": "Voice",
+    "question": "The correct passive form of “Who has written Hamlet?” is -",
+    "options": [
+      "Hamlet has written by whom?",
+      "by who is Hamlet written?",
+      "Who has Hamlet been written by?",
+      "by whom Hamlet is written?"
+    ]
+  },
+  {
+    "id": 4585,
+    "serial": "VOICE-0108",
+    "topicSerial": 108,
+    "topic": "Voice",
+    "question": "Who is calling me? (Passive)",
+    "options": [
+      "By whom am I called?",
+      "By whom I am called?",
+      "By whom I was called?",
+      "By whom am I being called?"
+    ]
+  },
+  {
+    "id": 4586,
+    "serial": "VOICE-0109",
+    "topicSerial": 109,
+    "topic": "Voice",
+    "question": "The correct passive form of ‘Who killed the bird’ is—",
+    "options": [
+      "Who was killed by the bird?",
+      "Who was killed the bird?",
+      "Whom was killed by the bird?",
+      "By whom was the bird killed?"
+    ]
+  },
+  {
+    "id": 4587,
+    "serial": "VOICE-0110",
+    "topicSerial": 110,
+    "topic": "Voice",
+    "question": "Whom do you want? (Passive form)",
+    "options": [
+      "Whom is wanted by you?",
+      "Who is wanted by you?",
+      "By whom are you wanted?",
+      "By whom you are wanted?"
+    ]
+  },
+  {
+    "id": 4588,
+    "serial": "VOICE-0111",
+    "topicSerial": 111,
+    "topic": "Voice",
+    "question": "The passive form of ‘Whom does he love’? is",
+    "options": [
+      "Who is loved by him?",
+      "Who was loved by him?",
+      "Who had he loved?",
+      "Who loves him?"
+    ]
+  },
+  {
+    "id": 4589,
+    "serial": "VOICE-0112",
+    "topicSerial": 112,
+    "topic": "Voice",
+    "question": "'Whom did she accuse?’ Choose the right passive voice.",
+    "options": [
+      "Who was accused by her?",
+      "Who had been accused by her?",
+      "Who was being accused by her?",
+      "Who has been accused by her?"
+    ]
+  },
+  {
+    "id": 4590,
+    "serial": "VOICE-0113",
+    "topicSerial": 113,
+    "topic": "Voice",
+    "question": "The best passive form of the sentence “What do you want?”",
+    "options": [
+      "what was wanting by you?",
+      "What is wanted by you?",
+      "what was wanted by you?",
+      "what is wanting by you?"
+    ]
+  },
+  {
+    "id": 4591,
+    "serial": "VOICE-0114",
+    "topicSerial": 114,
+    "topic": "Voice",
+    "question": "The correct passive form of ‘What made the noise?’ is-",
+    "options": [
+      "By what was the noise made?",
+      "By what the noise was made?",
+      "What was made the noise?",
+      "What was the noise made?"
+    ]
+  },
+  {
+    "id": 4592,
+    "serial": "VOICE-0115",
+    "topicSerial": 115,
+    "topic": "Voice",
+    "question": "Change the voice-‘Where did you see him?’",
+    "options": [
+      "Where did he seen by you?",
+      "Where was he see by you?",
+      "Where was seen by you?",
+      "Where was he seen by you?"
+    ]
+  },
+  {
+    "id": 4593,
+    "serial": "VOICE-0116",
+    "topicSerial": 116,
+    "topic": "Voice",
+    "question": "How can you do this? বাক্যটির Passive form হবে-",
+    "options": [
+      "How this can be done by you?",
+      "How could this be done by you?",
+      "How can this be done by you?",
+      "How this could be done by you?"
+    ]
+  },
+  {
+    "id": 4594,
+    "serial": "VOICE-0117",
+    "topicSerial": 117,
+    "topic": "Voice",
+    "question": "Choose the correct passive form: “Why did your brother write such a letter?”",
+    "options": [
+      "Why was such a letter written by your brother?",
+      "Why such a letter was written by your brother?",
+      "Why such a letter was written by your brother",
+      "Why was such a letter been written by your brother?"
+    ]
+  },
+  {
+    "id": 4595,
+    "serial": "VOICE-0118",
+    "topicSerial": 118,
+    "topic": "Voice",
+    "question": "What is the passive form of ‘When did he finish the work?’",
+    "options": [
+      "When the work was finished by him?",
+      "When did the work finished by him?",
+      "When was the work to be finished by him?",
+      "When was the work finished by him?"
+    ]
+  },
+  {
+    "id": 4596,
+    "serial": "VOICE-0119",
+    "topicSerial": 119,
+    "topic": "Voice",
+    "question": "The passive form of the sentence “I saw him playing football” is-",
+    "options": [
+      "Football was played and seen by him",
+      "He was seen playing football by me",
+      "Football was being played and seen by him",
+      "Football was seen played by me and him"
+    ]
+  },
+  {
+    "id": 4597,
+    "serial": "VOICE-0120",
+    "topicSerial": 120,
+    "topic": "Voice",
+    "question": "Choose the active voice of ‘He was seen by me carrying a basket.’",
+    "options": [
+      "I see him carrying a basket",
+      "I had seen him carrying a basket",
+      "I saw him carrying a basket",
+      "He saw me carrying a basket"
+    ]
+  },
+  {
+    "id": 4598,
+    "serial": "VOICE-0121",
+    "topicSerial": 121,
+    "topic": "Voice",
+    "question": "The passive form of the sentence “You made him cook rice” is-",
+    "options": [
+      "He was made to cook rice",
+      "He was made cook rice",
+      "He is made to cook rice",
+      "He had made to cook rice"
+    ]
+  },
+  {
+    "id": 4599,
+    "serial": "VOICE-0122",
+    "topicSerial": 122,
+    "topic": "Voice",
+    "question": "‘He heard her sing,’ The passive voice of the sentence is",
+    "options": [
+      "She was heard to sing by him",
+      "She was heard sing by him",
+      "She was heard to sing",
+      "She was heard to be sung,"
+    ]
+  },
+  {
+    "id": 4600,
+    "serial": "VOICE-0123",
+    "topicSerial": 123,
+    "topic": "Voice",
+    "question": "The passive form of the sentence ‘I saw him go.",
+    "options": [
+      "He is seen to go by me",
+      "He was seen to go by me",
+      "He is being go by me",
+      "He has seen to go by me"
+    ]
+  },
+  {
+    "id": 4601,
+    "serial": "VOICE-0124",
+    "topicSerial": 124,
+    "topic": "Voice",
+    "question": "Choose the right passive form of \"They made him tell them everything.\"",
+    "options": [
+      "He was made by them to tell them everything",
+      "He was made to tell them everything",
+      "He was made by them to tell everything to them",
+      "Everything was made to be told them by him"
+    ]
+  },
+  {
+    "id": 4602,
+    "serial": "VOICE-0125",
+    "topicSerial": 125,
+    "topic": "Voice",
+    "question": "Which one of the following sentences is correct?",
+    "options": [
+      "He was let go",
+      "He was let to go",
+      "He was let going",
+      "He was letting go"
+    ]
+  },
+  {
+    "id": 4603,
+    "serial": "VOICE-0126",
+    "topicSerial": 126,
+    "topic": "Voice",
+    "question": "‘He helped me do it’. The passive voice of the sentence is-:",
+    "options": [
+      "It was done by him to help me",
+      "I was helped by him to do it",
+      "It was helped me by him to do it",
+      "I was helped by him do it"
+    ]
+  },
+  {
+    "id": 4604,
+    "serial": "VOICE-0127",
+    "topicSerial": 127,
+    "topic": "Voice",
+    "question": "The passive voice of ‘I found it easy to do.’ is –",
+    "options": [
+      "It was found easy to do by me",
+      "It was found easy to be done by me",
+      "It was easy found to be done by me",
+      "None of these"
+    ]
+  },
+  {
+    "id": 4605,
+    "serial": "VOICE-0128",
+    "topicSerial": 128,
+    "topic": "Voice",
+    "question": "They elected him chairman. Its passive form is:",
+    "options": [
+      "He was elected chairman (by them)",
+      "Chairman was elected by them",
+      "Chairman was elected him by them",
+      "By them was he elected chairman"
+    ]
+  },
+  {
+    "id": 4606,
+    "serial": "VOICE-0129",
+    "topicSerial": 129,
+    "topic": "Voice",
+    "question": "‘He is thought to be a teacher’ বাক্যটির সঠিক পরিবর্তিত voice হবে-",
+    "options": [
+      "We thought him to be a teacher",
+      "We think him to be a teacher",
+      "We think him a teacher",
+      "We thought him a teacher"
+    ]
+  },
+  {
+    "id": 4607,
+    "serial": "VOICE-0130",
+    "topicSerial": 130,
+    "topic": "Voice",
+    "question": "Choose the correct active form ‘He is thought to be a poet by them’",
+    "options": [
+      "They thought him to be poet",
+      "They think him to be a poet.",
+      "They think to him be a poet",
+      "They think him be a poet"
+    ]
+  },
+  {
+    "id": 4608,
+    "serial": "VOICE-0131",
+    "topicSerial": 131,
+    "topic": "Voice",
+    "question": "Choose the correct passive form of the sentence: Iron feels hard.",
+    "options": [
+      "Iron is hard by it is felt",
+      "Iron is hard when it is felt",
+      "Hard feels by Iron",
+      "Iron was hard"
+    ]
+  },
+  {
+    "id": 4609,
+    "serial": "VOICE-0132",
+    "topicSerial": 132,
+    "topic": "Voice",
+    "question": "The correct passive voice of ‘The pill tastes bitter’ is — [RU (E) 14-15]",
+    "options": [
+      "The pill is bitter when it is tasted",
+      "The pill is bitter when it was tasted",
+      "The pill is bitter when it tasted",
+      "The pill is bitter when it tastes"
+    ]
+  },
+  {
+    "id": 4610,
+    "serial": "VOICE-0133",
+    "topicSerial": 133,
+    "topic": "Voice",
+    "question": "Honey tastes sweet. What is the passive form of the sentence?",
+    "options": [
+      "Honey is tasted sweet",
+      "Honey is sweet when it is tasted",
+      "It is sweet when honey is tasted",
+      "Honey is sweet to taste"
+    ]
+  },
+  {
+    "id": 4611,
+    "serial": "VOICE-0134",
+    "topicSerial": 134,
+    "topic": "Voice",
+    "question": "The passive form of ‘Rice sells cheap’ is —",
+    "options": [
+      "Rice is cheap when it is sold",
+      "Rice is sold cheap",
+      "Rice is being sold cheap",
+      "Rice is cheap when it is selling"
+    ]
+  },
+  {
+    "id": 4612,
+    "serial": "VOICE-0135",
+    "topicSerial": 135,
+    "topic": "Voice",
+    "question": "Find the correct passive voice of the sentence ‘Roses smell sweet’",
+    "options": [
+      "Roses are sweet smelling which someone smells",
+      "Roses are sweet when smelt",
+      "Roses are sweet when we smell",
+      "Roses are smelling sweet"
+    ]
+  },
+  {
+    "id": 4613,
+    "serial": "VOICE-0136",
+    "topicSerial": 136,
+    "topic": "Voice",
+    "question": "The house is building. The passive form is—",
+    "options": [
+      "A house is being built by us",
+      "The masons are building the house,",
+      "It is the house which is being built",
+      "The house is being built"
+    ]
+  },
+  {
+    "id": 4614,
+    "serial": "VOICE-0137",
+    "topicSerial": 137,
+    "topic": "Voice",
+    "question": "‘It is time to shut up the shop.’ The Passive form is-",
+    "options": [
+      "It is time for the shop to be shut up",
+      "It is time to be shut up the shop",
+      "It is time to shut the shop up",
+      "It is time the shop be shut up"
+    ]
+  },
+  {
+    "id": 4615,
+    "serial": "VOICE-0138",
+    "topicSerial": 138,
+    "topic": "Voice",
+    "question": "‘There are lots of things to do’ The passive form of the sentence above is-",
+    "options": [
+      "There are lots of things to done",
+      "There are lots of things to be doing",
+      "There are lots of things to be done",
+      "None of them"
+    ]
+  },
+  {
+    "id": 4616,
+    "serial": "VOICE-0139",
+    "topicSerial": 139,
+    "topic": "Voice",
+    "question": "What is the active voice of “It is known to me how it was done by him.",
+    "options": [
+      "I know how he has done",
+      "I knew how he has done",
+      "I knew how he did it",
+      "I know how he did it"
+    ]
+  },
+  {
+    "id": 4617,
+    "serial": "VOICE-0140",
+    "topicSerial": 140,
+    "topic": "Voice",
+    "question": "The passive form of the sentence \"Do it as I say\" is",
+    "options": [
+      "Let it be done as is said by me",
+      "Let it be done as I say",
+      "It should be done as I say",
+      "Be it done as it is said"
+    ]
+  },
+  {
+    "id": 4618,
+    "serial": "VOICE-0141",
+    "topicSerial": 141,
+    "topic": "Voice",
+    "question": "Which is the correct passive form of “Lord knew what they cost”",
+    "options": [
+      "What they cost is known to Lord",
+      "What they were cost was known to Lord",
+      "What they are cost was known to Lord",
+      "What they cost was known to Lord"
+    ]
+  },
+  {
+    "id": 4619,
+    "serial": "VOICE-0142",
+    "topicSerial": 142,
+    "topic": "Voice",
+    "question": "‘I know that he did the work.’ বাক্যটির সঠিক পরিবর্তিত voice হবে-:",
+    "options": [
+      "It was known to me that the work was done by him",
+      "It is known to me that the work was done by him",
+      "It is known to me that the work has been done by him",
+      "It was known to me that the work had been done by him"
+    ]
+  },
+  {
+    "id": 4620,
+    "serial": "VOICE-0143",
+    "topicSerial": 143,
+    "topic": "Voice",
+    "question": "Which one is the correct passive form? [শ্রম অধিদপ্তরের জনসংখ্যা ও পরিবার কল্যাণ কর্মকর্তা-০৯,",
+    "options": [
+      "Two criminals were punished and one released",
+      "Two criminals were punished and one was released",
+      "Two criminals were punished when one released",
+      "Two criminals were punished while one was released"
+    ]
+  },
+  {
+    "id": 4621,
+    "serial": "VOICE-0144",
+    "topicSerial": 144,
+    "topic": "Voice",
+    "question": "The passive form of 'People know that the earth is round’ is —",
+    "options": [
+      "It is known that the earth is round",
+      "It was known that the earth is round",
+      "It was known that the earth was round",
+      "It is knew that the earth is round"
+    ]
+  },
+  {
+    "id": 4622,
+    "serial": "VOICE-0145",
+    "topicSerial": 145,
+    "topic": "Voice",
+    "question": "I cannot depend on what you say. Passive from of the sentence-",
+    "options": [
+      "What you say cannot be depended by me",
+      "What is said by you cannot be depended on by me",
+      "I cannot depend on what is said by you",
+      "What is said cannot depended on by me"
+    ]
+  },
+  {
+    "id": 4623,
+    "serial": "VOICE-0146",
+    "topicSerial": 146,
+    "topic": "Voice",
+    "question": "Change the voice of \"One should Keep one’s promise\". [জনসংখ্যা ও পরিবার কল্যাণ কর্মকর্তা-০৯,",
+    "options": [
+      "One’s promise should be kept",
+      "A promise should be kept",
+      "One’s promise should be kept by one",
+      "Promise should be kept"
+    ]
+  },
+  {
+    "id": 4624,
+    "serial": "VOICE-0147",
+    "topicSerial": 147,
+    "topic": "Voice",
+    "question": "The passive voice of ‘One should take care of one’s health.’",
+    "options": [
+      "One’s health should be taken care of",
+      "One’s health should be taken care of by one",
+      "Health should be taken care of",
+      "Health should be taken care"
+    ]
+  },
+  {
+    "id": 4625,
+    "serial": "VOICE-0148",
+    "topicSerial": 148,
+    "topic": "Voice",
+    "question": "Find the passive voice: Somebody should have called the president this morning.",
+    "options": [
+      "The president should have been called this morning",
+      "The president could have been called this morning",
+      "The president might have been called this morning",
+      "The president could be called this morning"
+    ]
+  },
+  {
+    "id": 4626,
+    "serial": "VOICE-0149",
+    "topicSerial": 149,
+    "topic": "Voice",
+    "question": "The correct active voice of “That house has not been lived in for years’ is -",
+    "options": [
+      "No one has been living in that house for years",
+      "No one ever lived in that house for years",
+      "Nobody has for years lived in that house",
+      "Nobody had been living in that house for years"
+    ]
+  },
+  {
+    "id": 4627,
+    "serial": "VOICE-0150",
+    "topicSerial": 150,
+    "topic": "Voice",
+    "question": "Change the voice of “Nobody knows him here.’",
+    "options": [
+      "He is known by nobody here",
+      "Nobody known him here,",
+      "He is not known here",
+      "He is not known to nobody here,"
+    ]
+  },
+  {
+    "id": 4628,
+    "serial": "VOICE-0151",
+    "topicSerial": 151,
+    "topic": "Voice",
+    "question": "Which one is the active voice of ‘He is not known here’?",
+    "options": [
+      "He is known here",
+      "Nobody knows him here",
+      "Everybody knows him here",
+      "Somebody knows him here"
+    ]
+  },
+  {
+    "id": 4629,
+    "serial": "VOICE-0152",
+    "topicSerial": 152,
+    "topic": "Voice",
+    "question": "People always remember the patriots. Which one is correct passive. ——— [15th BCS, RU 09-10, KU (BBA) 13-14, JSTU (A) 14-15, JU (C8) 15-16, KU (S) 16-17]",
+    "options": [
+      "The patriot will always remembered by people",
+      "The patriots are always being remembered",
+      "People are always remembered by the patriots",
+      "The patriots are always remembered"
+    ]
+  },
+  {
+    "id": 4630,
+    "serial": "VOICE-0153",
+    "topicSerial": 153,
+    "topic": "Voice",
+    "question": "The passive form of “The people in Asia mainly eat rice” is —",
+    "options": [
+      "Rice is mainly eaten in Asia",
+      "Rice is mainly eaten by Asia",
+      "Rice is manly eaten in Asia",
+      "Asia is mainly eaten by rice,"
+    ]
+  },
+  {
+    "id": 4631,
+    "serial": "VOICE-0154",
+    "topicSerial": 154,
+    "topic": "Voice",
+    "question": "‘The hut was burnt to ashes.’ The active voice of the sentence is-",
+    "options": [
+      "Ashes were burnt by the hut",
+      "Fire burned the hut to ashes",
+      "Fire burnt the hut to ashes",
+      "Fire turned the hut to ashes"
+    ]
+  },
+  {
+    "id": 4632,
+    "serial": "VOICE-0155",
+    "topicSerial": 155,
+    "topic": "Voice",
+    "question": "Rome was not built in a day. (Active)",
+    "options": [
+      "The Romans did not build Rome in a day",
+      "People were not build Rome in a day",
+      "The Romans were not build Rome in a day",
+      "A day was not built by Rome"
+    ]
+  },
+  {
+    "id": 4633,
+    "serial": "VOICE-0156",
+    "topicSerial": 156,
+    "topic": "Voice",
+    "question": "shall be obliged to go. (Change the voice.)",
+    "options": [
+      "Circumstances will oblige me to go",
+      "I will be my obligation to go",
+      "It will oblige me to go",
+      "Obligation will make me go"
+    ]
+  },
+  {
+    "id": 4634,
+    "serial": "VOICE-0157",
+    "topicSerial": 157,
+    "topic": "Voice",
+    "question": "He wants me to do the work. Which is the correct passive form?",
+    "options": [
+      "The work is wanted by him to do",
+      "I am wanted to do the work by him",
+      "He wants the work to be done by me",
+      "I am to do the work is waned by him"
+    ]
+  },
+  {
+    "id": 4635,
+    "serial": "VOICE-0158",
+    "topicSerial": 158,
+    "topic": "Voice",
+    "question": "Choose the active form of the sentence 'It was decided by him to sell the house’.",
+    "options": [
+      "He decided to sell the house",
+      "He has decided to sell the house",
+      "It was decided to sell the house",
+      "He decided it to sell the house"
+    ]
+  },
+  {
+    "id": 4636,
+    "serial": "VOICE-0159",
+    "topicSerial": 159,
+    "topic": "Voice",
+    "question": "He decided to sell the house. The best passive will be-",
+    "options": [
+      "It was decided by him to sell the house",
+      "He decided that the house shall be sold,",
+      "He decided that the house is sold",
+      "He decided that the house is selling"
+    ]
+  },
+  {
+    "id": 4637,
+    "serial": "VOICE-0160",
+    "topicSerial": 160,
+    "topic": "Voice",
+    "question": "He decided to leave the job. Which one is the correct passive?",
+    "options": [
+      "The job was decided to be left him",
+      "He decided the job to be left",
+      "He decided the job should be left",
+      "The job should be left was decided by him"
+    ]
+  },
+  {
+    "id": 4638,
+    "serial": "VOICE-0161",
+    "topicSerial": 161,
+    "topic": "Voice",
+    "question": "He decided to sell the house. (Make it passive)",
+    "options": [
+      "He told that the house is sold",
+      "He wanted that the house should be sold",
+      "He decided that the house may be sold by him",
+      "He decided that the house should be sold"
+    ]
+  },
+  {
+    "id": 4639,
+    "serial": "VOICE-0162",
+    "topicSerial": 162,
+    "topic": "Voice",
+    "question": "He suggested that smoking should be given up.",
+    "options": [
+      "He suggested giving up smoking",
+      "He has suggested giving up smoking",
+      "He had suggested giving up smoking",
+      "None of these"
+    ]
+  },
+  {
+    "id": 4640,
+    "serial": "VOICE-0163",
+    "topicSerial": 163,
+    "topic": "Voice",
+    "question": "Father advised giving up bad habits. (Identify the correct passive form)",
+    "options": [
+      "Bad habits are advised to give up by father",
+      "Father advised that bad habits should be given up",
+      "Bad habits should be given up by father",
+      "Bad habits are advised to be given up by father"
+    ]
+  },
+  {
+    "id": 4641,
+    "serial": "VOICE-0164",
+    "topicSerial": 164,
+    "topic": "Voice",
+    "question": "Identify the correct passive form of — He recommended using bulletproof jacket.",
+    "options": [
+      "He recommended that bulletproof jacket should be used",
+      "Bulletproof jacket should be used recommended",
+      "He recommended for the use of bulletproof jacket",
+      "Use of bulletproof jacket was recommended by him"
+    ]
+  },
+  {
+    "id": 4642,
+    "serial": "VOICE-0165",
+    "topicSerial": 165,
+    "topic": "Voice",
+    "question": "I remember my sister taking me to the museum,",
+    "options": [
+      "I remember I was taken to the museum by my sister,",
+      "I remember being taken to the museum by my sister",
+      "I remember taken to the museum by my sister",
+      "I remember myself being taken to the museum"
+    ]
+  },
+  {
+    "id": 4643,
+    "serial": "VOICE-0166",
+    "topicSerial": 166,
+    "topic": "Voice",
+    "question": "The passive form of ‘I don’t like people telling me what to do’",
+    "options": [
+      "I don’t like being told what to do",
+      "I don’t like people being told what to do",
+      "I don’t like people are told what to do",
+      "People are not liked by me to telling me what to do"
+    ]
+  },
+  {
+    "id": 4644,
+    "serial": "VOICE-0167",
+    "topicSerial": 167,
+    "topic": "Voice",
+    "question": "He is said to be very rich. (Make it active)",
+    "options": [
+      "He said he is very rich",
+      "People say he is very rich",
+      "He said it is very rich",
+      "People say it is very rich"
+    ]
+  },
+  {
+    "id": 4645,
+    "serial": "VOICE-0168",
+    "topicSerial": 168,
+    "topic": "Voice",
+    "question": "Make it passive: ‘They said he is a good candidate’",
+    "options": [
+      "He was said to be a good candidate",
+      "He was considered to be a good candidate",
+      "It was said by them that he is to be a good candidate",
+      "He was believed by them as a good candidate"
+    ]
+  },
+  {
+    "id": 4646,
+    "serial": "VOICE-0169",
+    "topicSerial": 169,
+    "topic": "Voice",
+    "question": "‘He died of fever’ Passive form is —",
+    "options": [
+      "Fever caused his to die",
+      "Fever caused him to death",
+      "He was caused to die of fever",
+      "His death was caused with fever"
+    ]
+  },
+  {
+    "id": 4647,
+    "serial": "VOICE-0170",
+    "topicSerial": 170,
+    "topic": "Voice",
+    "question": "He worked for an hour. (Make it passive)",
+    "options": [
+      "An hour was worked for by him",
+      "He was in the work for an hour",
+      "An hour was passed by him in the work",
+      "An hour was spent by him in working"
+    ]
+  },
+  {
+    "id": 4648,
+    "serial": "VOICE-0171",
+    "topicSerial": 171,
+    "topic": "Voice",
+    "question": "‘I have a cat.’ Make it passive.",
+    "options": [
+      "A cat is being had by me",
+      "A cat is has been had by me",
+      "A cat have been had by me",
+      "A cat is had by me"
+    ]
+  },
+  {
+    "id": 4649,
+    "serial": "VOICE-0172",
+    "topicSerial": 172,
+    "topic": "Voice",
+    "question": "Change the voice: I have a red cat.",
+    "options": [
+      "A red cat is possessed by me",
+      "A red cat has been had by me",
+      "A red cat belongs to me by me",
+      "A red cat is to be had by me"
+    ]
+  },
+  {
+    "id": 4650,
+    "serial": "VOICE-0173",
+    "topicSerial": 173,
+    "topic": "Voice",
+    "question": "The passive form of the sentence ‘I am sorry to disturb you’ —",
+    "options": [
+      "I am sorry to be disturbed by you",
+      "You are sorry to be disturbed by me",
+      "I am sorry to have disturbed you",
+      "I am disturbed by your sorrow"
+    ]
+  },
+  {
+    "id": 4651,
+    "serial": "VOICE-0174",
+    "topicSerial": 174,
+    "topic": "Voice",
+    "question": "Change the voice: 'Let us go, you and I'",
+    "options": [
+      "Let you and I be gone",
+      "Let’s you and I are gone",
+      "You and I should go now",
+      "Let’s go then, should we?"
+    ]
+  },
+  {
+    "id": 4652,
+    "serial": "VOICE-0175",
+    "topicSerial": 175,
+    "topic": "Voice",
+    "question": "When should we use the passive sentence?",
+    "options": [
+      "When the doer is less important",
+      "When the doer is more important",
+      "When the subject is very short",
+      "When we use an informal style"
+    ]
+  },
+  {
+    "id": 4653,
+    "serial": "VOICE-0176",
+    "topicSerial": 176,
+    "topic": "Voice",
+    "question": "The active form of the sentence ‘That house was built ten years ago.’ is",
+    "options": [
+      "Someone built the house ten years ago",
+      "We had built the house ten years ago",
+      "Somebody had built the house ten years ago",
+      "They built the house ten years ago"
+    ]
+  },
+  {
+    "id": 4654,
+    "serial": "VOICE-0177",
+    "topicSerial": 177,
+    "topic": "Voice",
+    "question": "The correct passive form of the sentence “I saw him fall from the tree” is-",
+    "options": [
+      "He was seen by me to fall from the tree",
+      "The tree was seen to fall by me",
+      "He was seen to fall from the tree by me",
+      "He was seen falling from the tree by me"
+    ]
+  },
+  {
+    "id": 4655,
+    "serial": "VOICE-0178",
+    "topicSerial": 178,
+    "topic": "Voice",
+    "question": "I saw him play. (Passive)",
+    "options": [
+      "He was seen by me play",
+      "Play was seen him by me",
+      "He was seen playing by me",
+      "He was seen to play by me"
+    ]
+  },
+  {
+    "id": 4656,
+    "serial": "VOICE-0179",
+    "topicSerial": 179,
+    "topic": "Voice",
+    "question": "What is the correct passive form of ‘I saw him go to the garden?",
+    "options": [
+      "He was seen go to the garden",
+      "He was seen to go to the garden",
+      "He went to the garden was seen",
+      "He was been seen to go to the garden"
+    ]
+  },
+  {
+    "id": 4657,
+    "serial": "VOICE-0180",
+    "topicSerial": 180,
+    "topic": "Voice",
+    "question": "What is the correct active voice of the sentence: Why is a noise made?",
+    "options": [
+      "Why do they make a noise?",
+      "Why has a noise made?",
+      "Why is made a noise them?",
+      "Why they are making a noise?"
+    ]
+  },
+  {
+    "id": 4658,
+    "serial": "VOICE-0181",
+    "topicSerial": 181,
+    "topic": "Voice",
+    "question": "Passive form of ‘Who spoke it’? - স্বাস্থ্য মন্ত্রণালয়ের অফিস সহকারী কাম কম্পিউটার অপারেটর-১৯]",
+    "options": [
+      "It was spoken by whom?",
+      "By whom was it spoken?",
+      "By whom it has spoken?",
+      "By whom it was spoken?"
+    ]
+  },
+  {
+    "id": 4659,
+    "serial": "VOICE-0182",
+    "topicSerial": 182,
+    "topic": "Voice",
+    "question": "The un fed should be fed. (Active) _",
+    "options": [
+      "Feed the unfed",
+      "We should feed the unfed",
+      "Please feed the unfed",
+      "They should be feeding the unfed"
+    ]
+  },
+  {
+    "id": 4660,
+    "serial": "VOICE-0183",
+    "topicSerial": 183,
+    "topic": "Voice",
+    "question": "Change the voice “One should read only what one likes.”",
+    "options": [
+      "What one likes should be read only",
+      "What one likes should read only",
+      "What one likes should have read only",
+      "None of the the above"
+    ]
+  },
+  {
+    "id": 4661,
+    "serial": "VOICE-0184",
+    "topicSerial": 184,
+    "topic": "Voice",
+    "question": "Choose the passive structure ‘His comment surprised me’.",
+    "options": [
+      "I was surprised by his comment",
+      "I was surprised at his comment",
+      "I was surprised for his comment",
+      "I was surprised to his comment"
+    ]
+  },
+  {
+    "id": 4662,
+    "serial": "VOICE-0185",
+    "topicSerial": 185,
+    "topic": "Voice",
+    "question": "Choose the appropriate passive form of the sentence: Salina was stitching a pant.",
+    "options": [
+      "A pant was being stitch by Salina",
+      "A pant has been made by Salina",
+      "A pant was stitched by Salina",
+      "A pant was being stitched by Salina"
+    ]
+  },
+  {
+    "id": 4663,
+    "serial": "VOICE-0186",
+    "topicSerial": 186,
+    "topic": "Voice",
+    "question": "‘Nobody believes a liar.’ The correct passive voice form of the above sentence is:",
+    "options": [
+      "A liar is never believed by anyone",
+      "A liar should not be believed by anybody",
+      "A liar is not believed by anybody",
+      "A liar is believed by nobody"
+    ]
+  },
+  {
+    "id": 4664,
+    "serial": "VOICE-0187",
+    "topicSerial": 187,
+    "topic": "Voice",
+    "question": "The passive form of the sentence “His sudden death shocked me’ is-",
+    "options": [
+      "I was shocked by his sudden death",
+      "I was shocked to his sudden death",
+      "I was shocked to know his sudden death",
+      "I was shocked at his sudden death"
+    ]
+  },
+  {
+    "id": 4665,
+    "serial": "VOICE-0188",
+    "topicSerial": 188,
+    "topic": "Voice",
+    "question": "Change into active form: ‘I was surprised to see that he had been beaten black and blue.’",
+    "options": [
+      "I was surprised to see that he has been beaten black and blue",
+      "It surprised me to see that he had been beaten black and blue",
+      "It was surprising that he had been beaten black and blue",
+      "That he had been beaten black and blue was surprising"
+    ]
+  },
+  {
+    "id": 4666,
+    "serial": "VOICE-0189",
+    "topicSerial": 189,
+    "topic": "Voice",
+    "question": "‘Do you see the flower?’ Identify the correct passive form of the above sentence.",
+    "options": [
+      "Is the flower was seen by you?",
+      "Is the flower being seen by you?",
+      "Has the flower seen by you?",
+      "Is the flower seen by you?"
+    ]
+  },
+  {
+    "id": 4667,
+    "serial": "VOICE-0190",
+    "topicSerial": 190,
+    "topic": "Voice",
+    "question": "The correct passive form of the sentence: They elected him captain.",
+    "options": [
+      "He is elected captain by them",
+      "He was elected captain by them",
+      "Captain is elected him by them",
+      "He has been elected captain by them"
+    ]
+  },
+  {
+    "id": 4668,
+    "serial": "VOICE-0191",
+    "topicSerial": 191,
+    "topic": "Voice",
+    "question": "The passive form of the sentence ‘I have killed the bird’ is-।",
+    "options": [
+      "The bird has killed by me",
+      "The bird has been killed by me",
+      "The bird have been killed by me",
+      "The bird has been being killed by me"
+    ]
+  },
+  {
+    "id": 4669,
+    "serial": "VOICE-0192",
+    "topicSerial": 192,
+    "topic": "Voice",
+    "question": "‘Please close the door’. The passive form of this sentence is:",
+    "options": [
+      "Let the door be closed",
+      "You are requested to close the door",
+      "The door is to be closed",
+      "I request you to close the door"
+    ]
+  },
+  {
+    "id": 4670,
+    "serial": "VOICE-0193",
+    "topicSerial": 193,
+    "topic": "Voice",
+    "question": "Change the voice, “Please keep quiet”",
+    "options": [
+      "You are requested to keep quiet",
+      "You are requested for keep quiet",
+      "You are asked to keep quiet",
+      "You are told to keep quiet"
+    ]
+  },
+  {
+    "id": 4671,
+    "serial": "VOICE-0194",
+    "topicSerial": 194,
+    "topic": "Voice",
+    "question": "The passive form of ‘Don’t waste your time’ is-",
+    "options": [
+      "Let your time be not wasted",
+      "Let your time not be wasted",
+      "Let your time be wasted",
+      "Let not your time be wasted"
+    ]
+  },
+  {
+    "id": 4672,
+    "serial": "VOICE-0195",
+    "topicSerial": 195,
+    "topic": "Voice",
+    "question": "He was helping me. The correct passive form is:",
+    "options": [
+      "I was helped by him",
+      "I had been helped by him",
+      "I have been helped by him",
+      "I was being helped by him"
+    ]
+  },
+  {
+    "id": 4673,
+    "serial": "VOICE-0196",
+    "topicSerial": 196,
+    "topic": "Voice",
+    "question": "Change into passive: ‘The trainer walked the horse after the race.",
+    "options": [
+      "The horse was walked after the race by the trainer",
+      "After the race, the horse walked by the trainer",
+      "The trainer walked the horse by the race",
+      "The horse was walked the trainer after the race"
+    ]
+  },
+  {
+    "id": 4674,
+    "serial": "VOICE-0197",
+    "topicSerial": 197,
+    "topic": "Voice",
+    "question": "The correct passive form of the sentence “We don’t respect dishonest people’ is-",
+    "options": [
+      "We are not respected by dishonest people",
+      "Dishonest people are not of our liking",
+      "Dishonest people are not respected by us",
+      "Dishonest people are not like us"
+    ]
+  },
+  {
+    "id": 4675,
+    "serial": "VOICE-0198",
+    "topicSerial": 198,
+    "topic": "Voice",
+    "question": "Let me do the sum. Passive of it is - [JU (E) 14-15]",
+    "options": [
+      "Let the sum is to be done by me",
+      "Let the sum done by me",
+      "Let the sum being done by me",
+      "Let the sum be done by me"
+    ]
+  },
+  {
+    "id": 4676,
+    "serial": "VOICE-0199",
+    "topicSerial": 199,
+    "topic": "Voice",
+    "question": "Identify the right passive voice of ‘It is impossible to do this’.",
+    "options": [
+      "Doing this is impossible",
+      "This is impossible to be done",
+      "This is must be done",
+      "This can’t be done"
+    ]
+  },
+  {
+    "id": 4677,
+    "serial": "VOICE-0200",
+    "topicSerial": 200,
+    "topic": "Voice",
+    "question": "“It cannot be done.” The active voice form is-",
+    "options": [
+      "No one can do it",
+      "We cannot do it",
+      "It is impossible to do it",
+      "Most people cannot do 11"
+    ]
+  },
+  {
+    "id": 4678,
+    "serial": "VOICE-0201",
+    "topicSerial": 201,
+    "topic": "Voice",
+    "question": "What cannot be cured must be endured, (Active)",
+    "options": [
+      "We must be endured what we cannot cure",
+      "We cannot cure what must endure",
+      "Must be endure can cure",
+      "We must endure what we cannot cure"
+    ]
+  },
+  {
+    "id": 4679,
+    "serial": "VOICE-0202",
+    "topicSerial": 202,
+    "topic": "Voice",
+    "question": "I helped her solve the problem. (Passive)",
+    "options": [
+      "She was helped to solve the problem",
+      "The problem was solved by me",
+      "Her problem was solved by me",
+      "She was helped to solve the problem by me"
+    ]
+  },
+  {
+    "id": 4680,
+    "serial": "VOICE-0203",
+    "topicSerial": 203,
+    "topic": "Voice",
+    "question": "The passive form of the sentence “He saw me do it?’ is-",
+    "options": [
+      "I was seen do it by him",
+      "I was seen to do it by him",
+      "I was seen doing it by him",
+      "I was seen to doing it by him"
+    ]
+  },
+  {
+    "id": 4681,
+    "serial": "VOICE-0204",
+    "topicSerial": 204,
+    "topic": "Voice",
+    "question": "‘Never tell a lie’ The passive form of this sentence is",
+    "options": [
+      "Let never a lie be told",
+      "Let not a lie never be told",
+      "Let a lie never be told",
+      "Let lie never be told"
+    ]
+  },
+  {
+    "id": 4682,
+    "serial": "VOICE-0205",
+    "topicSerial": 205,
+    "topic": "Voice",
+    "question": "‘Never tell a lie.’ বাক্যটির Passive form হবে-",
+    "options": [
+      "Let not a lie ever be told",
+      "Let a lie never be told",
+      "Let a lie not ever be told",
+      "Let never be told a lie"
+    ]
+  },
+  {
+    "id": 4683,
+    "serial": "VOICE-0206",
+    "topicSerial": 206,
+    "topic": "Voice",
+    "question": "‘Do you know him?’ বাক্যটির passive form হবে-.",
+    "options": [
+      "Is he known by you?",
+      "Is he known to you?",
+      "Does he known by you?",
+      "Is he known with you?"
+    ]
+  },
+  {
+    "id": 4684,
+    "serial": "VOICE-0207",
+    "topicSerial": 207,
+    "topic": "Voice",
+    "question": "Do you find your payment too little? (Passive)",
+    "options": [
+      "Is your payment found too little to you?",
+      "Are your payment found too little to you?",
+      "Are your payment found too little by you?",
+      "Is your payment found too little by you?"
+    ]
+  },
+  {
+    "id": 4685,
+    "serial": "VOICE-0208",
+    "topicSerial": 208,
+    "topic": "Voice",
+    "question": "The passive form of the sentence, ‘Some children are helping the wounded man’.",
+    "options": [
+      "The wounded man was helped by some children",
+      "The wounded man was helping by some children",
+      "The wounded man was to be helped by some children",
+      "The wounded man is being helped by some children"
+    ]
+  },
+  {
+    "id": 4686,
+    "serial": "VOICE-0209",
+    "topicSerial": 209,
+    "topic": "Voice",
+    "question": "He is going to give me a prize. (Make it passive)",
+    "options": [
+      "I am going to give a prize by him",
+      "I am gone to give a prize by him",
+      "I was going to be given a prize by him",
+      "I am going to be given a prize by him"
+    ]
+  },
+  {
+    "id": 4687,
+    "serial": "VOICE-0210",
+    "topicSerial": 210,
+    "topic": "Voice",
+    "question": "What is the active voice of ‘The gate was opened by the peon.’?",
+    "options": [
+      "The peon opened the gate",
+      "The peon had opened the gate",
+      "The peon has opened the gate",
+      "The peon opens the gate"
+    ]
+  },
+  {
+    "id": 4688,
+    "serial": "VOICE-0211",
+    "topicSerial": 211,
+    "topic": "Voice",
+    "question": "The correct passive form of the sentence “they laugh at us” is-",
+    "options": [
+      "We are laugh at them",
+      "We are laughed at with them",
+      "We are laughed by them",
+      "We are laughed at by them"
+    ]
+  },
+  {
+    "id": 4689,
+    "serial": "VOICE-0212",
+    "topicSerial": 212,
+    "topic": "Voice",
+    "question": "The correct passive of ‘Sheila was writing a letter.’ is —",
+    "options": [
+      "A letter was writing by Sheila",
+      "A letter was being written by Sheila",
+      "A letter was being writing by Sheila",
+      "A letter was been written by Sheila"
+    ]
+  },
+  {
+    "id": 4690,
+    "serial": "VOICE-0213",
+    "topicSerial": 213,
+    "topic": "Voice",
+    "question": "\"He taught me to read Arabic' বাক্যটির passive form হবে-",
+    "options": [
+      "I was taught by him to read Arabic",
+      "I have been taught by him to read Arabic",
+      "I had been taught by him to read Arabic",
+      "I was being taught to read Arabic"
+    ]
+  },
+  {
+    "id": 4691,
+    "serial": "VOICE-0214",
+    "topicSerial": 214,
+    "topic": "Voice",
+    "question": "What is the passive form of 'He made me drive his car’?",
+    "options": [
+      "I was made drive his car by him",
+      "I was made to drive his car by him",
+      "I was made driven his car by him",
+      "I am made to drive his car by him"
+    ]
+  },
+  {
+    "id": 4692,
+    "serial": "VOICE-0215",
+    "topicSerial": 215,
+    "topic": "Voice",
+    "question": "The passive voice of \"Who has broken the glass?\"",
+    "options": [
+      "Who was broken the glass?",
+      "By whom was the glass broken?",
+      "By whom has the glass broken?",
+      "By whom has the glass been broken?"
+    ]
+  },
+  {
+    "id": 4693,
+    "serial": "VOICE-0216",
+    "topicSerial": 216,
+    "topic": "Voice",
+    "question": "The passive form of the sentence ‘Do not laugh at the poor’ is—",
+    "options": [
+      "Let the poor be not laughed at",
+      "Let not the poor be laughed at",
+      "Let the poor be not laugh at",
+      "Let not the poor be laugh at"
+    ]
+  },
+  {
+    "id": 4694,
+    "serial": "VOICE-0217",
+    "topicSerial": 217,
+    "topic": "Voice",
+    "question": "The passive voice of the sentence 'We made her recite a poem’",
+    "options": [
+      "a poem was made recite by her",
+      "she was made to recite a poem",
+      "she was made recited a poem",
+      "a poem was made to be recited"
+    ]
+  },
+  {
+    "id": 4695,
+    "serial": "VOICE-0218",
+    "topicSerial": 218,
+    "topic": "Voice",
+    "question": "Did the boy catch the bird? The best passive form is-",
+    "options": [
+      "Was the bird caught by the boy?",
+      "Was the bird being caught by the boy?",
+      "Is the bird caught by the boy?",
+      "Has the bird been caught by the boy?"
+    ]
+  },
+  {
+    "id": 4696,
+    "serial": "VOICE-0219",
+    "topicSerial": 219,
+    "topic": "Voice",
+    "question": "Passive form of it is ‘BBC broadcast the news.” is —",
+    "options": [
+      "The news are broadcasted by BBC",
+      "The news are broadcast by BBC",
+      "The news is broadcast by BBC",
+      "The news was broadcast by BBC"
+    ]
+  },
+  {
+    "id": 4697,
+    "serial": "VOICE-0220",
+    "topicSerial": 220,
+    "topic": "Voice",
+    "question": "“Who broke the pencil?” What is the passive form of this sentence?",
+    "options": [
+      "By whom the pencil was broken?",
+      "By whom was the pencil broken?",
+      "The pencil was broken by whom?",
+      "Who was broken the pencil?"
+    ]
+  },
+  {
+    "id": 4698,
+    "serial": "VOICE-0221",
+    "topicSerial": 221,
+    "topic": "Voice",
+    "question": "‘Let the book be read by you' বাক্যের Active form হচ্ছে",
+    "options": [
+      "Read the book",
+      "You are to read the book",
+      "Let the book read by you",
+      "Let the book be reading by you"
+    ]
+  },
+  {
+    "id": 4699,
+    "serial": "VOICE-0222",
+    "topicSerial": 222,
+    "topic": "Voice",
+    "question": "'Who will help you?' বাক্যের সঠিক পরিবর্তিত Voice হবে-",
+    "options": [
+      "By whom will you be helped?",
+      "By whom you will be helped?",
+      "By whom would you be helped?",
+      "By whom will be you helped?"
+    ]
+  },
+  {
+    "id": 4700,
+    "serial": "VOICE-0223",
+    "topicSerial": 223,
+    "topic": "Voice",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The matter was informed in the police",
+      "The matter had been informed of the police",
+      "The police were informed of the matter",
+      "The police was informed of the matter"
+    ]
+  },
+  {
+    "id": 4701,
+    "serial": "VOICE-0224",
+    "topicSerial": 224,
+    "topic": "Voice",
+    "question": "He did not tell the dangerous secret to anybody.",
+    "options": [
+      "The dangerous secret was not told to anybody by him",
+      "The dangerous secret was not told to him by anybody",
+      "The dangerous secret was told not him to anybody",
+      "Anybody was not told about the dangerous secret by him"
+    ]
+  },
+  {
+    "id": 4702,
+    "serial": "VOICE-0225",
+    "topicSerial": 225,
+    "topic": "Voice",
+    "question": "Give the correct passive form: We insist on punctuality in this office.",
+    "options": [
+      "Punctuality is insisted on in this office",
+      "Punctuality be insisted in this office",
+      "Punctuality should be insisted in this office",
+      "Punctuality is to be insisted on in this office"
+    ]
+  },
+  {
+    "id": 4703,
+    "serial": "VOICE-0226",
+    "topicSerial": 226,
+    "topic": "Voice",
+    "question": "Which one is the correct passive?",
+    "options": [
+      "By whom it is painted?",
+      "By whom it is painted with?",
+      "Who was it painted by?",
+      "With whom it is painted by?"
+    ]
+  },
+  {
+    "id": 4704,
+    "serial": "VOICE-0227",
+    "topicSerial": 227,
+    "topic": "Voice",
+    "question": "Which one is the correct passive form of the speech? 'Don't take the forget me not.",
+    "options": [
+      "Forget me not be taken by you",
+      "Let not the forget me not be taken by you",
+      "Let never taken the forget me not",
+      "Let not taken by you the forget me not"
+    ]
+  },
+  {
+    "id": 4705,
+    "serial": "VOICE-0228",
+    "topicSerial": 228,
+    "topic": "Voice",
+    "question": "Who is calling me? বাক্যটির passive form হবে-",
+    "options": [
+      "By whom I am called?",
+      "By whom I am being called?",
+      "By whom am I being called?",
+      "By whom have I been called?"
+    ]
+  },
+  {
+    "id": 4706,
+    "serial": "VOICE-0229",
+    "topicSerial": 229,
+    "topic": "Voice",
+    "question": "Choose the passive form of “Buy me a shirt”- —",
+    "options": [
+      "Let a shirt be bought",
+      "Let a shirt be bought for me",
+      "Let bought a shirt for me",
+      "Let buy a shirt for me"
+    ]
+  },
+  {
+    "id": 4707,
+    "serial": "VOICE-0230",
+    "topicSerial": 230,
+    "topic": "Voice",
+    "question": "The passive voice of ‘I know him’ is -",
+    "options": [
+      "He was known to me",
+      "He is known to me",
+      "I was known to him",
+      "He known to me"
+    ]
+  },
+  {
+    "id": 4708,
+    "serial": "VOICE-0231",
+    "topicSerial": 231,
+    "topic": "Voice",
+    "question": "The passive form of “Who did it?” is:",
+    "options": [
+      "By whom had it been done?",
+      "By whom was it done?",
+      "Who is it done by?",
+      "By whom has it been done?"
+    ]
+  },
+  {
+    "id": 4709,
+    "serial": "VOICE-0232",
+    "topicSerial": 232,
+    "topic": "Voice",
+    "question": "He has a cow. The best passive form is-",
+    "options": [
+      "A cow is had by him",
+      "A cow is have by him",
+      "A cow has been by him",
+      "A cow have been by him"
+    ]
+  },
+  {
+    "id": 4710,
+    "serial": "VOICE-0233",
+    "topicSerial": 233,
+    "topic": "Voice",
+    "question": "\"What is wanted by him?\" বাক্যের পরিবর্তিত Voice হবে-",
+    "options": [
+      "What do he want?",
+      "What did he want?",
+      "What does he want?",
+      "What is he wants?"
+    ]
+  },
+  {
+    "id": 4711,
+    "serial": "VOICE-0234",
+    "topicSerial": 234,
+    "topic": "Voice",
+    "question": "Change the voice of the following sentence. “I was brightly addressed by her”.",
+    "options": [
+      "She addressed me brightly",
+      "She has addressed me brightly",
+      "She addresses me brightly",
+      "I was addressed by her brightly"
+    ]
+  },
+  {
+    "id": 4712,
+    "serial": "VOICE-0235",
+    "topicSerial": 235,
+    "topic": "Voice",
+    "question": "Let us write a letter. বাক্যটির Passive form হবে -",
+    "options": [
+      "Let a letter to write by us",
+      "Let a letter be wrote by us",
+      "Let a letter be written by us",
+      "Let a letter written by us"
+    ]
+  },
+  {
+    "id": 4713,
+    "serial": "VOICE-0236",
+    "topicSerial": 236,
+    "topic": "Voice",
+    "question": "‘You will be helped by me?’ বাক্যের পরিবর্তিত voice হবে-",
+    "options": [
+      "I shall help you",
+      "I must help you",
+      "I shall have helped you",
+      "I should help you"
+    ]
+  },
+  {
+    "id": 4714,
+    "serial": "VOICE-0237",
+    "topicSerial": 237,
+    "topic": "Voice",
+    "question": "'Am I wanted by you' বাক্যের Active form হচ্ছে",
+    "options": [
+      "Did you want me?",
+      "Do you want me?",
+      "Are you wanted me?",
+      "Have you wanted me?"
+    ]
+  },
+  {
+    "id": 4715,
+    "serial": "VOICE-0238",
+    "topicSerial": 238,
+    "topic": "Voice",
+    "question": "‘The teacher will be teaching us.’ বাক্যটির Passive form হবে",
+    "options": [
+      "We shall be taught by the teacher",
+      "We will be taught by the teacher",
+      "We shall be being taught by the teacher",
+      "We will be being taught by the teacher"
+    ]
+  },
+  {
+    "id": 4716,
+    "serial": "VOICE-0239",
+    "topicSerial": 239,
+    "topic": "Voice",
+    "question": "The correct passive voice of “Karim told Rahim to give up smoking.” is-",
+    "options": [
+      "Rahim was told to give up smoking",
+      "Karim was told to give up smoking",
+      "Rahim is told to give up smoking",
+      "Karim requested Rahim to give up smoking"
+    ]
+  },
+  {
+    "id": 4717,
+    "serial": "VOICE-0240",
+    "topicSerial": 240,
+    "topic": "Voice",
+    "question": "He teaches us English. The passive form wil be-",
+    "options": [
+      "English was taught us by him",
+      "English is taught us by him",
+      "English is teaching us by him",
+      "English was teaching us by him"
+    ]
+  },
+  {
+    "id": 4718,
+    "serial": "VOICE-0241",
+    "topicSerial": 241,
+    "topic": "Voice",
+    "question": "Choose the correct passive form of the sentence. 'What did they pay you for doing the job?",
+    "options": [
+      "What had you been paid for doing the job?",
+      "What you were paid for doing the job?",
+      "What were you paid for doing the job?",
+      "What were you being paid for doing the job?"
+    ]
+  },
+  {
+    "id": 4719,
+    "serial": "VOICE-0242",
+    "topicSerial": 242,
+    "topic": "Voice",
+    "question": "Which one is the correct Passive of the sentence-‘He satisfied everybody’?",
+    "options": [
+      "Everybody has been satisfied by him",
+      "Everybody was satisfied by him",
+      "Everybody was satisfied with him",
+      "Everybody would be satisfied at him"
+    ]
+  },
+  {
+    "id": 4720,
+    "serial": "VOICE-0243",
+    "topicSerial": 243,
+    "topic": "Voice",
+    "question": "“The sudden noise frightened the horse.” Which is the correct passive form of the sentence?",
+    "options": [
+      "The sudden horse frightened by the noise",
+      "The noise frightened the horse suddenly",
+      "The horse frightened the noise suddenly",
+      "The horse was frightened by the sudden noise"
+    ]
+  },
+  {
+    "id": 4721,
+    "serial": "VOICE-0244",
+    "topicSerial": 244,
+    "topic": "Voice",
+    "question": "Choose the correct passive form of “Who will pay him?”",
+    "options": [
+      "Who will be paid him?",
+      "Who would be paid him?",
+      "By whom he will be paid?",
+      "By whom will he be paid?"
+    ]
+  },
+  {
+    "id": 4722,
+    "serial": "VOICE-0245",
+    "topicSerial": 245,
+    "topic": "Voice",
+    "question": "Change into passive: Who is creating this mess?",
+    "options": [
+      "Who has been created this mess?",
+      "By whom has this mess been created?",
+      "By whom this mess is being created?",
+      "By whom is this mess being created?"
+    ]
+  },
+  {
+    "id": 4723,
+    "serial": "VOICE-0246",
+    "topicSerial": 246,
+    "topic": "Voice",
+    "question": "The correct active form of the sentence “Health Should be taken care of” is-",
+    "options": [
+      "We should take care of one’s health",
+      "One should take care of one’s health",
+      "We should take care of ones health",
+      "We must take care of our health"
+    ]
+  },
+  {
+    "id": 4724,
+    "serial": "VOICE-0247",
+    "topicSerial": 247,
+    "topic": "Voice",
+    "question": "Change the form of voice. ‘He did not give up the fight even though he was badly bruised.",
+    "options": [
+      "The fight did not give up by him even though he was badly bruised",
+      "The fight had not given up by him even though he was badly bruised",
+      "The fight was not given up by him even though he was badly bruised",
+      "The fight was not giving up by him even though he was badly bruised,"
+    ]
+  },
+  {
+    "id": 4725,
+    "serial": "VOICE-0248",
+    "topicSerial": 248,
+    "topic": "Voice",
+    "question": "The passive form of “Who killed the bird” is—",
+    "options": [
+      "Who was killed the bird?",
+      "By whom the bird was killed?",
+      "Who was the bird killed by?",
+      "By Whom was killed the bird?"
+    ]
+  },
+  {
+    "id": 4726,
+    "serial": "VOICE-0249",
+    "topicSerial": 249,
+    "topic": "Voice",
+    "question": "‘Shubho ate four pieces of Hilsha fish at dinner. The passive form of the sentence is",
+    "options": [
+      "Four pieces of Hilsha fish at dinner were ate by Shubho",
+      "At dinner four pieces of Hilsha fish Shubho ate",
+      "Four pieces of Hilsha fish were eating by Shubho at dinner",
+      "Four pieces of Hilsha fish at dinner were eaten by Shubho"
+    ]
+  },
+  {
+    "id": 4727,
+    "serial": "VOICE-0250",
+    "topicSerial": 250,
+    "topic": "Voice",
+    "question": "Passive voice of ‘Whom were you calling?’ is-",
+    "options": [
+      "Who called by you?",
+      "Who was being called by you?",
+      "Who are you called?",
+      "Who were you being called?"
+    ]
+  },
+  {
+    "id": 4728,
+    "serial": "VOICE-0251",
+    "topicSerial": 251,
+    "topic": "Voice",
+    "question": "The cat is running after the rat. (Choose the correct passive form)",
+    "options": [
+      "The rat was being run after by the cat",
+      "The rat is being run after by the cat",
+      "The rat is run after by the cat",
+      "The cat is being run after by the rat"
+    ]
+  },
+  {
+    "id": 4729,
+    "serial": "VOICE-0252",
+    "topicSerial": 252,
+    "topic": "Voice",
+    "question": "The passive voice of “Mend your ways.” is:",
+    "options": [
+      "Let you be mended your ways",
+      "Your ways should be mended",
+      "Your ways are mended by you",
+      "Let your ways are mended"
+    ]
+  },
+  {
+    "id": 4730,
+    "serial": "VOICE-0253",
+    "topicSerial": 253,
+    "topic": "Voice",
+    "question": "The passive form of “Who killed the bird?” is:",
+    "options": [
+      "By whom the bird was killed?",
+      "Who was the bird killed by?",
+      "Who was killed by the bird?",
+      "The bird was killed by whom?"
+    ]
+  },
+  {
+    "id": 4731,
+    "serial": "VOICE-0254",
+    "topicSerial": 254,
+    "topic": "Voice",
+    "question": "The active form of “He is called a genius” is:",
+    "options": [
+      "Everybody calls him a genius",
+      "Everybody says that he is a genius",
+      "A genius calls him everybody",
+      "A genius calls him"
+    ]
+  },
+  {
+    "id": 4732,
+    "serial": "VOICE-0255",
+    "topicSerial": 255,
+    "topic": "Voice",
+    "question": "The active form of “He is called a genius” is-",
+    "options": [
+      "People call him a genius",
+      "He is familiar as a genius",
+      "Do the call him a genius",
+      "You may call him a genius"
+    ]
+  },
+  {
+    "id": 4733,
+    "serial": "VOICE-0256",
+    "topicSerial": 256,
+    "topic": "Voice",
+    "question": "Passive voice of ‘We called him a fool’ is -",
+    "options": [
+      "He had been called a fool by us",
+      "He was called a fool by us",
+      "He has called a fool by us",
+      "He has been called a fool by us"
+    ]
+  },
+  {
+    "id": 4734,
+    "serial": "VOICE-0257",
+    "topicSerial": 257,
+    "topic": "Voice",
+    "question": "Passive form of ‘He is going to buy a car’ is-",
+    "options": [
+      "A car will be gone to be bought by him",
+      "A car is gone to be bought by him",
+      "A car will be gone to buy by him",
+      "A car is going to be bought by him"
+    ]
+  },
+  {
+    "id": 4735,
+    "serial": "VOICE-0258",
+    "topicSerial": 258,
+    "topic": "Voice",
+    "question": "“Who has drafted this letter?” Passive form of this sentence is",
+    "options": [
+      "Who the letter has been drafted?",
+      "Whom has the letter been drafted?",
+      "By whom the letter has been drafted?",
+      "By whom has the letter been drafted?"
+    ]
+  },
+  {
+    "id": 4736,
+    "serial": "VOICE-0259",
+    "topicSerial": 259,
+    "topic": "Voice",
+    "question": "What is the passive voice of “The seat felt warm”?",
+    "options": [
+      "The seat is warm when it is felt",
+      "The seat is warm to be felt",
+      "The seat was warm when it was felt",
+      "The seat is felt warm"
+    ]
+  },
+  {
+    "id": 4737,
+    "serial": "VOICE-0260",
+    "topicSerial": 260,
+    "topic": "Voice",
+    "question": "Which one is the passive voice form of ‘Whom is he teaching Geography’?",
+    "options": [
+      "Who is being taught Geography by him?",
+      "Is somebody taught Geography?",
+      "Who is teaching Geography?",
+      "Did he teach Geography?"
+    ]
+  },
+  {
+    "id": 4738,
+    "serial": "VOICE-0261",
+    "topicSerial": 261,
+    "topic": "Voice",
+    "question": "The critic wrote a scathing review. (Change the voice.)",
+    "options": [
+      "A review was written with the critic",
+      "A scathing review written by the critic",
+      "A scathing review written and viewed by the critic",
+      "A scathing review was written by the critic"
+    ]
+  },
+  {
+    "id": 4739,
+    "serial": "VOICE-0262",
+    "topicSerial": 262,
+    "topic": "Voice",
+    "question": "We ought to have saved our environment. (Change the voice)",
+    "options": [
+      "Our environment ought to have been saved",
+      "Our environment ought to have been save",
+      "Our environment ought to had been saved",
+      "Our environment ought to have saved"
+    ]
+  },
+  {
+    "id": 4740,
+    "serial": "VOICE-0263",
+    "topicSerial": 263,
+    "topic": "Voice",
+    "question": "Choose the correct passive form of the statement: She does not like eating too much.",
+    "options": [
+      "She does not like to have eaten too much",
+      "Eating too much is not liked by her",
+      "Too much eating is not too be liked by her",
+      "Eating is not liked much too by her"
+    ]
+  },
+  {
+    "id": 4741,
+    "serial": "VOICE-0264",
+    "topicSerial": 264,
+    "topic": "Voice",
+    "question": "Select the wrong sentence:",
+    "options": [
+      "Honey is sweet when it is tasted",
+      "Honey is tasted sweet",
+      "Rice is sold cheap",
+      "Let a shirt bought for me"
+    ]
+  },
+  {
+    "id": 4742,
+    "serial": "VOICE-0265",
+    "topicSerial": 265,
+    "topic": "Voice",
+    "question": "By whom are you taught English? (Make it active).",
+    "options": [
+      "Who teaches you English?",
+      "English is taught by whom?",
+      "Who taught you English?",
+      "Who teach you English?"
+    ]
+  },
+  {
+    "id": 4743,
+    "serial": "VOICE-0266",
+    "topicSerial": 266,
+    "topic": "Voice",
+    "question": "Which of the following sentences cannot be turned into passive form?",
+    "options": [
+      "He takes exercise regularly",
+      "Open the door",
+      "They are going to market",
+      "He handed her a book"
+    ]
+  },
+  {
+    "id": 4744,
+    "serial": "VOICE-0267",
+    "topicSerial": 267,
+    "topic": "Voice",
+    "question": "Smoke filled the room. (passive)",
+    "options": [
+      "The room is filled with smoke",
+      "The room was filled by smoke",
+      "The room was filled at smoke",
+      "The room was filled with smoke"
+    ]
+  },
+  {
+    "id": 4745,
+    "serial": "VOICE-0268",
+    "topicSerial": 268,
+    "topic": "Voice",
+    "question": "‘I was obliged to do it.’ The active form of this sentence above is -",
+    "options": [
+      "They obliged me to do it",
+      "Circumstances obliged me to do it",
+      "Someone obliged me to do it",
+      "both a and b"
+    ]
+  },
+  {
+    "id": 4746,
+    "serial": "VOICE-0269",
+    "topicSerial": 269,
+    "topic": "Voice",
+    "question": "English is spoken all over the world. (Active voice)",
+    "options": [
+      "The world speaks English all over",
+      "The English speak English all over the world",
+      "People speak English all over the world",
+      "All over the world the English speak the English"
+    ]
+  },
+  {
+    "id": 4747,
+    "serial": "VOICE-0270",
+    "topicSerial": 270,
+    "topic": "Voice",
+    "question": "Your blame counts for nothing. The passive form of the sentence",
+    "options": [
+      "For nothing your blame is counted",
+      "Your blame is worth nothing when it is counted",
+      "Your blame is nothing when it is counted",
+      "For nothing worth your blame was counted"
+    ]
+  },
+  {
+    "id": 4748,
+    "serial": "VOICE-0271",
+    "topicSerial": 271,
+    "topic": "Voice",
+    "question": "Choose the correct passive form of the sentence. He knew that his own life was unjust.",
+    "options": [
+      "It was known that his own life was unjust",
+      "It was known to him that he was in a unjust life of his own",
+      "It was known that it was unjust his own life",
+      "It was known to him that his own life was unjust"
+    ]
+  },
+  {
+    "id": 4749,
+    "serial": "VOICE-0272",
+    "topicSerial": 272,
+    "topic": "Voice",
+    "question": "A cat was stalking a bird in my garden. The passive form:",
+    "options": [
+      "A bird was being stalking by a cat in my garden",
+      "A bird was stalked by a cat in my garden",
+      "In my garden a bird was stalked by a cat",
+      "A bird was being stalked by a cat in my garden"
+    ]
+  },
+  {
+    "id": 4750,
+    "serial": "VOICE-0273",
+    "topicSerial": 273,
+    "topic": "Voice",
+    "question": "The active form of 'Why wasn't the matter brought to my notice?’",
+    "options": [
+      "Why didn't you bring the matter to my notice?",
+      "Why you did not bring the matter to my notice?",
+      "Why don't you bring the matter to my notice?",
+      "Why is the matter not brought to my notice?"
+    ]
+  },
+  {
+    "id": 4751,
+    "serial": "VOICE-0274",
+    "topicSerial": 274,
+    "topic": "Voice",
+    "question": "Active voice of “Didn’t she know anything about the Sundarbans?”",
+    "options": [
+      "Was nothing about Sundarbans known to her?",
+      "Was anything about the Sundarbans known by her?",
+      "Was she not known anything about the Sundarbans?",
+      "Was the Sundarbans known by her?"
+    ]
+  },
+  {
+    "id": 4752,
+    "serial": "VOICE-0275",
+    "topicSerial": 275,
+    "topic": "Voice",
+    "question": "She plucked some flowers. The passive form is:",
+    "options": [
+      "Some flowers are plucked by her",
+      "Some flowers were plucked by her",
+      "She was plucked some flowers",
+      "Some flowers had been plucked by her"
+    ]
+  },
+  {
+    "id": 4753,
+    "serial": "VOICE-0276",
+    "topicSerial": 276,
+    "topic": "Voice",
+    "question": "The correct active form of “I was deceived by the stranger” is —",
+    "options": [
+      "The stranger deceives me",
+      "The stranger has deceived me",
+      "The stranger had deceived me",
+      "The stranger deceived me"
+    ]
+  },
+  {
+    "id": 4754,
+    "serial": "VOICE-0277",
+    "topicSerial": 277,
+    "topic": "Voice",
+    "question": "The correct passive form of “We do not hate the poor”",
+    "options": [
+      "The poor are not hated by us",
+      "The poor is not hated by us",
+      "We are not hated by the poor",
+      "The poor is not done to be hated by us"
+    ]
+  },
+  {
+    "id": 4755,
+    "serial": "VOICE-0278",
+    "topicSerial": 278,
+    "topic": "Voice",
+    "question": "Fire burnt the ship. Make it passive.",
+    "options": [
+      "The ship was burnt by fire",
+      "The ship was burnt",
+      "The ship was burnt with fire",
+      "The ship was burnt to fire"
+    ]
+  },
+  {
+    "id": 4756,
+    "serial": "VOICE-0279",
+    "topicSerial": 279,
+    "topic": "Voice",
+    "question": "Choose active voice of 'Who was helped by you?’",
+    "options": [
+      "Who was helped by you?",
+      "Who did help you?",
+      "Whom did you help?",
+      "Who helped you?"
+    ]
+  },
+  {
+    "id": 4757,
+    "serial": "VOICE-0280",
+    "topicSerial": 280,
+    "topic": "Voice",
+    "question": "Don’t laugh at me. (Choose the passive form)",
+    "options": [
+      "Let me be laughed at",
+      "Let me be not laughed at",
+      "I am laughed at",
+      "Let me be not laughed"
+    ]
+  },
+  {
+    "id": 4758,
+    "serial": "VOICE-0281",
+    "topicSerial": 281,
+    "topic": "Voice",
+    "question": "‘Who gave this book to you?’ The passive form is --",
+    "options": [
+      "Whom was this book given to you?",
+      "By whom was this book given to you?",
+      "To whom was this book given to you?",
+      "None"
+    ]
+  },
+  {
+    "id": 4759,
+    "serial": "VOICE-0282",
+    "topicSerial": 282,
+    "topic": "Voice",
+    "question": "The passive form of “Who gave you the pen?” is —",
+    "options": [
+      "By whom you were given the pen?",
+      "Who were given you the pen?",
+      "By whom were you given the pen?",
+      "By whom the pen was given to you?"
+    ]
+  },
+  {
+    "id": 4760,
+    "serial": "VOICE-0283",
+    "topicSerial": 283,
+    "topic": "Voice",
+    "question": "Choose the correct passive voice of ‘Whom did you know there?'",
+    "options": [
+      "Who was known to you there?",
+      "By whom you knew there?",
+      "To whom you know there?",
+      "Who was known by you there?"
+    ]
+  },
+  {
+    "id": 4761,
+    "serial": "VOICE-0284",
+    "topicSerial": 284,
+    "topic": "Voice",
+    "question": "Change the active voice into passive, ‘I am to make a telephone call.’",
+    "options": [
+      "A telephone call is to be made by me",
+      "A telephone call is to making by me",
+      "A telephone call will to make by me",
+      "A telephone call will made by me"
+    ]
+  },
+  {
+    "id": 4762,
+    "serial": "VOICE-0285",
+    "topicSerial": 285,
+    "topic": "Voice",
+    "question": "The correct passive voice of: I know what he thinks.",
+    "options": [
+      "What he think was know to me",
+      "What he thinks was know to me,",
+      "What he thinks is known to me",
+      "He think what is know to me"
+    ]
+  },
+  {
+    "id": 4763,
+    "serial": "VOICE-0286",
+    "topicSerial": 286,
+    "topic": "Voice",
+    "question": "‘I was compelled to do it’ — Active voice of this sentence is —",
+    "options": [
+      "Circumstances compelled me to do it",
+      "Compelled to do",
+      "Compelling easy but difficult to do",
+      "He was compelled"
+    ]
+  },
+  {
+    "id": 4764,
+    "serial": "VOICE-0287",
+    "topicSerial": 287,
+    "topic": "Voice",
+    "question": "The passive of “The news shocked him.”",
+    "options": [
+      "He was shocked by the news,",
+      "He was shocked at the news",
+      "He was Shocked with the news",
+      "He was Shocked on the news"
+    ]
+  },
+  {
+    "id": 4765,
+    "serial": "VOICE-0288",
+    "topicSerial": 288,
+    "topic": "Voice",
+    "question": "Change the voice of the sentence: “He does not like people laughing at him”.",
+    "options": [
+      "People laughing at him are not liked by him",
+      "He does not like being laughed at,",
+      "To be laughed at by people are not like by him",
+      "He does not like him being laughed at by people"
+    ]
+  },
+  {
+    "id": 4766,
+    "serial": "VOICE-0289",
+    "topicSerial": 289,
+    "topic": "Voice",
+    "question": "Change the voice: ‘Nobody trusts a traitor.’",
+    "options": [
+      "A traitor is trusted",
+      "A traitor should not be trusted",
+      "Everybody hates a traitor",
+      "A traitor is not trusted by anybody"
+    ]
+  },
+  {
+    "id": 4767,
+    "serial": "VOICE-0290",
+    "topicSerial": 290,
+    "topic": "Voice",
+    "question": "Please grant me two days’ leave. Make it passive.",
+    "options": [
+      "Let me be granted two days’ leave",
+      "Let me two days’ leave be granted me",
+      "May I please be granted two days’ leave?",
+      "I may be granted two days’ leave"
+    ]
+  },
+  {
+    "id": 4768,
+    "serial": "VOICE-0291",
+    "topicSerial": 291,
+    "topic": "Voice",
+    "question": "Change the voice: Kindly grant me two days’ leave.",
+    "options": [
+      "May I kindly be granted two days’ leave?",
+      "Let me be granted two days’ leave,",
+      "Let two days’ leave be granted to me",
+      "Two days’ leave is requested to me"
+    ]
+  }
+]

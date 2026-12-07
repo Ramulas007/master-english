@@ -1,0 +1,119 @@
+[
+  {
+    "id": 1879,
+    "serial": "INTJ-0001",
+    "topicSerial": 1,
+    "topic": "Interjection",
+    "question": "Smaller companies were merged into the parent company — creating a single organization.",
+    "options": [
+      "as a consequence",
+      "despite",
+      "though",
+      "thereby"
+    ]
+  },
+  {
+    "id": 1880,
+    "serial": "INTJ-0002",
+    "topicSerial": 2,
+    "topic": "Interjection",
+    "question": "A good number of students of Engineering Faculty are planning to go to England, — they are learning English.",
+    "options": [
+      "but",
+      "although",
+      "50",
+      "since"
+    ]
+  },
+  {
+    "id": 1881,
+    "serial": "INTJ-0003",
+    "topicSerial": 3,
+    "topic": "Interjection",
+    "question": "His sister works three jobs a day; — she doesn't earn much.",
+    "options": [
+      "however",
+      "moreover",
+      "therefore",
+      ", even as"
+    ]
+  },
+  {
+    "id": 1882,
+    "serial": "INTJ-0004",
+    "topicSerial": 4,
+    "topic": "Interjection",
+    "question": "— the student was not very intelligent; he spoke very well.",
+    "options": [
+      "Even",
+      "Though",
+      "In spite of",
+      "Since"
+    ]
+  },
+  {
+    "id": 1883,
+    "serial": "INTJ-0005",
+    "topicSerial": 5,
+    "topic": "Interjection",
+    "question": "– hard work and determination, he has made his dreams come true.",
+    "options": [
+      "Though",
+      "Through",
+      "Without",
+      "Because"
+    ]
+  },
+  {
+    "id": 1884,
+    "serial": "INTJ-0006",
+    "topicSerial": 6,
+    "topic": "Interjection",
+    "question": "What part of speech expresses a mild or sudden burst of emotion?",
+    "options": [
+      "Cojunction",
+      "Adjective",
+      "Interjection",
+      "Preposition"
+    ]
+  },
+  {
+    "id": 1885,
+    "serial": "INTJ-0007",
+    "topicSerial": 7,
+    "topic": "Interjection",
+    "question": "Interjections that express a sudden burst of emotion are followed by what kind of punctuation?",
+    "options": [
+      "Comma",
+      "Semicolon",
+      "Colon",
+      "Exclamation"
+    ]
+  },
+  {
+    "id": 1886,
+    "serial": "INTJ-0008",
+    "topicSerial": 8,
+    "topic": "Interjection",
+    "question": "Alas! I am undone. Here ‘alas’ is - My God! I am undone! ‘My God’ is – Heaven! It is an ecstatic moment of my life. Hurrah! We have won the game. The underlined word is –",
+    "options": [
+      "Noun",
+      "Adverb",
+      "Interjection",
+      "Preposition"
+    ]
+  },
+  {
+    "id": 1887,
+    "serial": "INTJ-0009",
+    "topicSerial": 9,
+    "topic": "Interjection",
+    "question": "‘Approval’ may be expressed by the following interjection:",
+    "options": [
+      "Ha!",
+      "Hush!",
+      "Bravo!",
+      "Hurrah!"
+    ]
+  }
+]

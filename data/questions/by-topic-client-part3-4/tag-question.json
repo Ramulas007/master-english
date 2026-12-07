@@ -1,0 +1,223 @@
+[
+  {
+    "id": 7124,
+    "serial": "TAG-0001",
+    "topicSerial": 1,
+    "topic": "Tag Question",
+    "question": "‘He is your best friend, isn’t he?",
+    "options": [
+      "interrogative sentence",
+      "negative sentence",
+      "exclamatory sentence",
+      "tag question"
+    ]
+  },
+  {
+    "id": 7125,
+    "serial": "TAG-0002",
+    "topicSerial": 2,
+    "topic": "Tag Question",
+    "question": "For the boys the task was easy, ---?",
+    "options": [
+      "weren’t they",
+      "didn’t they",
+      "wasn’t it",
+      "isn’t it"
+    ]
+  },
+  {
+    "id": 7126,
+    "serial": "TAG-0003",
+    "topicSerial": 3,
+    "topic": "Tag Question",
+    "question": "\\ She could have been more discreet, — al",
+    "options": [
+      "didn’tshe?",
+      "can’tshe",
+      "won’t she",
+      "couldn’t she?"
+    ]
+  },
+  {
+    "id": 7127,
+    "serial": "TAG-0004",
+    "topicSerial": 4,
+    "topic": "Tag Question",
+    "question": "- a He has to work hard to get higher salary, --?",
+    "options": [
+      "hasn’t he",
+      "has he",
+      "doesn’the",
+      "does he"
+    ]
+  },
+  {
+    "id": 7128,
+    "serial": "TAG-0005",
+    "topicSerial": 5,
+    "topic": "Tag Question",
+    "question": "I don tlike talking in the class, --? ,",
+    "options": [
+      "dol",
+      "areT",
+      "nor I",
+      "I like"
+    ]
+  },
+  {
+    "id": 7129,
+    "serial": "TAG-0006",
+    "topicSerial": 6,
+    "topic": "Tag Question",
+    "question": "We didn t play very well today,—",
+    "options": [
+      "did we?",
+      "could we?",
+      "should we?",
+      "must we?"
+    ]
+  },
+  {
+    "id": 7130,
+    "serial": "TAG-0007",
+    "topicSerial": 7,
+    "topic": "Tag Question",
+    "question": "He couldn’t have forgotten the address, - ?",
+    "options": [
+      "did he",
+      "had he",
+      "nothe",
+      "could he"
+    ]
+  },
+  {
+    "id": 7131,
+    "serial": "TAG-0008",
+    "topicSerial": 8,
+    "topic": "Tag Question",
+    "question": "She often visits her home town,--",
+    "options": [
+      "hasn’t she?",
+      "doesn’t she?",
+      "didn’t she? a isn’t she?",
+      "BAI"
+    ]
+  },
+  {
+    "id": 7132,
+    "serial": "TAG-0009",
+    "topicSerial": 9,
+    "topic": "Tag Question",
+    "question": "need some books, _ :",
+    "options": [
+      "don’t I",
+      "do!",
+      "need I",
+      "needn’t"
+    ]
+  },
+  {
+    "id": 7133,
+    "serial": "TAG-0010",
+    "topicSerial": 10,
+    "topic": "Tag Question",
+    "question": "The right expression for “Am I not?",
+    "options": [
+      "aren’t",
+      "Isn’t",
+      "amn’t I?",
+      "amn’t J?"
+    ]
+  },
+  {
+    "id": 7134,
+    "serial": "TAG-0011",
+    "topicSerial": 11,
+    "topic": "Tag Question",
+    "question": "\"He never goes out with his dog, ;",
+    "options": [
+      "does he",
+      "doesn’the",
+      "does ever he",
+      "does never he"
+    ]
+  },
+  {
+    "id": 7135,
+    "serial": "TAG-0012",
+    "topicSerial": 12,
+    "topic": "Tag Question",
+    "question": "“It’s hardly rained at all this summer, -----?\" .",
+    "options": [
+      "has it",
+      "is it",
+      "isn't it",
+      "hasn't it"
+    ]
+  },
+  {
+    "id": 7136,
+    "serial": "TAG-0013",
+    "topicSerial": 13,
+    "topic": "Tag Question",
+    "question": "Which one is correct? A,",
+    "options": [
+      "Don’t forget, are you?",
+      "Don’t forget, will you? eS",
+      "Don’t forget, do you?",
+      "Don’t forget, should you?"
+    ]
+  },
+  {
+    "id": 7137,
+    "serial": "TAG-0014",
+    "topicSerial": 14,
+    "topic": "Tag Question",
+    "question": "The question tag for the sentence “Let him take the exam, ~-? is Fill in the blank with tag-question; Let him do the work,---?",
+    "options": [
+      "shouldn’twe",
+      "won’t we",
+      "will he",
+      "won't you"
+    ]
+  },
+  {
+    "id": 7138,
+    "serial": "TAG-0015",
+    "topicSerial": 15,
+    "topic": "Tag Question",
+    "question": "None of us can solve this problem, —?",
+    "options": [
+      "can’t we",
+      "do we",
+      "don’t you",
+      "can we"
+    ]
+  },
+  {
+    "id": 7139,
+    "serial": "TAG-0016",
+    "topicSerial": 16,
+    "topic": "Tag Question",
+    "question": "Everybody was present there, — What will be the correct tag question?",
+    "options": [
+      "wasn’t it?",
+      "didn’t they?",
+      "weren’t they?",
+      "wasn’t he?"
+    ]
+  },
+  {
+    "id": 7140,
+    "serial": "TAG-0017",
+    "topicSerial": 17,
+    "topic": "Tag Question",
+    "question": "Choose the correct tag question of : Kamal talks as if he knows everything.",
+    "options": [
+      "Kamal talks as if he knows everything, is not Kamal?",
+      "Kamal talks as if he knows everything, is not",
+      "Kamal talks as if he knows everything, doesn’t he?",
+      "Kamal talks as if he knows everything, don’t he?"
+    ]
+  }
+]

@@ -1,0 +1,3720 @@
+[
+  {
+    "id": 847,
+    "serial": "VERB-0001",
+    "topicSerial": 1,
+    "topic": "Verb",
+    "question": "A word indicating ‘Action’ is called",
+    "options": [
+      "Noun",
+      "Article",
+      "Verb",
+      "Vowel"
+    ]
+  },
+  {
+    "id": 848,
+    "serial": "VERB-0002",
+    "topicSerial": 2,
+    "topic": "Verb",
+    "question": "একটি sentence-এর প্রয়োজনীয় অংশ হচ্ছে- The essential part of a sentence is —",
+    "options": [
+      "Noun",
+      "Verb",
+      "Hard words",
+      "feeling"
+    ]
+  },
+  {
+    "id": 849,
+    "serial": "VERB-0003",
+    "topicSerial": 3,
+    "topic": "Verb",
+    "question": "Which one of the following is correct?",
+    "options": [
+      "Every English sentence must have a verb",
+      "Every English sentence should have a verb",
+      "Every English sentence has a verb",
+      "Every sentence has a verb"
+    ]
+  },
+  {
+    "id": 850,
+    "serial": "VERB-0004",
+    "topicSerial": 4,
+    "topic": "Verb",
+    "question": "'I did the work.' Here 'did' is a/an —",
+    "options": [
+      "Auxiliary verb",
+      "Weak verb",
+      "Strong verb",
+      "Principal verb"
+    ]
+  },
+  {
+    "id": 851,
+    "serial": "VERB-0005",
+    "topicSerial": 5,
+    "topic": "Verb",
+    "question": "No sentence can be formed without the-",
+    "options": [
+      "Transitive verb",
+      "Principal verb",
+      "Factitive verb",
+      "Intransitive verb"
+    ]
+  },
+  {
+    "id": 852,
+    "serial": "VERB-0006",
+    "topicSerial": 6,
+    "topic": "Verb",
+    "question": "I am in class twelve. Here 'am' is-",
+    "options": [
+      "cognate verb",
+      "factitive verb",
+      "auxiliary verb",
+      "principal verb"
+    ]
+  },
+  {
+    "id": 853,
+    "serial": "VERB-0007",
+    "topicSerial": 7,
+    "topic": "Verb",
+    "question": "We should obey the laws. Here the verb ‘obey’ is-",
+    "options": [
+      "Principal",
+      "finite",
+      "non finite",
+      "auxiliary"
+    ]
+  },
+  {
+    "id": 854,
+    "serial": "VERB-0008",
+    "topicSerial": 8,
+    "topic": "Verb",
+    "question": "Nothing lasts forever. What type of verb is 'last' in this sentence?",
+    "options": [
+      "Auxiliary verb",
+      "Participle",
+      "Main verb",
+      "Modal auxiliary"
+    ]
+  },
+  {
+    "id": 855,
+    "serial": "VERB-0009",
+    "topicSerial": 9,
+    "topic": "Verb",
+    "question": "Which one is used both as auxiliary and principal verb?",
+    "options": [
+      "can",
+      "would",
+      "might",
+      "am"
+    ]
+  },
+  {
+    "id": 856,
+    "serial": "VERB-0010",
+    "topicSerial": 10,
+    "topic": "Verb",
+    "question": "What is the number of auxiliary verbs in English? The number of auxiliary verbs in English is —.",
+    "options": [
+      "Eleven",
+      "Twelve",
+      "Thirteen",
+      "Fifteen"
+    ]
+  },
+  {
+    "id": 857,
+    "serial": "VERB-0011",
+    "topicSerial": 11,
+    "topic": "Verb",
+    "question": "ইংরেজি ভাষায় Primary auxiliaries কয়টি? _",
+    "options": [
+      "১০টি",
+      "১৪টি",
+      "১২টি",
+      "১১টি"
+    ]
+  },
+  {
+    "id": 858,
+    "serial": "VERB-0012",
+    "topicSerial": 12,
+    "topic": "Verb",
+    "question": "He took shelter under a tree. Here the verb ‘took’ is —",
+    "options": [
+      "Transitive",
+      "intransitive",
+      "Both ‘a’and ‘b’",
+      "Neither ‘a’ nor ‘b’"
+    ]
+  },
+  {
+    "id": 859,
+    "serial": "VERB-0013",
+    "topicSerial": 13,
+    "topic": "Verb",
+    "question": "Mother loves me. Here ‘loves’ is an example of the -",
+    "options": [
+      "Transitive verb",
+      "Auxiliary verb",
+      "Simple verb",
+      "Intransitive verb"
+    ]
+  },
+  {
+    "id": 860,
+    "serial": "VERB-0014",
+    "topicSerial": 14,
+    "topic": "Verb",
+    "question": "The boy reads a book. What kind of verb 'read' in the sentence is?",
+    "options": [
+      "principal verb",
+      "auxiliary verb",
+      "transitive verb",
+      "intransitive verb"
+    ]
+  },
+  {
+    "id": 861,
+    "serial": "VERB-0015",
+    "topicSerial": 15,
+    "topic": "Verb",
+    "question": "He writes a letter. In this sentence 'write' is a-",
+    "options": [
+      "Principal verb",
+      "Auxiliary verb",
+      "Transitive verb",
+      "Intransitive verb"
+    ]
+  },
+  {
+    "id": 862,
+    "serial": "VERB-0016",
+    "topicSerial": 16,
+    "topic": "Verb",
+    "question": "Mother laughs. বাক্যে Laughs কিসের উদাহরণ?",
+    "options": [
+      "Intransitive verb",
+      "Auxiliary verb",
+      "Transitive verb",
+      "Causative verb"
+    ]
+  },
+  {
+    "id": 863,
+    "serial": "VERB-0017",
+    "topicSerial": 17,
+    "topic": "Verb",
+    "question": "'Huffing and puffing, we arrived at the classroom door with only seven seconds to spare.' In this sentence the verb 'arrived' is-",
+    "options": [
+      "intransitive",
+      "transitive",
+      "causative",
+      "defective"
+    ]
+  },
+  {
+    "id": 864,
+    "serial": "VERB-0018",
+    "topicSerial": 18,
+    "topic": "Verb",
+    "question": "Which one is intransitive verb?",
+    "options": [
+      "raise",
+      "lay",
+      "set",
+      "rise"
+    ]
+  },
+  {
+    "id": 865,
+    "serial": "VERB-0019",
+    "topicSerial": 19,
+    "topic": "Verb",
+    "question": "The door opened automatically. The verb in this sentence is -- —-.",
+    "options": [
+      "Transitive",
+      "Intransitive",
+      "Linking",
+      "Non-finite"
+    ]
+  },
+  {
+    "id": 866,
+    "serial": "VERB-0020",
+    "topicSerial": 20,
+    "topic": "Verb",
+    "question": "River flows. What kind of verb 'flows' is? Fire burns. What kind of verb 'burn' is?",
+    "options": [
+      "Intransitive",
+      "Transitive",
+      "Causative",
+      "Copulative"
+    ]
+  },
+  {
+    "id": 867,
+    "serial": "VERB-0021",
+    "topicSerial": 21,
+    "topic": "Verb",
+    "question": "Which of the following is NOT a type of incomplete verb?",
+    "options": [
+      "auxiliary verb",
+      "intransitive verb",
+      "semi-auxiliary verb",
+      "being verb"
+    ]
+  },
+  {
+    "id": 868,
+    "serial": "VERB-0022",
+    "topicSerial": 22,
+    "topic": "Verb",
+    "question": "She sleeps. Here the verb ‘sleep’ is a —",
+    "options": [
+      "Transitive verb",
+      "Linking verb",
+      "Be verb",
+      "Intransitive verb"
+    ]
+  },
+  {
+    "id": 869,
+    "serial": "VERB-0023",
+    "topicSerial": 23,
+    "topic": "Verb",
+    "question": "Identify the underlined item in the sentence. 'Whom do you like most?'",
+    "options": [
+      "Subject",
+      "Indirect object",
+      "Direct object",
+      "Relative pronoun"
+    ]
+  },
+  {
+    "id": 870,
+    "serial": "VERB-0024",
+    "topicSerial": 24,
+    "topic": "Verb",
+    "question": "Identify the underlined item: What did you tell her?",
+    "options": [
+      "predicate",
+      "question",
+      "indirect object",
+      "direct object"
+    ]
+  },
+  {
+    "id": 871,
+    "serial": "VERB-0025",
+    "topicSerial": 25,
+    "topic": "Verb",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I presented her a flower",
+      "I presented a flower for her",
+      "She was presented a flower by me",
+      "I presented her with a flower"
+    ]
+  },
+  {
+    "id": 872,
+    "serial": "VERB-0026",
+    "topicSerial": 26,
+    "topic": "Verb",
+    "question": "Mrs. Lubna has returned ----",
+    "options": [
+      "the wallet to its original owner",
+      "to its original owner the wallet",
+      "the wallet to its originally owner",
+      "a wallet back to its original owner"
+    ]
+  },
+  {
+    "id": 873,
+    "serial": "VERB-0027",
+    "topicSerial": 27,
+    "topic": "Verb",
+    "question": "The professor gave —. He gave — /She gave —",
+    "options": [
+      "to the class a tough assignment",
+      "a tough assignment for the class",
+      "the class a tough assignment",
+      "an assignment tough to the class"
+    ]
+  },
+  {
+    "id": 874,
+    "serial": "VERB-0028",
+    "topicSerial": 28,
+    "topic": "Verb",
+    "question": "We gave — a meal.",
+    "options": [
+      "for the visitors",
+      "at the visitors",
+      "the visitors",
+      "to the visitors"
+    ]
+  },
+  {
+    "id": 875,
+    "serial": "VERB-0029",
+    "topicSerial": 29,
+    "topic": "Verb",
+    "question": "Rahat gave — a book.",
+    "options": [
+      "at the friends",
+      "to the friends",
+      "his friend",
+      "for the friends"
+    ]
+  },
+  {
+    "id": 876,
+    "serial": "VERB-0030",
+    "topicSerial": 30,
+    "topic": "Verb",
+    "question": "Shakespeare is a playwright. Here 'playwright' is used as- 'He became a politician.' Here 'politician' is used as-",
+    "options": [
+      "Object",
+      "Subject",
+      "Adverb",
+      "Complement"
+    ]
+  },
+  {
+    "id": 877,
+    "serial": "VERB-0031",
+    "topicSerial": 31,
+    "topic": "Verb",
+    "question": "It is difficult to pass this admission test. Here 'difficult' is —",
+    "options": [
+      "noun",
+      "adjective",
+      "adverb",
+      "complement"
+    ]
+  },
+  {
+    "id": 878,
+    "serial": "VERB-0032",
+    "topicSerial": 32,
+    "topic": "Verb",
+    "question": "He became a politician. Here 'became' is a/an:",
+    "options": [
+      "transitive verb",
+      "linking verb",
+      "action verb",
+      "intransitive verb"
+    ]
+  },
+  {
+    "id": 879,
+    "serial": "VERB-0033",
+    "topicSerial": 33,
+    "topic": "Verb",
+    "question": "Honey tastes sweet. Here ‘taste’ is a/an — verb.",
+    "options": [
+      "linking",
+      "intransitive",
+      "non-finite",
+      "none"
+    ]
+  },
+  {
+    "id": 880,
+    "serial": "VERB-0034",
+    "topicSerial": 34,
+    "topic": "Verb",
+    "question": "He went mad. This verb is: The boy went mad. Here 'went' is a --- verb.",
+    "options": [
+      "transitive",
+      "intransitive",
+      "linking",
+      "stative"
+    ]
+  },
+  {
+    "id": 881,
+    "serial": "VERB-0035",
+    "topicSerial": 35,
+    "topic": "Verb",
+    "question": "What kind of verb is the word 'went' in the sentence 'The dog went mad'?",
+    "options": [
+      "Transitive",
+      "Causative",
+      "Copulative",
+      "Factitive"
+    ]
+  },
+  {
+    "id": 882,
+    "serial": "VERB-0036",
+    "topicSerial": 36,
+    "topic": "Verb",
+    "question": "Which sentence uses inc ho at ive verb?",
+    "options": [
+      "He was king",
+      "It is dark",
+      "He is weak",
+      "It is growing dark"
+    ]
+  },
+  {
+    "id": 883,
+    "serial": "VERB-0037",
+    "topicSerial": 37,
+    "topic": "Verb",
+    "question": "They elected him captain. Here ‘elected’ is —",
+    "options": [
+      "Transitive verb",
+      "Reflexive verb",
+      "factitive verb",
+      "Causative verb"
+    ]
+  },
+  {
+    "id": 884,
+    "serial": "VERB-0038",
+    "topicSerial": 38,
+    "topic": "Verb",
+    "question": "I dreamt a wonderful dream.",
+    "options": [
+      "Retained object",
+      "Cognate object",
+      "Reflexive object",
+      "Factitive object"
+    ]
+  },
+  {
+    "id": 885,
+    "serial": "VERB-0039",
+    "topicSerial": 39,
+    "topic": "Verb",
+    "question": "Which sentence of the following is an example of cognate object?",
+    "options": [
+      "He called me a fool",
+      "He teaches us English",
+      "I know him to be a coward",
+      "Rani sang a song"
+    ]
+  },
+  {
+    "id": 886,
+    "serial": "VERB-0040",
+    "topicSerial": 40,
+    "topic": "Verb",
+    "question": "He ran a race. Here 'ran' is a — verb",
+    "options": [
+      "Causative",
+      "Copulative",
+      "Cognate",
+      "Factitive"
+    ]
+  },
+  {
+    "id": 887,
+    "serial": "VERB-0041",
+    "topicSerial": 41,
+    "topic": "Verb",
+    "question": "She takes after her mother.",
+    "options": [
+      "verbal idiom",
+      "phrasal verb",
+      "regular verb",
+      "intransitive verb"
+    ]
+  },
+  {
+    "id": 888,
+    "serial": "VERB-0042",
+    "topicSerial": 42,
+    "topic": "Verb",
+    "question": "Jan turned down the chance to work abroad. The underlined part is-",
+    "options": [
+      "phrasal verb",
+      "regular verb",
+      "linking verb",
+      "irregular verb"
+    ]
+  },
+  {
+    "id": 889,
+    "serial": "VERB-0043",
+    "topicSerial": 43,
+    "topic": "Verb",
+    "question": "Which of the following are semi-modals?",
+    "options": [
+      "Can, could",
+      "need, dare",
+      "will, would",
+      "must, should"
+    ]
+  },
+  {
+    "id": 890,
+    "serial": "VERB-0044",
+    "topicSerial": 44,
+    "topic": "Verb",
+    "question": "Karim need not think of a job. Here ‘need’ is a — verb.",
+    "options": [
+      "Principal",
+      "Finite",
+      "Full",
+      "Modal"
+    ]
+  },
+  {
+    "id": 891,
+    "serial": "VERB-0045",
+    "topicSerial": 45,
+    "topic": "Verb",
+    "question": "Which of the following can be used both as a modal and a main verb?",
+    "options": [
+      "Should",
+      "Would",
+      "May",
+      "Dare"
+    ]
+  },
+  {
+    "id": 892,
+    "serial": "VERB-0046",
+    "topicSerial": 46,
+    "topic": "Verb",
+    "question": "Which of the following can be used as a ‘modal’ as well as a ‘main verb’?",
+    "options": [
+      "need",
+      "do",
+      "could",
+      "mind"
+    ]
+  },
+  {
+    "id": 893,
+    "serial": "VERB-0047",
+    "topicSerial": 47,
+    "topic": "Verb",
+    "question": "He dare not touch me. Here ‘dare’ is a—",
+    "options": [
+      "Semi-modal verb",
+      "Main verb",
+      "Modal verb",
+      "Pure auxiliary verb"
+    ]
+  },
+  {
+    "id": 894,
+    "serial": "VERB-0048",
+    "topicSerial": 48,
+    "topic": "Verb",
+    "question": "He did it. Here 'did' is —",
+    "options": [
+      "Common verb",
+      "Pro-verb",
+      "Reflexive verb",
+      "Causative verb"
+    ]
+  },
+  {
+    "id": 895,
+    "serial": "VERB-0049",
+    "topicSerial": 49,
+    "topic": "Verb",
+    "question": "Dip, Feed, Fell, Raise, Set — all these words are:",
+    "options": [
+      "Transitive verb",
+      "Intransitive verb",
+      "Causative verb",
+      "Factitive verb"
+    ]
+  },
+  {
+    "id": 896,
+    "serial": "VERB-0050",
+    "topicSerial": 50,
+    "topic": "Verb",
+    "question": "He raised his hand. Here 'raised' is a — verb.",
+    "options": [
+      "copulative",
+      "cognate",
+      "factitive",
+      "causative"
+    ]
+  },
+  {
+    "id": 897,
+    "serial": "VERB-0051",
+    "topicSerial": 51,
+    "topic": "Verb",
+    "question": "What is the appropriate translation of 'আমি তোমাকে খাওয়াই'?",
+    "options": [
+      "I have eat you",
+      "I eat you",
+      "I feed you",
+      "I fed you"
+    ]
+  },
+  {
+    "id": 898,
+    "serial": "VERB-0052",
+    "topicSerial": 52,
+    "topic": "Verb",
+    "question": "What type of verb 'make' in the following sentence is? 'My mother makes me take the medicine.'",
+    "options": [
+      "Auxiliary",
+      "Weak",
+      "Strong",
+      "Causative"
+    ]
+  },
+  {
+    "id": 899,
+    "serial": "VERB-0053",
+    "topicSerial": 53,
+    "topic": "Verb",
+    "question": "Which one is not a stative verb? _",
+    "options": [
+      "See",
+      "Taste",
+      "Feel",
+      "Laugh"
+    ]
+  },
+  {
+    "id": 900,
+    "serial": "VERB-0054",
+    "topicSerial": 54,
+    "topic": "Verb",
+    "question": "Honey tastes sweet. What is expressed by the verb ‘taste’?",
+    "options": [
+      "state of emotion",
+      "state of being",
+      "event",
+      "state of perceiving"
+    ]
+  },
+  {
+    "id": 901,
+    "serial": "VERB-0055",
+    "topicSerial": 55,
+    "topic": "Verb",
+    "question": "Event Verbs are used in ----",
+    "options": [
+      "progressive form",
+      "non-progressive forms",
+      "both",
+      "none"
+    ]
+  },
+  {
+    "id": 902,
+    "serial": "VERB-0056",
+    "topicSerial": 56,
+    "topic": "Verb",
+    "question": "Which one is an example of an intransitive verb? _",
+    "options": [
+      "They painted their fences green",
+      "My family moved to another city",
+      "We believed the boy",
+      "He gave the papers to the lawyer"
+    ]
+  },
+  {
+    "id": 903,
+    "serial": "VERB-0057",
+    "topicSerial": 57,
+    "topic": "Verb",
+    "question": "My younger brother has become a lawyer. The underlined word is a —",
+    "options": [
+      "linking verb",
+      "causative verb",
+      "transitive verb",
+      "non finite verb"
+    ]
+  },
+  {
+    "id": 904,
+    "serial": "VERB-0058",
+    "topicSerial": 58,
+    "topic": "Verb",
+    "question": "I slept a sound sleep and felt better. The underlined word is —",
+    "options": [
+      "inchoative verb",
+      "verbs of perception",
+      "cognate verb",
+      "reflexive verb"
+    ]
+  },
+  {
+    "id": 905,
+    "serial": "VERB-0059",
+    "topicSerial": 59,
+    "topic": "Verb",
+    "question": "Pick out the sentence with causative verb.",
+    "options": [
+      "She is eating rice",
+      "The letter is being written",
+      "I shall get the work done by him",
+      "Honey tastes sweet"
+    ]
+  },
+  {
+    "id": 906,
+    "serial": "VERB-0060",
+    "topicSerial": 60,
+    "topic": "Verb",
+    "question": "Which one is transitive verb?",
+    "options": [
+      "The baby sleeps",
+      "To err is human",
+      "Fire burns",
+      "The girl takes after her mother"
+    ]
+  },
+  {
+    "id": 907,
+    "serial": "VERB-0061",
+    "topicSerial": 61,
+    "topic": "Verb",
+    "question": "'She milks the cow.' The intransitive use of this sentence-",
+    "options": [
+      "The cow milking her",
+      "The cow is milked her",
+      "The cow is milking",
+      "The cow is being milked her"
+    ]
+  },
+  {
+    "id": 908,
+    "serial": "VERB-0062",
+    "topicSerial": 62,
+    "topic": "Verb",
+    "question": "Identify the sentence where the verb is used intransitively.",
+    "options": [
+      "He spoke the truth",
+      "I feel a severe pain in my head",
+      "Ring the bell",
+      "The ship sank rapidly"
+    ]
+  },
+  {
+    "id": 909,
+    "serial": "VERB-0063",
+    "topicSerial": 63,
+    "topic": "Verb",
+    "question": "He is called a genius. Here the verb is —",
+    "options": [
+      "transitive",
+      "intransitive",
+      "linking",
+      "non-finite"
+    ]
+  },
+  {
+    "id": 910,
+    "serial": "VERB-0064",
+    "topicSerial": 64,
+    "topic": "Verb",
+    "question": "The structure of the following sentence is: They made Karim the captain.",
+    "options": [
+      "subject + verb + object",
+      "subject+verb+object +complement",
+      "subject + verb + object + object",
+      "subject+verb+complement+adverb"
+    ]
+  },
+  {
+    "id": 911,
+    "serial": "VERB-0065",
+    "topicSerial": 65,
+    "topic": "Verb",
+    "question": "Subject + transitive verb + Indirect object + Direct object.",
+    "options": [
+      "He gave me a book",
+      "He gave a book to me",
+      "He gave a good book",
+      "He gave a book which was good"
+    ]
+  },
+  {
+    "id": 912,
+    "serial": "VERB-0066",
+    "topicSerial": 66,
+    "topic": "Verb",
+    "question": "What is the correct sentence for the structure ‘S+LV +Adjective complement’?",
+    "options": [
+      "She is an innocent lady",
+      "She looks like an innocent lady",
+      "She looks innocent",
+      "She is looking an innocent"
+    ]
+  },
+  {
+    "id": 913,
+    "serial": "VERB-0067",
+    "topicSerial": 67,
+    "topic": "Verb",
+    "question": "What is the correct sentence for the structure ‘S+LV +Adjective complement’?",
+    "options": [
+      "Bannya has fallen ill",
+      "Bannya has fallen an ill girl",
+      "Bannya has been falling ill",
+      "Bannya has turned to be a fallen woman"
+    ]
+  },
+  {
+    "id": 914,
+    "serial": "VERB-0068",
+    "topicSerial": 68,
+    "topic": "Verb",
+    "question": "What is the structure of the sentence 'I was walking in the morning'?",
+    "options": [
+      "S+ VI+Adverbial",
+      "S+ VT+Adverbial",
+      "S+ LV+Adjective",
+      "S+LV+ Prepositional phrase"
+    ]
+  },
+  {
+    "id": 915,
+    "serial": "VERB-0069",
+    "topicSerial": 69,
+    "topic": "Verb",
+    "question": "Which is the structure of the sentence \"My mother named me A qu ib\"?",
+    "options": [
+      "S+ VT + IO + DO",
+      "S+VT + Obj. + Adj. complement",
+      "S+ VT + Obj. +N. Complement",
+      "S+VI+ N. Complement"
+    ]
+  },
+  {
+    "id": 916,
+    "serial": "VERB-0070",
+    "topicSerial": 70,
+    "topic": "Verb",
+    "question": "Identify the structure of the sentence: 'They elected him their leader.'",
+    "options": [
+      "S+ V+O +N- complement",
+      "S+V+O+Adj- complement",
+      "S+V+O+Complement",
+      "S+V+O+Direct Object"
+    ]
+  },
+  {
+    "id": 917,
+    "serial": "VERB-0071",
+    "topicSerial": 71,
+    "topic": "Verb",
+    "question": "‘He writes a book.’ Pattern of this sentence is-",
+    "options": [
+      "S + vt + Direct object",
+      "S + vi + Direct object",
+      "S + L-v + indirect object",
+      "S + L-v + S. Complement"
+    ]
+  },
+  {
+    "id": 918,
+    "serial": "VERB-0072",
+    "topicSerial": 72,
+    "topic": "Verb",
+    "question": "Be +verb + ing form. Which one of the following sentences matches the structure above?",
+    "options": [
+      "Rana is having a birthday",
+      "I am to go to send a letter",
+      "Rahima has gone to the city",
+      "Rana having a party went to the zoo"
+    ]
+  },
+  {
+    "id": 919,
+    "serial": "VERB-0073",
+    "topicSerial": 73,
+    "topic": "Verb",
+    "question": "'Elena became a doctor.' The sentence follows the structure-",
+    "options": [
+      "subject + verb + object",
+      "subject + linking verb + noun phrase",
+      "subject +transitive verb +object",
+      "subject + intransitive verb + adjective"
+    ]
+  },
+  {
+    "id": 920,
+    "serial": "VERB-0074",
+    "topicSerial": 74,
+    "topic": "Verb",
+    "question": "Identify the structure of the sentence: 'She left her luggage behind'",
+    "options": [
+      "S+ Vt+O +Preposition",
+      "S+Vt+C+ N complement",
+      "S+Vt+O+Adj Complement",
+      "S+V+O+ Adverbial"
+    ]
+  },
+  {
+    "id": 921,
+    "serial": "VERB-0075",
+    "topicSerial": 75,
+    "topic": "Verb",
+    "question": "Sub+ verb + Indirect object + Direct object.",
+    "options": [
+      "Karim sent me a flower",
+      "Flower is sent to me by Karim",
+      "I sent a flower to him",
+      "Karim was sent a flower by me"
+    ]
+  },
+  {
+    "id": 922,
+    "serial": "VERB-0076",
+    "topicSerial": 76,
+    "topic": "Verb",
+    "question": "Identify the structure of the sentence: 'Shanzi presented me a flower' 'I have been teaching you grammar.' The structure of the sentence is— —_",
+    "options": [
+      "S+Vt +Obj +C noun",
+      "S+Vt +Obj Indirect+Direct Obj",
+      "S+Vt +O+Adj Complement",
+      "S+Vt +O + N-clause"
+    ]
+  },
+  {
+    "id": 923,
+    "serial": "VERB-0077",
+    "topicSerial": 77,
+    "topic": "Verb",
+    "question": "'The milk got bad' the sentence follows the structure-",
+    "options": [
+      "Sub + verb + object",
+      "Sub + intransitive verb + noun phrase",
+      "Sub + intransitive verb + adj",
+      "Sub + linking verb + adj"
+    ]
+  },
+  {
+    "id": 924,
+    "serial": "VERB-0078",
+    "topicSerial": 78,
+    "topic": "Verb",
+    "question": "A verb that acts as noun is called:",
+    "options": [
+      "participle",
+      "gerund",
+      "adverb",
+      "noun"
+    ]
+  },
+  {
+    "id": 925,
+    "serial": "VERB-0079",
+    "topicSerial": 79,
+    "topic": "Verb",
+    "question": "How gerund is formed?",
+    "options": [
+      "Verb+ing",
+      "Preposition+ing",
+      "Noun +ing",
+      "Adjective +ing"
+    ]
+  },
+  {
+    "id": 926,
+    "serial": "VERB-0080",
+    "topicSerial": 80,
+    "topic": "Verb",
+    "question": "Gerund is similar to —",
+    "options": [
+      "noun",
+      "adjective",
+      "verb",
+      "adverb"
+    ]
+  },
+  {
+    "id": 927,
+    "serial": "VERB-0081",
+    "topicSerial": 81,
+    "topic": "Verb",
+    "question": "Gerund is related to — a _",
+    "options": [
+      "pronoun",
+      "verb",
+      "adjective",
+      "adverb"
+    ]
+  },
+  {
+    "id": 928,
+    "serial": "VERB-0082",
+    "topicSerial": 82,
+    "topic": "Verb",
+    "question": "A 'Gerund' does the work of —",
+    "options": [
+      "a verb and a noun",
+      "a verb and an adjective",
+      "a verb and an adverb",
+      "a verb and conjunction"
+    ]
+  },
+  {
+    "id": 929,
+    "serial": "VERB-0083",
+    "topicSerial": 83,
+    "topic": "Verb",
+    "question": "Working in the morning is good for health. Here 'working' is a/an -",
+    "options": [
+      "pronoun",
+      "adjective",
+      "gerund",
+      "present participle"
+    ]
+  },
+  {
+    "id": 930,
+    "serial": "VERB-0084",
+    "topicSerial": 84,
+    "topic": "Verb",
+    "question": "Reading is an excellent habit. Here the underlined word is a ——.",
+    "options": [
+      "Verbal noun",
+      "Participle",
+      "Verb",
+      "Gerund"
+    ]
+  },
+  {
+    "id": 931,
+    "serial": "VERB-0085",
+    "topicSerial": 85,
+    "topic": "Verb",
+    "question": "Swimming is a good exercise. Here 'swimming' is a/an— Walking is a good habit. Here 'walking' is a/an—",
+    "options": [
+      "noun",
+      "gerund",
+      "verb",
+      "adverb"
+    ]
+  },
+  {
+    "id": 932,
+    "serial": "VERB-0086",
+    "topicSerial": 86,
+    "topic": "Verb",
+    "question": "Swimming is a good exercise. Here 'swimming' is–",
+    "options": [
+      "participle",
+      "nominal",
+      "gerund",
+      "infinitive"
+    ]
+  },
+  {
+    "id": 933,
+    "serial": "VERB-0087",
+    "topicSerial": 87,
+    "topic": "Verb",
+    "question": "He found parking is difficult. Here ‘parking’ used as —",
+    "options": [
+      "Past continuous",
+      "Gerund",
+      "Participle",
+      "Progressive tense"
+    ]
+  },
+  {
+    "id": 934,
+    "serial": "VERB-0088",
+    "topicSerial": 88,
+    "topic": "Verb",
+    "question": "— is considered a serious crime.",
+    "options": [
+      "Shoplift",
+      "Shoplifting",
+      "Shoplifter",
+      "To shoplifting"
+    ]
+  },
+  {
+    "id": 935,
+    "serial": "VERB-0089",
+    "topicSerial": 89,
+    "topic": "Verb",
+    "question": "He contemplated marrying his cousin. Here 'marrying' is a/an- The underlined word in the sentence 'It has stopped raining' is-",
+    "options": [
+      "verb",
+      "gerund",
+      "infinitive",
+      "present participle"
+    ]
+  },
+  {
+    "id": 936,
+    "serial": "VERB-0090",
+    "topicSerial": 90,
+    "topic": "Verb",
+    "question": "He started teaching Hamlet. Here 'teaching' is a —",
+    "options": [
+      "verb",
+      "noun",
+      "participle",
+      "gerund"
+    ]
+  },
+  {
+    "id": 937,
+    "serial": "VERB-0091",
+    "topicSerial": 91,
+    "topic": "Verb",
+    "question": "Do you enjoy teaching? The underlined word is a- [RU 10-11, 17-18]",
+    "options": [
+      "a noun",
+      "a participle",
+      "a gerund",
+      "an adjective"
+    ]
+  },
+  {
+    "id": 938,
+    "serial": "VERB-0092",
+    "topicSerial": 92,
+    "topic": "Verb",
+    "question": "He avoided making the same mistakes again. The underlined word is a/an —",
+    "options": [
+      "auxiliary verb",
+      "object",
+      "participle",
+      "gerund"
+    ]
+  },
+  {
+    "id": 939,
+    "serial": "VERB-0093",
+    "topicSerial": 93,
+    "topic": "Verb",
+    "question": "I have no objection to walking. The underlined part is an example of-",
+    "options": [
+      "an infinitive",
+      "a gerund",
+      "a participle",
+      "a morpheme"
+    ]
+  },
+  {
+    "id": 940,
+    "serial": "VERB-0094",
+    "topicSerial": 94,
+    "topic": "Verb",
+    "question": "There is no credit in earning money illegally. The underlined word is-",
+    "options": [
+      "present participle",
+      "gerund",
+      "verb",
+      "Present continuous"
+    ]
+  },
+  {
+    "id": 941,
+    "serial": "VERB-0095",
+    "topicSerial": 95,
+    "topic": "Verb",
+    "question": "The customer grew tired of waiting. He is fond of playing cricket. Here 'playing' is a -",
+    "options": [
+      "verb",
+      "gerund",
+      "noun",
+      "present participle"
+    ]
+  },
+  {
+    "id": 942,
+    "serial": "VERB-0096",
+    "topicSerial": 96,
+    "topic": "Verb",
+    "question": "By working hard, you can prosper. Here ‘working’ is a—",
+    "options": [
+      "Participle",
+      "Verbal noun",
+      "Gerund",
+      "Infinitive"
+    ]
+  },
+  {
+    "id": 943,
+    "serial": "VERB-0097",
+    "topicSerial": 97,
+    "topic": "Verb",
+    "question": "Giving is better than receiving. Here the 'receiving' is a/an —",
+    "options": [
+      "common noun",
+      "adjective",
+      "gerund",
+      "present participle"
+    ]
+  },
+  {
+    "id": 944,
+    "serial": "VERB-0098",
+    "topicSerial": 98,
+    "topic": "Verb",
+    "question": "My favourite activity is reading. Here 'reading' is a-",
+    "options": [
+      "Object",
+      "Complement",
+      "Gerund",
+      "Verbal noun"
+    ]
+  },
+  {
+    "id": 945,
+    "serial": "VERB-0099",
+    "topicSerial": 99,
+    "topic": "Verb",
+    "question": "Seeing is believing, Here 'believing' is —",
+    "options": [
+      "object of preposition",
+      "object of transitive verb",
+      "complement of verb",
+      "object of subject"
+    ]
+  },
+  {
+    "id": 946,
+    "serial": "VERB-0100",
+    "topicSerial": 100,
+    "topic": "Verb",
+    "question": "'The old man has a walking stick.' the underlined is example of- This is a walking street. The underlined word is a/an--",
+    "options": [
+      "participle",
+      "gerund",
+      "verbal noun",
+      "adverbial"
+    ]
+  },
+  {
+    "id": 947,
+    "serial": "VERB-0101",
+    "topicSerial": 101,
+    "topic": "Verb",
+    "question": "The base form of a verb is called —",
+    "options": [
+      "an infinitive",
+      "weak verb",
+      "strong verb",
+      "transitive verb"
+    ]
+  },
+  {
+    "id": 948,
+    "serial": "VERB-0102",
+    "topicSerial": 102,
+    "topic": "Verb",
+    "question": "'I will not let you go.' In this sentence 'go' is a/an-",
+    "options": [
+      "infinitive",
+      "gerund",
+      "participle",
+      "verbal noun"
+    ]
+  },
+  {
+    "id": 949,
+    "serial": "VERB-0103",
+    "topicSerial": 103,
+    "topic": "Verb",
+    "question": "We want to take legal action against the hoodlum. Here in this sentence 'to' is a/ an-",
+    "options": [
+      "Adverb",
+      "Infinitive marker",
+      "Preposition",
+      "Conjunction"
+    ]
+  },
+  {
+    "id": 950,
+    "serial": "VERB-0104",
+    "topicSerial": 104,
+    "topic": "Verb",
+    "question": "A simple infinitive does the work of a/an —",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Noun",
+      "Verb"
+    ]
+  },
+  {
+    "id": 951,
+    "serial": "VERB-0105",
+    "topicSerial": 105,
+    "topic": "Verb",
+    "question": "I loved to play chess when I was at college. Here 'to play' is a/an She loves to cook Chinese dishes. The underlined word is a/an",
+    "options": [
+      "participle",
+      "noun",
+      "gerund",
+      "infinitive"
+    ]
+  },
+  {
+    "id": 952,
+    "serial": "VERB-0106",
+    "topicSerial": 106,
+    "topic": "Verb",
+    "question": "To err is human. What is the underlined part called?",
+    "options": [
+      "Gerund",
+      "verbal noun",
+      "infinitive",
+      "participle"
+    ]
+  },
+  {
+    "id": 953,
+    "serial": "VERB-0107",
+    "topicSerial": 107,
+    "topic": "Verb",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "A participle is a word which is partly a noun and partly an adverb",
+      "A participle is a word which is partly a pronoun and partly a noun",
+      "A participle is a word which is partly a verb and partly an adjective",
+      "A participle is a word which is partly a verb and partly an adverb"
+    ]
+  },
+  {
+    "id": 954,
+    "serial": "VERB-0108",
+    "topicSerial": 108,
+    "topic": "Verb",
+    "question": "Present participle performs the works of -",
+    "options": [
+      "noun & adjective",
+      "verb & adjective",
+      "verb & adverb",
+      "verb & noun"
+    ]
+  },
+  {
+    "id": 955,
+    "serial": "VERB-0109",
+    "topicSerial": 109,
+    "topic": "Verb",
+    "question": "In the sentence ‘A barking dog seldom bites’ the word ‘barking’ does the function of",
+    "options": [
+      "Noun and verb",
+      "Noun and adjective",
+      "Verb and adjective",
+      "Verb and conjunction"
+    ]
+  },
+  {
+    "id": 956,
+    "serial": "VERB-0110",
+    "topicSerial": 110,
+    "topic": "Verb",
+    "question": "A rolling stone gathers no moss. Here 'rolling' is a-- — I helped a drowning man. Here 'drowning ' is a:",
+    "options": [
+      "verbal adjective",
+      "gerund",
+      "verbal noun",
+      "perfect participle"
+    ]
+  },
+  {
+    "id": 957,
+    "serial": "VERB-0111",
+    "topicSerial": 111,
+    "topic": "Verb",
+    "question": "A rolling stone gathers no moss. What 'rolling' is? [11th BCS, (TEO), JKKNIU (A) 12-13, JnU (A) 13-14, BSMRSTU 15-16, IU (C) 15-16, RU (A, A1) 17-18, DPE]",
+    "options": [
+      "Gerund",
+      "Verbal noun",
+      "Participle",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 958,
+    "serial": "VERB-0112",
+    "topicSerial": 112,
+    "topic": "Verb",
+    "question": "Education is the most pressing need of time. Here the word 'pressing' is",
+    "options": [
+      "verbal adjective",
+      "gerund",
+      "pronoun",
+      "none of the options"
+    ]
+  },
+  {
+    "id": 959,
+    "serial": "VERB-0113",
+    "topicSerial": 113,
+    "topic": "Verb",
+    "question": "Do not get into the running train. The underlined word is -",
+    "options": [
+      "Adjective",
+      "Verb",
+      "Adverb",
+      "Conjunction"
+    ]
+  },
+  {
+    "id": 960,
+    "serial": "VERB-0114",
+    "topicSerial": 114,
+    "topic": "Verb",
+    "question": "‘The nightingale is a singing bird.’ এই বাক্যে singing শব্দটি নিচের কোনটি? The nightingale is a singing bird. In this sentence 'singing' is a/an-",
+    "options": [
+      "verbal noun",
+      "gerund",
+      "adverb",
+      "participle"
+    ]
+  },
+  {
+    "id": 961,
+    "serial": "VERB-0115",
+    "topicSerial": 115,
+    "topic": "Verb",
+    "question": "A swimming snake bit him in the leg. Here 'swimming' is a Do not get down from a running train. Here running is a -",
+    "options": [
+      "verbal noun",
+      "gerund",
+      "infinitive",
+      "participle"
+    ]
+  },
+  {
+    "id": 962,
+    "serial": "VERB-0116",
+    "topicSerial": 116,
+    "topic": "Verb",
+    "question": "The rain came pouring down in torrents.",
+    "options": [
+      "Present participle",
+      "Perfect participle",
+      "Past participle",
+      "None"
+    ]
+  },
+  {
+    "id": 963,
+    "serial": "VERB-0117",
+    "topicSerial": 117,
+    "topic": "Verb",
+    "question": "'She went away dancing.' Here 'dancing' is:",
+    "options": [
+      "an adjective",
+      "a gerund",
+      "an infinitive",
+      "a present participle"
+    ]
+  },
+  {
+    "id": 964,
+    "serial": "VERB-0118",
+    "topicSerial": 118,
+    "topic": "Verb",
+    "question": "The underlined words here–'I have doubts about this happening at all'",
+    "options": [
+      "Gerund",
+      "Participle",
+      "Possessive case",
+      "Verb"
+    ]
+  },
+  {
+    "id": 965,
+    "serial": "VERB-0119",
+    "topicSerial": 119,
+    "topic": "Verb",
+    "question": "Suddenly finding himself alone, he became frightened.",
+    "options": [
+      "gerund",
+      "past participle",
+      "present participle",
+      "adverb"
+    ]
+  },
+  {
+    "id": 966,
+    "serial": "VERB-0120",
+    "topicSerial": 120,
+    "topic": "Verb",
+    "question": "Riding a horse he went to a distant place. Here riding is —",
+    "options": [
+      "a gerund",
+      "verbal noun",
+      "gerundial infinitive",
+      "present participle"
+    ]
+  },
+  {
+    "id": 967,
+    "serial": "VERB-0121",
+    "topicSerial": 121,
+    "topic": "Verb",
+    "question": "Opening the file, the detective took out a newspaper cutting. Here’ opening’ is a/an",
+    "options": [
+      "Gerund",
+      "Noun",
+      "Present participle",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 968,
+    "serial": "VERB-0122",
+    "topicSerial": 122,
+    "topic": "Verb",
+    "question": "It was a very — situation. It is always — when you misunderstand the customs of other countries.",
+    "options": [
+      "embarrassing",
+      "embarrass",
+      "embarrassed",
+      "embarrassment"
+    ]
+  },
+  {
+    "id": 969,
+    "serial": "VERB-0123",
+    "topicSerial": 123,
+    "topic": "Verb",
+    "question": "He is quite — with my progress.",
+    "options": [
+      "satisfy",
+      "satisfied",
+      "satisfaction",
+      "satisfactory"
+    ]
+  },
+  {
+    "id": 970,
+    "serial": "VERB-0124",
+    "topicSerial": 124,
+    "topic": "Verb",
+    "question": "I needed something to read in order not —.",
+    "options": [
+      "to bore",
+      "to be boring",
+      "to be bored",
+      "to be boredem"
+    ]
+  },
+  {
+    "id": 971,
+    "serial": "VERB-0125",
+    "topicSerial": 125,
+    "topic": "Verb",
+    "question": "The class bores the students. It is a — class. The film is really —. The TV program was so — that I fell asleep.",
+    "options": [
+      "borring",
+      "boring",
+      "bored",
+      "boreing"
+    ]
+  },
+  {
+    "id": 972,
+    "serial": "VERB-0126",
+    "topicSerial": 126,
+    "topic": "Verb",
+    "question": "She seemed — and ill at ease, and bent her head.",
+    "options": [
+      "embarrass",
+      "embarrassing",
+      "embarrassed",
+      "had been embarrassed"
+    ]
+  },
+  {
+    "id": 973,
+    "serial": "VERB-0127",
+    "topicSerial": 127,
+    "topic": "Verb",
+    "question": "Hamlet, written in early 17th century, is as alive and — today as it was nearly 400 years ago. অথবা, Shakespeare's plays are as alive and — today as these were in his lifetime.",
+    "options": [
+      "appealing",
+      "appeal",
+      "appealed",
+      "the appeal of"
+    ]
+  },
+  {
+    "id": 974,
+    "serial": "VERB-0128",
+    "topicSerial": 128,
+    "topic": "Verb",
+    "question": "The movie was — (bore) as soon he became — (bore).",
+    "options": [
+      "boring, boring",
+      "bored, boring",
+      "bored, bored",
+      "boring, bored"
+    ]
+  },
+  {
+    "id": 975,
+    "serial": "VERB-0129",
+    "topicSerial": 129,
+    "topic": "Verb",
+    "question": "The license of — drivers should be banned.",
+    "options": [
+      "drinking",
+      "drank",
+      "drunk",
+      "drunked"
+    ]
+  },
+  {
+    "id": 976,
+    "serial": "VERB-0130",
+    "topicSerial": 130,
+    "topic": "Verb",
+    "question": "There were — reactions after the Bill was passed.",
+    "options": [
+      "a mix",
+      "mix",
+      "mixed",
+      "missed"
+    ]
+  },
+  {
+    "id": 977,
+    "serial": "VERB-0131",
+    "topicSerial": 131,
+    "topic": "Verb",
+    "question": "He passed a (write) order.",
+    "options": [
+      "to write",
+      "wrote",
+      "writing",
+      "written"
+    ]
+  },
+  {
+    "id": 978,
+    "serial": "VERB-0132",
+    "topicSerial": 132,
+    "topic": "Verb",
+    "question": "The tall gentleman — by the door is the bank manager,",
+    "options": [
+      "who standing",
+      "is standing",
+      "stands",
+      "standing"
+    ]
+  },
+  {
+    "id": 979,
+    "serial": "VERB-0133",
+    "topicSerial": 133,
+    "topic": "Verb",
+    "question": "Some of the people — to the party can't come. Some of our persons — to the party will not come tonight.",
+    "options": [
+      "inviting",
+      "invited",
+      "who invited",
+      "they were invited"
+    ]
+  },
+  {
+    "id": 980,
+    "serial": "VERB-0134",
+    "topicSerial": 134,
+    "topic": "Verb",
+    "question": "The bridge — recently for the railroad has been found faulty.",
+    "options": [
+      "was constructed",
+      "constructed",
+      "has been constructed",
+      "has constructed"
+    ]
+  },
+  {
+    "id": 981,
+    "serial": "VERB-0135",
+    "topicSerial": 135,
+    "topic": "Verb",
+    "question": "An inflation rate is only 4 percent —a big difference to export.",
+    "options": [
+      "make",
+      "making",
+      "are making",
+      "makes"
+    ]
+  },
+  {
+    "id": 982,
+    "serial": "VERB-0136",
+    "topicSerial": 136,
+    "topic": "Verb",
+    "question": "Which one of the following is a correct sentence?",
+    "options": [
+      "The old man is there happy sitting",
+      "The old man happy there is sitting",
+      "The old man there sitting is happy",
+      "The old man sitting there is happy"
+    ]
+  },
+  {
+    "id": 983,
+    "serial": "VERB-0137",
+    "topicSerial": 137,
+    "topic": "Verb",
+    "question": "There is a man — next door to me.",
+    "options": [
+      "living",
+      "who live",
+      "who lived",
+      "is living"
+    ]
+  },
+  {
+    "id": 984,
+    "serial": "VERB-0138",
+    "topicSerial": 138,
+    "topic": "Verb",
+    "question": "The wind made such — noises, that the children hid under the bed.",
+    "options": [
+      "fearing",
+      "frightening",
+      "frightened",
+      "fierce"
+    ]
+  },
+  {
+    "id": 985,
+    "serial": "VERB-0139",
+    "topicSerial": 139,
+    "topic": "Verb",
+    "question": "The people badly — relief materials were gathering at the union council premise.",
+    "options": [
+      "needed",
+      "needing",
+      "were needing",
+      "were needed"
+    ]
+  },
+  {
+    "id": 986,
+    "serial": "VERB-0140",
+    "topicSerial": 140,
+    "topic": "Verb",
+    "question": "Natural resources provide the raw materials —— to produce finished goods.",
+    "options": [
+      "needed",
+      "are needed",
+      "which need",
+      "needing"
+    ]
+  },
+  {
+    "id": 987,
+    "serial": "VERB-0141",
+    "topicSerial": 141,
+    "topic": "Verb",
+    "question": "People — in villages do not get many of the urban facilities.",
+    "options": [
+      "live",
+      "are living",
+      "living",
+      "to live"
+    ]
+  },
+  {
+    "id": 988,
+    "serial": "VERB-0142",
+    "topicSerial": 142,
+    "topic": "Verb",
+    "question": "The man — in the accident was taken to hospital. The passenger — in the accident is now in hospital.",
+    "options": [
+      "injured",
+      "had injured",
+      "being injured",
+      "who injured"
+    ]
+  },
+  {
+    "id": 989,
+    "serial": "VERB-0143",
+    "topicSerial": 143,
+    "topic": "Verb",
+    "question": "Having gained truth, keep truth.",
+    "options": [
+      "Present participle",
+      "Perfect participle",
+      "Past participle",
+      "None"
+    ]
+  },
+  {
+    "id": 990,
+    "serial": "VERB-0144",
+    "topicSerial": 144,
+    "topic": "Verb",
+    "question": "Which one of the following is the example of verbal noun? [RU 06-07, IU (G) 11-12, KU (S) 15-16]",
+    "options": [
+      "Writing a good letter is difficult",
+      "The writing of a good letter is difficult",
+      "Good letter writing is difficult",
+      "It is very difficult to write a good letter"
+    ]
+  },
+  {
+    "id": 991,
+    "serial": "VERB-0145",
+    "topicSerial": 145,
+    "topic": "Verb",
+    "question": "Verbal noun is close to —.",
+    "options": [
+      "Past Participle",
+      "Adjective",
+      "Gerund",
+      "Present Participle"
+    ]
+  },
+  {
+    "id": 992,
+    "serial": "VERB-0146",
+    "topicSerial": 146,
+    "topic": "Verb",
+    "question": "I like travelling to different places of the world. In this sentence the verbal noun is-",
+    "options": [
+      "travelling",
+      "visit",
+      "world",
+      "places"
+    ]
+  },
+  {
+    "id": 993,
+    "serial": "VERB-0147",
+    "topicSerial": 147,
+    "topic": "Verb",
+    "question": "The reading of books is a good practice. Here 'the reading of' is a — The reading of history is interesting. The reading of history is interesting. এখানে reading কী হিসেবে ব্যবহত হয়েছে?",
+    "options": [
+      "verbal noun",
+      "gerund",
+      "present participle",
+      "simple verb"
+    ]
+  },
+  {
+    "id": 994,
+    "serial": "VERB-0148",
+    "topicSerial": 148,
+    "topic": "Verb",
+    "question": "Which of the following is active with verbal noun with preposition & object?",
+    "options": [
+      "I saw him go to the garden",
+      "Amina & Joy made us laugh",
+      "I am to make a telephone call",
+      "We went to see the launching of the ship"
+    ]
+  },
+  {
+    "id": 995,
+    "serial": "VERB-0149",
+    "topicSerial": 149,
+    "topic": "Verb",
+    "question": "Call me if you have any problems regarding your work. Here 'regarding' is a/an",
+    "options": [
+      "gerund",
+      "apposition",
+      "preposition",
+      "conjunction"
+    ]
+  },
+  {
+    "id": 996,
+    "serial": "VERB-0150",
+    "topicSerial": 150,
+    "topic": "Verb",
+    "question": "There was a small reception following the wedding. The word ‘following’ in the above is a/an -",
+    "options": [
+      "preposition",
+      "adjective",
+      "adverb",
+      "noun"
+    ]
+  },
+  {
+    "id": 997,
+    "serial": "VERB-0151",
+    "topicSerial": 151,
+    "topic": "Verb",
+    "question": "Which part of speech is the word ‘Regarding’?",
+    "options": [
+      "Adverb",
+      "Preposition",
+      "Verb",
+      "Noun"
+    ]
+  },
+  {
+    "id": 998,
+    "serial": "VERB-0152",
+    "topicSerial": 152,
+    "topic": "Verb",
+    "question": "I know nothing regarding this matter. Here 'regarding' is a -",
+    "options": [
+      "Gerund",
+      "Preposition",
+      "Apposition",
+      "Conjunction"
+    ]
+  },
+  {
+    "id": 999,
+    "serial": "VERB-0153",
+    "topicSerial": 153,
+    "topic": "Verb",
+    "question": "‘I shall help you provided you obey me.’ Here the underlined word is a/an-",
+    "options": [
+      "adverb",
+      "adjective",
+      "conjunction",
+      "verb"
+    ]
+  },
+  {
+    "id": 1000,
+    "serial": "VERB-0154",
+    "topicSerial": 154,
+    "topic": "Verb",
+    "question": "I joined a riding school. Here 'riding' is a:",
+    "options": [
+      "gerund",
+      "participle",
+      "verbal noun",
+      "infinitive"
+    ]
+  },
+  {
+    "id": 1001,
+    "serial": "VERB-0155",
+    "topicSerial": 155,
+    "topic": "Verb",
+    "question": "Education is enlightening. Here 'enlightening' is:",
+    "options": [
+      "A gerund",
+      "A participle",
+      "An infinitive",
+      "A finite verb"
+    ]
+  },
+  {
+    "id": 1002,
+    "serial": "VERB-0156",
+    "topicSerial": 156,
+    "topic": "Verb",
+    "question": "The girl dancing is my daughter. The underlined word is a -",
+    "options": [
+      "Gerund",
+      "Participle",
+      "Preposition",
+      "Infinitive"
+    ]
+  },
+  {
+    "id": 1003,
+    "serial": "VERB-0157",
+    "topicSerial": 157,
+    "topic": "Verb",
+    "question": "‘The old man is tired of walking’. Here ‘walking’ is a/an-",
+    "options": [
+      "present participle",
+      "adjective",
+      "common noun",
+      "gerund"
+    ]
+  },
+  {
+    "id": 1004,
+    "serial": "VERB-0158",
+    "topicSerial": 158,
+    "topic": "Verb",
+    "question": "The word ‘flying’ in the sentence ‘Look at the flying bird’ is-",
+    "options": [
+      "gerund",
+      "participle",
+      "verbal noun",
+      "gerundial infinitive"
+    ]
+  },
+  {
+    "id": 1005,
+    "serial": "VERB-0159",
+    "topicSerial": 159,
+    "topic": "Verb",
+    "question": "Flying kites is my favourite hobby. The underlined word does the function of-",
+    "options": [
+      "verb",
+      "adverb",
+      "adjective",
+      "noun"
+    ]
+  },
+  {
+    "id": 1006,
+    "serial": "VERB-0160",
+    "topicSerial": 160,
+    "topic": "Verb",
+    "question": "'A lost opportunity never returns.' Here 'lost' is a-",
+    "options": [
+      "gerund",
+      "verbal noun",
+      "participle",
+      "gerundial infinitive"
+    ]
+  },
+  {
+    "id": 1007,
+    "serial": "VERB-0161",
+    "topicSerial": 161,
+    "topic": "Verb",
+    "question": "A retired officer lives next door. Here, the underlined word is used as a/an:",
+    "options": [
+      "Gerund",
+      "adverb",
+      "preposition",
+      "participle"
+    ]
+  },
+  {
+    "id": 1008,
+    "serial": "VERB-0162",
+    "topicSerial": 162,
+    "topic": "Verb",
+    "question": "What is the correct use of gerund?",
+    "options": [
+      "I saw the girl dancing",
+      "I am dancing on the floor,",
+      "Dancing is a good exercise",
+      "The girl came here dancing"
+    ]
+  },
+  {
+    "id": 1009,
+    "serial": "VERB-0163",
+    "topicSerial": 163,
+    "topic": "Verb",
+    "question": "Going there he found his friend absent. Here 'going' is a",
+    "options": [
+      "gerund",
+      "present participle",
+      "noun",
+      "past participle"
+    ]
+  },
+  {
+    "id": 1010,
+    "serial": "VERB-0164",
+    "topicSerial": 164,
+    "topic": "Verb",
+    "question": "Swimming is good for health. The underlined word is a Walking is good for health. The word 'Walking' is",
+    "options": [
+      "Gerund",
+      "Participle",
+      "Phrase",
+      "Clause"
+    ]
+  },
+  {
+    "id": 1011,
+    "serial": "VERB-0165",
+    "topicSerial": 165,
+    "topic": "Verb",
+    "question": "— eggs were served to the players.",
+    "options": [
+      "Boiled",
+      "Boil",
+      "To boil",
+      "Boiling"
+    ]
+  },
+  {
+    "id": 1012,
+    "serial": "VERB-0166",
+    "topicSerial": 166,
+    "topic": "Verb",
+    "question": "Making a good result in the exam needs a lot of hard work. Here 'making' is a -- —",
+    "options": [
+      "present participle",
+      "pronoun",
+      "adjective",
+      "gerund"
+    ]
+  },
+  {
+    "id": 1013,
+    "serial": "VERB-0167",
+    "topicSerial": 167,
+    "topic": "Verb",
+    "question": "He started reading. The underlined word is called:",
+    "options": [
+      "verb",
+      "participle",
+      "gerund",
+      "infinitive"
+    ]
+  },
+  {
+    "id": 1014,
+    "serial": "VERB-0168",
+    "topicSerial": 168,
+    "topic": "Verb",
+    "question": "Tom rather —. What shall we do to cheer him up? She always makes fun. She is never --- with anyone.",
+    "options": [
+      "depressing",
+      "depressed",
+      "depressingly",
+      "depression"
+    ]
+  },
+  {
+    "id": 1015,
+    "serial": "VERB-0169",
+    "topicSerial": 169,
+    "topic": "Verb",
+    "question": "Walking in the morning is good for health. This is:",
+    "options": [
+      "an example of gerund",
+      "an example of infinitive",
+      "an example of participle",
+      "an example of verbal noun"
+    ]
+  },
+  {
+    "id": 1016,
+    "serial": "VERB-0170",
+    "topicSerial": 170,
+    "topic": "Verb",
+    "question": "The Harvest moon is the full moon nearest the equinox — a period of several days when the moon rises after sunset:",
+    "options": [
+      "It brings",
+      "bringing",
+      "for bringing",
+      "brings"
+    ]
+  },
+  {
+    "id": 1017,
+    "serial": "VERB-0171",
+    "topicSerial": 171,
+    "topic": "Verb",
+    "question": "'Reading is a good habit.' Here 'reading' is a —. Reading is one of the best means of developing language skills. Smoking is a bad habit. Here 'Smoking' is —",
+    "options": [
+      "verbal noun",
+      "verb",
+      "gerund",
+      "present participle"
+    ]
+  },
+  {
+    "id": 1018,
+    "serial": "VERB-0172",
+    "topicSerial": 172,
+    "topic": "Verb",
+    "question": "I found the boy reading a book. Here ‘reading’ is-",
+    "options": [
+      "Present participle",
+      "Noun",
+      "Gerund",
+      "Verb"
+    ]
+  },
+  {
+    "id": 1019,
+    "serial": "VERB-0173",
+    "topicSerial": 173,
+    "topic": "Verb",
+    "question": "The word ‘walking’ in the sentence ‘Walking is good for health’ is",
+    "options": [
+      "a participle",
+      "a gerund",
+      "an adjective",
+      "an object"
+    ]
+  },
+  {
+    "id": 1020,
+    "serial": "VERB-0174",
+    "topicSerial": 174,
+    "topic": "Verb",
+    "question": "Taking exercise is a good habit. Here ‘taking’ is",
+    "options": [
+      "Present participle",
+      "past participle",
+      "gerund",
+      "perfect participle"
+    ]
+  },
+  {
+    "id": 1021,
+    "serial": "VERB-0175",
+    "topicSerial": 175,
+    "topic": "Verb",
+    "question": "Don’t disturb a sleeping baby. Here ‘sleeping’ is a:",
+    "options": [
+      "gerund",
+      "verbal adjective",
+      "verbal noun",
+      "perfect participle"
+    ]
+  },
+  {
+    "id": 1022,
+    "serial": "VERB-0176",
+    "topicSerial": 176,
+    "topic": "Verb",
+    "question": "We enjoyed swimming in the river. Here 'swimming' is a/an:",
+    "options": [
+      "verb",
+      "infinitive",
+      "determiner",
+      "gerund"
+    ]
+  },
+  {
+    "id": 1023,
+    "serial": "VERB-0177",
+    "topicSerial": 177,
+    "topic": "Verb",
+    "question": "Hearing the noise, the boy woke up. Here the word ‘hearing? is a/an-",
+    "options": [
+      "noun",
+      "participle",
+      "verb",
+      "adverb"
+    ]
+  },
+  {
+    "id": 1024,
+    "serial": "VERB-0178",
+    "topicSerial": 178,
+    "topic": "Verb",
+    "question": "He was born in 1980. What kind of verbis it?",
+    "options": [
+      "transitive",
+      "intransitive",
+      "linking",
+      "non-finite"
+    ]
+  },
+  {
+    "id": 1025,
+    "serial": "VERB-0179",
+    "topicSerial": 179,
+    "topic": "Verb",
+    "question": "He is fond of fishing. The underlined part is a/an-",
+    "options": [
+      "gerund",
+      "participle",
+      "verb",
+      "adjective"
+    ]
+  },
+  {
+    "id": 1026,
+    "serial": "VERB-0180",
+    "topicSerial": 180,
+    "topic": "Verb",
+    "question": "The movie is a — one to watch in the cinema hall.",
+    "options": [
+      "bored",
+      "bore",
+      "boring",
+      "none of them"
+    ]
+  },
+  {
+    "id": 1027,
+    "serial": "VERB-0181",
+    "topicSerial": 181,
+    "topic": "Verb",
+    "question": "I like reading literature. Here 'reading' is: John likes gardening. 'Gardening' in the sentence is —",
+    "options": [
+      "main verb",
+      "modal verb",
+      "participle",
+      "gerund"
+    ]
+  },
+  {
+    "id": 1028,
+    "serial": "VERB-0182",
+    "topicSerial": 182,
+    "topic": "Verb",
+    "question": "The machine made in Japan is now working well. Here 'made' is",
+    "options": [
+      "Present participle",
+      "Past participle",
+      "Perfect participle",
+      "Simple past"
+    ]
+  },
+  {
+    "id": 1029,
+    "serial": "VERB-0183",
+    "topicSerial": 183,
+    "topic": "Verb",
+    "question": "Can you smell an odour? The underlined word is -",
+    "options": [
+      "verb of perception",
+      "cognate verb",
+      "inchoative verb",
+      "quasi-passive verb"
+    ]
+  },
+  {
+    "id": 1030,
+    "serial": "VERB-0184",
+    "topicSerial": 184,
+    "topic": "Verb",
+    "question": "Reading history makes one wise. Here 'reading' is Watching television is my favourite pastime. The underlined word is-",
+    "options": [
+      "Gerund",
+      "Verbal noun",
+      "Past participle",
+      "Present participle"
+    ]
+  },
+  {
+    "id": 1031,
+    "serial": "VERB-0185",
+    "topicSerial": 185,
+    "topic": "Verb",
+    "question": "Betrayed by his friends, he started living alone. Here 'betrayed' is a:",
+    "options": [
+      "gerund",
+      "present participle",
+      "verbal noun",
+      "past participle"
+    ]
+  },
+  {
+    "id": 1032,
+    "serial": "VERB-0186",
+    "topicSerial": 186,
+    "topic": "Verb",
+    "question": "Muslin was a fabric — by the famed weavers of Bangladesh.",
+    "options": [
+      "woven",
+      "weave",
+      "wove",
+      "had woved"
+    ]
+  },
+  {
+    "id": 1033,
+    "serial": "VERB-0187",
+    "topicSerial": 187,
+    "topic": "Verb",
+    "question": "Which of the following sentence does not have a gerund?",
+    "options": [
+      "I see a sleeping child",
+      "Walking in the morning is good for health",
+      "He fancies visiting the Eiffel tower",
+      "Please stop writing"
+    ]
+  },
+  {
+    "id": 1034,
+    "serial": "VERB-0188",
+    "topicSerial": 188,
+    "topic": "Verb",
+    "question": "The Canterbury Tales, written in about 1386, is as alive and — as it was nearly 600 years ago.",
+    "options": [
+      "appealed",
+      "appeal",
+      "appealing",
+      "the appeal of"
+    ]
+  },
+  {
+    "id": 1035,
+    "serial": "VERB-0189",
+    "topicSerial": 189,
+    "topic": "Verb",
+    "question": "Which one is correct?",
+    "options": [
+      "She was boring in the class",
+      "She was bored in the class",
+      "She fell boring in the class",
+      "She was feeling boring in the class"
+    ]
+  },
+  {
+    "id": 1036,
+    "serial": "VERB-0190",
+    "topicSerial": 190,
+    "topic": "Verb",
+    "question": "I walk because walking is a good exercise.",
+    "options": [
+      "verb- adjective",
+      "verb - verb",
+      "verb - gerund",
+      "verb- adverb"
+    ]
+  },
+  {
+    "id": 1037,
+    "serial": "VERB-0191",
+    "topicSerial": 191,
+    "topic": "Verb",
+    "question": "Which of the following is a strong verb?",
+    "options": [
+      "Run",
+      "Walk",
+      "Make",
+      "Jog"
+    ]
+  },
+  {
+    "id": 1038,
+    "serial": "VERB-0192",
+    "topicSerial": 192,
+    "topic": "Verb",
+    "question": "The baby sleeps. The underlined word is a — verb.",
+    "options": [
+      "neuter",
+      "transitive",
+      "passive",
+      "regular"
+    ]
+  },
+  {
+    "id": 1039,
+    "serial": "VERB-0193",
+    "topicSerial": 193,
+    "topic": "Verb",
+    "question": "Which is an example of strong verb?",
+    "options": [
+      "sleep",
+      "fill",
+      "believe",
+      "forget"
+    ]
+  },
+  {
+    "id": 1040,
+    "serial": "VERB-0194",
+    "topicSerial": 194,
+    "topic": "Verb",
+    "question": "Which one of the following is a regular verb?",
+    "options": [
+      "Began",
+      "Knew",
+      "Taken",
+      "Wanted"
+    ]
+  },
+  {
+    "id": 1041,
+    "serial": "VERB-0195",
+    "topicSerial": 195,
+    "topic": "Verb",
+    "question": "Which one is a weak verb?",
+    "options": [
+      "Chide",
+      "Creep",
+      "Cleave",
+      "Cling"
+    ]
+  },
+  {
+    "id": 1042,
+    "serial": "VERB-0196",
+    "topicSerial": 196,
+    "topic": "Verb",
+    "question": "Awake এর past participle কোনটি?",
+    "options": [
+      "Awaken",
+      "Awoken",
+      "Awaked",
+      "Awakei"
+    ]
+  },
+  {
+    "id": 1043,
+    "serial": "VERB-0197",
+    "topicSerial": 197,
+    "topic": "Verb",
+    "question": "The past participle of ‘bleed? is —",
+    "options": [
+      "bled",
+      "bleded",
+      "bleeded",
+      "bledened"
+    ]
+  },
+  {
+    "id": 1044,
+    "serial": "VERB-0198",
+    "topicSerial": 198,
+    "topic": "Verb",
+    "question": "The present form of the verb 'Besought' is-",
+    "options": [
+      "Besight",
+      "Beseight",
+      "Beseech",
+      "Beseecht"
+    ]
+  },
+  {
+    "id": 1045,
+    "serial": "VERB-0199",
+    "topicSerial": 199,
+    "topic": "Verb",
+    "question": "What is the past form of 'blow'?",
+    "options": [
+      "blowed",
+      "blowt",
+      "blew",
+      "blewd"
+    ]
+  },
+  {
+    "id": 1046,
+    "serial": "VERB-0200",
+    "topicSerial": 200,
+    "topic": "Verb",
+    "question": "The past participle of 'beat' is -",
+    "options": [
+      "beat",
+      "bitten",
+      "beaten",
+      "bit"
+    ]
+  },
+  {
+    "id": 1047,
+    "serial": "VERB-0201",
+    "topicSerial": 201,
+    "topic": "Verb",
+    "question": "What is the past form of ‘beat’?",
+    "options": [
+      "beat",
+      "beated",
+      "beaten",
+      "none"
+    ]
+  },
+  {
+    "id": 1048,
+    "serial": "VERB-0202",
+    "topicSerial": 202,
+    "topic": "Verb",
+    "question": "Point out the past tense. Bite -",
+    "options": [
+      "Biten",
+      "Bit",
+      "Bue",
+      "Bited"
+    ]
+  },
+  {
+    "id": 1049,
+    "serial": "VERB-0203",
+    "topicSerial": 203,
+    "topic": "Verb",
+    "question": "The past participle form of ‘Bear’ is-. 7",
+    "options": [
+      "Bore",
+      "Borne",
+      "Borned",
+      "Bear"
+    ]
+  },
+  {
+    "id": 1050,
+    "serial": "VERB-0204",
+    "topicSerial": 204,
+    "topic": "Verb",
+    "question": "‘Bear’ শব্দটির past participle হচ্ছে-",
+    "options": [
+      "Bore",
+      "Bear",
+      "Born",
+      "Beard"
+    ]
+  },
+  {
+    "id": 1051,
+    "serial": "VERB-0205",
+    "topicSerial": 205,
+    "topic": "Verb",
+    "question": "The thief who broke into our house was — by our pet dog.",
+    "options": [
+      "bited",
+      "bitten",
+      "biten",
+      "bitted"
+    ]
+  },
+  {
+    "id": 1052,
+    "serial": "VERB-0206",
+    "topicSerial": 206,
+    "topic": "Verb",
+    "question": "Which of the following is a form of 'die'?",
+    "options": [
+      "dryad",
+      "dye",
+      "dying",
+      "dieing"
+    ]
+  },
+  {
+    "id": 1053,
+    "serial": "VERB-0207",
+    "topicSerial": 207,
+    "topic": "Verb",
+    "question": "Choose the correct past participle form of 'Drink'?",
+    "options": [
+      "Drank",
+      "Drunk",
+      "Drunken",
+      "Dronk"
+    ]
+  },
+  {
+    "id": 1054,
+    "serial": "VERB-0208",
+    "topicSerial": 208,
+    "topic": "Verb",
+    "question": "What is the past participle form of the verb ‘Choose’?",
+    "options": [
+      "Chosed",
+      "Chosen",
+      "Choosing",
+      "Chase"
+    ]
+  },
+  {
+    "id": 1055,
+    "serial": "VERB-0209",
+    "topicSerial": 209,
+    "topic": "Verb",
+    "question": "What is the past participle of the verb ‘come’?",
+    "options": [
+      "came",
+      "come",
+      "comed",
+      "cam ed"
+    ]
+  },
+  {
+    "id": 1056,
+    "serial": "VERB-0210",
+    "topicSerial": 210,
+    "topic": "Verb",
+    "question": "What is the correct past participle form of ‘draw’?",
+    "options": [
+      "drew",
+      "drewed",
+      "drawn",
+      "drawed"
+    ]
+  },
+  {
+    "id": 1057,
+    "serial": "VERB-0211",
+    "topicSerial": 211,
+    "topic": "Verb",
+    "question": "What is the past participle of the verb ‘Dwell’?",
+    "options": [
+      "dwelt",
+      "dwelled",
+      "dwelted",
+      "dweled"
+    ]
+  },
+  {
+    "id": 1058,
+    "serial": "VERB-0212",
+    "topicSerial": 212,
+    "topic": "Verb",
+    "question": "The past participle of the verb 'Fell' is-",
+    "options": [
+      "felt",
+      "fallen",
+      "felled",
+      "fled"
+    ]
+  },
+  {
+    "id": 1059,
+    "serial": "VERB-0213",
+    "topicSerial": 213,
+    "topic": "Verb",
+    "question": "'Fed' is the past form of the verb —",
+    "options": [
+      "Food",
+      "Find",
+      "Fight",
+      "Feed"
+    ]
+  },
+  {
+    "id": 1060,
+    "serial": "VERB-0214",
+    "topicSerial": 214,
+    "topic": "Verb",
+    "question": "Past participle of 'Freeze' —",
+    "options": [
+      "Freezed",
+      "Freeze",
+      "Frozen",
+      "Freezering"
+    ]
+  },
+  {
+    "id": 1061,
+    "serial": "VERB-0215",
+    "topicSerial": 215,
+    "topic": "Verb",
+    "question": "Identify the past participle of the word ‘fling’.",
+    "options": [
+      "Flang",
+      "Flung",
+      "Flungen",
+      "Flunged"
+    ]
+  },
+  {
+    "id": 1062,
+    "serial": "VERB-0216",
+    "topicSerial": 216,
+    "topic": "Verb",
+    "question": "The present form of ‘felt’ is —",
+    "options": [
+      "Fall",
+      "Fill",
+      "Feel",
+      "fell"
+    ]
+  },
+  {
+    "id": 1063,
+    "serial": "VERB-0217",
+    "topicSerial": 217,
+    "topic": "Verb",
+    "question": "The river has — its banks.",
+    "options": [
+      "overflown",
+      "overflowed",
+      "overflew",
+      "oveloaded"
+    ]
+  },
+  {
+    "id": 1064,
+    "serial": "VERB-0218",
+    "topicSerial": 218,
+    "topic": "Verb",
+    "question": "Sometimes there was so much rain that the river — over the bridge.",
+    "options": [
+      "flown",
+      "flew",
+      "has flown",
+      "flowed"
+    ]
+  },
+  {
+    "id": 1065,
+    "serial": "VERB-0219",
+    "topicSerial": 219,
+    "topic": "Verb",
+    "question": "Complete the sentence with the simple past tense of the verb 'flow': The water — down the side of the hill.",
+    "options": [
+      "flew",
+      "flowed",
+      "flow",
+      "floated"
+    ]
+  },
+  {
+    "id": 1066,
+    "serial": "VERB-0220",
+    "topicSerial": 220,
+    "topic": "Verb",
+    "question": "The past participle form of the verb ‘flow’ is —",
+    "options": [
+      "fled",
+      "flew",
+      "flowed",
+      "flown"
+    ]
+  },
+  {
+    "id": 1067,
+    "serial": "VERB-0221",
+    "topicSerial": 221,
+    "topic": "Verb",
+    "question": "Some people had to/had tried to escape in boats when the river --- its banks.",
+    "options": [
+      "overthrow",
+      "overflowed",
+      "overcame",
+      "overpowered"
+    ]
+  },
+  {
+    "id": 1068,
+    "serial": "VERB-0222",
+    "topicSerial": 222,
+    "topic": "Verb",
+    "question": "The past participle form of ‘flee’ is —",
+    "options": [
+      "Flowed",
+      "Falled",
+      "Felt",
+      "Fled"
+    ]
+  },
+  {
+    "id": 1069,
+    "serial": "VERB-0223",
+    "topicSerial": 223,
+    "topic": "Verb",
+    "question": "The enemy has (to flee) away.",
+    "options": [
+      "flee",
+      "flew",
+      "fled",
+      "fly"
+    ]
+  },
+  {
+    "id": 1070,
+    "serial": "VERB-0224",
+    "topicSerial": 224,
+    "topic": "Verb",
+    "question": "The bird has — away.",
+    "options": [
+      "flown",
+      "fly",
+      "flied",
+      "fled"
+    ]
+  },
+  {
+    "id": 1071,
+    "serial": "VERB-0225",
+    "topicSerial": 225,
+    "topic": "Verb",
+    "question": "Choose the sentence with correct participle. ‘",
+    "options": [
+      "The bird has flowed away",
+      "The river has overflown the banks",
+      "The bird has fled away",
+      "The river has overflowed the banks"
+    ]
+  },
+  {
+    "id": 1072,
+    "serial": "VERB-0226",
+    "topicSerial": 226,
+    "topic": "Verb",
+    "question": "He lost his temper in public. The present form of 'lost' is -",
+    "options": [
+      "loose",
+      "loss",
+      "lost",
+      "lose"
+    ]
+  },
+  {
+    "id": 1073,
+    "serial": "VERB-0227",
+    "topicSerial": 227,
+    "topic": "Verb",
+    "question": "What is the correct past participle of the verb 'lead '?",
+    "options": [
+      "Led",
+      "Leaded",
+      "Lade",
+      "Leaden"
+    ]
+  },
+  {
+    "id": 1074,
+    "serial": "VERB-0228",
+    "topicSerial": 228,
+    "topic": "Verb",
+    "question": "My roommate has — the photo of famous tennis player on a wall. The picture was — on the wall.",
+    "options": [
+      "hanged",
+      "to hang",
+      "hung",
+      "to be hanged"
+    ]
+  },
+  {
+    "id": 1075,
+    "serial": "VERB-0229",
+    "topicSerial": 229,
+    "topic": "Verb",
+    "question": "I wanted the poster to —. The Principal desired the notice to —.",
+    "options": [
+      "be hang",
+      "be hanged",
+      "be hung",
+      "hung"
+    ]
+  },
+  {
+    "id": 1076,
+    "serial": "VERB-0230",
+    "topicSerial": 230,
+    "topic": "Verb",
+    "question": "Get the picture — in your room. _ _",
+    "options": [
+      "fastened",
+      "hanged",
+      "put",
+      "hung"
+    ]
+  },
+  {
+    "id": 1077,
+    "serial": "VERB-0231",
+    "topicSerial": 231,
+    "topic": "Verb",
+    "question": "The painting is — on the wall. I (to hang) the picture on the wall yesterday.",
+    "options": [
+      "hang",
+      "hunged",
+      "hanged",
+      "hung"
+    ]
+  },
+  {
+    "id": 1078,
+    "serial": "VERB-0232",
+    "topicSerial": 232,
+    "topic": "Verb",
+    "question": "The accused was — for murder. The man was — for murder.",
+    "options": [
+      "hung",
+      "hunged",
+      "hanged",
+      "hang"
+    ]
+  },
+  {
+    "id": 1079,
+    "serial": "VERB-0233",
+    "topicSerial": 233,
+    "topic": "Verb",
+    "question": "He — for murder.",
+    "options": [
+      "hanged",
+      "was hung",
+      "was hanged",
+      "was hunged"
+    ]
+  },
+  {
+    "id": 1080,
+    "serial": "VERB-0234",
+    "topicSerial": 234,
+    "topic": "Verb",
+    "question": "The shipmates of the Ancient Mariner cursed him and — the albatross around the neck.",
+    "options": [
+      "hanged",
+      "hung",
+      "hang",
+      "hanging"
+    ]
+  },
+  {
+    "id": 1081,
+    "serial": "VERB-0235",
+    "topicSerial": 235,
+    "topic": "Verb",
+    "question": "Choose the correct sentence. [11th BCS, DU (B) 04-05, NU 12-13, IU 07-08, (G) 13-14]",
+    "options": [
+      "He was hunged for murder",
+      "He has been hunged for murder",
+      "He was hanged for murder",
+      "He had been hunged for murder"
+    ]
+  },
+  {
+    "id": 1082,
+    "serial": "VERB-0236",
+    "topicSerial": 236,
+    "topic": "Verb",
+    "question": "Which one is correct?",
+    "options": [
+      "We hanging the picture in the wall",
+      "We were hung the picture on the wall",
+      "We hung the picture on the wall",
+      "We hanged the picture on the wall"
+    ]
+  },
+  {
+    "id": 1083,
+    "serial": "VERB-0237",
+    "topicSerial": 237,
+    "topic": "Verb",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "He hanged the shirt on the wall",
+      "He hung the shirt on the wall",
+      "He hunged the shirt on the wall",
+      "The shirt was hanged on the wall"
+    ]
+  },
+  {
+    "id": 1084,
+    "serial": "VERB-0238",
+    "topicSerial": 238,
+    "topic": "Verb",
+    "question": "She usually — the baby down for sleep at this time.",
+    "options": [
+      "lies",
+      "lied",
+      "lay",
+      "lays"
+    ]
+  },
+  {
+    "id": 1085,
+    "serial": "VERB-0239",
+    "topicSerial": 239,
+    "topic": "Verb",
+    "question": "Which spelling is correct?",
+    "options": [
+      "layeing",
+      "lieing",
+      "lying",
+      "lahying"
+    ]
+  },
+  {
+    "id": 1086,
+    "serial": "VERB-0240",
+    "topicSerial": 240,
+    "topic": "Verb",
+    "question": "He was so exhausted that he decided to — down for a while. You may — down for a nap as soon as you do your homework.",
+    "options": [
+      "lay",
+      "lie",
+      "lain",
+      "laid"
+    ]
+  },
+  {
+    "id": 1087,
+    "serial": "VERB-0241",
+    "topicSerial": 241,
+    "topic": "Verb",
+    "question": "He took a lot of care and — the table for his guests.",
+    "options": [
+      "laid",
+      "lead",
+      "lied",
+      "led"
+    ]
+  },
+  {
+    "id": 1088,
+    "serial": "VERB-0242",
+    "topicSerial": 242,
+    "topic": "Verb",
+    "question": "After the hurricane, uprooted trees — all over the ground.",
+    "options": [
+      "were laying",
+      "laid",
+      "were lying",
+      "were laid"
+    ]
+  },
+  {
+    "id": 1089,
+    "serial": "VERB-0243",
+    "topicSerial": 243,
+    "topic": "Verb",
+    "question": "Which one is a past form?",
+    "options": [
+      "lied",
+      "lay",
+      "put",
+      "all of these"
+    ]
+  },
+  {
+    "id": 1090,
+    "serial": "VERB-0244",
+    "topicSerial": 244,
+    "topic": "Verb",
+    "question": "I saw the beggar — on the floor. The dog was — in front of the door. The injured woman was — at the side of the road.",
+    "options": [
+      "laid",
+      "lying",
+      "lay",
+      "lie"
+    ]
+  },
+  {
+    "id": 1091,
+    "serial": "VERB-0245",
+    "topicSerial": 245,
+    "topic": "Verb",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Javed was so exhausted that he lain down for a sleep",
+      "Javed was so exhausted that he had laid down for a sleep",
+      "Javed was so exhausted that he was lying down for a sleep",
+      "Javed was so exhausted that he will lay down for a sleep"
+    ]
+  },
+  {
+    "id": 1092,
+    "serial": "VERB-0246",
+    "topicSerial": 246,
+    "topic": "Verb",
+    "question": "How many eggs have our hens — this month? The hen has — ten eggs. The hen — an egg yesterday.",
+    "options": [
+      "lain",
+      "laid",
+      "lay",
+      "lied"
+    ]
+  },
+  {
+    "id": 1093,
+    "serial": "VERB-0247",
+    "topicSerial": 247,
+    "topic": "Verb",
+    "question": "The nurse has — the baby in the crib.",
+    "options": [
+      "lain",
+      "lay",
+      "laid",
+      "lied"
+    ]
+  },
+  {
+    "id": 1094,
+    "serial": "VERB-0248",
+    "topicSerial": 248,
+    "topic": "Verb",
+    "question": "The boy — the paper on the desk.",
+    "options": [
+      "lay",
+      "laid",
+      "lied",
+      "lain"
+    ]
+  },
+  {
+    "id": 1095,
+    "serial": "VERB-0249",
+    "topicSerial": 249,
+    "topic": "Verb",
+    "question": "The book that you see — on the table belongs to me.",
+    "options": [
+      "laid",
+      "laying",
+      "lying",
+      "lain"
+    ]
+  },
+  {
+    "id": 1096,
+    "serial": "VERB-0250",
+    "topicSerial": 250,
+    "topic": "Verb",
+    "question": "Albert Einstein's Theory of Relativity - the foundation of the possibility of time travel.",
+    "options": [
+      "will lay",
+      "laying",
+      "laid",
+      "lay"
+    ]
+  },
+  {
+    "id": 1097,
+    "serial": "VERB-0251",
+    "topicSerial": 251,
+    "topic": "Verb",
+    "question": "I — your notebook on the table.",
+    "options": [
+      "have lain",
+      "have lay",
+      "have laid",
+      "setting"
+    ]
+  },
+  {
+    "id": 1098,
+    "serial": "VERB-0252",
+    "topicSerial": 252,
+    "topic": "Verb",
+    "question": "I (to lay) the book on the table.",
+    "options": [
+      "laid",
+      "lies",
+      "lays",
+      "lay"
+    ]
+  },
+  {
+    "id": 1099,
+    "serial": "VERB-0253",
+    "topicSerial": 253,
+    "topic": "Verb",
+    "question": "The princess — down and slept for twenty years.",
+    "options": [
+      "lain",
+      "lied",
+      "lay",
+      "laid"
+    ]
+  },
+  {
+    "id": 1100,
+    "serial": "VERB-0254",
+    "topicSerial": 254,
+    "topic": "Verb",
+    "question": "He (to lie) on the bed last night. He (to lie) on the bed in the last noon.",
+    "options": [
+      "Lay",
+      "Lied",
+      "Lies",
+      "Lieing"
+    ]
+  },
+  {
+    "id": 1101,
+    "serial": "VERB-0255",
+    "topicSerial": 255,
+    "topic": "Verb",
+    "question": "The correct use of verb has been made in.",
+    "options": [
+      "He laid the book on the table",
+      "He had lain the book on the table",
+      "He lay the book on the table",
+      "He lain the book on the table"
+    ]
+  },
+  {
+    "id": 1102,
+    "serial": "VERB-0256",
+    "topicSerial": 256,
+    "topic": "Verb",
+    "question": "Identify the correct sentence.",
+    "options": [
+      "Yesterday I laid in bed until noon",
+      "Last Friday I lay my hands on the desk",
+      "He was laying in the sun",
+      "Now I lay me down to sleep"
+    ]
+  },
+  {
+    "id": 1103,
+    "serial": "VERB-0257",
+    "topicSerial": 257,
+    "topic": "Verb",
+    "question": "He has — in bed.",
+    "options": [
+      "laid",
+      "lied",
+      "lain",
+      "lay"
+    ]
+  },
+  {
+    "id": 1104,
+    "serial": "VERB-0258",
+    "topicSerial": 258,
+    "topic": "Verb",
+    "question": "You have made your own bed and now you must — on it.",
+    "options": [
+      "lay",
+      "lie",
+      "lain",
+      "laid"
+    ]
+  },
+  {
+    "id": 1105,
+    "serial": "VERB-0259",
+    "topicSerial": 259,
+    "topic": "Verb",
+    "question": "The present verb form of the word 'sworn' is-",
+    "options": [
+      "swore",
+      "swor",
+      "swered",
+      "swear"
+    ]
+  },
+  {
+    "id": 1106,
+    "serial": "VERB-0260",
+    "topicSerial": 260,
+    "topic": "Verb",
+    "question": "The past participle of the verb 'Swear' is-",
+    "options": [
+      "swore",
+      "sworn",
+      "sworne",
+      "swear"
+    ]
+  },
+  {
+    "id": 1107,
+    "serial": "VERB-0261",
+    "topicSerial": 261,
+    "topic": "Verb",
+    "question": "The past tense of the verb swing is -.",
+    "options": [
+      "Swing",
+      "Swinged",
+      "Swung",
+      "Swunged"
+    ]
+  },
+  {
+    "id": 1108,
+    "serial": "VERB-0262",
+    "topicSerial": 262,
+    "topic": "Verb",
+    "question": "The past participle of the word 'seek' is- The past tense of 'seek ' is-",
+    "options": [
+      "seeked",
+      "sought",
+      "saught",
+      "soughtt"
+    ]
+  },
+  {
+    "id": 1109,
+    "serial": "VERB-0263",
+    "topicSerial": 263,
+    "topic": "Verb",
+    "question": "Which one is the past tense of 'steal'?",
+    "options": [
+      "Stolen",
+      "Stole",
+      "Stoled",
+      "None of these"
+    ]
+  },
+  {
+    "id": 1110,
+    "serial": "VERB-0264",
+    "topicSerial": 264,
+    "topic": "Verb",
+    "question": "The past participle of 'swim' is-",
+    "options": [
+      "swam",
+      "swum",
+      "swung",
+      "swumped"
+    ]
+  },
+  {
+    "id": 1111,
+    "serial": "VERB-0265",
+    "topicSerial": 265,
+    "topic": "Verb",
+    "question": "Past participle of 'sing' is --",
+    "options": [
+      "sang",
+      "sung",
+      "sing",
+      "song"
+    ]
+  },
+  {
+    "id": 1112,
+    "serial": "VERB-0266",
+    "topicSerial": 266,
+    "topic": "Verb",
+    "question": "What is the past form of ‘String’?",
+    "options": [
+      "Strang",
+      "Strong",
+      "Strung",
+      "Stringed"
+    ]
+  },
+  {
+    "id": 1113,
+    "serial": "VERB-0267",
+    "topicSerial": 267,
+    "topic": "Verb",
+    "question": "Which one is the correct past participle of the word 'smell'?",
+    "options": [
+      "Smell",
+      "Smelt",
+      "Smeld",
+      "Smelded"
+    ]
+  },
+  {
+    "id": 1114,
+    "serial": "VERB-0268",
+    "topicSerial": 268,
+    "topic": "Verb",
+    "question": "The correct past form of 'slay' is —",
+    "options": [
+      "slane",
+      "slain",
+      "slyed",
+      "slew"
+    ]
+  },
+  {
+    "id": 1115,
+    "serial": "VERB-0269",
+    "topicSerial": 269,
+    "topic": "Verb",
+    "question": "The past participle form of 'slay' is —",
+    "options": [
+      "slane",
+      "slain",
+      "slyed",
+      "slew"
+    ]
+  },
+  {
+    "id": 1116,
+    "serial": "VERB-0270",
+    "topicSerial": 270,
+    "topic": "Verb",
+    "question": "The past participle of ‘Slide’ is —",
+    "options": [
+      "Slider",
+      "Slad",
+      "Sled",
+      "Slid"
+    ]
+  },
+  {
+    "id": 1117,
+    "serial": "VERB-0271",
+    "topicSerial": 271,
+    "topic": "Verb",
+    "question": "Choose the correct verb form.",
+    "options": [
+      "stink, stinked, stinked",
+      "stink, stanked, stanked",
+      "stink, stancked, stancked",
+      "stink, stank, stunk"
+    ]
+  },
+  {
+    "id": 1118,
+    "serial": "VERB-0272",
+    "topicSerial": 272,
+    "topic": "Verb",
+    "question": "The past form of the word ‘tear’ is-",
+    "options": [
+      "teared",
+      "torn",
+      "tore",
+      "tears"
+    ]
+  },
+  {
+    "id": 1119,
+    "serial": "VERB-0273",
+    "topicSerial": 273,
+    "topic": "Verb",
+    "question": "Past form of ‘Wear’ is-",
+    "options": [
+      "Weared",
+      "Wore",
+      "Worn",
+      "Worned"
+    ]
+  },
+  {
+    "id": 1120,
+    "serial": "VERB-0274",
+    "topicSerial": 274,
+    "topic": "Verb",
+    "question": "The past participle of 'tear ' is —",
+    "options": [
+      "teared",
+      "torn",
+      "torned",
+      "tearing"
+    ]
+  },
+  {
+    "id": 1121,
+    "serial": "VERB-0275",
+    "topicSerial": 275,
+    "topic": "Verb",
+    "question": "Which is the past form of the verb 'wring'?",
+    "options": [
+      "Wrang",
+      "Wrung",
+      "Wranged",
+      "Wringed"
+    ]
+  },
+  {
+    "id": 1122,
+    "serial": "VERB-0276",
+    "topicSerial": 276,
+    "topic": "Verb",
+    "question": "What is the past form of 'weave'? -",
+    "options": [
+      "wove",
+      "weaven",
+      "weav",
+      "weavt"
+    ]
+  },
+  {
+    "id": 1123,
+    "serial": "VERB-0277",
+    "topicSerial": 277,
+    "topic": "Verb",
+    "question": "Past form of 'withhold' is —",
+    "options": [
+      "withholded",
+      "withheld",
+      "withhelded",
+      "no past form"
+    ]
+  },
+  {
+    "id": 1124,
+    "serial": "VERB-0278",
+    "topicSerial": 278,
+    "topic": "Verb",
+    "question": "The past participle form of the word ‘underlie’ is-",
+    "options": [
+      "underlain",
+      "underlay",
+      "underlaid",
+      "underlaided"
+    ]
+  },
+  {
+    "id": 1125,
+    "serial": "VERB-0279",
+    "topicSerial": 279,
+    "topic": "Verb",
+    "question": "All three verbs are in past tense -",
+    "options": [
+      "Spoke, Cost, Left",
+      "Take, throw, Cut",
+      "Read, Set, Swim",
+      "Beat, Bite, Bear"
+    ]
+  },
+  {
+    "id": 1126,
+    "serial": "VERB-0280",
+    "topicSerial": 280,
+    "topic": "Verb",
+    "question": "The prices of rice are— The price of rice is—",
+    "options": [
+      "raising",
+      "risen",
+      "raised",
+      "rising"
+    ]
+  },
+  {
+    "id": 1127,
+    "serial": "VERB-0281",
+    "topicSerial": 281,
+    "topic": "Verb",
+    "question": "Are there any matters — from the minutes of the last meeting?",
+    "options": [
+      "risen",
+      "arisen",
+      "arising",
+      "arousing"
+    ]
+  },
+  {
+    "id": 1128,
+    "serial": "VERB-0282",
+    "topicSerial": 282,
+    "topic": "Verb",
+    "question": "Onion prices have — too much this month.",
+    "options": [
+      "raised",
+      "risen",
+      "rise",
+      "rose"
+    ]
+  },
+  {
+    "id": 1129,
+    "serial": "VERB-0283",
+    "topicSerial": 283,
+    "topic": "Verb",
+    "question": "He was so sound asleep that it was most difficult to — him.",
+    "options": [
+      "raise",
+      "rouse",
+      "rise",
+      "arise"
+    ]
+  },
+  {
+    "id": 1130,
+    "serial": "VERB-0284",
+    "topicSerial": 284,
+    "topic": "Verb",
+    "question": "It is our policy to deal with the problems as they —",
+    "options": [
+      "arise",
+      "raise",
+      "rise",
+      "rouse"
+    ]
+  },
+  {
+    "id": 1131,
+    "serial": "VERB-0285",
+    "topicSerial": 285,
+    "topic": "Verb",
+    "question": "It was our policy to deal with the problems as they —",
+    "options": [
+      "arose",
+      "rose",
+      "raised",
+      "roused"
+    ]
+  },
+  {
+    "id": 1132,
+    "serial": "VERB-0286",
+    "topicSerial": 286,
+    "topic": "Verb",
+    "question": "The past participle of the verb 'shut'",
+    "options": [
+      "shuted",
+      "shut",
+      "shooted",
+      "shoot"
+    ]
+  }
+]

@@ -1,0 +1,678 @@
+[
+  {
+    "id": 6678,
+    "serial": "AFF-NEG-0001",
+    "topicSerial": 1,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Not until exhaustive tests have been carried out by the Food and Drug Administration, --------------------",
+    "options": [
+      "that an new drug is allowed on the market",
+      "is a new drug allowed to be put on the market",
+      "there is a new drug placed on the market",
+      "a new drug is allowed on the market"
+    ]
+  },
+  {
+    "id": 6679,
+    "serial": "AFF-NEG-0002",
+    "topicSerial": 2,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Only after I — home, did I remember my doctor's appointment.",
+    "options": [
+      "going",
+      "go",
+      "went",
+      "gone"
+    ]
+  },
+  {
+    "id": 6680,
+    "serial": "AFF-NEG-0003",
+    "topicSerial": 3,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Seldom — understand her fault while talking to others.",
+    "options": [
+      "she could",
+      "could she",
+      "had she",
+      "she had"
+    ]
+  },
+  {
+    "id": 6681,
+    "serial": "AFF-NEG-0004",
+    "topicSerial": 4,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "— does Jamal forget to listen to the news.",
+    "options": [
+      "Rarely",
+      "Scarce",
+      "Severally",
+      "Even"
+    ]
+  },
+  {
+    "id": 6682,
+    "serial": "AFF-NEG-0005",
+    "topicSerial": 5,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "— have goods returned to us because they are faulty.",
+    "options": [
+      "Seldom we do",
+      "Seldom do we",
+      "seldomly we do",
+      "Rerely we"
+    ]
+  },
+  {
+    "id": 6683,
+    "serial": "AFF-NEG-0006",
+    "topicSerial": 6,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Rarely --- seen far from water.",
+    "options": [
+      "spotted turtles",
+      "spotted turtles are",
+      "are spotted turtles",
+      "have spotted turtles"
+    ]
+  },
+  {
+    "id": 6684,
+    "serial": "AFF-NEG-0007",
+    "topicSerial": 7,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Times have changed and so --.",
+    "options": [
+      "I have",
+      "I had",
+      "had I",
+      "have I"
+    ]
+  },
+  {
+    "id": 6685,
+    "serial": "AFF-NEG-0008",
+    "topicSerial": 8,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Times have changed and so --.",
+    "options": [
+      "we have",
+      "we are",
+      "have we",
+      "are we"
+    ]
+  },
+  {
+    "id": 6686,
+    "serial": "AFF-NEG-0009",
+    "topicSerial": 9,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Technically, glass is a mineral and—.",
+    "options": [
+      "so is water",
+      "water is so",
+      "so water is",
+      "water so"
+    ]
+  },
+  {
+    "id": 6687,
+    "serial": "AFF-NEG-0010",
+    "topicSerial": 10,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Peter can’t go and I can’t —.",
+    "options": [
+      "neither",
+      "too",
+      "also",
+      "either"
+    ]
+  },
+  {
+    "id": 6688,
+    "serial": "AFF-NEG-0011",
+    "topicSerial": 11,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "They are engrossed in studies and —.",
+    "options": [
+      "so do I",
+      "so I am",
+      "so am I",
+      "so did I"
+    ]
+  },
+  {
+    "id": 6689,
+    "serial": "AFF-NEG-0012",
+    "topicSerial": 12,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "He is hard working and ------.",
+    "options": [
+      "I am so",
+      "so I am",
+      "so am I",
+      "I too am"
+    ]
+  },
+  {
+    "id": 6690,
+    "serial": "AFF-NEG-0013",
+    "topicSerial": 13,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "One ought to cooperate with one’s neighbours when they are in trouble, and ----.",
+    "options": [
+      "neither do they",
+      "so do they",
+      "so they do",
+      "vice versa"
+    ]
+  },
+  {
+    "id": 6691,
+    "serial": "AFF-NEG-0014",
+    "topicSerial": 14,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Select the correct sentence.",
+    "options": [
+      "My sister does not like backbiting and I do either",
+      "My sister does not like backbiting and neither I do",
+      "My sister does not like backbiting and neither do I",
+      "My sister does not like backbiting and I do"
+    ]
+  },
+  {
+    "id": 6692,
+    "serial": "AFF-NEG-0015",
+    "topicSerial": 15,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "My friend does not like sweets. ‘--- do I.’ ‘I don’t like coffee’ ‘---- do I’",
+    "options": [
+      "neither",
+      "either",
+      "or",
+      "so"
+    ]
+  },
+  {
+    "id": 6693,
+    "serial": "AFF-NEG-0016",
+    "topicSerial": 16,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Pioneer men and women suffered terrible hardships, and —.",
+    "options": [
+      "also did the children",
+      "also the children",
+      "so do the children",
+      "so did their children"
+    ]
+  },
+  {
+    "id": 6694,
+    "serial": "AFF-NEG-0017",
+    "topicSerial": 17,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Which one of the following is correct?",
+    "options": [
+      "Pioneer man and women endured terrible hardships, and so do their children",
+      "Pioneer man and women endured terrible hardships, and neither did the children",
+      "Pioneer man and women endured terrible hardships, and also the children",
+      "Pioneer man and women endured terrible hardships, and so did their children"
+    ]
+  },
+  {
+    "id": 6695,
+    "serial": "AFF-NEG-0018",
+    "topicSerial": 18,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "My friend does not like terrorism and — My friend does not like fish and — Most students don’t like homework, and — My parents don’t like coffee, and —.",
+    "options": [
+      "neither do I",
+      "neither I do",
+      "I do",
+      "I do either"
+    ]
+  },
+  {
+    "id": 6696,
+    "serial": "AFF-NEG-0019",
+    "topicSerial": 19,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "If you don't do it, I won't do it —. তুমি যদি এটা না কর তবে আমিও করব না)",
+    "options": [
+      "too",
+      "also",
+      "just",
+      "either"
+    ]
+  },
+  {
+    "id": 6697,
+    "serial": "AFF-NEG-0020",
+    "topicSerial": 20,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "A: I can’t ride a bike. B: ______. A: I cannot drive a car. B: ______.",
+    "options": [
+      "Neither can’t I",
+      "So can’t I",
+      "Neither can I",
+      "So can I"
+    ]
+  },
+  {
+    "id": 6698,
+    "serial": "AFF-NEG-0021",
+    "topicSerial": 21,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "“She likes cooking.” The correct response is:",
+    "options": [
+      "“Me neither”",
+      "“So am I”",
+      "“So do I”",
+      "“Neither am I”"
+    ]
+  },
+  {
+    "id": 6699,
+    "serial": "AFF-NEG-0022",
+    "topicSerial": 22,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "The professor wanted me to send email address and:",
+    "options": [
+      "so send I",
+      "so do I",
+      "so did I",
+      "so I send"
+    ]
+  },
+  {
+    "id": 6700,
+    "serial": "AFF-NEG-0023",
+    "topicSerial": 23,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Runa wants to go home and:",
+    "options": [
+      "so we are",
+      "so want are",
+      "so do we",
+      "we do so"
+    ]
+  },
+  {
+    "id": 6701,
+    "serial": "AFF-NEG-0024",
+    "topicSerial": 24,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Neptune is an extremely cold planet, and —",
+    "options": [
+      "So does Uranus",
+      "Uranus so",
+      "So is Uranus",
+      "So has Uranus"
+    ]
+  },
+  {
+    "id": 6702,
+    "serial": "AFF-NEG-0025",
+    "topicSerial": 25,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "My half-brother visited Cox’s Bazaar a couple of weeks ago, and —",
+    "options": [
+      "so I did",
+      "so I was",
+      "so I had",
+      "so did I"
+    ]
+  },
+  {
+    "id": 6703,
+    "serial": "AFF-NEG-0026",
+    "topicSerial": 26,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "You like chocolate ------",
+    "options": [
+      "and me too",
+      "and I too",
+      "and so do I",
+      "and I do"
+    ]
+  },
+  {
+    "id": 6704,
+    "serial": "AFF-NEG-0027",
+    "topicSerial": 27,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "My friend believes that research is a group effort and — do I.",
+    "options": [
+      "as",
+      "the same",
+      "so",
+      "too"
+    ]
+  },
+  {
+    "id": 6705,
+    "serial": "AFF-NEG-0028",
+    "topicSerial": 28,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Runa can’t type well, and her sister —. [CU (H-2) 12-13]",
+    "options": [
+      "can either",
+      "also",
+      "neither can",
+      "can’t either"
+    ]
+  },
+  {
+    "id": 6706,
+    "serial": "AFF-NEG-0029",
+    "topicSerial": 29,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "My family members do not like coffee and —. Most foreign students don’t like American coffee, and —.",
+    "options": [
+      "either don’t I",
+      "I do neither",
+      "neither do I",
+      "neither don’t I"
+    ]
+  },
+  {
+    "id": 6707,
+    "serial": "AFF-NEG-0030",
+    "topicSerial": 30,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "He does not like vegetables, neither — I.",
+    "options": [
+      "like",
+      "prefer",
+      "do",
+      "does"
+    ]
+  },
+  {
+    "id": 6708,
+    "serial": "AFF-NEG-0031",
+    "topicSerial": 31,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "She is a painter and -__",
+    "options": [
+      "he so",
+      "so he is",
+      "so is he",
+      "none of the above"
+    ]
+  },
+  {
+    "id": 6709,
+    "serial": "AFF-NEG-0032",
+    "topicSerial": 32,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Shuvo has admission test today, and — Kakoli.",
+    "options": [
+      "too has",
+      "so has",
+      "too does",
+      "so does"
+    ]
+  },
+  {
+    "id": 6710,
+    "serial": "AFF-NEG-0033",
+    "topicSerial": 33,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "He behaved so nicely with me. And so —.",
+    "options": [
+      "I behaved",
+      "I did",
+      "I too",
+      "did I"
+    ]
+  },
+  {
+    "id": 6711,
+    "serial": "AFF-NEG-0034",
+    "topicSerial": 34,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "He did not remember and —.",
+    "options": [
+      "hither I did not",
+      "not either I did",
+      "neither I did",
+      "neither did I"
+    ]
+  },
+  {
+    "id": 6712,
+    "serial": "AFF-NEG-0035",
+    "topicSerial": 35,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "California relies heavily on income from fruit crops, and —",
+    "options": [
+      "so does Florida",
+      "Florida too",
+      "Florida also",
+      "Florida is as well"
+    ]
+  },
+  {
+    "id": 6713,
+    "serial": "AFF-NEG-0036",
+    "topicSerial": 36,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Rajshahi relies heavily on income from fruit crops, —.",
+    "options": [
+      "and so is Dinajpur",
+      "and so are other districts",
+      "and so is Chittagong",
+      "and so does Dinajpur"
+    ]
+  },
+  {
+    "id": 6714,
+    "serial": "AFF-NEG-0037",
+    "topicSerial": 37,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "My brother doesn’t like coffee, —.",
+    "options": [
+      "and neither do I",
+      "and I do neither",
+      "and neither do",
+      "and so do I"
+    ]
+  },
+  {
+    "id": 6715,
+    "serial": "AFF-NEG-0038",
+    "topicSerial": 38,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "The promising boy did not spoil a single moment, —— develop any bad habit.",
+    "options": [
+      "nor did he",
+      "neither does he",
+      "none but",
+      "never was he"
+    ]
+  },
+  {
+    "id": 6716,
+    "serial": "AFF-NEG-0039",
+    "topicSerial": 39,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "A good number of adolescents do not socialize, ————-",
+    "options": [
+      "they neither build up the career",
+      "nor they build up the career",
+      "nor do they build up the career",
+      "hardly they build up the career"
+    ]
+  },
+  {
+    "id": 6717,
+    "serial": "AFF-NEG-0040",
+    "topicSerial": 40,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "He did not write to me, nor —.",
+    "options": [
+      "he telephoned",
+      "telephoned",
+      "did he telephone",
+      "has not telephoned"
+    ]
+  },
+  {
+    "id": 6718,
+    "serial": "AFF-NEG-0041",
+    "topicSerial": 41,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "“I won’t be late.” The correct response may be —",
+    "options": [
+      "“So do I”",
+      "“Me neither”",
+      "“I too”",
+      "“Nor am I!”"
+    ]
+  },
+  {
+    "id": 6719,
+    "serial": "AFF-NEG-0042",
+    "topicSerial": 42,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "This problem does not concern him, nor — it — you. 1",
+    "options": [
+      "is — concern",
+      "does — concern",
+      "do — concern",
+      "does — concerns"
+    ]
+  },
+  {
+    "id": 6720,
+    "serial": "AFF-NEG-0043",
+    "topicSerial": 43,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "she can't drive and ——.",
+    "options": [
+      "can her husband neither",
+      "her husband can neither",
+      "neither can her husband",
+      "can neither her husband"
+    ]
+  },
+  {
+    "id": 6721,
+    "serial": "AFF-NEG-0044",
+    "topicSerial": 44,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "She won’t be going to the party, and —!",
+    "options": [
+      "her friends will not",
+      "her friends will neither",
+      "neither her friends will",
+      "neither will her friends"
+    ]
+  },
+  {
+    "id": 6722,
+    "serial": "AFF-NEG-0045",
+    "topicSerial": 45,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "She was very exhausted and —.",
+    "options": [
+      "the other were so",
+      "the others were also",
+      "were so the others",
+      "so were the others"
+    ]
+  },
+  {
+    "id": 6723,
+    "serial": "AFF-NEG-0046",
+    "topicSerial": 46,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "He didn’t hurt the people, —",
+    "options": [
+      "nor did he cheat them",
+      "he didn’t cheat them",
+      "he never cheats them",
+      "never did he cheat them"
+    ]
+  },
+  {
+    "id": 6724,
+    "serial": "AFF-NEG-0047",
+    "topicSerial": 47,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Kamal does not enjoy reading science fictions; —",
+    "options": [
+      "his brother doesn’t neither",
+      "nor his brother does",
+      "neither his brother does",
+      "his brother doesn’t either"
+    ]
+  },
+  {
+    "id": 6725,
+    "serial": "AFF-NEG-0048",
+    "topicSerial": 48,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Kamal does not tell a lie, —",
+    "options": [
+      "he doesn’t cheat others",
+      "not he cheats others",
+      "neither does he cheat others",
+      "nor does he cheat others"
+    ]
+  },
+  {
+    "id": 6726,
+    "serial": "AFF-NEG-0049",
+    "topicSerial": 49,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Which of the following is acceptable in standard written English? বাক্যের অর্থ: আমি এত সুন্দর দশ্য দেখিনি।",
+    "options": [
+      "Seldom did I saw such an awesome scenery",
+      "Seldom I saw such an awesome scenery",
+      "Seldom did I see such an awesome scenery",
+      "Seldom I have seen such an awesome scenery"
+    ]
+  },
+  {
+    "id": 6727,
+    "serial": "AFF-NEG-0050",
+    "topicSerial": 50,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "ওরা সমস্যার সমাধান করতে পারেনি, আমরাও পারিনি।",
+    "options": [
+      "They could not solve the problem, we could not either",
+      "They could not solve the problem, neither could not we",
+      "They could not solve the problem, also we could not",
+      "They could not solve the problem and we could not neither"
+    ]
+  },
+  {
+    "id": 6728,
+    "serial": "AFF-NEG-0051",
+    "topicSerial": 51,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Which of the following sentence is correct?",
+    "options": [
+      "She took pictures, and I did so",
+      "She took pictures, and so I did",
+      "She took pictures, and I did also",
+      "She took pictures, and so did I"
+    ]
+  },
+  {
+    "id": 6729,
+    "serial": "AFF-NEG-0052",
+    "topicSerial": 52,
+    "topic": "Affirmative & Negative Agreement",
+    "question": "Find out the correct sentence.",
+    "options": [
+      "I am worried about it, and also he is",
+      "I am worried about it, and so is he",
+      "I am worried about it, and also is he",
+      "As I am worried about it, so he is"
+    ]
+  }
+]

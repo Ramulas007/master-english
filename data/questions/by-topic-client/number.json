@@ -1,0 +1,2381 @@
+[
+  {
+    "id": 321,
+    "serial": "NUM-0001",
+    "topicSerial": 1,
+    "topic": "Number",
+    "question": "Singular form of ‘data ’ is —",
+    "options": [
+      "datum",
+      "dat",
+      "datas",
+      "none"
+    ]
+  },
+  {
+    "id": 322,
+    "serial": "NUM-0002",
+    "topicSerial": 2,
+    "topic": "Number",
+    "question": "What is the plural number of ‘ovum’?",
+    "options": [
+      "ovams",
+      "ovumes",
+      "ovums",
+      "ova"
+    ]
+  },
+  {
+    "id": 323,
+    "serial": "NUM-0003",
+    "topicSerial": 3,
+    "topic": "Number",
+    "question": "The plural of ‘Memorandum’ is-",
+    "options": [
+      "Memorandums",
+      "Memorands",
+      "Memoranda",
+      "Memorendiumes"
+    ]
+  },
+  {
+    "id": 324,
+    "serial": "NUM-0004",
+    "topicSerial": 4,
+    "topic": "Number",
+    "question": "Plural number of ‘ultimatum’ is —",
+    "options": [
+      "ultimate",
+      "ultimata",
+      "ultimator",
+      "ultimates"
+    ]
+  },
+  {
+    "id": 325,
+    "serial": "NUM-0005",
+    "topicSerial": 5,
+    "topic": "Number",
+    "question": "The singular form of ‘bacteria’ is ------------.",
+    "options": [
+      "bacteriam",
+      "bacterium",
+      "bacterian",
+      "bacteriem"
+    ]
+  },
+  {
+    "id": 326,
+    "serial": "NUM-0006",
+    "topicSerial": 6,
+    "topic": "Number",
+    "question": "The plural of ‘referendum’ is —",
+    "options": [
+      "referendums",
+      "referenda",
+      "referendy",
+      "referendies"
+    ]
+  },
+  {
+    "id": 327,
+    "serial": "NUM-0007",
+    "topicSerial": 7,
+    "topic": "Number",
+    "question": "Corrigendum -এর বাংলা পরিভাষা-",
+    "options": [
+      "শুদ্ধিপত্র",
+      "অনুধপত্র",
+      "পুনঃ বিজ্ঞাপন",
+      "পুনর্বিন্যাস"
+    ]
+  },
+  {
+    "id": 328,
+    "serial": "NUM-0008",
+    "topicSerial": 8,
+    "topic": "Number",
+    "question": "‘Symposia’ is a —",
+    "options": [
+      "singular number",
+      "plural number",
+      "both a and b",
+      "none"
+    ]
+  },
+  {
+    "id": 329,
+    "serial": "NUM-0009",
+    "topicSerial": 9,
+    "topic": "Number",
+    "question": "Errata is the plural form of --------",
+    "options": [
+      "Errata",
+      "Erratus",
+      "Erratum",
+      "Errative"
+    ]
+  },
+  {
+    "id": 330,
+    "serial": "NUM-0010",
+    "topicSerial": 10,
+    "topic": "Number",
+    "question": "The singular form of ‘Media’ is —",
+    "options": [
+      "Medium",
+      "Mediae",
+      "Median",
+      "Medein"
+    ]
+  },
+  {
+    "id": 331,
+    "serial": "NUM-0011",
+    "topicSerial": 11,
+    "topic": "Number",
+    "question": "Agenda is the plural form of agendum. From which language the word ‘agendum’ has come in English?",
+    "options": [
+      "Greek",
+      "Latin",
+      "French",
+      "Italian"
+    ]
+  },
+  {
+    "id": 332,
+    "serial": "NUM-0012",
+    "topicSerial": 12,
+    "topic": "Number",
+    "question": "Data is the plural form of which one?",
+    "options": [
+      "Dative",
+      "Datu",
+      "Datum",
+      "Datas"
+    ]
+  },
+  {
+    "id": 333,
+    "serial": "NUM-0013",
+    "topicSerial": 13,
+    "topic": "Number",
+    "question": "The plural form of ‘symposium’ is —",
+    "options": [
+      "symposiuums",
+      "symposia",
+      "symposiases",
+      "symposiums"
+    ]
+  },
+  {
+    "id": 334,
+    "serial": "NUM-0014",
+    "topicSerial": 14,
+    "topic": "Number",
+    "question": "What is the singular form of ‘agenda’? Only one (agenda) was discussed.",
+    "options": [
+      "agendus",
+      "agenda",
+      "agendum",
+      "agendae"
+    ]
+  },
+  {
+    "id": 335,
+    "serial": "NUM-0015",
+    "topicSerial": 15,
+    "topic": "Number",
+    "question": "What is the plural of ‘Spectrum’?",
+    "options": [
+      "Spectrums",
+      "Spectra",
+      "Specis",
+      "Imagery"
+    ]
+  },
+  {
+    "id": 336,
+    "serial": "NUM-0016",
+    "topicSerial": 16,
+    "topic": "Number",
+    "question": "What is the plural of ‘Criterion’?",
+    "options": [
+      "Criterions",
+      "Criteria",
+      "Criteriones",
+      "Criterias"
+    ]
+  },
+  {
+    "id": 337,
+    "serial": "NUM-0017",
+    "topicSerial": 17,
+    "topic": "Number",
+    "question": "The plural form of ‘phenomenon’ is — Which of the following is in the correct plural form of the word?",
+    "options": [
+      "Phenomenons",
+      "Phenomena",
+      "Phenomenas",
+      "Phanamenos"
+    ]
+  },
+  {
+    "id": 338,
+    "serial": "NUM-0018",
+    "topicSerial": 18,
+    "topic": "Number",
+    "question": "The singular form of ‘phenomena’ is —",
+    "options": [
+      "phenomenna",
+      "phenomenon",
+      "phenomenoe",
+      "phenom"
+    ]
+  },
+  {
+    "id": 339,
+    "serial": "NUM-0019",
+    "topicSerial": 19,
+    "topic": "Number",
+    "question": "The plural of ‘analysis’ is—",
+    "options": [
+      "analyses",
+      "analysies",
+      "analysess",
+      "analysis"
+    ]
+  },
+  {
+    "id": 340,
+    "serial": "NUM-0020",
+    "topicSerial": 20,
+    "topic": "Number",
+    "question": "Which one of the following is the plural form of ‘Hypothesis’? Pores ব্যাংক-১২]",
+    "options": [
+      "Hypothesises",
+      "Hypotheses",
+      "Hypothisis",
+      "Hypothesuus"
+    ]
+  },
+  {
+    "id": 341,
+    "serial": "NUM-0021",
+    "topicSerial": 21,
+    "topic": "Number",
+    "question": "What is the plural form of the word ‘crisis’?",
+    "options": [
+      "Crises",
+      "Crisiss",
+      "Crisises",
+      "None of them"
+    ]
+  },
+  {
+    "id": 342,
+    "serial": "NUM-0022",
+    "topicSerial": 22,
+    "topic": "Number",
+    "question": "The plural form of ‘Oasis’ is: [SUST (B) 07-08, IU (B) 09-10, (Law) 11-12, BSMRSTU (G) 15-16, RU 13-14, 16-17]",
+    "options": [
+      "oasises",
+      "oasis",
+      "oasess",
+      "oases"
+    ]
+  },
+  {
+    "id": 343,
+    "serial": "NUM-0023",
+    "topicSerial": 23,
+    "topic": "Number",
+    "question": "The plural of ‘Basis’ is ---",
+    "options": [
+      "basises",
+      "basies",
+      "bases",
+      "basiss"
+    ]
+  },
+  {
+    "id": 344,
+    "serial": "NUM-0024",
+    "topicSerial": 24,
+    "topic": "Number",
+    "question": "The plural form of ‘Nucleus’ is-",
+    "options": [
+      "Nucleuses",
+      "Nucleausy",
+      "Nuclei",
+      "Nucleis"
+    ]
+  },
+  {
+    "id": 345,
+    "serial": "NUM-0025",
+    "topicSerial": 25,
+    "topic": "Number",
+    "question": "What is the plural of ‘Magus ’ is-",
+    "options": [
+      "Magus",
+      "Maguses",
+      "Magux",
+      "Magi"
+    ]
+  },
+  {
+    "id": 346,
+    "serial": "NUM-0026",
+    "topicSerial": 26,
+    "topic": "Number",
+    "question": "Find out the right plural form of 'Focus'.",
+    "options": [
+      "Focu",
+      "Focuses",
+      "Foci",
+      "Focis"
+    ]
+  },
+  {
+    "id": 347,
+    "serial": "NUM-0027",
+    "topicSerial": 27,
+    "topic": "Number",
+    "question": "The plural form of ‘Genus’ —",
+    "options": [
+      "Genuses",
+      "Genas",
+      "Genera",
+      "Genis"
+    ]
+  },
+  {
+    "id": 348,
+    "serial": "NUM-0028",
+    "topicSerial": 28,
+    "topic": "Number",
+    "question": "Singular of ‘Alumni’ is —",
+    "options": [
+      "Alumnus",
+      "Alumny",
+      "Alumnu",
+      "Alumur"
+    ]
+  },
+  {
+    "id": 349,
+    "serial": "NUM-0029",
+    "topicSerial": 29,
+    "topic": "Number",
+    "question": "The plural form of ‘syllabus’ is—",
+    "options": [
+      "syllabi",
+      "syllabia",
+      "syllabum",
+      "none"
+    ]
+  },
+  {
+    "id": 350,
+    "serial": "NUM-0030",
+    "topicSerial": 30,
+    "topic": "Number",
+    "question": "The plural of ‘stimulus’ is—",
+    "options": [
+      "stimuli",
+      "stimulusis",
+      "stimula",
+      "stimulii"
+    ]
+  },
+  {
+    "id": 351,
+    "serial": "NUM-0031",
+    "topicSerial": 31,
+    "topic": "Number",
+    "question": "The plural form of ‘radius’ is:",
+    "options": [
+      "radiuses",
+      "radium",
+      "radii",
+      "raduisis"
+    ]
+  },
+  {
+    "id": 352,
+    "serial": "NUM-0032",
+    "topicSerial": 32,
+    "topic": "Number",
+    "question": "The plural form of ‘radius’ is —",
+    "options": [
+      "raddi",
+      "radiuses",
+      "radises",
+      "radius"
+    ]
+  },
+  {
+    "id": 353,
+    "serial": "NUM-0033",
+    "topicSerial": 33,
+    "topic": "Number",
+    "question": "The plural number of ‘Bureau’ —",
+    "options": [
+      "Bureax",
+      "Bureaux",
+      "Buraes",
+      "Bureas"
+    ]
+  },
+  {
+    "id": 354,
+    "serial": "NUM-0034",
+    "topicSerial": 34,
+    "topic": "Number",
+    "question": "The plural form of ‘dogma’ is-",
+    "options": [
+      "dogma",
+      "dogmata",
+      "dogmum",
+      "dogmac"
+    ]
+  },
+  {
+    "id": 355,
+    "serial": "NUM-0035",
+    "topicSerial": 35,
+    "topic": "Number",
+    "question": "The plural of ‘formula’ is",
+    "options": [
+      "formulas",
+      "formulae",
+      "a + b",
+      "none"
+    ]
+  },
+  {
+    "id": 356,
+    "serial": "NUM-0036",
+    "topicSerial": 36,
+    "topic": "Number",
+    "question": "The plural form of the word ‘index’?",
+    "options": [
+      "indii",
+      "indus",
+      "indexess",
+      "indices"
+    ]
+  },
+  {
+    "id": 357,
+    "serial": "NUM-0037",
+    "topicSerial": 37,
+    "topic": "Number",
+    "question": "The plural form of ‘appendix’ is — [IU (B) 06-07, (B) 10-11, (G) 12-13, (C) 15-16, 17-18, RU 08-09, (D-odd) 13-14, MBSTU (A) 14-15, BU () 14-15]",
+    "options": [
+      "appendixes",
+      "appendis",
+      "appendices",
+      "appendesis"
+    ]
+  },
+  {
+    "id": 358,
+    "serial": "NUM-0038",
+    "topicSerial": 38,
+    "topic": "Number",
+    "question": "What is the plural form of ‘vertex’?",
+    "options": [
+      "vertices",
+      "vertexes",
+      "vertex",
+      "vertexies"
+    ]
+  },
+  {
+    "id": 359,
+    "serial": "NUM-0039",
+    "topicSerial": 39,
+    "topic": "Number",
+    "question": "What is the plural form of ‘Mr.’?",
+    "options": [
+      "Mrs",
+      "Misters",
+      "Ms",
+      "Messrs"
+    ]
+  },
+  {
+    "id": 360,
+    "serial": "NUM-0040",
+    "topicSerial": 40,
+    "topic": "Number",
+    "question": "Which is the plural form of the word ‘madam’?",
+    "options": [
+      "madams",
+      "madames",
+      "madem",
+      "mesdames"
+    ]
+  },
+  {
+    "id": 361,
+    "serial": "NUM-0041",
+    "topicSerial": 41,
+    "topic": "Number",
+    "question": "Which of the following words is in singular form?",
+    "options": [
+      "agenda",
+      "oases",
+      "radius",
+      "formulae"
+    ]
+  },
+  {
+    "id": 362,
+    "serial": "NUM-0042",
+    "topicSerial": 42,
+    "topic": "Number",
+    "question": "Which of the following is not plural form?",
+    "options": [
+      "Bacteria",
+      "Formula",
+      "Genera",
+      "Media"
+    ]
+  },
+  {
+    "id": 363,
+    "serial": "NUM-0043",
+    "topicSerial": 43,
+    "topic": "Number",
+    "question": "Which one is singular?",
+    "options": [
+      "Agenda",
+      "Hypothesis",
+      "Media",
+      "Syllabi"
+    ]
+  },
+  {
+    "id": 364,
+    "serial": "NUM-0044",
+    "topicSerial": 44,
+    "topic": "Number",
+    "question": "Which of the following is in plural form?",
+    "options": [
+      "media",
+      "datum",
+      "locus",
+      "radius"
+    ]
+  },
+  {
+    "id": 365,
+    "serial": "NUM-0046",
+    "topicSerial": 46,
+    "topic": "Number",
+    "question": "Which of the words is plural?",
+    "options": [
+      "Formula",
+      "Vertex",
+      "Memoranda",
+      "Agendum"
+    ]
+  },
+  {
+    "id": 366,
+    "serial": "NUM-0047",
+    "topicSerial": 47,
+    "topic": "Number",
+    "question": "Which one is in singular number?",
+    "options": [
+      "lice",
+      "errata",
+      "phenomenon",
+      "mice"
+    ]
+  },
+  {
+    "id": 367,
+    "serial": "NUM-0048",
+    "topicSerial": 48,
+    "topic": "Number",
+    "question": "Which one is a singular noun?",
+    "options": [
+      "crisis",
+      "media",
+      "oases",
+      "phenomena"
+    ]
+  },
+  {
+    "id": 368,
+    "serial": "NUM-0049",
+    "topicSerial": 49,
+    "topic": "Number",
+    "question": "Which one of the following is singular?",
+    "options": [
+      "agenda",
+      "alumni",
+      "medium",
+      "media"
+    ]
+  },
+  {
+    "id": 369,
+    "serial": "NUM-0050",
+    "topicSerial": 50,
+    "topic": "Number",
+    "question": "Which one is in singular number?",
+    "options": [
+      "Criteria",
+      "Data",
+      "Agenda",
+      "Index"
+    ]
+  },
+  {
+    "id": 370,
+    "serial": "NUM-0052",
+    "topicSerial": 52,
+    "topic": "Number",
+    "question": "Which one is in singular number?",
+    "options": [
+      "Phenomena",
+      "Criterion",
+      "Oases",
+      "Ultimata"
+    ]
+  },
+  {
+    "id": 371,
+    "serial": "NUM-0053",
+    "topicSerial": 53,
+    "topic": "Number",
+    "question": "Which one is not plural?",
+    "options": [
+      "data",
+      "criteria",
+      "phenomenon",
+      "curricula"
+    ]
+  },
+  {
+    "id": 372,
+    "serial": "NUM-0054",
+    "topicSerial": 54,
+    "topic": "Number",
+    "question": "Which one of the following words is a plural number?",
+    "options": [
+      "Datum",
+      "Mouse",
+      "Errata",
+      "Bacterium"
+    ]
+  },
+  {
+    "id": 373,
+    "serial": "NUM-0055",
+    "topicSerial": 55,
+    "topic": "Number",
+    "question": "Which of the following is a singular noun?",
+    "options": [
+      "Syllabi",
+      "Phenomena",
+      "Premium",
+      "Media"
+    ]
+  },
+  {
+    "id": 374,
+    "serial": "NUM-0056",
+    "topicSerial": 56,
+    "topic": "Number",
+    "question": "Which one is the singular?",
+    "options": [
+      "agenda",
+      "bacteria",
+      "crises",
+      "curriculum"
+    ]
+  },
+  {
+    "id": 375,
+    "serial": "NUM-0057",
+    "topicSerial": 57,
+    "topic": "Number",
+    "question": "Identify the singular number.",
+    "options": [
+      "axis",
+      "data",
+      "crises",
+      "phenomena"
+    ]
+  },
+  {
+    "id": 376,
+    "serial": "NUM-0058",
+    "topicSerial": 58,
+    "topic": "Number",
+    "question": "Which singular- plural pair is correct?",
+    "options": [
+      "Stratum: Strata",
+      "Agendum: Agendums",
+      "Agenda: Agendas",
+      "Corrigendum: Corrigendums"
+    ]
+  },
+  {
+    "id": 377,
+    "serial": "NUM-0059",
+    "topicSerial": 59,
+    "topic": "Number",
+    "question": "Which of the following singular- plural pair is incorrect?",
+    "options": [
+      "Memorandum-Memoranda",
+      "Bureau- Bureaus",
+      "Bacterium-Bacteri",
+      "Crisis-Crises"
+    ]
+  },
+  {
+    "id": 378,
+    "serial": "NUM-0060",
+    "topicSerial": 60,
+    "topic": "Number",
+    "question": "Which one is plural form?",
+    "options": [
+      "Axis",
+      "Formulae",
+      "Crisis",
+      "Syllabus"
+    ]
+  },
+  {
+    "id": 379,
+    "serial": "NUM-0061",
+    "topicSerial": 61,
+    "topic": "Number",
+    "question": "Which one is plural?",
+    "options": [
+      "Genera",
+      "Agendum",
+      "Formula",
+      "Genus"
+    ]
+  },
+  {
+    "id": 380,
+    "serial": "NUM-0062",
+    "topicSerial": 62,
+    "topic": "Number",
+    "question": "Which one is plural?",
+    "options": [
+      "princess",
+      "princes",
+      "mattress",
+      "news"
+    ]
+  },
+  {
+    "id": 381,
+    "serial": "NUM-0063",
+    "topicSerial": 63,
+    "topic": "Number",
+    "question": "Which one is plural?",
+    "options": [
+      "Actress",
+      "Princess",
+      "Mistress",
+      "Princesses"
+    ]
+  },
+  {
+    "id": 382,
+    "serial": "NUM-0064",
+    "topicSerial": 64,
+    "topic": "Number",
+    "question": "Which word is singular?",
+    "options": [
+      "buses",
+      "boxes",
+      "agendas",
+      "billiards"
+    ]
+  },
+  {
+    "id": 383,
+    "serial": "NUM-0065",
+    "topicSerial": 65,
+    "topic": "Number",
+    "question": "Which of the following is the plural form of ‘Boy’?",
+    "options": [
+      "Boyes",
+      "Boyen",
+      "Boys",
+      "The boy"
+    ]
+  },
+  {
+    "id": 384,
+    "serial": "NUM-0066",
+    "topicSerial": 66,
+    "topic": "Number",
+    "question": "Doll এর সঠিক Plural কোনটি?",
+    "options": [
+      "dolss",
+      "dolls",
+      "doles",
+      "dolly"
+    ]
+  },
+  {
+    "id": 385,
+    "serial": "NUM-0067",
+    "topicSerial": 67,
+    "topic": "Number",
+    "question": "Fox এর সঠিক Plural কোনটি?",
+    "options": [
+      "Foxen",
+      "foxes",
+      "foxs",
+      "foxss"
+    ]
+  },
+  {
+    "id": 386,
+    "serial": "NUM-0068",
+    "topicSerial": 68,
+    "topic": "Number",
+    "question": "The plural form of ‘thief? is:",
+    "options": [
+      "thiefs",
+      "thieves",
+      "thiefes",
+      "thiefee"
+    ]
+  },
+  {
+    "id": 387,
+    "serial": "NUM-0069",
+    "topicSerial": 69,
+    "topic": "Number",
+    "question": "Plural of the word ‘Knife’ is-",
+    "options": [
+      "Knifes",
+      "Kniveses",
+      "Knives",
+      "Knifecss"
+    ]
+  },
+  {
+    "id": 388,
+    "serial": "NUM-0070",
+    "topicSerial": 70,
+    "topic": "Number",
+    "question": "Plural form of ‘Wolf’ is-",
+    "options": [
+      "Wolfs",
+      "Wolfes",
+      "Wolffier",
+      "Wolves"
+    ]
+  },
+  {
+    "id": 389,
+    "serial": "NUM-0071",
+    "topicSerial": 71,
+    "topic": "Number",
+    "question": "Which is the plural of calf?",
+    "options": [
+      "calfs",
+      "calffes",
+      "calf",
+      "calves"
+    ]
+  },
+  {
+    "id": 390,
+    "serial": "NUM-0072",
+    "topicSerial": 72,
+    "topic": "Number",
+    "question": "Choose the correct plural form:",
+    "options": [
+      "wifes",
+      "roofs",
+      "wolfs",
+      "shelfs"
+    ]
+  },
+  {
+    "id": 391,
+    "serial": "NUM-0073",
+    "topicSerial": 73,
+    "topic": "Number",
+    "question": "The plural of ‘Dwarf’ is —",
+    "options": [
+      "Dwarves",
+      "Dwarfes",
+      "Dwarfs",
+      "Dwarx"
+    ]
+  },
+  {
+    "id": 392,
+    "serial": "NUM-0074",
+    "topicSerial": 74,
+    "topic": "Number",
+    "question": "Which of the following does not add ‘ves’ in the plural form?",
+    "options": [
+      "wife",
+      "roof",
+      "wolf",
+      "shelf"
+    ]
+  },
+  {
+    "id": 393,
+    "serial": "NUM-0075",
+    "topicSerial": 75,
+    "topic": "Number",
+    "question": "Which is the plural form of the word ‘Hero’?",
+    "options": [
+      "Heros",
+      "Heroes",
+      "Herois",
+      "Heross"
+    ]
+  },
+  {
+    "id": 394,
+    "serial": "NUM-0076",
+    "topicSerial": 76,
+    "topic": "Number",
+    "question": "Echo এর সঠিক Plural কোনটি?",
+    "options": [
+      "Echos",
+      "Echoes",
+      "Echoistic",
+      "Echoed"
+    ]
+  },
+  {
+    "id": 395,
+    "serial": "NUM-0077",
+    "topicSerial": 77,
+    "topic": "Number",
+    "question": "What is the plural of ‘photo’?",
+    "options": [
+      "photoes",
+      "photos",
+      "photographs",
+      "none of these"
+    ]
+  },
+  {
+    "id": 396,
+    "serial": "NUM-0078",
+    "topicSerial": 78,
+    "topic": "Number",
+    "question": "The plural form of the word ‘army’ is-",
+    "options": [
+      "armys",
+      "armyes",
+      "armis",
+      "armies"
+    ]
+  },
+  {
+    "id": 397,
+    "serial": "NUM-0079",
+    "topicSerial": 79,
+    "topic": "Number",
+    "question": "Mr. Sinha has some legal advice. So she contacted two —",
+    "options": [
+      "attorney",
+      "attornies",
+      "attorneys",
+      "attorneyies"
+    ]
+  },
+  {
+    "id": 398,
+    "serial": "NUM-0080",
+    "topicSerial": 80,
+    "topic": "Number",
+    "question": "‘Foot’ plural form.",
+    "options": [
+      "foot",
+      "feet",
+      "foots",
+      "feets"
+    ]
+  },
+  {
+    "id": 399,
+    "serial": "NUM-0081",
+    "topicSerial": 81,
+    "topic": "Number",
+    "question": "Men is plural form of —",
+    "options": [
+      "Human",
+      "Man",
+      "Humane",
+      "Me"
+    ]
+  },
+  {
+    "id": 400,
+    "serial": "NUM-0082",
+    "topicSerial": 82,
+    "topic": "Number",
+    "question": "Which of the following is the plural form of ‘Tooth’?",
+    "options": [
+      "Teeths",
+      "Tooth",
+      "Teeth",
+      "Tooths"
+    ]
+  },
+  {
+    "id": 401,
+    "serial": "NUM-0083",
+    "topicSerial": 83,
+    "topic": "Number",
+    "question": "Plural form of ‘Goose’ is:",
+    "options": [
+      "Gooses",
+      "Geeses",
+      "Geese",
+      "Geses"
+    ]
+  },
+  {
+    "id": 402,
+    "serial": "NUM-0084",
+    "topicSerial": 84,
+    "topic": "Number",
+    "question": "Which one is plural form of ‘dormouse’?",
+    "options": [
+      "dormiuses",
+      "dormouces",
+      "dormices",
+      "dormice"
+    ]
+  },
+  {
+    "id": 403,
+    "serial": "NUM-0085",
+    "topicSerial": 85,
+    "topic": "Number",
+    "question": "The plural form of ‘mouse’ is- [KU 06-07, Trust Bank-12, RU (C1) 18-19]",
+    "options": [
+      "mousse",
+      "mices",
+      "mice",
+      "mouses"
+    ]
+  },
+  {
+    "id": 404,
+    "serial": "NUM-0086",
+    "topicSerial": 86,
+    "topic": "Number",
+    "question": "What is the plural form of the word ‘louse’?",
+    "options": [
+      "louses",
+      "lice",
+      "lices",
+      "Licess"
+    ]
+  },
+  {
+    "id": 405,
+    "serial": "NUM-0087",
+    "topicSerial": 87,
+    "topic": "Number",
+    "question": "The plural form of ‘ox’:",
+    "options": [
+      "oxes",
+      "oxen",
+      "oxis",
+      "bullock"
+    ]
+  },
+  {
+    "id": 406,
+    "serial": "NUM-0088",
+    "topicSerial": 88,
+    "topic": "Number",
+    "question": "I have six (ox) for ploughing the land.",
+    "options": [
+      "oxen",
+      "oxens",
+      "ox",
+      "oxes"
+    ]
+  },
+  {
+    "id": 407,
+    "serial": "NUM-0089",
+    "topicSerial": 89,
+    "topic": "Number",
+    "question": "Which one is in plural number?",
+    "options": [
+      "School",
+      "Oxen",
+      "Leaf",
+      "Mathematics"
+    ]
+  },
+  {
+    "id": 408,
+    "serial": "NUM-0090",
+    "topicSerial": 90,
+    "topic": "Number",
+    "question": "The plural form of the letter ‘t’ is –",
+    "options": [
+      "t’s",
+      "ts’",
+      "ts",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 409,
+    "serial": "NUM-0091",
+    "topicSerial": 91,
+    "topic": "Number",
+    "question": "There are 10 – in a hundred.",
+    "options": [
+      "tens",
+      "ten’s",
+      "ten",
+      "tenx"
+    ]
+  },
+  {
+    "id": 410,
+    "serial": "NUM-0092",
+    "topicSerial": 92,
+    "topic": "Number",
+    "question": "The plurals of letters, numeral signs, symbols, abbreviations and individual words are formed by adding —",
+    "options": [
+      "s",
+      "es",
+      "’s",
+      "all of these"
+    ]
+  },
+  {
+    "id": 411,
+    "serial": "NUM-0093",
+    "topicSerial": 93,
+    "topic": "Number",
+    "question": "Which one is plural number?",
+    "options": [
+      "five’s",
+      "fivess",
+      "five",
+      "five ses"
+    ]
+  },
+  {
+    "id": 412,
+    "serial": "NUM-0094",
+    "topicSerial": 94,
+    "topic": "Number",
+    "question": "Choose the word which never has a plural form.",
+    "options": [
+      "woman",
+      "inventor",
+      "information",
+      "mouse"
+    ]
+  },
+  {
+    "id": 413,
+    "serial": "NUM-0095",
+    "topicSerial": 95,
+    "topic": "Number",
+    "question": "Which word is correct?",
+    "options": [
+      "Furnitures",
+      "Informations",
+      "Scenaries",
+      "Proceeds"
+    ]
+  },
+  {
+    "id": 414,
+    "serial": "NUM-0096",
+    "topicSerial": 96,
+    "topic": "Number",
+    "question": "Which of the following is always singular?",
+    "options": [
+      "Manner",
+      "Formula",
+      "Foot",
+      "Scenery"
+    ]
+  },
+  {
+    "id": 415,
+    "serial": "NUM-0097",
+    "topicSerial": 97,
+    "topic": "Number",
+    "question": "Find out the correct sentence.",
+    "options": [
+      "The scenery of Rangamati are beautiful",
+      "The sceneries of Rangamati are beautiful",
+      "The scenery of Rangamati is beautiful",
+      "The sceneries of Rangamati is beautiful"
+    ]
+  },
+  {
+    "id": 416,
+    "serial": "NUM-0098",
+    "topicSerial": 98,
+    "topic": "Number",
+    "question": "Which one is always used as singular?",
+    "options": [
+      "staff",
+      "horse",
+      "bread",
+      "custom"
+    ]
+  },
+  {
+    "id": 417,
+    "serial": "NUM-0099",
+    "topicSerial": 99,
+    "topic": "Number",
+    "question": "Select the correct sentence.",
+    "options": [
+      "His information is false",
+      "His informations are false",
+      "His information are false",
+      "His informationa are false"
+    ]
+  },
+  {
+    "id": 418,
+    "serial": "NUM-0100",
+    "topicSerial": 100,
+    "topic": "Number",
+    "question": "The plural form of ‘information’ is -",
+    "options": [
+      "informatics",
+      "informations",
+      "data",
+      "none"
+    ]
+  },
+  {
+    "id": 419,
+    "serial": "NUM-0101",
+    "topicSerial": 101,
+    "topic": "Number",
+    "question": "The correct plural of the word \"Advice\" is -",
+    "options": [
+      "Advice",
+      "Much advice",
+      "No plural",
+      "Many advices"
+    ]
+  },
+  {
+    "id": 420,
+    "serial": "NUM-0102",
+    "topicSerial": 102,
+    "topic": "Number",
+    "question": "What is the plural form of ‘Poetry ’?",
+    "options": [
+      "Poetries",
+      "Poetrys",
+      "Poetres",
+      "None of them"
+    ]
+  },
+  {
+    "id": 421,
+    "serial": "NUM-0103",
+    "topicSerial": 103,
+    "topic": "Number",
+    "question": "Which one of the following words is not plural?",
+    "options": [
+      "Men",
+      "Feet",
+      "Lice",
+      "News"
+    ]
+  },
+  {
+    "id": 422,
+    "serial": "NUM-0104",
+    "topicSerial": 104,
+    "topic": "Number",
+    "question": "Which one of the following is a plural?",
+    "options": [
+      "news",
+      "mathematics",
+      "crises",
+      "economics"
+    ]
+  },
+  {
+    "id": 423,
+    "serial": "NUM-0105",
+    "topicSerial": 105,
+    "topic": "Number",
+    "question": "Which plural word can be used as singular?",
+    "options": [
+      "books",
+      "ethics",
+      "princes",
+      "universities"
+    ]
+  },
+  {
+    "id": 424,
+    "serial": "NUM-0106",
+    "topicSerial": 106,
+    "topic": "Number",
+    "question": "Which one is singular?",
+    "options": [
+      "crowd",
+      "news",
+      "measles",
+      "deer"
+    ]
+  },
+  {
+    "id": 425,
+    "serial": "NUM-0107",
+    "topicSerial": 107,
+    "topic": "Number",
+    "question": "Which of the following is not a plural noun?",
+    "options": [
+      "oases",
+      "politics",
+      "police",
+      "shingles"
+    ]
+  },
+  {
+    "id": 426,
+    "serial": "NUM-0108",
+    "topicSerial": 108,
+    "topic": "Number",
+    "question": "Select the singular number.",
+    "options": [
+      "pianos",
+      "premises",
+      "politics",
+      "index"
+    ]
+  },
+  {
+    "id": 427,
+    "serial": "NUM-0109",
+    "topicSerial": 109,
+    "topic": "Number",
+    "question": "Identify the word which remains the same in its plural form:",
+    "options": [
+      "aircraft",
+      "intention",
+      "mouse",
+      "thesis"
+    ]
+  },
+  {
+    "id": 428,
+    "serial": "NUM-0110",
+    "topicSerial": 110,
+    "topic": "Number",
+    "question": "Identify the word that remains the same in plural form.",
+    "options": [
+      "deer",
+      "horse",
+      "elephant",
+      "tiger"
+    ]
+  },
+  {
+    "id": 429,
+    "serial": "NUM-0111",
+    "topicSerial": 111,
+    "topic": "Number",
+    "question": "Plural form of ‘Deer’",
+    "options": [
+      "Deer",
+      "Deers",
+      "Deeres",
+      "Deerers"
+    ]
+  },
+  {
+    "id": 430,
+    "serial": "NUM-0112",
+    "topicSerial": 112,
+    "topic": "Number",
+    "question": "The plural form of ‘Sheep’ is: [ATO-10, RU 16-17, PUST 16-17, 44th BCS]",
+    "options": [
+      "sheeps",
+      "sheepes",
+      "sheep",
+      "sheepses"
+    ]
+  },
+  {
+    "id": 431,
+    "serial": "NUM-0113",
+    "topicSerial": 113,
+    "topic": "Number",
+    "question": "I have done it – of times.",
+    "options": [
+      "hundreds",
+      "hundred",
+      "a hundred",
+      "hundredth"
+    ]
+  },
+  {
+    "id": 432,
+    "serial": "NUM-0114",
+    "topicSerial": 114,
+    "topic": "Number",
+    "question": "The plural form of ‘swine’ is -",
+    "options": [
+      "swine",
+      "swung",
+      "swing",
+      "swong"
+    ]
+  },
+  {
+    "id": 433,
+    "serial": "NUM-0115",
+    "topicSerial": 115,
+    "topic": "Number",
+    "question": "The plural form of ‘Pice’ is -",
+    "options": [
+      "pice",
+      "pices",
+      "picess",
+      "picees"
+    ]
+  },
+  {
+    "id": 434,
+    "serial": "NUM-0116",
+    "topicSerial": 116,
+    "topic": "Number",
+    "question": "Which word is the same in both singular and plural?",
+    "options": [
+      "children",
+      "people",
+      "oxen",
+      "series"
+    ]
+  },
+  {
+    "id": 435,
+    "serial": "NUM-0117",
+    "topicSerial": 117,
+    "topic": "Number",
+    "question": "What is the singular of ‘corps ’?",
+    "options": [
+      "corps",
+      "corp",
+      "corpe",
+      "corpes"
+    ]
+  },
+  {
+    "id": 436,
+    "serial": "NUM-0118",
+    "topicSerial": 118,
+    "topic": "Number",
+    "question": "They have several offspring. Here ‘offspring’ is-",
+    "options": [
+      "singular noun",
+      "plural noun",
+      "abstract noun",
+      "proper noun"
+    ]
+  },
+  {
+    "id": 437,
+    "serial": "NUM-0119",
+    "topicSerial": 119,
+    "topic": "Number",
+    "question": "Find out singular number.",
+    "options": [
+      "Scissors",
+      "Measles",
+      "Spectacles",
+      "Phenomena"
+    ]
+  },
+  {
+    "id": 438,
+    "serial": "NUM-0120",
+    "topicSerial": 120,
+    "topic": "Number",
+    "question": "Which one of the nouns has no singular form?",
+    "options": [
+      "Measles",
+      "Horses",
+      "Men",
+      "Brethren"
+    ]
+  },
+  {
+    "id": 439,
+    "serial": "NUM-0121",
+    "topicSerial": 121,
+    "topic": "Number",
+    "question": "Which one is a plural noun?",
+    "options": [
+      "Expenditure",
+      "Alms",
+      "Gallows",
+      "Innings"
+    ]
+  },
+  {
+    "id": 440,
+    "serial": "NUM-0122",
+    "topicSerial": 122,
+    "topic": "Number",
+    "question": "Which one is the plural form?",
+    "options": [
+      "Physics",
+      "Mouse",
+      "Poultry",
+      "Agendum"
+    ]
+  },
+  {
+    "id": 441,
+    "serial": "NUM-0123",
+    "topicSerial": 123,
+    "topic": "Number",
+    "question": "What is the plural form of ‘it’?",
+    "options": [
+      "Its",
+      "They",
+      "These",
+      "Those"
+    ]
+  },
+  {
+    "id": 442,
+    "serial": "NUM-0124",
+    "topicSerial": 124,
+    "topic": "Number",
+    "question": "Singular of ‘ours’ is —",
+    "options": [
+      "my",
+      "me",
+      "mine",
+      "I"
+    ]
+  },
+  {
+    "id": 443,
+    "serial": "NUM-0125",
+    "topicSerial": 125,
+    "topic": "Number",
+    "question": "Which one is correct?",
+    "options": [
+      "He brought two pairs of shoes",
+      "He has brought two pairs of shoes",
+      "He brought two pair of shoes",
+      "All the above"
+    ]
+  },
+  {
+    "id": 444,
+    "serial": "NUM-0126",
+    "topicSerial": 126,
+    "topic": "Number",
+    "question": "Identify the word that can be used as both singular and plural:",
+    "options": [
+      "wood",
+      "light",
+      "issue",
+      "fish"
+    ]
+  },
+  {
+    "id": 445,
+    "serial": "NUM-0127",
+    "topicSerial": 127,
+    "topic": "Number",
+    "question": "What is the plural of ‘fish’?",
+    "options": [
+      "fish",
+      "fisheries",
+      "fishes",
+      "None"
+    ]
+  },
+  {
+    "id": 446,
+    "serial": "NUM-0128",
+    "topicSerial": 128,
+    "topic": "Number",
+    "question": "What is the singular form of the word ‘dice’?",
+    "options": [
+      "dis",
+      "dise",
+      "die",
+      "disket"
+    ]
+  },
+  {
+    "id": 447,
+    "serial": "NUM-0129",
+    "topicSerial": 129,
+    "topic": "Number",
+    "question": "Which of the following words is plural?",
+    "options": [
+      "Anybody",
+      "nobody",
+      "each",
+      "none of these"
+    ]
+  },
+  {
+    "id": 448,
+    "serial": "NUM-0130",
+    "topicSerial": 130,
+    "topic": "Number",
+    "question": "Which one is in plural number?",
+    "options": [
+      "data",
+      "goose",
+      "basis",
+      "formula"
+    ]
+  },
+  {
+    "id": 449,
+    "serial": "NUM-0131",
+    "topicSerial": 131,
+    "topic": "Number",
+    "question": "Which one of the following is in singular form?",
+    "options": [
+      "gentry",
+      "aristocracy",
+      "physics",
+      "vermin"
+    ]
+  },
+  {
+    "id": 450,
+    "serial": "NUM-0132",
+    "topicSerial": 132,
+    "topic": "Number",
+    "question": "Which one of the following is singular?",
+    "options": [
+      "Scenery",
+      "Peasantry",
+      "Government",
+      "Vermin"
+    ]
+  },
+  {
+    "id": 451,
+    "serial": "NUM-0133",
+    "topicSerial": 133,
+    "topic": "Number",
+    "question": "One of the most significant phenomenons of our time has been the development of cinema.",
+    "options": [
+      "phenomenon",
+      "phenomena",
+      "phenomenonna",
+      "phenomenonns"
+    ]
+  },
+  {
+    "id": 452,
+    "serial": "NUM-0134",
+    "topicSerial": 134,
+    "topic": "Number",
+    "question": "Which is plural?",
+    "options": [
+      "Oasis",
+      "Terminus",
+      "Vertex",
+      "Bureaux"
+    ]
+  },
+  {
+    "id": 453,
+    "serial": "NUM-0135",
+    "topicSerial": 135,
+    "topic": "Number",
+    "question": "The plural of ‘Fez’ is-",
+    "options": [
+      "Fez",
+      "Fezees",
+      "Feezes",
+      "Fezes"
+    ]
+  },
+  {
+    "id": 454,
+    "serial": "NUM-0136",
+    "topicSerial": 136,
+    "topic": "Number",
+    "question": "Which of the following is singular number?",
+    "options": [
+      "Geese",
+      "News",
+      "Customs",
+      "Scissors"
+    ]
+  },
+  {
+    "id": 455,
+    "serial": "NUM-0137",
+    "topicSerial": 137,
+    "topic": "Number",
+    "question": "Which one is a singular number?",
+    "options": [
+      "News",
+      "Samples",
+      "Effects",
+      "Sons"
+    ]
+  },
+  {
+    "id": 456,
+    "serial": "NUM-0138",
+    "topicSerial": 138,
+    "topic": "Number",
+    "question": "The plural of ‘mosquito’ is",
+    "options": [
+      "mosquiti",
+      "mosquitoes",
+      "mosquita",
+      "mosquiter"
+    ]
+  },
+  {
+    "id": 457,
+    "serial": "NUM-0139",
+    "topicSerial": 139,
+    "topic": "Number",
+    "question": "Which of the follwing is not a plural form of ‘Buffalo’?",
+    "options": [
+      "Buffaloss",
+      "Buffalos",
+      "Buffaloes",
+      "Buffalo"
+    ]
+  },
+  {
+    "id": 458,
+    "serial": "NUM-0140",
+    "topicSerial": 140,
+    "topic": "Number",
+    "question": "Identify the plural number.",
+    "options": [
+      "Iron",
+      "Cattle",
+      "Studio",
+      "Poetry"
+    ]
+  },
+  {
+    "id": 459,
+    "serial": "NUM-0141",
+    "topicSerial": 141,
+    "topic": "Number",
+    "question": "Which one is plural no?",
+    "options": [
+      "basis",
+      "formula",
+      "arms",
+      "dwarf"
+    ]
+  },
+  {
+    "id": 460,
+    "serial": "NUM-0142",
+    "topicSerial": 142,
+    "topic": "Number",
+    "question": "Which one of the following is a singular number?",
+    "options": [
+      "geese",
+      "customs",
+      "poetry",
+      "spectacles"
+    ]
+  },
+  {
+    "id": 461,
+    "serial": "NUM-0143",
+    "topicSerial": 143,
+    "topic": "Number",
+    "question": "Which of the following words is not plural?",
+    "options": [
+      "boxes",
+      "physics",
+      "data",
+      "children"
+    ]
+  },
+  {
+    "id": 462,
+    "serial": "NUM-0144",
+    "topicSerial": 144,
+    "topic": "Number",
+    "question": "Select the plural number.",
+    "options": [
+      "index",
+      "goose",
+      "issue",
+      "quarters"
+    ]
+  },
+  {
+    "id": 463,
+    "serial": "NUM-0145",
+    "topicSerial": 145,
+    "topic": "Number",
+    "question": "Which one is wrongly spelt?",
+    "options": [
+      "ladies",
+      "monkies",
+      "potatoes",
+      "pianos"
+    ]
+  },
+  {
+    "id": 464,
+    "serial": "NUM-0146",
+    "topicSerial": 146,
+    "topic": "Number",
+    "question": "Identify the singular number.",
+    "options": [
+      "data",
+      "fungi",
+      "agenda",
+      "formula"
+    ]
+  },
+  {
+    "id": 465,
+    "serial": "NUM-0147",
+    "topicSerial": 147,
+    "topic": "Number",
+    "question": "Which of the following is a singular noun?",
+    "options": [
+      "cliffs",
+      "index",
+      "crises",
+      "mice"
+    ]
+  },
+  {
+    "id": 466,
+    "serial": "NUM-0148",
+    "topicSerial": 148,
+    "topic": "Number",
+    "question": "The ‘zero plural marker’ is used in -",
+    "options": [
+      "canon",
+      "mouse",
+      "physics",
+      "medium"
+    ]
+  },
+  {
+    "id": 467,
+    "serial": "NUM-0149",
+    "topicSerial": 149,
+    "topic": "Number",
+    "question": "‘Canon’ শব্দটির বহুবচন -",
+    "options": [
+      "Canones",
+      "Canons",
+      "Canon",
+      "Cannons"
+    ]
+  },
+  {
+    "id": 468,
+    "serial": "NUM-0150",
+    "topicSerial": 150,
+    "topic": "Number",
+    "question": "নিচের কোন শব্দটি plural?",
+    "options": [
+      "Actress",
+      "Princes",
+      "Princess",
+      "News"
+    ]
+  },
+  {
+    "id": 469,
+    "serial": "NUM-0151",
+    "topicSerial": 151,
+    "topic": "Number",
+    "question": "Which one is the singular? [KU 05-06, IU 02-03, RU (F1) 12-13, 15-16]",
+    "options": [
+      "public",
+      "crowd",
+      "mice",
+      "knife/doll/kite"
+    ]
+  },
+  {
+    "id": 470,
+    "serial": "NUM-0152",
+    "topicSerial": 152,
+    "topic": "Number",
+    "question": "Which one is in the singular number?",
+    "options": [
+      "Data",
+      "Oxen",
+      "Criteria",
+      "thesis"
+    ]
+  },
+  {
+    "id": 471,
+    "serial": "NUM-0153",
+    "topicSerial": 153,
+    "topic": "Number",
+    "question": "Which of the following words is singular?",
+    "options": [
+      "Physics",
+      "Bushes",
+      "Roads/Roofs",
+      "Boxes"
+    ]
+  },
+  {
+    "id": 472,
+    "serial": "NUM-0154",
+    "topicSerial": 154,
+    "topic": "Number",
+    "question": "What is the singular form of ‘Leaves’?",
+    "options": [
+      "Leaf",
+      "Leav",
+      "Leave",
+      "Leafe"
+    ]
+  },
+  {
+    "id": 473,
+    "serial": "NUM-0155",
+    "topicSerial": 155,
+    "topic": "Number",
+    "question": "Which of the following words is not singular?",
+    "options": [
+      "Mathematics",
+      "Physics",
+      "Box",
+      "Mice"
+    ]
+  },
+  {
+    "id": 474,
+    "serial": "NUM-0156",
+    "topicSerial": 156,
+    "topic": "Number",
+    "question": "Find the noun in plural form but singular in use-",
+    "options": [
+      "Headmaster",
+      "Gentleman",
+      "News",
+      "Participant"
+    ]
+  },
+  {
+    "id": 475,
+    "serial": "NUM-0157",
+    "topicSerial": 157,
+    "topic": "Number",
+    "question": "Identify the plural word.",
+    "options": [
+      "cactus",
+      "diagnosis",
+      "foci",
+      "goose"
+    ]
+  },
+  {
+    "id": 476,
+    "serial": "NUM-0158",
+    "topicSerial": 158,
+    "topic": "Number",
+    "question": "Which one is a singular number?",
+    "options": [
+      "Phenomenon",
+      "Lice",
+      "Mice",
+      "Errata"
+    ]
+  },
+  {
+    "id": 477,
+    "serial": "NUM-0159",
+    "topicSerial": 159,
+    "topic": "Number",
+    "question": "Which one is a singular number?",
+    "options": [
+      "data",
+      "errata",
+      "criteria",
+      "phenomenon"
+    ]
+  },
+  {
+    "id": 478,
+    "serial": "NUM-0160",
+    "topicSerial": 160,
+    "topic": "Number",
+    "question": "Which expression is correct?",
+    "options": [
+      "ten cattles",
+      "one cattle",
+      "ten head of cattle",
+      "ten heads of cattle"
+    ]
+  },
+  {
+    "id": 479,
+    "serial": "NUM-0161",
+    "topicSerial": 161,
+    "topic": "Number",
+    "question": "Which noun is in plural form?",
+    "options": [
+      "diagnoses",
+      "crisis",
+      "goose",
+      "class"
+    ]
+  },
+  {
+    "id": 480,
+    "serial": "NUM-0162",
+    "topicSerial": 162,
+    "topic": "Number",
+    "question": "He is one of the honest — in our society.",
+    "options": [
+      "man",
+      "mans",
+      "men",
+      "mens"
+    ]
+  },
+  {
+    "id": 481,
+    "serial": "NUM-0163",
+    "topicSerial": 163,
+    "topic": "Number",
+    "question": "Only – can be affected by the grammatical category known as ‘number’?",
+    "options": [
+      "conjunction",
+      "adverbs",
+      "nouns",
+      "adjectives"
+    ]
+  },
+  {
+    "id": 482,
+    "serial": "NUM-0164",
+    "topicSerial": 164,
+    "topic": "Number",
+    "question": "The plural of ‘wildlife’ is -",
+    "options": [
+      "wildlives",
+      "wildlifes",
+      "wildlife",
+      "wildlive"
+    ]
+  },
+  {
+    "id": 483,
+    "serial": "NUM-0165",
+    "topicSerial": 165,
+    "topic": "Number",
+    "question": "Choose the plural number.",
+    "options": [
+      "news",
+      "physics",
+      "syllabus",
+      "agenda"
+    ]
+  },
+  {
+    "id": 484,
+    "serial": "NUM-0166",
+    "topicSerial": 166,
+    "topic": "Number",
+    "question": "Which one is singular form?",
+    "options": [
+      "News",
+      "Cattle",
+      "Oats",
+      "Scissors"
+    ]
+  },
+  {
+    "id": 485,
+    "serial": "NUM-0167",
+    "topicSerial": 167,
+    "topic": "Number",
+    "question": "What time — on television?",
+    "options": [
+      "is the news",
+      "is news",
+      "are the news",
+      "none"
+    ]
+  },
+  {
+    "id": 486,
+    "serial": "NUM-0168",
+    "topicSerial": 168,
+    "topic": "Number",
+    "question": "Plural number of ‘woman novelist’ is-",
+    "options": [
+      "woman-novelists",
+      "women-novelists",
+      "women-novelist",
+      "woman-novelist"
+    ]
+  },
+  {
+    "id": 487,
+    "serial": "NUM-0169",
+    "topicSerial": 169,
+    "topic": "Number",
+    "question": "Choose the correct singular form.",
+    "options": [
+      "corrigenda",
+      "formulae",
+      "oases",
+      "radius"
+    ]
+  },
+  {
+    "id": 488,
+    "serial": "NUM-0170",
+    "topicSerial": 170,
+    "topic": "Number",
+    "question": "Which of the following has no plural form?",
+    "options": [
+      "analysis",
+      "crisis",
+      "soap",
+      "louse"
+    ]
+  },
+  {
+    "id": 489,
+    "serial": "NUM-0171",
+    "topicSerial": 171,
+    "topic": "Number",
+    "question": "Which one is singular?",
+    "options": [
+      "Bacteria",
+      "Phenomena",
+      "Radius",
+      "Criteria"
+    ]
+  },
+  {
+    "id": 490,
+    "serial": "NUM-0172",
+    "topicSerial": 172,
+    "topic": "Number",
+    "question": "Which of the following words is the plural form of ‘brother’?",
+    "options": [
+      "gaudy",
+      "brethren",
+      "buddy",
+      "bro"
+    ]
+  },
+  {
+    "id": 491,
+    "serial": "NUM-0173",
+    "topicSerial": 173,
+    "topic": "Number",
+    "question": "Which one is plural?",
+    "options": [
+      "ox",
+      "mathematics",
+      "phenomena",
+      "leaf"
+    ]
+  },
+  {
+    "id": 492,
+    "serial": "NUM-0174",
+    "topicSerial": 174,
+    "topic": "Number",
+    "question": "What is the plural form of the word ‘chief’?",
+    "options": [
+      "chieves",
+      "chiefen",
+      "chiefies",
+      "chiefs"
+    ]
+  },
+  {
+    "id": 493,
+    "serial": "NUM-0175",
+    "topicSerial": 175,
+    "topic": "Number",
+    "question": "Find out the correct sentence.",
+    "options": [
+      "Five deers and ten sheeps are grazing in the field",
+      "Five deer and ten sheeps are grazing in the field",
+      "Five deer and ten sheep are grazing in the field",
+      "Five deers and ten sheep are grazing in the field"
+    ]
+  },
+  {
+    "id": 494,
+    "serial": "NUM-0176",
+    "topicSerial": 176,
+    "topic": "Number",
+    "question": "Which one is singular form?",
+    "options": [
+      "Agenda",
+      "Data",
+      "Phenomena",
+      "Radius"
+    ]
+  },
+  {
+    "id": 495,
+    "serial": "NUM-0177",
+    "topicSerial": 177,
+    "topic": "Number",
+    "question": "Which one is singular?",
+    "options": [
+      "mitochondria",
+      "data",
+      "focus",
+      "fungi"
+    ]
+  },
+  {
+    "id": 496,
+    "serial": "NUM-0178",
+    "topicSerial": 178,
+    "topic": "Number",
+    "question": "Which one is singular?",
+    "options": [
+      "data",
+      "media",
+      "criteria",
+      "rabies"
+    ]
+  },
+  {
+    "id": 497,
+    "serial": "NUM-0180",
+    "topicSerial": 180,
+    "topic": "Number",
+    "question": "What is the plural of the word ‘index’?",
+    "options": [
+      "indices",
+      "indexes",
+      "index",
+      "indexs"
+    ]
+  },
+  {
+    "id": 498,
+    "serial": "NUM-0181",
+    "topicSerial": 181,
+    "topic": "Number",
+    "question": "The singular form of ‘appendices’ is-",
+    "options": [
+      "Appendice",
+      "Appendix",
+      "Appendex",
+      "Appendixes"
+    ]
+  },
+  {
+    "id": 499,
+    "serial": "NUM-0182",
+    "topicSerial": 182,
+    "topic": "Number",
+    "question": "Identify the word in the plural form?",
+    "options": [
+      "Radii",
+      "Stadium",
+      "Physics",
+      "Civics"
+    ]
+  },
+  {
+    "id": 500,
+    "serial": "NUM-0183",
+    "topicSerial": 183,
+    "topic": "Number",
+    "question": "Which of the following word is the plural number?",
+    "options": [
+      "Fixture",
+      "Machinery",
+      "Scenery",
+      "Public"
+    ]
+  },
+  {
+    "id": 501,
+    "serial": "NUM-0184",
+    "topicSerial": 184,
+    "topic": "Number",
+    "question": "Which of the following words has no plural form?",
+    "options": [
+      "analysis",
+      "crisis",
+      "information",
+      "louse"
+    ]
+  },
+  {
+    "id": 502,
+    "serial": "NUM-0185",
+    "topicSerial": 185,
+    "topic": "Number",
+    "question": "Memorandum – শব্দের পরিভাষা-",
+    "options": [
+      "অনুলিপি",
+      "স্মারকলিপি",
+      "প্রতিলিপি",
+      "অভিযোগপত্র"
+    ]
+  },
+  {
+    "id": 503,
+    "serial": "NUM-0186",
+    "topicSerial": 186,
+    "topic": "Number",
+    "question": "Which one is plural?",
+    "options": [
+      "Ethics",
+      "Mathematics",
+      "Bowels",
+      "None"
+    ]
+  }
+]

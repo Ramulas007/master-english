@@ -1,0 +1,678 @@
+[
+  {
+    "id": 6793,
+    "serial": "SENT-0001",
+    "topicSerial": 1,
+    "topic": "Sentence",
+    "question": "A sentence is a —",
+    "options": [
+      "group of words",
+      "collection of words",
+      "group of words that makes a complete sense",
+      "part of paragraph"
+    ]
+  },
+  {
+    "id": 6794,
+    "serial": "SENT-0002",
+    "topicSerial": 2,
+    "topic": "Sentence",
+    "question": "A sentence is a group of words that expresses a complete —",
+    "options": [
+      "thought",
+      "paragraph",
+      "predicate",
+      "fragment"
+    ]
+  },
+  {
+    "id": 6795,
+    "serial": "SENT-0003",
+    "topicSerial": 3,
+    "topic": "Sentence",
+    "question": "A ‘subject’ means — - 8",
+    "options": [
+      "The agent of a sentence",
+      "The preceding of the adjective",
+      "The modifier of the sentence",
+      "The syntax of the sentence"
+    ]
+  },
+  {
+    "id": 6796,
+    "serial": "SENT-0004",
+    "topicSerial": 4,
+    "topic": "Sentence",
+    "question": "The ‘predicate’ is a group of words which - '",
+    "options": [
+      "denotes the statement",
+      "describe the subject",
+      "helps the subject",
+      "tells about the subject"
+    ]
+  },
+  {
+    "id": 6797,
+    "serial": "SENT-0005",
+    "topicSerial": 5,
+    "topic": "Sentence",
+    "question": "The predicate of a sentence is— _",
+    "options": [
+      "A verb",
+      "A person about whom something is said",
+      "What is said about subject",
+      "Which determines the subject"
+    ]
+  },
+  {
+    "id": 6798,
+    "serial": "SENT-0006",
+    "topicSerial": 6,
+    "topic": "Sentence",
+    "question": "When we write sentence — 1",
+    "options": [
+      "The object comes first",
+      "The predicate comes first",
+      "The subject comes first",
+      "The person comes first"
+    ]
+  },
+  {
+    "id": 6799,
+    "serial": "SENT-0007",
+    "topicSerial": 7,
+    "topic": "Sentence",
+    "question": "Because every sentence must contain a subject and a verb, how many essential part (s) every sentence have?",
+    "options": [
+      "one",
+      "two",
+      "three",
+      "three is on hard and fast rule"
+    ]
+  },
+  {
+    "id": 6800,
+    "serial": "SENT-0008",
+    "topicSerial": 8,
+    "topic": "Sentence",
+    "question": "A sentence must have a —",
+    "options": [
+      "group of words",
+      "description",
+      "statement",
+      "subject and a finite verb"
+    ]
+  },
+  {
+    "id": 6801,
+    "serial": "SENT-0009",
+    "topicSerial": 9,
+    "topic": "Sentence",
+    "question": "An assertive sentence means:",
+    "options": [
+      "we affirm what is said",
+      "a negative form",
+      "a simple statement",
+      "comment or order"
+    ]
+  },
+  {
+    "id": 6802,
+    "serial": "SENT-0010",
+    "topicSerial": 10,
+    "topic": "Sentence",
+    "question": "The boy has a book. (What kind of sentence it is?)",
+    "options": [
+      "Assertive",
+      "Negative",
+      "Optative",
+      "Imperative"
+    ]
+  },
+  {
+    "id": 6803,
+    "serial": "SENT-0011",
+    "topicSerial": 11,
+    "topic": "Sentence",
+    "question": "‘The wind is unfavourable.’ What kind of sentence this?",
+    "options": [
+      "assertive",
+      "interrogative",
+      "imperative",
+      "optative"
+    ]
+  },
+  {
+    "id": 6804,
+    "serial": "SENT-0012",
+    "topicSerial": 12,
+    "topic": "Sentence",
+    "question": "Only Rina can do this sum. (Negative)",
+    "options": [
+      "Only Rina cannot do this sum",
+      "Rina cannot do this sum",
+      "None but Rina can do this sum",
+      "Anyone but Rina can do this sum"
+    ]
+  },
+  {
+    "id": 6805,
+    "serial": "SENT-0013",
+    "topicSerial": 13,
+    "topic": "Sentence",
+    "question": "None but one student was absent. Which is affirmative?",
+    "options": [
+      "One student was absent",
+      "One student was always absent",
+      "Only one student was absent",
+      "Only one student was always absent"
+    ]
+  },
+  {
+    "id": 6806,
+    "serial": "SENT-0014",
+    "topicSerial": 14,
+    "topic": "Sentence",
+    "question": "Choose the correct negative sentence. ‘Only a rogue can act thus.’",
+    "options": [
+      "Only but a rogue can act thus",
+      "No one but a rogue can act thus",
+      "None but a rogue can act thus",
+      "No one can act thus but a rogue"
+    ]
+  },
+  {
+    "id": 6807,
+    "serial": "SENT-0015",
+    "topicSerial": 15,
+    "topic": "Sentence",
+    "question": "‘A child likes only sweets’ — Negative form of this sentence is-",
+    "options": [
+      "A child likes nothing but sweets",
+      "A child likes none but sweets",
+      "A child likes but sweets",
+      "A child likes not more sweets"
+    ]
+  },
+  {
+    "id": 6808,
+    "serial": "SENT-0016",
+    "topicSerial": 16,
+    "topic": "Sentence",
+    "question": "He has only a few books.",
+    "options": [
+      "He does not but a few books",
+      "He is nothing though a few books",
+      "He has nothing but a few books",
+      "He does not possess a few books"
+    ]
+  },
+  {
+    "id": 6809,
+    "serial": "SENT-0017",
+    "topicSerial": 17,
+    "topic": "Sentence",
+    "question": "Priyom is only six. (Negative)",
+    "options": [
+      "Priyom is not six",
+      "Priyom is not more than six",
+      "Priyom is more Six",
+      "Priyom is no less six"
+    ]
+  },
+  {
+    "id": 6810,
+    "serial": "SENT-0018",
+    "topicSerial": 18,
+    "topic": "Sentence",
+    "question": "He is only five. (Negative)",
+    "options": [
+      "He is not less than five",
+      "He is not only five",
+      "He is not above five",
+      "He in not aged five"
+    ]
+  },
+  {
+    "id": 6811,
+    "serial": "SENT-0019",
+    "topicSerial": 19,
+    "topic": "Sentence",
+    "question": "I must do this. (Make it negative)",
+    "options": [
+      "I cannot but doing this",
+      "I cannot help do this",
+      "I must not but do this",
+      "I cannot help doing this"
+    ]
+  },
+  {
+    "id": 6812,
+    "serial": "SENT-0020",
+    "topicSerial": 20,
+    "topic": "Sentence",
+    "question": "I must go there. (Negative)",
+    "options": [
+      "I cannot going there",
+      "I cannot help go there",
+      "cannot but go there",
+      "must not go there"
+    ]
+  },
+  {
+    "id": 6813,
+    "serial": "SENT-0021",
+    "topicSerial": 21,
+    "topic": "Sentence",
+    "question": "I must do it. (Make it negative)",
+    "options": [
+      "I must not do it",
+      "I should not do it",
+      "I cannot but do it",
+      "I do not do it"
+    ]
+  },
+  {
+    "id": 6814,
+    "serial": "SENT-0022",
+    "topicSerial": 22,
+    "topic": "Sentence",
+    "question": "‘I cannot help listening to him.’ Show in form using ‘but’.",
+    "options": [
+      "I can listen to him",
+      "I cannot but listen to him",
+      "I but can listen to him",
+      "I cannot listening to him"
+    ]
+  },
+  {
+    "id": 6815,
+    "serial": "SENT-0023",
+    "topicSerial": 23,
+    "topic": "Sentence",
+    "question": "I cannot but go there. (Use ‘help’ in place of ‘but’)",
+    "options": [
+      "I cannot help in going there",
+      "I cannot help to go there",
+      "I cannot help going there",
+      "I cannot help for going there"
+    ]
+  },
+  {
+    "id": 6816,
+    "serial": "SENT-0024",
+    "topicSerial": 24,
+    "topic": "Sentence",
+    "question": "None can escape his fate. Choose the correct affirmative of this sentence.",
+    "options": [
+      "Everyone accept his fate.",
+      "Everyone can escape his fate",
+      "Everyone must submit to his fate",
+      "Everyone cannot escape his fate"
+    ]
+  },
+  {
+    "id": 6817,
+    "serial": "SENT-0025",
+    "topicSerial": 25,
+    "topic": "Sentence",
+    "question": "Everybody should admit the truth. (Make it negative without changing its meaning)",
+    "options": [
+      "Nobody should admit the truth",
+      "Nobody should deny the truth",
+      "Everybody should not admit the truth",
+      "Everybody should deny the truth"
+    ]
+  },
+  {
+    "id": 6818,
+    "serial": "SENT-0026",
+    "topicSerial": 26,
+    "topic": "Sentence",
+    "question": "Nobody likes a liar. The affirmative form of the sentence is ----",
+    "options": [
+      "Everybody dislikes lying",
+      "All people dislike a liar",
+      "Everybody hates a liar",
+      "Everybody likes the truth"
+    ]
+  },
+  {
+    "id": 6819,
+    "serial": "SENT-0027",
+    "topicSerial": 27,
+    "topic": "Sentence",
+    "question": "Every rose has a thorn. Make it negative.",
+    "options": [
+      "No rose has a thorn",
+      "Every rose has no thorn",
+      "There is no rose without thorn",
+      "None"
+    ]
+  },
+  {
+    "id": 6820,
+    "serial": "SENT-0028",
+    "topicSerial": 28,
+    "topic": "Sentence",
+    "question": "The negative form of the sentence ‘It always pours when it rains’ is-",
+    "options": [
+      "It never pours when it does not rain",
+      "It always does not pours when is does not rain",
+      "It never rains but it pours",
+      "It never pours but it rains"
+    ]
+  },
+  {
+    "id": 6821,
+    "serial": "SENT-0029",
+    "topicSerial": 29,
+    "topic": "Sentence",
+    "question": "Everyone always remembers him. (Make it negative)",
+    "options": [
+      "Everyone will not remember him",
+      "Everyone never remember him",
+      "Everyone never forgets him",
+      "Everyone forgets him"
+    ]
+  },
+  {
+    "id": 6822,
+    "serial": "SENT-0030",
+    "topicSerial": 30,
+    "topic": "Sentence",
+    "question": "We always honour our teacher. (Make it negative)",
+    "options": [
+      "We never honour our teacher",
+      "We never dishonour our teacher",
+      "We should not dishonour our teacher",
+      "We shall not honour our teacher"
+    ]
+  },
+  {
+    "id": 6823,
+    "serial": "SENT-0031",
+    "topicSerial": 31,
+    "topic": "Sentence",
+    "question": "Tuhin was never late. (Make it affirmative)",
+    "options": [
+      "Tuhin was never late",
+      "Tuhin was never punctual",
+      "Tuhin was always punctual",
+      "Tuhin is not never late"
+    ]
+  },
+  {
+    "id": 6824,
+    "serial": "SENT-0032",
+    "topicSerial": 32,
+    "topic": "Sentence",
+    "question": "Which one is the right form of negative sentence without any change of this affirmative sentence? ‘He is sometimes foolish’",
+    "options": [
+      "He is not always foolish",
+      "He is not always wise",
+      "He is not fool",
+      "None"
+    ]
+  },
+  {
+    "id": 6825,
+    "serial": "SENT-0033",
+    "topicSerial": 33,
+    "topic": "Sentence",
+    "question": "Akhi missed the train (Negative).",
+    "options": [
+      "Akhi did not catch the train",
+      "Akhi did not get the train",
+      "Akhi did not get into the train",
+      "Akhi does not get on the train"
+    ]
+  },
+  {
+    "id": 6826,
+    "serial": "SENT-0034",
+    "topicSerial": 34,
+    "topic": "Sentence",
+    "question": "He acted wisely. (Make it Negative)",
+    "options": [
+      "He could not act wisely",
+      "He did not act wisely",
+      "He did not but act wisely",
+      "He did not act foolishly"
+    ]
+  },
+  {
+    "id": 6827,
+    "serial": "SENT-0035",
+    "topicSerial": 35,
+    "topic": "Sentence",
+    "question": "As soon as I left the place he went away. — Which is negative? সে স্থানটি ত্যাগ করা মাত্রই আমি চলে গিয়েছিলাম",
+    "options": [
+      "No sooner I had left the place he went away",
+      "As soon as I did not leave the place he went away",
+      "As soon as I do not leave the place he went away",
+      "No sooner had I left the place than he went away"
+    ]
+  },
+  {
+    "id": 6828,
+    "serial": "SENT-0036",
+    "topicSerial": 36,
+    "topic": "Sentence",
+    "question": "As soon as the teacher enters the classroom, the students stand up. (Negative)",
+    "options": [
+      "No sooner does the teacher enter the classroom than the students stand up",
+      "No sooner the teacher enters the classroom than the students stand up",
+      "No sooner had the teacher entered the classroom than the students stood up",
+      "The students stood up as the teacher entered the classroom"
+    ]
+  },
+  {
+    "id": 6829,
+    "serial": "SENT-0037",
+    "topicSerial": 37,
+    "topic": "Sentence",
+    "question": "He is the best player. (Negative)",
+    "options": [
+      "No other player is as better as he",
+      "No other player is as good as he",
+      "No other player is as best as he",
+      "No other player is considered as best as he"
+    ]
+  },
+  {
+    "id": 6830,
+    "serial": "SENT-0038",
+    "topicSerial": 38,
+    "topic": "Sentence",
+    "question": "‘He is the best boy in the class.’ — Make it negative. সে ক্লাসের সেরা ছেলে, ক্লাসের আর কোনো ছেলে তার মতো ভালো নয়",
+    "options": [
+      "No other boy in the class is so good as he",
+      "None other than he is a good boy in the class",
+      "He is not the best boy in the class",
+      "He is nothing but the best boy in the class"
+    ]
+  },
+  {
+    "id": 6831,
+    "serial": "SENT-0039",
+    "topicSerial": 39,
+    "topic": "Sentence",
+    "question": "The negative form of the sentence Neela is taller than Bushra.",
+    "options": [
+      "Bushra is shorter than Neela",
+      "Bushra is not so tall as Neela",
+      "Bushra is not taller than Neela",
+      "Neela is not shorter than Bushra"
+    ]
+  },
+  {
+    "id": 6832,
+    "serial": "SENT-0040",
+    "topicSerial": 40,
+    "topic": "Sentence",
+    "question": "Money is sweeter than honey. (Negative)",
+    "options": [
+      "Honey is not so sweet as money",
+      "Nothing as as sweet as money and honey",
+      "Money is not so sweet as honey",
+      "Honey is not sweeter than money"
+    ]
+  },
+  {
+    "id": 6833,
+    "serial": "SENT-0041",
+    "topicSerial": 41,
+    "topic": "Sentence",
+    "question": "He is greater than I. Negative form of this affirmative sentence 19 -",
+    "options": [
+      "I am not as great as he",
+      "He is no greater than I",
+      "He is so great as I",
+      "I am not greater than he"
+    ]
+  },
+  {
+    "id": 6834,
+    "serial": "SENT-0042",
+    "topicSerial": 42,
+    "topic": "Sentence",
+    "question": "Which one is an interrogative sentence? ferrite, কর্মসংস্থান ও প্রশিক্ষণ ব্যুরোর ইন্সট্রাক্টর-১৮]",
+    "options": [
+      "He reads a book",
+      "Does he read a book?",
+      "He has read a book",
+      "He will read a book"
+    ]
+  },
+  {
+    "id": 6835,
+    "serial": "SENT-0043",
+    "topicSerial": 43,
+    "topic": "Sentence",
+    "question": "Choose the correct interrogative.",
+    "options": [
+      "Will you go to the park?",
+      "You will go to the park?",
+      "Will go you to the park?",
+      "Go will you to the park?"
+    ]
+  },
+  {
+    "id": 6836,
+    "serial": "SENT-0044",
+    "topicSerial": 44,
+    "topic": "Sentence",
+    "question": "Choose the correct interrogative form of the following sentence. I do the work.",
+    "options": [
+      "Did I do the work?",
+      "Do I do the work?",
+      "Do I did the work?",
+      "Have I done the work?"
+    ]
+  },
+  {
+    "id": 6837,
+    "serial": "SENT-0045",
+    "topicSerial": 45,
+    "topic": "Sentence",
+    "question": "Choose the right interrogative of the following sentence: Your father came home last night গতকাল তোমার বাবা কি বাড়ি এসেছে?",
+    "options": [
+      "Had your father came home last night?",
+      "Did your father come home last night?",
+      "Have your father came home last night?",
+      "Was your father came home last night?"
+    ]
+  },
+  {
+    "id": 6838,
+    "serial": "SENT-0046",
+    "topicSerial": 46,
+    "topic": "Sentence",
+    "question": "Choose the correct interrogative form of the following sentence. He married to the beautiful girl.",
+    "options": [
+      "Was he married to the beautiful girl?",
+      "Did he married to the beautiful girl?",
+      "Did he marry to the beautiful girl?",
+      "Had he married to the beautiful girl?"
+    ]
+  },
+  {
+    "id": 6839,
+    "serial": "SENT-0047",
+    "topicSerial": 47,
+    "topic": "Sentence",
+    "question": "Choose the correct interrogative.",
+    "options": [
+      "Which book you are reading?",
+      "Which book you reading?",
+      "Which book are you reading?",
+      "Which book your are reading?"
+    ]
+  },
+  {
+    "id": 6840,
+    "serial": "SENT-0048",
+    "topicSerial": 48,
+    "topic": "Sentence",
+    "question": "Choose the correct interrogative sentence.",
+    "options": [
+      "How old is Anis?",
+      "What is the age of Anis?",
+      "How the age of Anis is?",
+      "How many years Anis is?"
+    ]
+  },
+  {
+    "id": 6841,
+    "serial": "SENT-0049",
+    "topicSerial": 49,
+    "topic": "Sentence",
+    "question": "All love flower. (Interrogative)",
+    "options": [
+      "Who does not love flower?",
+      "Who do not love flower?",
+      "Who did not love flower?",
+      "Do all love flower?"
+    ]
+  },
+  {
+    "id": 6842,
+    "serial": "SENT-0050",
+    "topicSerial": 50,
+    "topic": "Sentence",
+    "question": "Everybody knows this. (Interrogative)",
+    "options": [
+      "Does anybody know this?",
+      "Who does not know this?",
+      "Who do not know this?",
+      "Do anybody know this?"
+    ]
+  },
+  {
+    "id": 6843,
+    "serial": "SENT-0051",
+    "topicSerial": 51,
+    "topic": "Sentence",
+    "question": "Everybody hates a liar. (Interrogative)",
+    "options": [
+      "Who hates a liar?",
+      "Do you hate a liar?",
+      "Who does not hates a liar?",
+      "Who does not hate a liar?"
+    ]
+  },
+  {
+    "id": 6844,
+    "serial": "SENT-0052",
+    "topicSerial": 52,
+    "topic": "Sentence",
+    "question": "What is the best interrogative form of the sentence? my ‘Everybody wants to be rich.’",
+    "options": [
+      "Does not everybody want to be rich?",
+      "Who does not want to be rich?",
+      "Why not everybody wants to be rich?",
+      "None of the above sentences"
+    ]
+  }
+]

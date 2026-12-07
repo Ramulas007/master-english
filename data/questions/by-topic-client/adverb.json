@@ -1,0 +1,535 @@
+[
+  {
+    "id": 1610,
+    "serial": "ADV-0001",
+    "topicSerial": 1,
+    "topic": "Adverb",
+    "question": "What are the four questions that adverbs can answer?",
+    "options": [
+      "why?When?Where?Why",
+      "when?Where?How?Why",
+      "why?where?",
+      "To what extent/degree?What?"
+    ]
+  },
+  {
+    "id": 1611,
+    "serial": "ADV-0002",
+    "topicSerial": 2,
+    "topic": "Adverb",
+    "question": "A modifier can be a/an-",
+    "options": [
+      "adjective",
+      "adverb",
+      "noun",
+      "pronoun"
+    ]
+  },
+  {
+    "id": 1612,
+    "serial": "ADV-0003",
+    "topicSerial": 3,
+    "topic": "Adverb",
+    "question": "Which of the flowing does an adverb usually answer? An adverb usually answers which of the following questions?",
+    "options": [
+      "when",
+      "where",
+      "how",
+      "all of these"
+    ]
+  },
+  {
+    "id": 1613,
+    "serial": "ADV-0004",
+    "topicSerial": 4,
+    "topic": "Adverb",
+    "question": "An adverb does not modify ——.",
+    "options": [
+      "nouns",
+      "adjectives",
+      "verbs",
+      "adverbs"
+    ]
+  },
+  {
+    "id": 1614,
+    "serial": "ADV-0005",
+    "topicSerial": 5,
+    "topic": "Adverb",
+    "question": "An adverb --------.",
+    "options": [
+      "modifies a pronoun",
+      "modifies an adjective",
+      "modifies a preposition",
+      "modifies a noun"
+    ]
+  },
+  {
+    "id": 1615,
+    "serial": "ADV-0006",
+    "topicSerial": 6,
+    "topic": "Adverb",
+    "question": "Which is not true about the function of an adverb?",
+    "options": [
+      "qualifying a verb",
+      "qualifying an adverb",
+      "qualifying a sentence",
+      "qualifying an adjective"
+    ]
+  },
+  {
+    "id": 1616,
+    "serial": "ADV-0007",
+    "topicSerial": 7,
+    "topic": "Adverb",
+    "question": "Adverbs qualify -",
+    "options": [
+      "verbs, adverb and adjectives",
+      "nouns and pronouns",
+      "prepositions",
+      "verbs only"
+    ]
+  },
+  {
+    "id": 1617,
+    "serial": "ADV-0008",
+    "topicSerial": 8,
+    "topic": "Adverb",
+    "question": "My mother always dresses — (beautiful).",
+    "options": [
+      "beauty",
+      "beautify",
+      "beautiful",
+      "beautifully"
+    ]
+  },
+  {
+    "id": 1618,
+    "serial": "ADV-0009",
+    "topicSerial": 9,
+    "topic": "Adverb",
+    "question": "He lived very — with his wife for many years.",
+    "options": [
+      "happier",
+      "happiest",
+      "happy",
+      "happily"
+    ]
+  },
+  {
+    "id": 1619,
+    "serial": "ADV-0010",
+    "topicSerial": 10,
+    "topic": "Adverb",
+    "question": "He did — in the test.",
+    "options": [
+      "badly",
+      "imaginative",
+      "good",
+      "bad"
+    ]
+  },
+  {
+    "id": 1620,
+    "serial": "ADV-0011",
+    "topicSerial": 11,
+    "topic": "Adverb",
+    "question": "Poor people usually take meal twice.",
+    "options": [
+      "Adverb of degree",
+      "Adverb of frequency",
+      "Adverb of time",
+      "Adverb of reason"
+    ]
+  },
+  {
+    "id": 1621,
+    "serial": "ADV-0012",
+    "topicSerial": 12,
+    "topic": "Adverb",
+    "question": "‘The boy has been treated badly’. Here the word ‘badly’ is",
+    "options": [
+      "Intensifier",
+      "Adverb of manner",
+      "Adverb of degree",
+      "Adverb of purpose"
+    ]
+  },
+  {
+    "id": 1622,
+    "serial": "ADV-0013",
+    "topicSerial": 13,
+    "topic": "Adverb",
+    "question": "He stood first. Here 'first' is",
+    "options": [
+      "adverb of time",
+      "adverb of place",
+      "adverb of cause",
+      "adverb of order"
+    ]
+  },
+  {
+    "id": 1623,
+    "serial": "ADV-0014",
+    "topicSerial": 14,
+    "topic": "Adverb",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "He acted in a cowardly manner",
+      "He acted coward manner",
+      "He acted in cowardly",
+      "He acted in coward manner"
+    ]
+  },
+  {
+    "id": 1624,
+    "serial": "ADV-0015",
+    "topicSerial": 15,
+    "topic": "Adverb",
+    "question": "Identify the correct sentence.",
+    "options": [
+      "She behaved with me in a friendly way",
+      "She behaved with me friendly",
+      "She behaved with me in friendly way",
+      "She behaved with me friendly way"
+    ]
+  },
+  {
+    "id": 1625,
+    "serial": "ADV-0016",
+    "topicSerial": 16,
+    "topic": "Adverb",
+    "question": "Although he felt very —, he smiled —.",
+    "options": [
+      "angrily, friendly",
+      "angry, friendly",
+      "angry, friendly way",
+      "angry, in a friendly way"
+    ]
+  },
+  {
+    "id": 1626,
+    "serial": "ADV-0017",
+    "topicSerial": 17,
+    "topic": "Adverb",
+    "question": "Although he felt very — he smiled —.",
+    "options": [
+      "hungrily, friendly",
+      "hungrily, in a friendly",
+      "hungry, friendly",
+      "hungry, in a friendly manner"
+    ]
+  },
+  {
+    "id": 1627,
+    "serial": "ADV-0018",
+    "topicSerial": 18,
+    "topic": "Adverb",
+    "question": "He is – weak to move/walk. He is – weak to hear what we say.",
+    "options": [
+      "very",
+      "quiet",
+      "quite",
+      "too"
+    ]
+  },
+  {
+    "id": 1628,
+    "serial": "ADV-0019",
+    "topicSerial": 19,
+    "topic": "Adverb",
+    "question": "The old man was — weak to get out of bed.",
+    "options": [
+      "most",
+      "so",
+      "very",
+      "too"
+    ]
+  },
+  {
+    "id": 1629,
+    "serial": "ADV-0020",
+    "topicSerial": 20,
+    "topic": "Adverb",
+    "question": "Her fever is – to ignore.",
+    "options": [
+      "too much high",
+      "so high",
+      "too high",
+      "high too much"
+    ]
+  },
+  {
+    "id": 1630,
+    "serial": "ADV-0021",
+    "topicSerial": 21,
+    "topic": "Adverb",
+    "question": "His fever is — to ignore.",
+    "options": [
+      "too much high",
+      "much too high",
+      "so high",
+      "high to much"
+    ]
+  },
+  {
+    "id": 1631,
+    "serial": "ADV-0022",
+    "topicSerial": 22,
+    "topic": "Adverb",
+    "question": "The tea was — to sip.",
+    "options": [
+      "too hot much",
+      "hot much",
+      "too hot",
+      "too much hot"
+    ]
+  },
+  {
+    "id": 1632,
+    "serial": "ADV-0023",
+    "topicSerial": 23,
+    "topic": "Adverb",
+    "question": "English language is not – difficult to understand. Don't worry. English language skills are not – difficult to master.",
+    "options": [
+      "as",
+      "so",
+      "very",
+      "too"
+    ]
+  },
+  {
+    "id": 1633,
+    "serial": "ADV-0024",
+    "topicSerial": 24,
+    "topic": "Adverb",
+    "question": "Don’t worry. English grammar is not — to understand.",
+    "options": [
+      "so difficult",
+      "too difficult",
+      "very difficult",
+      "difficult enough"
+    ]
+  },
+  {
+    "id": 1634,
+    "serial": "ADV-0025",
+    "topicSerial": 25,
+    "topic": "Adverb",
+    "question": "The branch of tree is — high for the boy — climb.",
+    "options": [
+      "so, that",
+      "too, to",
+      "so, very",
+      "so, to"
+    ]
+  },
+  {
+    "id": 1635,
+    "serial": "ADV-0026",
+    "topicSerial": 26,
+    "topic": "Adverb",
+    "question": "It was – good to be true. The bag is – heavy to carry. He was – clever to miss the point. The man is – dishonest to speak the truth.",
+    "options": [
+      "very",
+      "so",
+      "too",
+      "enough"
+    ]
+  },
+  {
+    "id": 1636,
+    "serial": "ADV-0027",
+    "topicSerial": 27,
+    "topic": "Adverb",
+    "question": "Which of the following sentences has negative meaning?",
+    "options": [
+      "My friend is very clever",
+      "Our new messenger is too clever to be trusted",
+      "He is a good person",
+      "He is interested in bad music"
+    ]
+  },
+  {
+    "id": 1637,
+    "serial": "ADV-0028",
+    "topicSerial": 28,
+    "topic": "Adverb",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I am very busy to talk to you",
+      "I am very much busy to talk to you",
+      "I am so busy to talk to you",
+      "I am too busy to talk to you"
+    ]
+  },
+  {
+    "id": 1638,
+    "serial": "ADV-0029",
+    "topicSerial": 29,
+    "topic": "Adverb",
+    "question": "You were — make such a silly mistake.",
+    "options": [
+      "too foolish to",
+      "to wise to",
+      "to rash to",
+      "too intelligent to"
+    ]
+  },
+  {
+    "id": 1639,
+    "serial": "ADV-0030",
+    "topicSerial": 30,
+    "topic": "Adverb",
+    "question": "It is now — expensive to repair the damage which has been done.",
+    "options": [
+      "very much",
+      "too much",
+      "many",
+      "too"
+    ]
+  },
+  {
+    "id": 1640,
+    "serial": "ADV-0031",
+    "topicSerial": 31,
+    "topic": "Adverb",
+    "question": "The jacket costs —.",
+    "options": [
+      "too much",
+      "too many",
+      "many",
+      "expensive"
+    ]
+  },
+  {
+    "id": 1641,
+    "serial": "ADV-0032",
+    "topicSerial": 32,
+    "topic": "Adverb",
+    "question": "Which of the following is incorrect?",
+    "options": [
+      "We haven't got enough milk",
+      "I did not study enough hard",
+      "Is your coffee hot enough?",
+      "She did not have enough interest"
+    ]
+  },
+  {
+    "id": 1642,
+    "serial": "ADV-0033",
+    "topicSerial": 33,
+    "topic": "Adverb",
+    "question": "A seventeen years old is not — to vote in an election.",
+    "options": [
+      "as old enough",
+      "old enough",
+      "enough old",
+      "enough old as"
+    ]
+  },
+  {
+    "id": 1643,
+    "serial": "ADV-0034",
+    "topicSerial": 34,
+    "topic": "Adverb",
+    "question": "He didn’t get the job because he wasn’t ------",
+    "options": [
+      "enough experienced",
+      "experienced enough",
+      "experience enough",
+      "experience although"
+    ]
+  },
+  {
+    "id": 1644,
+    "serial": "ADV-0035",
+    "topicSerial": 35,
+    "topic": "Adverb",
+    "question": "When your body does not get –, it cannot make the glucose it needs.",
+    "options": [
+      "food as enough",
+      "food enoughly",
+      "enough the food",
+      "enough food"
+    ]
+  },
+  {
+    "id": 1645,
+    "serial": "ADV-0036",
+    "topicSerial": 36,
+    "topic": "Adverb",
+    "question": "He acted — to win the competition. Fill in the blank.",
+    "options": [
+      "well enough",
+      "enough well",
+      "enough",
+      "enough quick"
+    ]
+  },
+  {
+    "id": 1646,
+    "serial": "ADV-0037",
+    "topicSerial": 37,
+    "topic": "Adverb",
+    "question": "Computers that once took place up entire rooms are now — to put on desktops and into wristwatches.",
+    "options": [
+      "small enough",
+      "smaller than",
+      "as small as",
+      "so small"
+    ]
+  },
+  {
+    "id": 1647,
+    "serial": "ADV-0038",
+    "topicSerial": 38,
+    "topic": "Adverb",
+    "question": "The word 'hardly' means- My friend hardly works in the afternoon.",
+    "options": [
+      "almost never/not",
+      "always",
+      "seriously",
+      "regularly"
+    ]
+  },
+  {
+    "id": 1648,
+    "serial": "ADV-0039",
+    "topicSerial": 39,
+    "topic": "Adverb",
+    "question": "He is hardly happy. The word ‘hardly’ is used —",
+    "options": [
+      "negatively",
+      "positively",
+      "subjectively",
+      "predicatively"
+    ]
+  },
+  {
+    "id": 1649,
+    "serial": "ADV-0040",
+    "topicSerial": 40,
+    "topic": "Adverb",
+    "question": "‘I hardly go out after dusk.’ The correct Bangla translation is-",
+    "options": [
+      "আমি সন্ধ্যার পরপরই বাইরে যাই।",
+      "আমি সন্ধ্যার পর প্রায়ই বাইরে যাই।",
+      "আমি সন্ধ্যার পর মোটেও বাইরে যাই না।",
+      "আমি সন্ধ্যার পর কদাচিৎ বাইরে যাই।"
+    ]
+  },
+  {
+    "id": 1650,
+    "serial": "ADV-0041",
+    "topicSerial": 41,
+    "topic": "Adverb",
+    "question": "I – go out after dusk.",
+    "options": [
+      "hardly",
+      "lately",
+      "shortly",
+      "early"
+    ]
+  }
+]

@@ -1,0 +1,3018 @@
+[
+  {
+    "id": 2405,
+    "serial": "POSN-0001",
+    "topicSerial": 1,
+    "topic": "Position of Parts of Speech",
+    "question": "Go and catch the falling star. Here the ‘falling’ is",
+    "options": [
+      "An adverb",
+      "A preposition",
+      "An adjective",
+      "A verb"
+    ]
+  },
+  {
+    "id": 2406,
+    "serial": "POSN-0002",
+    "topicSerial": 2,
+    "topic": "Position of Parts of Speech",
+    "question": "'Please write to me at the above address.' The word 'above' in this sentence is a/ an-",
+    "options": [
+      "noun",
+      "adjective",
+      "pronoun",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2407,
+    "serial": "POSN-0003",
+    "topicSerial": 3,
+    "topic": "Position of Parts of Speech",
+    "question": "The up train is late. এখানে up শব্দটি- The front page has the most important stories. Here ‘front’ is used as-",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Adverb",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 2408,
+    "serial": "POSN-0004",
+    "topicSerial": 4,
+    "topic": "Position of Parts of Speech",
+    "question": "A somewhat afraid soldier. The underlined word is a/an---",
+    "options": [
+      "noun",
+      "adverb",
+      "adjective",
+      "preposition"
+    ]
+  },
+  {
+    "id": 2409,
+    "serial": "POSN-0005",
+    "topicSerial": 5,
+    "topic": "Position of Parts of Speech",
+    "question": "‘This mutton has too much fat on it.’ The underlined word is a/an-",
+    "options": [
+      "Noun",
+      "Verb",
+      "Adjective",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2410,
+    "serial": "POSN-0006",
+    "topicSerial": 6,
+    "topic": "Position of Parts of Speech",
+    "question": "The word, ‘round’ in the sentence, “Let’s play another round”, functions as ----",
+    "options": [
+      "a noun",
+      "a pronoun",
+      "a preposition",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 2411,
+    "serial": "POSN-0007",
+    "topicSerial": 7,
+    "topic": "Position of Parts of Speech",
+    "question": "He sleeps a sound sleep. The underlined word is --",
+    "options": [
+      "a noun",
+      "a verb",
+      "an adjective",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 2412,
+    "serial": "POSN-0008",
+    "topicSerial": 8,
+    "topic": "Position of Parts of Speech",
+    "question": "He sleeps a sound sleep. এখানে sound শব্দটি-",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Adjective",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2413,
+    "serial": "POSN-0009",
+    "topicSerial": 9,
+    "topic": "Position of Parts of Speech",
+    "question": "This is the go of life. Here ‘go’ is -",
+    "options": [
+      "Intransitive verb",
+      "Adjective",
+      "Noun",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2414,
+    "serial": "POSN-0010",
+    "topicSerial": 10,
+    "topic": "Position of Parts of Speech",
+    "question": "I didn’t lose, but yours was a better buy. In this sentence ‘buy’ is used as-",
+    "options": [
+      "a verb",
+      "a noun",
+      "an adjective",
+      "an object"
+    ]
+  },
+  {
+    "id": 2415,
+    "serial": "POSN-0011",
+    "topicSerial": 11,
+    "topic": "Position of Parts of Speech",
+    "question": "I bought a very beautiful golden ring. The word ‘golden’ is-",
+    "options": [
+      "adverb",
+      "noun",
+      "adjective",
+      "noun adjective"
+    ]
+  },
+  {
+    "id": 2416,
+    "serial": "POSN-0012",
+    "topicSerial": 12,
+    "topic": "Position of Parts of Speech",
+    "question": "Patience is a virtue. Here the word ‘patience’ is- Honesty is the best policy. Choose the parts of speech of underlined word.",
+    "options": [
+      "adjective",
+      "adverb",
+      "noun",
+      "pronoun"
+    ]
+  },
+  {
+    "id": 2417,
+    "serial": "POSN-0013",
+    "topicSerial": 13,
+    "topic": "Position of Parts of Speech",
+    "question": "Frailty thy name is woman. Here ‘Frailty ’ is-",
+    "options": [
+      "A noun",
+      "An adjective",
+      "An adverb",
+      "A verb"
+    ]
+  },
+  {
+    "id": 2418,
+    "serial": "POSN-0014",
+    "topicSerial": 14,
+    "topic": "Position of Parts of Speech",
+    "question": "Hearing of the case will be next week. The underlined word is- —_",
+    "options": [
+      "a noun",
+      "an adjective",
+      "an adverb",
+      "a verb"
+    ]
+  },
+  {
+    "id": 2419,
+    "serial": "POSN-0015",
+    "topicSerial": 15,
+    "topic": "Position of Parts of Speech",
+    "question": "Lovely comes here regularly. Here 'Lovely' is",
+    "options": [
+      "noun",
+      "pronoun",
+      "adjective",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2420,
+    "serial": "POSN-0016",
+    "topicSerial": 16,
+    "topic": "Position of Parts of Speech",
+    "question": "I am in the process of collecting material for my story. The underlined word is-",
+    "options": [
+      "Verb",
+      "Adjective",
+      "Adverb",
+      "Noun"
+    ]
+  },
+  {
+    "id": 2421,
+    "serial": "POSN-0017",
+    "topicSerial": 17,
+    "topic": "Position of Parts of Speech",
+    "question": "Painters study art. The underlined word is-",
+    "options": [
+      "an adjective",
+      "a verb",
+      "a noun",
+      "a conjunction"
+    ]
+  },
+  {
+    "id": 2422,
+    "serial": "POSN-0018",
+    "topicSerial": 18,
+    "topic": "Position of Parts of Speech",
+    "question": "They told us a tale about a tail. The word ‘tale’ is- I had a talk with him. Here ‘talk’ is a- She was a beauty in her youth. Here the underlined word is a/an – Rini is a beauty of the class. Here ‘beauty’ is –",
+    "options": [
+      "adjective",
+      "noun",
+      "verb",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2423,
+    "serial": "POSN-0019",
+    "topicSerial": 19,
+    "topic": "Position of Parts of Speech",
+    "question": "This is the go of the world. Here ‘go’ is a/an- [COU B 14-15, NSTU C 15-16, CU G 16-17, BSMRSTU G 18-19] It is the talk of the campus. Which part of speech is ‘talk’ in this sentence? He kept the fast for a week. এখানে fast শব্দটি-",
+    "options": [
+      "verb",
+      "noun",
+      "adverb",
+      "adjective"
+    ]
+  },
+  {
+    "id": 2424,
+    "serial": "POSN-0020",
+    "topicSerial": 20,
+    "topic": "Position of Parts of Speech",
+    "question": "Where there is a will, there is way. Here ‘will’ is _",
+    "options": [
+      "a noun",
+      "a verb",
+      "an adjective",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 2425,
+    "serial": "POSN-0021",
+    "topicSerial": 21,
+    "topic": "Position of Parts of Speech",
+    "question": "I walked for a while. 'The case resulted in an acquittal.' What is 'acquittal' here?",
+    "options": [
+      "verb",
+      "adverb",
+      "conjunction",
+      "noun"
+    ]
+  },
+  {
+    "id": 2426,
+    "serial": "POSN-0022",
+    "topicSerial": 22,
+    "topic": "Position of Parts of Speech",
+    "question": "Educating girls contributes to an increase of wealth through its impact on economic development. The underlined word is ---",
+    "options": [
+      "a verb",
+      "an adjective",
+      "a noun",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 2427,
+    "serial": "POSN-0023",
+    "topicSerial": 23,
+    "topic": "Position of Parts of Speech",
+    "question": "‘I don’t require a second to take up my cause.’ Here ‘second’ is used as—",
+    "options": [
+      "Pronoun",
+      "Adjective",
+      "Noun",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2428,
+    "serial": "POSN-0024",
+    "topicSerial": 24,
+    "topic": "Position of Parts of Speech",
+    "question": "The doctor took the round in the hospital. Here ‘round’ is a/ an-",
+    "options": [
+      "adjective",
+      "noun",
+      "verb",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2429,
+    "serial": "POSN-0025",
+    "topicSerial": 25,
+    "topic": "Position of Parts of Speech",
+    "question": "This is the fashion of the day. Here ‘fashion’ is a — [JnU (D) 05-06, BRUR D 12-13, IU B 16-17, RU 07-08, (A6) 11-12, (E) 17-18]",
+    "options": [
+      "pronoun",
+      "noun",
+      "verb",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2430,
+    "serial": "POSN-0026",
+    "topicSerial": 26,
+    "topic": "Position of Parts of Speech",
+    "question": "She opted for the humanities. Here ‘humanities’ is-",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Pronoun"
+    ]
+  },
+  {
+    "id": 2431,
+    "serial": "POSN-0027",
+    "topicSerial": 27,
+    "topic": "Position of Parts of Speech",
+    "question": "He is an eyesore to me. To which parts of speech ‘eyesore’ belongs here?",
+    "options": [
+      "preposition",
+      "adjective",
+      "adverb",
+      "noun"
+    ]
+  },
+  {
+    "id": 2432,
+    "serial": "POSN-0028",
+    "topicSerial": 28,
+    "topic": "Position of Parts of Speech",
+    "question": "She looked at him with —.",
+    "options": [
+      "amusing",
+      "amusement",
+      "amazing",
+      "astonished"
+    ]
+  },
+  {
+    "id": 2433,
+    "serial": "POSN-0029",
+    "topicSerial": 29,
+    "topic": "Position of Parts of Speech",
+    "question": "What is the (deep) of the canal?",
+    "options": [
+      "deepest",
+      "deeper",
+      "deeps",
+      "depth"
+    ]
+  },
+  {
+    "id": 2434,
+    "serial": "POSN-0030",
+    "topicSerial": 30,
+    "topic": "Position of Parts of Speech",
+    "question": "Unless protected areas are established the Royal Bengal Tigers will face — of extinction.",
+    "options": [
+      "possible",
+      "the possibility",
+      "possibility",
+      "to be possible"
+    ]
+  },
+  {
+    "id": 2435,
+    "serial": "POSN-0031",
+    "topicSerial": 31,
+    "topic": "Position of Parts of Speech",
+    "question": "Bangladesh has a good —in cricket. _",
+    "options": [
+      "prospectus",
+      "prosperous",
+      "prospective",
+      "prospect"
+    ]
+  },
+  {
+    "id": 2436,
+    "serial": "POSN-0032",
+    "topicSerial": 32,
+    "topic": "Position of Parts of Speech",
+    "question": "Honesty is the best policy. What parts of speech the underlined word is?",
+    "options": [
+      "noun",
+      "pronoun",
+      "adjective",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2437,
+    "serial": "POSN-0033",
+    "topicSerial": 33,
+    "topic": "Position of Parts of Speech",
+    "question": "It is our central library. The underlined word is a/an -. His total score was 145 runs. The underlined word is a/an -.",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Adjective",
+      "Preposition"
+    ]
+  },
+  {
+    "id": 2438,
+    "serial": "POSN-0034",
+    "topicSerial": 34,
+    "topic": "Position of Parts of Speech",
+    "question": "We shall not see his look again. Here ‘look’ is a/an – The underlined word in \"His responsibility is questionable\" is a –",
+    "options": [
+      "Adverb",
+      "Noun",
+      "Preposition",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 2439,
+    "serial": "POSN-0035",
+    "topicSerial": 35,
+    "topic": "Position of Parts of Speech",
+    "question": "Her success was shattered by her later commentary.",
+    "options": [
+      "Verb",
+      "Adjective",
+      "Noun",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2440,
+    "serial": "POSN-0036",
+    "topicSerial": 36,
+    "topic": "Position of Parts of Speech",
+    "question": "This is my village.",
+    "options": [
+      "adverb",
+      "noun",
+      "conjunction",
+      "adjective"
+    ]
+  },
+  {
+    "id": 2441,
+    "serial": "POSN-0037",
+    "topicSerial": 37,
+    "topic": "Position of Parts of Speech",
+    "question": "Try your best.",
+    "options": [
+      "Verb",
+      "Adverb",
+      "Adjective",
+      "Noun"
+    ]
+  },
+  {
+    "id": 2442,
+    "serial": "POSN-0038",
+    "topicSerial": 38,
+    "topic": "Position of Parts of Speech",
+    "question": "I have received my admit card.",
+    "options": [
+      "a verb",
+      "a noun",
+      "an adjective",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 2443,
+    "serial": "POSN-0039",
+    "topicSerial": 39,
+    "topic": "Position of Parts of Speech",
+    "question": "I left my bag in this morning.",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Noun",
+      "Preposition"
+    ]
+  },
+  {
+    "id": 2444,
+    "serial": "POSN-0040",
+    "topicSerial": 40,
+    "topic": "Position of Parts of Speech",
+    "question": "Find out this text in your text book. The underlined words are respectively:",
+    "options": [
+      "noun and noun",
+      "noun and adverb",
+      "adjective and noun",
+      "noun and adjective"
+    ]
+  },
+  {
+    "id": 2445,
+    "serial": "POSN-0041",
+    "topicSerial": 41,
+    "topic": "Position of Parts of Speech",
+    "question": "Meaningful separation of judiciary is needed for the country.",
+    "options": [
+      "an adjective",
+      "a noun",
+      "an adverb",
+      "a verb"
+    ]
+  },
+  {
+    "id": 2446,
+    "serial": "POSN-0042",
+    "topicSerial": 42,
+    "topic": "Position of Parts of Speech",
+    "question": "The matter was left in abeyance.",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Adverb",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 2447,
+    "serial": "POSN-0043",
+    "topicSerial": 43,
+    "topic": "Position of Parts of Speech",
+    "question": "Handle with care. It needs to be done with care. In this sentence the underlined word is–",
+    "options": [
+      "noun",
+      "adjective",
+      "pronoun",
+      "verb"
+    ]
+  },
+  {
+    "id": 2448,
+    "serial": "POSN-0044",
+    "topicSerial": 44,
+    "topic": "Position of Parts of Speech",
+    "question": "‘There is some cause for concern but no need for alarm.’ In the sentence ‘concern’ is –",
+    "options": [
+      "adjective",
+      "noun",
+      "verb",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2449,
+    "serial": "POSN-0045",
+    "topicSerial": 45,
+    "topic": "Position of Parts of Speech",
+    "question": "In the line ‘Tossing their heads in sprightly dance.’ The word 'sprightly' is a/an --",
+    "options": [
+      "adjective",
+      "adverb",
+      "verb",
+      "noun"
+    ]
+  },
+  {
+    "id": 2450,
+    "serial": "POSN-0046",
+    "topicSerial": 46,
+    "topic": "Position of Parts of Speech",
+    "question": "We have rights and responsibilities.",
+    "options": [
+      "Adjective",
+      "Verb",
+      "Adverb",
+      "Noun"
+    ]
+  },
+  {
+    "id": 2451,
+    "serial": "POSN-0047",
+    "topicSerial": 47,
+    "topic": "Position of Parts of Speech",
+    "question": "You have no right to do waste water though you pay for it. You have no right to do it. He has done no wrong.",
+    "options": [
+      "adjective",
+      "noun",
+      "adverb",
+      "verb"
+    ]
+  },
+  {
+    "id": 2452,
+    "serial": "POSN-0048",
+    "topicSerial": 48,
+    "topic": "Position of Parts of Speech",
+    "question": "The doctor is a friend of mine. Identify the parts of speech ‘mine’: Nothing can ruin him. Here ‘nothing’ is – Some are born genius. Here 'some' is - One should do one’s duty. Here ‘one’ is used as –",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Adjective",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2453,
+    "serial": "POSN-0049",
+    "topicSerial": 49,
+    "topic": "Position of Parts of Speech",
+    "question": "Neither of the two flowers has fragrance. Here ‘neither’ is--",
+    "options": [
+      "noun",
+      "pronoun",
+      "adjective",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2454,
+    "serial": "POSN-0050",
+    "topicSerial": 50,
+    "topic": "Position of Parts of Speech",
+    "question": "Everybody hates a liar. (Identify the correct parts of speech of the underlined word)",
+    "options": [
+      "Pronoun",
+      "Noun",
+      "Adjective",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2455,
+    "serial": "POSN-0051",
+    "topicSerial": 51,
+    "topic": "Position of Parts of Speech",
+    "question": "‘He was a rather disagreeable man.’ Here the underlined word is a/an-",
+    "options": [
+      "Noun",
+      "Adverb",
+      "Adjective",
+      "Preposition"
+    ]
+  },
+  {
+    "id": 2456,
+    "serial": "POSN-0052",
+    "topicSerial": 52,
+    "topic": "Position of Parts of Speech",
+    "question": "Still waters run deep. এখানে Still শব্দটি -",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Adjective",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2457,
+    "serial": "POSN-0053",
+    "topicSerial": 53,
+    "topic": "Position of Parts of Speech",
+    "question": "My mother made my tea hot. The underlined word acts as-",
+    "options": [
+      "noun",
+      "adjective",
+      "adverb",
+      "present participle"
+    ]
+  },
+  {
+    "id": 2458,
+    "serial": "POSN-0054",
+    "topicSerial": 54,
+    "topic": "Position of Parts of Speech",
+    "question": "Give me the white coloured dress.",
+    "options": [
+      "noun",
+      "adverb",
+      "adjective",
+      "conjunction"
+    ]
+  },
+  {
+    "id": 2459,
+    "serial": "POSN-0055",
+    "topicSerial": 55,
+    "topic": "Position of Parts of Speech",
+    "question": "What is all this noise? The underlined word is a/an ----",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Noun",
+      "Pronoun"
+    ]
+  },
+  {
+    "id": 2460,
+    "serial": "POSN-0056",
+    "topicSerial": 56,
+    "topic": "Position of Parts of Speech",
+    "question": "Few students come to school today. The underlined word is -",
+    "options": [
+      "an adjective",
+      "an adverb",
+      "a noun",
+      "a verb"
+    ]
+  },
+  {
+    "id": 2461,
+    "serial": "POSN-0057",
+    "topicSerial": 57,
+    "topic": "Position of Parts of Speech",
+    "question": "‘All men must die’ Here ‘all’ is used as- He gave me some books. Here ‘some’ is –",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Pronoun",
+      "Verb"
+    ]
+  },
+  {
+    "id": 2462,
+    "serial": "POSN-0058",
+    "topicSerial": 58,
+    "topic": "Position of Parts of Speech",
+    "question": "You can buy a ball pen for less than five taka. Here ‘five’ is –",
+    "options": [
+      "a noun",
+      "an adjective",
+      "an adverb",
+      "a verb"
+    ]
+  },
+  {
+    "id": 2463,
+    "serial": "POSN-0059",
+    "topicSerial": 59,
+    "topic": "Position of Parts of Speech",
+    "question": "There is little water in the pot.",
+    "options": [
+      "adjective",
+      "adverb",
+      "noun",
+      "conjunction"
+    ]
+  },
+  {
+    "id": 2464,
+    "serial": "POSN-0060",
+    "topicSerial": 60,
+    "topic": "Position of Parts of Speech",
+    "question": "We came to an abandoned house. She went on a painstaking exploration.",
+    "options": [
+      "Verb",
+      "Adverb",
+      "Noun",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 2465,
+    "serial": "POSN-0061",
+    "topicSerial": 61,
+    "topic": "Position of Parts of Speech",
+    "question": "Tareq was a bright student.",
+    "options": [
+      "noun",
+      "pronoun",
+      "adjective",
+      "verb"
+    ]
+  },
+  {
+    "id": 2466,
+    "serial": "POSN-0062",
+    "topicSerial": 62,
+    "topic": "Position of Parts of Speech",
+    "question": "Are you an early riser? Here ‘early’ is: The sealed envelope contains OMR sheets.",
+    "options": [
+      "Adverb",
+      "Verb",
+      "Noun",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 2467,
+    "serial": "POSN-0063",
+    "topicSerial": 63,
+    "topic": "Position of Parts of Speech",
+    "question": "A summary trial of criminals cannot be accepted in a civilized society. Our team will get an advantage of the home ground. He is an honorary professor of the Department of Law. The lawyer filed a review petition. Here ‘review’ is-",
+    "options": [
+      "a noun",
+      "a verb",
+      "an adjective",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 2468,
+    "serial": "POSN-0064",
+    "topicSerial": 64,
+    "topic": "Position of Parts of Speech",
+    "question": "‘We have a legendary past to be proud of.’ Here ‘legendary ’ belongs to",
+    "options": [
+      "Adverb",
+      "Noun",
+      "Pronoun",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 2469,
+    "serial": "POSN-0065",
+    "topicSerial": 65,
+    "topic": "Position of Parts of Speech",
+    "question": "Kamal is the most intelligent boy in the class.",
+    "options": [
+      "Adverb",
+      "Noun",
+      "Adjective",
+      "Pronoun"
+    ]
+  },
+  {
+    "id": 2470,
+    "serial": "POSN-0066",
+    "topicSerial": 66,
+    "topic": "Position of Parts of Speech",
+    "question": "The word ‘calling’, in the sentence, ‘The calling bell is out of order’, functions as-",
+    "options": [
+      "a noun",
+      "a verb",
+      "an adverb",
+      "an adjective"
+    ]
+  },
+  {
+    "id": 2471,
+    "serial": "POSN-0067",
+    "topicSerial": 67,
+    "topic": "Position of Parts of Speech",
+    "question": "The underlined words in the line ‘The lone and level sands stretch far away’ are –",
+    "options": [
+      "nouns:",
+      "adjectives",
+      "adverbs",
+      "verbs"
+    ]
+  },
+  {
+    "id": 2472,
+    "serial": "POSN-0068",
+    "topicSerial": 68,
+    "topic": "Position of Parts of Speech",
+    "question": "Sweet are the uses of adversity. 'Sweet' is -",
+    "options": [
+      "a noun",
+      "an adjective",
+      "an adverb",
+      "a verb"
+    ]
+  },
+  {
+    "id": 2473,
+    "serial": "POSN-0069",
+    "topicSerial": 69,
+    "topic": "Position of Parts of Speech",
+    "question": "Examinations are frightening. The journey was pleasant. Here 'pleasant' is",
+    "options": [
+      "Verb",
+      "Adverb",
+      "Adjective",
+      "Noun"
+    ]
+  },
+  {
+    "id": 2474,
+    "serial": "POSN-0070",
+    "topicSerial": 70,
+    "topic": "Position of Parts of Speech",
+    "question": "He was forbidden to enter the room without his mother’s permission. The plank is thick. The boy is meritorious.",
+    "options": [
+      "verb",
+      "noun",
+      "adjective",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2475,
+    "serial": "POSN-0071",
+    "topicSerial": 71,
+    "topic": "Position of Parts of Speech",
+    "question": "Choose the parts of speech of the underlined word: The college teacher is popular among his students.",
+    "options": [
+      "noun",
+      "adjective",
+      "adverb",
+      "verb"
+    ]
+  },
+  {
+    "id": 2476,
+    "serial": "POSN-0072",
+    "topicSerial": 72,
+    "topic": "Position of Parts of Speech",
+    "question": "In the sentence, “The man is afraid of the dog” the word ‘afraid’ belong to which parts of speech?",
+    "options": [
+      "Noun",
+      "Verb",
+      "Adjective",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2477,
+    "serial": "POSN-0073",
+    "topicSerial": 73,
+    "topic": "Position of Parts of Speech",
+    "question": "Say the parts of speech are the words in italics in the following sentences. It is wrong to wrong anyone.",
+    "options": [
+      "verb, adjective",
+      "adverb-verb",
+      "verb-adverb",
+      "adjective, verb"
+    ]
+  },
+  {
+    "id": 2478,
+    "serial": "POSN-0074",
+    "topicSerial": 74,
+    "topic": "Position of Parts of Speech",
+    "question": "We felt very tired. The word ‘tired’ used in the sentence is--",
+    "options": [
+      "adjective",
+      "noun",
+      "verb",
+      "none"
+    ]
+  },
+  {
+    "id": 2479,
+    "serial": "POSN-0075",
+    "topicSerial": 75,
+    "topic": "Position of Parts of Speech",
+    "question": "Rozina looks amazed after knowing her HSC result.",
+    "options": [
+      "an adjective",
+      "a verb",
+      "a noun",
+      "an interjection"
+    ]
+  },
+  {
+    "id": 2480,
+    "serial": "POSN-0076",
+    "topicSerial": 76,
+    "topic": "Position of Parts of Speech",
+    "question": "He complained that the food tasted —.",
+    "options": [
+      "badly",
+      "bad",
+      "worser",
+      "worsely"
+    ]
+  },
+  {
+    "id": 2481,
+    "serial": "POSN-0077",
+    "topicSerial": 77,
+    "topic": "Position of Parts of Speech",
+    "question": "The young man seems very __",
+    "options": [
+      "sensible",
+      "sensibly",
+      "sensiblely",
+      "sensitively"
+    ]
+  },
+  {
+    "id": 2482,
+    "serial": "POSN-0078",
+    "topicSerial": 78,
+    "topic": "Position of Parts of Speech",
+    "question": "The roses in our garden smell really — this year.",
+    "options": [
+      "sweetest",
+      "sweetly",
+      "sweetening",
+      "sweet"
+    ]
+  },
+  {
+    "id": 2483,
+    "serial": "POSN-0079",
+    "topicSerial": 79,
+    "topic": "Position of Parts of Speech",
+    "question": "Depression is often hereditary. The underlined word is a/an-",
+    "options": [
+      "Adverb",
+      "Noun",
+      "Adjective",
+      "Verb"
+    ]
+  },
+  {
+    "id": 2484,
+    "serial": "POSN-0080",
+    "topicSerial": 80,
+    "topic": "Position of Parts of Speech",
+    "question": "The house is quite near. The underlined word is a/an- Good computers are getting quite cheaper.",
+    "options": [
+      "Pronoun",
+      "Adjective",
+      "Preposition",
+      "Verb"
+    ]
+  },
+  {
+    "id": 2485,
+    "serial": "POSN-0081",
+    "topicSerial": 81,
+    "topic": "Position of Parts of Speech",
+    "question": "This is a book of the English language. What part of speech is the underlined word?",
+    "options": [
+      "Adjective",
+      "Noun",
+      "Verb",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2486,
+    "serial": "POSN-0082",
+    "topicSerial": 82,
+    "topic": "Position of Parts of Speech",
+    "question": "He gave me a beautiful diamond ring. The underlined is-",
+    "options": [
+      "appositive",
+      "adjective",
+      "non adjective",
+      "noun"
+    ]
+  },
+  {
+    "id": 2487,
+    "serial": "POSN-0083",
+    "topicSerial": 83,
+    "topic": "Position of Parts of Speech",
+    "question": "Bangladesh team scores 250 runs. In the sentence Bangladesh is used as-",
+    "options": [
+      "Rel. Pronoun",
+      "Noun",
+      "Adjective",
+      "Reciprocal Pronoun"
+    ]
+  },
+  {
+    "id": 2488,
+    "serial": "POSN-0084",
+    "topicSerial": 84,
+    "topic": "Position of Parts of Speech",
+    "question": "She is a village girl.",
+    "options": [
+      "adverb",
+      "noun",
+      "conjunction",
+      "adjective"
+    ]
+  },
+  {
+    "id": 2489,
+    "serial": "POSN-0085",
+    "topicSerial": 85,
+    "topic": "Position of Parts of Speech",
+    "question": "What part of speech is the underlined word ‘I am a university student’?",
+    "options": [
+      "Adverb",
+      "Pronoun",
+      "Adjective",
+      "Noun"
+    ]
+  },
+  {
+    "id": 2490,
+    "serial": "POSN-0086",
+    "topicSerial": 86,
+    "topic": "Position of Parts of Speech",
+    "question": "The manufacturer should fix the market price of the product. Here ‘market’ is -",
+    "options": [
+      "an adjective",
+      "a noun",
+      "an adverb",
+      "a determiner"
+    ]
+  },
+  {
+    "id": 2491,
+    "serial": "POSN-0087",
+    "topicSerial": 87,
+    "topic": "Position of Parts of Speech",
+    "question": "The word ‘University’ in the sentence ‘The university library is very rich’ acts as –",
+    "options": [
+      "a noun",
+      "a pronoun",
+      "an adjective",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 2492,
+    "serial": "POSN-0088",
+    "topicSerial": 88,
+    "topic": "Position of Parts of Speech",
+    "question": "The word ‘college’ in the sentence ‘He was my college teacher’ functions as –",
+    "options": [
+      "a noun",
+      "an adjective",
+      "a verb",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 2493,
+    "serial": "POSN-0089",
+    "topicSerial": 89,
+    "topic": "Position of Parts of Speech",
+    "question": "Which book do you want?",
+    "options": [
+      "adjective",
+      "verb",
+      "pronoun",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 2494,
+    "serial": "POSN-0090",
+    "topicSerial": 90,
+    "topic": "Position of Parts of Speech",
+    "question": "He fathered the plan. Here the word ‘father’ is-",
+    "options": [
+      "a noun",
+      "an adjective",
+      "a verb",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 2495,
+    "serial": "POSN-0091",
+    "topicSerial": 91,
+    "topic": "Position of Parts of Speech",
+    "question": "Muslims fast during Ramadan, here ‘fast ’ is - They glorify their success. Here ‘glorify’ is -",
+    "options": [
+      "adjective",
+      "adverb",
+      "verb",
+      "determiner"
+    ]
+  },
+  {
+    "id": 2496,
+    "serial": "POSN-0092",
+    "topicSerial": 92,
+    "topic": "Position of Parts of Speech",
+    "question": "You should dress for cold weather today. The underlined word is a- Boys long for holidays. The war lasted long.",
+    "options": [
+      "Noun",
+      "Verb",
+      "Preposition",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 2497,
+    "serial": "POSN-0093",
+    "topicSerial": 93,
+    "topic": "Position of Parts of Speech",
+    "question": "The girls water the plants. Here ‘water’ is I water the plants. The underlined word is a: I water the garden. The underlined word is-",
+    "options": [
+      "noun",
+      "pronoun",
+      "verb",
+      "preposition"
+    ]
+  },
+  {
+    "id": 2498,
+    "serial": "POSN-0094",
+    "topicSerial": 94,
+    "topic": "Position of Parts of Speech",
+    "question": "We penned many popular novels. Here ‘penned’ is used as: He penned a good story last year. Here ‘penned’ is used as:",
+    "options": [
+      "conjunction",
+      "preposition",
+      "verb",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2499,
+    "serial": "POSN-0095",
+    "topicSerial": 95,
+    "topic": "Position of Parts of Speech",
+    "question": "Water the garden. The underlined word is ---- Mind your own business. Here ‘mind’ is ----",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Adverb",
+      "Verb"
+    ]
+  },
+  {
+    "id": 2500,
+    "serial": "POSN-0096",
+    "topicSerial": 96,
+    "topic": "Position of Parts of Speech",
+    "question": "Let us winter in Malaysia. চলো মালয়েশিয়ায় শীতকাল কাটাই)",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Verb",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2501,
+    "serial": "POSN-0097",
+    "topicSerial": 97,
+    "topic": "Position of Parts of Speech",
+    "question": "All that glitters is not gold – Here the word ‘glitters’ is –",
+    "options": [
+      "Plural noun",
+      "Verb",
+      "Adverb",
+      "Collective noun"
+    ]
+  },
+  {
+    "id": 2502,
+    "serial": "POSN-0098",
+    "topicSerial": 98,
+    "topic": "Position of Parts of Speech",
+    "question": "Try to better your condition. Try to better your lot. Here ‘better’ is-",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Noun",
+      "Verb"
+    ]
+  },
+  {
+    "id": 2503,
+    "serial": "POSN-0099",
+    "topicSerial": 99,
+    "topic": "Position of Parts of Speech",
+    "question": "‘To err is human. ’ Here ‘err’ is –",
+    "options": [
+      "a noun",
+      "an adverb",
+      "an adjective",
+      "a verb"
+    ]
+  },
+  {
+    "id": 2504,
+    "serial": "POSN-0100",
+    "topicSerial": 100,
+    "topic": "Position of Parts of Speech",
+    "question": "The underlined word ‘What to object to is my object of study’ is",
+    "options": [
+      "a adjective",
+      "a verb",
+      "a noun",
+      "Both a verb and a noun"
+    ]
+  },
+  {
+    "id": 2505,
+    "serial": "POSN-0101",
+    "topicSerial": 101,
+    "topic": "Position of Parts of Speech",
+    "question": "‘The work will double your income.’ The word ‘double’ is- I shall call you on Friday. Here ‘call’ is widely used as– I will immediately water the plants. \"You may water on the plant.\" The underlined word is ----",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Verb",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2506,
+    "serial": "POSN-0102",
+    "topicSerial": 102,
+    "topic": "Position of Parts of Speech",
+    "question": "I cannot right the wrong. A man cannot undergo two trials for the same crime.",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Verb",
+      "Pronoun"
+    ]
+  },
+  {
+    "id": 2507,
+    "serial": "POSN-0103",
+    "topicSerial": 103,
+    "topic": "Position of Parts of Speech",
+    "question": "Can you smell gas? The underlined word is: All his story have always amused me.",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Verb",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2508,
+    "serial": "POSN-0104",
+    "topicSerial": 104,
+    "topic": "Position of Parts of Speech",
+    "question": "Come on, it’s time to go home. Here 'home' is a/an- He went home last night. Here ‘home’ is a/an- They returned home earlier. Here the underlined word is a/an- What time did he get home last night? Here ‘home’ is a/an-",
+    "options": [
+      "verb",
+      "adverb",
+      "noun",
+      "preposition"
+    ]
+  },
+  {
+    "id": 2509,
+    "serial": "POSN-0105",
+    "topicSerial": 105,
+    "topic": "Position of Parts of Speech",
+    "question": "The mother sat vigilantly beside the sick baby. Here ‘vigilantly’ is-",
+    "options": [
+      "a noun",
+      "an adverb",
+      "an adjective",
+      "none of the three"
+    ]
+  },
+  {
+    "id": 2510,
+    "serial": "POSN-0106",
+    "topicSerial": 106,
+    "topic": "Position of Parts of Speech",
+    "question": "Man cannot live alone. The word ‘alone’ here is – [JU 09-10, NSTU (C) 16-17, IU (C) 15-16, 17-18, (H) 16-17, RU 16-17, (E) 18-19]",
+    "options": [
+      "Adjective",
+      "Preposition",
+      "Pronoun",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2511,
+    "serial": "POSN-0107",
+    "topicSerial": 107,
+    "topic": "Position of Parts of Speech",
+    "question": "He works hard. Here 'hard' is a/an You should work hard. The underlined word is – He works hard all day round. He works hard to manage the hard work.",
+    "options": [
+      "noun",
+      "adjective",
+      "adverb",
+      "pronoun"
+    ]
+  },
+  {
+    "id": 2512,
+    "serial": "POSN-0108",
+    "topicSerial": 108,
+    "topic": "Position of Parts of Speech",
+    "question": "The boys moved fast to save the child from drowning. How fast the boy runs! The underlined word is a – He runs fast. The underlined word is - He walks fast. ‘Fast’ implies-",
+    "options": [
+      "Noun",
+      "Verb",
+      "Adjective",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2513,
+    "serial": "POSN-0109",
+    "topicSerial": 109,
+    "topic": "Position of Parts of Speech",
+    "question": "‘Please speak slowly.’ Here ‘slowly’ is a/an- 'The bird flies swiftly.' Here 'swiftly' is- He started early. Here 'early' is–",
+    "options": [
+      "adjective",
+      "adverb",
+      "noun",
+      "pronoun"
+    ]
+  },
+  {
+    "id": 2514,
+    "serial": "POSN-0110",
+    "topicSerial": 110,
+    "topic": "Position of Parts of Speech",
+    "question": "The accident took place long ago. Here 'ago' is a/an 'Thank you very much.' In this sentence 'very' is -",
+    "options": [
+      "Adjective",
+      "Noun",
+      "Adverb",
+      "Pronoun"
+    ]
+  },
+  {
+    "id": 2515,
+    "serial": "POSN-0111",
+    "topicSerial": 111,
+    "topic": "Position of Parts of Speech",
+    "question": "The girl dances nicely. The underlined word is - The bird sings sweetly. The underlined word is –",
+    "options": [
+      "an adverb",
+      "a verb",
+      "an adjective",
+      "a noun"
+    ]
+  },
+  {
+    "id": 2516,
+    "serial": "POSN-0112",
+    "topicSerial": 112,
+    "topic": "Position of Parts of Speech",
+    "question": "He has done – in the examination. I found out that Rahim did ---- in the test. The corrections were made ----.",
+    "options": [
+      "bad",
+      "badly",
+      "unwell",
+      "worse"
+    ]
+  },
+  {
+    "id": 2517,
+    "serial": "POSN-0113",
+    "topicSerial": 113,
+    "topic": "Position of Parts of Speech",
+    "question": "The programme was telecast/broadcast live. Here ‘live ’ is-",
+    "options": [
+      "Noun",
+      "Verb",
+      "Adjective",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2518,
+    "serial": "POSN-0114",
+    "topicSerial": 114,
+    "topic": "Position of Parts of Speech",
+    "question": "His grades have improved, but only-",
+    "options": [
+      "minimum",
+      "very slightly",
+      "some",
+      "in a small amount"
+    ]
+  },
+  {
+    "id": 2519,
+    "serial": "POSN-0115",
+    "topicSerial": 115,
+    "topic": "Position of Parts of Speech",
+    "question": "\"Well\" is usually an adverb and so describe ----, but when it refers to health it can be an adjective and describe --------.",
+    "options": [
+      "Adjectives, Verbs",
+      "Nouns, Pronouns",
+      "Adjectives, Nouns",
+      "Verbs, Nouns"
+    ]
+  },
+  {
+    "id": 2520,
+    "serial": "POSN-0116",
+    "topicSerial": 116,
+    "topic": "Position of Parts of Speech",
+    "question": "There are two types of verbs, action verbs and — verbs.",
+    "options": [
+      "helping",
+      "linking",
+      "modal",
+      "both a and b"
+    ]
+  },
+  {
+    "id": 2521,
+    "serial": "POSN-0117",
+    "topicSerial": 117,
+    "topic": "Position of Parts of Speech",
+    "question": "I know better. The underlined word– [RU (E) 11-12, BRDB’, JKKNIU 16-17]",
+    "options": [
+      "an adjective",
+      "an adverb",
+      "a preposition",
+      "a noun"
+    ]
+  },
+  {
+    "id": 2522,
+    "serial": "POSN-0118",
+    "topicSerial": 118,
+    "topic": "Position of Parts of Speech",
+    "question": "He did not want to arrive late. Here 'late' is – He came close to me. The underlined word is – The flight arrived late. The underlined word is a/an- He came late. The underlined word is a/an ---",
+    "options": [
+      "preposition",
+      "conjunction",
+      "adjective",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2523,
+    "serial": "POSN-0119",
+    "topicSerial": 119,
+    "topic": "Position of Parts of Speech",
+    "question": "I know that he is well.",
+    "options": [
+      "conjunction",
+      "verb",
+      "adjective",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2524,
+    "serial": "POSN-0120",
+    "topicSerial": 120,
+    "topic": "Position of Parts of Speech",
+    "question": "The boy writes well. Here 'well' is a/an -",
+    "options": [
+      "adjective",
+      "adverb",
+      "verb",
+      "noun"
+    ]
+  },
+  {
+    "id": 2525,
+    "serial": "POSN-0121",
+    "topicSerial": 121,
+    "topic": "Position of Parts of Speech",
+    "question": "The patient visits the doctor once a month. I have read the novel twice.",
+    "options": [
+      "pronoun",
+      "adjective",
+      "adverb",
+      "verb"
+    ]
+  },
+  {
+    "id": 2526,
+    "serial": "POSN-0122",
+    "topicSerial": 122,
+    "topic": "Position of Parts of Speech",
+    "question": "People like him little. I have done the work well. He reached home safely.",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Verb",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2527,
+    "serial": "POSN-0123",
+    "topicSerial": 123,
+    "topic": "Position of Parts of Speech",
+    "question": "Down went the Titanic. The word ‘down’ is –",
+    "options": [
+      "Adverb",
+      "noun",
+      "adjective",
+      "preposition"
+    ]
+  },
+  {
+    "id": 2528,
+    "serial": "POSN-0124",
+    "topicSerial": 124,
+    "topic": "Position of Parts of Speech",
+    "question": "He doesn't like Beethoven and neither do I. In this sentence 'neither' is–",
+    "options": [
+      "Preposition",
+      "Adverb",
+      "Adjective",
+      "Noun"
+    ]
+  },
+  {
+    "id": 2529,
+    "serial": "POSN-0125",
+    "topicSerial": 125,
+    "topic": "Position of Parts of Speech",
+    "question": "Hardly do I go to the New Market. The underlined word is--",
+    "options": [
+      "a noun",
+      "an adverb",
+      "a preposition",
+      "an adjective"
+    ]
+  },
+  {
+    "id": 2530,
+    "serial": "POSN-0126",
+    "topicSerial": 126,
+    "topic": "Position of Parts of Speech",
+    "question": "When you can say you can do this, well prove this.",
+    "options": [
+      "preposition",
+      "adjective",
+      "conjunction",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2531,
+    "serial": "POSN-0127",
+    "topicSerial": 127,
+    "topic": "Position of Parts of Speech",
+    "question": "‘Jeans are nowadays in across the globe.’ Here ‘in’ is-",
+    "options": [
+      "Adjective",
+      "Preposition",
+      "Adverb",
+      "Conjunction"
+    ]
+  },
+  {
+    "id": 2532,
+    "serial": "POSN-0128",
+    "topicSerial": 128,
+    "topic": "Position of Parts of Speech",
+    "question": "The boys went inside to eat dinner.",
+    "options": [
+      "Adverb",
+      "Preposition",
+      "Conjunction",
+      "None"
+    ]
+  },
+  {
+    "id": 2533,
+    "serial": "POSN-0129",
+    "topicSerial": 129,
+    "topic": "Position of Parts of Speech",
+    "question": "Suddenly one of the wheels came off. এখানে off শব্দটি-",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Preposition",
+      "Pronoun"
+    ]
+  },
+  {
+    "id": 2534,
+    "serial": "POSN-0130",
+    "topicSerial": 130,
+    "topic": "Position of Parts of Speech",
+    "question": "The sun has gone down. The price of essentials has gone down. Here ‘down’ is -",
+    "options": [
+      "adverb",
+      "adjective",
+      "noun",
+      "preposition"
+    ]
+  },
+  {
+    "id": 2535,
+    "serial": "POSN-0131",
+    "topicSerial": 131,
+    "topic": "Position of Parts of Speech",
+    "question": "The more you read, the more you learn. Here ‘more’ is an-",
+    "options": [
+      "adjective",
+      "adverb",
+      "interjection",
+      "none"
+    ]
+  },
+  {
+    "id": 2536,
+    "serial": "POSN-0132",
+    "topicSerial": 132,
+    "topic": "Position of Parts of Speech",
+    "question": "Akbar still works in that office. এখানে Still শব্দটি -",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Preposition",
+      "Conjunction"
+    ]
+  },
+  {
+    "id": 2537,
+    "serial": "POSN-0133",
+    "topicSerial": 133,
+    "topic": "Position of Parts of Speech",
+    "question": "In the sentence ‘I already told him about the party’, ‘already’ is",
+    "options": [
+      "an adjective",
+      "an adverb",
+      "a preposition",
+      "an interjection"
+    ]
+  },
+  {
+    "id": 2538,
+    "serial": "POSN-0134",
+    "topicSerial": 134,
+    "topic": "Position of Parts of Speech",
+    "question": "Rahim always runs quite fast. Here ‘always’ is– In the sentence: ‘He always tells the truth.’ ‘always’ is–",
+    "options": [
+      "pronoun",
+      "noun",
+      "adverb",
+      "adjective"
+    ]
+  },
+  {
+    "id": 2539,
+    "serial": "POSN-0135",
+    "topicSerial": 135,
+    "topic": "Position of Parts of Speech",
+    "question": "In the sentence: ‘I rather like the smell of petrol’, ‘rather’ is–",
+    "options": [
+      "pronoun",
+      "adverb",
+      "conjunction",
+      "adjective"
+    ]
+  },
+  {
+    "id": 2540,
+    "serial": "POSN-0136",
+    "topicSerial": 136,
+    "topic": "Position of Parts of Speech",
+    "question": "He has already finished his homework. In the sentence ‘already’ is-",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Adverb",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 2541,
+    "serial": "POSN-0137",
+    "topicSerial": 137,
+    "topic": "Position of Parts of Speech",
+    "question": "I usually get up early. He hardly goes to his native village. Here ‘hardly’ is -",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Verb",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2542,
+    "serial": "POSN-0138",
+    "topicSerial": 138,
+    "topic": "Position of Parts of Speech",
+    "question": "Barking dogs seldom bite. Here ‘seldom’ is- I seldom go to cinema. Here 'seldom' is -",
+    "options": [
+      "a noun",
+      "an adverb",
+      "a verb",
+      "a preposition"
+    ]
+  },
+  {
+    "id": 2543,
+    "serial": "POSN-0139",
+    "topicSerial": 139,
+    "topic": "Position of Parts of Speech",
+    "question": "‘It is best analyzed in Samuelson’. He was gravely concerned about the problem.",
+    "options": [
+      "adjective",
+      "adverb",
+      "noun",
+      "verb"
+    ]
+  },
+  {
+    "id": 2544,
+    "serial": "POSN-0140",
+    "topicSerial": 140,
+    "topic": "Position of Parts of Speech",
+    "question": "He is little known. Here ‘little’ is-",
+    "options": [
+      "pronoun",
+      "verb",
+      "adjective",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2545,
+    "serial": "POSN-0141",
+    "topicSerial": 141,
+    "topic": "Position of Parts of Speech",
+    "question": "Sohan may yet surprise us all.",
+    "options": [
+      "noun",
+      "adverb",
+      "preposition",
+      "adjective"
+    ]
+  },
+  {
+    "id": 2546,
+    "serial": "POSN-0142",
+    "topicSerial": 142,
+    "topic": "Position of Parts of Speech",
+    "question": "Which one is correct?",
+    "options": [
+      "Both sentence are correct",
+      "Judy often reads magazines",
+      "She arrives always late in the morning",
+      "Judy reads often magazines"
+    ]
+  },
+  {
+    "id": 2547,
+    "serial": "POSN-0143",
+    "topicSerial": 143,
+    "topic": "Position of Parts of Speech",
+    "question": "Which position of ‘always’ is correct?",
+    "options": [
+      "Always the old man enjoys watching television at weekends",
+      "The old man enjoys watching always television at weekends",
+      "The old man enjoys always watching television at weekends",
+      "The old man always enjoys watching television at weekends"
+    ]
+  },
+  {
+    "id": 2548,
+    "serial": "POSN-0144",
+    "topicSerial": 144,
+    "topic": "Position of Parts of Speech",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "We had always to wear a uniform at school",
+      "We always had to wear an uniform at school",
+      "We always had to wear a uniform at school",
+      "We had always wear uniform to school"
+    ]
+  },
+  {
+    "id": 2549,
+    "serial": "POSN-0145",
+    "topicSerial": 145,
+    "topic": "Position of Parts of Speech",
+    "question": "He --------------------",
+    "options": [
+      "catches always the train at 7.30 a.m",
+      "catch always the train at 7.30 a.m",
+      "always catches the train at 7.30 a.m",
+      "always catch the train at 7.30 a.m"
+    ]
+  },
+  {
+    "id": 2550,
+    "serial": "POSN-0146",
+    "topicSerial": 146,
+    "topic": "Position of Parts of Speech",
+    "question": "Sometimes reports are misleading. In this sentence ‘sometimes’ is-",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Adverb",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 2551,
+    "serial": "POSN-0147",
+    "topicSerial": 147,
+    "topic": "Position of Parts of Speech",
+    "question": "1 can’t tell you how I did it.",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Noun",
+      "Verb"
+    ]
+  },
+  {
+    "id": 2552,
+    "serial": "POSN-0148",
+    "topicSerial": 148,
+    "topic": "Position of Parts of Speech",
+    "question": "‘The wearer knows where the shoe pinches. ’ In this sentence ‘where’ is a-",
+    "options": [
+      "relative pronoun",
+      "demonstrative pronoun",
+      "personal pronoun",
+      "interrogative pronoun"
+    ]
+  },
+  {
+    "id": 2553,
+    "serial": "POSN-0149",
+    "topicSerial": 149,
+    "topic": "Position of Parts of Speech",
+    "question": "'Beyond the river lay a little village.' Name the parts of speech of the underlined word",
+    "options": [
+      "interjection",
+      "conjunction",
+      "exclamation",
+      "preposition"
+    ]
+  },
+  {
+    "id": 2554,
+    "serial": "POSN-0150",
+    "topicSerial": 150,
+    "topic": "Position of Parts of Speech",
+    "question": "She said that she will be in the classroom by 8 a.m.",
+    "options": [
+      "noun",
+      "conjunction",
+      "preposition",
+      "adjective"
+    ]
+  },
+  {
+    "id": 2555,
+    "serial": "POSN-0151",
+    "topicSerial": 151,
+    "topic": "Position of Parts of Speech",
+    "question": "After the storm comes the calm. এখানে After শব্দটি -",
+    "options": [
+      "Pronoun",
+      "Adverb",
+      "Preposition",
+      "Conjunction"
+    ]
+  },
+  {
+    "id": 2556,
+    "serial": "POSN-0152",
+    "topicSerial": 152,
+    "topic": "Position of Parts of Speech",
+    "question": "He went down the road. The underlined word is-",
+    "options": [
+      "Noun",
+      "Verb",
+      "Preposition",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2557,
+    "serial": "POSN-0153",
+    "topicSerial": 153,
+    "topic": "Position of Parts of Speech",
+    "question": "Mr. Kabir is on the committee. এখানে on শব্দটি--_",
+    "options": [
+      "Adverb",
+      "preposition",
+      "conjunction",
+      "interjection"
+    ]
+  },
+  {
+    "id": 2558,
+    "serial": "POSN-0154",
+    "topicSerial": 154,
+    "topic": "Position of Parts of Speech",
+    "question": "Anwar jumped over the wall. Here ‘over’ is -",
+    "options": [
+      "An interjection",
+      "an adverb",
+      "An adjective",
+      "A preposition"
+    ]
+  },
+  {
+    "id": 2559,
+    "serial": "POSN-0155",
+    "topicSerial": 155,
+    "topic": "Position of Parts of Speech",
+    "question": "None but the brave deserves the fair. In this sentence ‘but’ is",
+    "options": [
+      "Preposition",
+      "Verb",
+      "Conjunction",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2560,
+    "serial": "POSN-0156",
+    "topicSerial": 156,
+    "topic": "Position of Parts of Speech",
+    "question": "The moral law is above the civil law.",
+    "options": [
+      "Noun",
+      "Preposition",
+      "Adjective",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2561,
+    "serial": "POSN-0157",
+    "topicSerial": 157,
+    "topic": "Position of Parts of Speech",
+    "question": "Don’t talk like that. The underlined word in the sentence is --",
+    "options": [
+      "preposition",
+      "adjective",
+      "adverb",
+      "noun"
+    ]
+  },
+  {
+    "id": 2562,
+    "serial": "POSN-0158",
+    "topicSerial": 158,
+    "topic": "Position of Parts of Speech",
+    "question": "He stood before me. The underlined word is-",
+    "options": [
+      "Noun",
+      "Adverb",
+      "Verb",
+      "Preposition"
+    ]
+  },
+  {
+    "id": 2563,
+    "serial": "POSN-0159",
+    "topicSerial": 159,
+    "topic": "Position of Parts of Speech",
+    "question": "He was only a yard off me. এখানে off শব্দটি -",
+    "options": [
+      "Adverb",
+      "Preposition",
+      "Conjunction",
+      "Interjection"
+    ]
+  },
+  {
+    "id": 2564,
+    "serial": "POSN-0160",
+    "topicSerial": 160,
+    "topic": "Position of Parts of Speech",
+    "question": "He came after my departure.",
+    "options": [
+      "preposition",
+      "adverb",
+      "conjunction",
+      "verb"
+    ]
+  },
+  {
+    "id": 2565,
+    "serial": "POSN-0161",
+    "topicSerial": 161,
+    "topic": "Position of Parts of Speech",
+    "question": "Despite his illness he went to the college.",
+    "options": [
+      "Noun",
+      "Adverb",
+      "conjunction",
+      "Preposition"
+    ]
+  },
+  {
+    "id": 2566,
+    "serial": "POSN-0162",
+    "topicSerial": 162,
+    "topic": "Position of Parts of Speech",
+    "question": "The plane flew over our head. The word ‘over’ is used as –",
+    "options": [
+      "Pronoun",
+      "Preposition",
+      "Adverb",
+      "Verb"
+    ]
+  },
+  {
+    "id": 2567,
+    "serial": "POSN-0163",
+    "topicSerial": 163,
+    "topic": "Position of Parts of Speech",
+    "question": "We could not win but leaned a lot. Which part of speech is the word ‘but’?",
+    "options": [
+      "An adjective",
+      "An adverb",
+      "A verb",
+      "A conjunction"
+    ]
+  },
+  {
+    "id": 2568,
+    "serial": "POSN-0164",
+    "topicSerial": 164,
+    "topic": "Position of Parts of Speech",
+    "question": "I will watch while you sleep. এখানে while শব্দটি -",
+    "options": [
+      "Conjunction",
+      "Adverb",
+      "Preposition",
+      "Interjection"
+    ]
+  },
+  {
+    "id": 2569,
+    "serial": "POSN-0165",
+    "topicSerial": 165,
+    "topic": "Position of Parts of Speech",
+    "question": "Unless you work hard, you will not succeed. Here ‘Unless’ is used as –",
+    "options": [
+      "Conjunction",
+      "Interjection",
+      "Preposition",
+      "None"
+    ]
+  },
+  {
+    "id": 2570,
+    "serial": "POSN-0166",
+    "topicSerial": 166,
+    "topic": "Position of Parts of Speech",
+    "question": "Five years have passed since I met you last.",
+    "options": [
+      "Pronoun",
+      "Preposition",
+      "Conjunction",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2571,
+    "serial": "POSN-0167",
+    "topicSerial": 167,
+    "topic": "Position of Parts of Speech",
+    "question": "He is poor but honest’ In this sentence which is conjunction?",
+    "options": [
+      "poor",
+      "honest",
+      "but",
+      "he"
+    ]
+  },
+  {
+    "id": 2572,
+    "serial": "POSN-0168",
+    "topicSerial": 168,
+    "topic": "Position of Parts of Speech",
+    "question": "He sat behind me, but in front of you. Here ‘But’ is used as –",
+    "options": [
+      "A conjunction",
+      "Interjection",
+      "An adverb",
+      "Verb"
+    ]
+  },
+  {
+    "id": 2573,
+    "serial": "POSN-0169",
+    "topicSerial": 169,
+    "topic": "Position of Parts of Speech",
+    "question": "The book was neither well-written nor interesting.",
+    "options": [
+      "verb",
+      "adjective",
+      "Conjunction",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2574,
+    "serial": "POSN-0170",
+    "topicSerial": 170,
+    "topic": "Position of Parts of Speech",
+    "question": "Identify the underlined parts of speech: What! Can this be true?",
+    "options": [
+      "conjunction",
+      "interjection",
+      "adverb",
+      "preposition"
+    ]
+  },
+  {
+    "id": 2575,
+    "serial": "POSN-0171",
+    "topicSerial": 171,
+    "topic": "Position of Parts of Speech",
+    "question": "Choose the POS category of the bold faced word: Well, I don’t think I will be able to finish today.",
+    "options": [
+      "Preposition",
+      "Interjection",
+      "Adverb",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 2576,
+    "serial": "POSN-0172",
+    "topicSerial": 172,
+    "topic": "Position of Parts of Speech",
+    "question": "I found him guilty. Here ‘guilty’ is -",
+    "options": [
+      "an object",
+      "a complement",
+      "a subject",
+      "a predicate"
+    ]
+  },
+  {
+    "id": 2577,
+    "serial": "POSN-0173",
+    "topicSerial": 173,
+    "topic": "Position of Parts of Speech",
+    "question": "Which underlined word is a noun?",
+    "options": [
+      "That is the last of the butter",
+      "This is the last bus",
+      "He came last in the race",
+      "This lesson will not last long"
+    ]
+  },
+  {
+    "id": 2578,
+    "serial": "POSN-0174",
+    "topicSerial": 174,
+    "topic": "Position of Parts of Speech",
+    "question": "Which underlined word is an adverb?",
+    "options": [
+      "This house is fine",
+      "This shirt suits me fine.",
+      "The bottle has to be fine",
+      "He had to pay a fine"
+    ]
+  },
+  {
+    "id": 2579,
+    "serial": "POSN-0175",
+    "topicSerial": 175,
+    "topic": "Position of Parts of Speech",
+    "question": "Which underlined word is adjective?",
+    "options": [
+      "I have a good home",
+      "He went home",
+      "Have a happy home life",
+      "Is he home yet"
+    ]
+  },
+  {
+    "id": 2580,
+    "serial": "POSN-0176",
+    "topicSerial": 176,
+    "topic": "Position of Parts of Speech",
+    "question": "‘Man’ has been used as a verb in -",
+    "options": [
+      "He shouted at the man",
+      "The captain has to man the ship carefully",
+      "No man is infallible",
+      "He is a worthy man"
+    ]
+  },
+  {
+    "id": 2581,
+    "serial": "POSN-0177",
+    "topicSerial": 177,
+    "topic": "Position of Parts of Speech",
+    "question": "The word ‘oil’ has been used as a verb in -",
+    "options": [
+      "I bought an oil painting",
+      "I need some kerosene oil",
+      "Oil your own machine",
+      "There is no oil in the lamp"
+    ]
+  },
+  {
+    "id": 2582,
+    "serial": "POSN-0178",
+    "topicSerial": 178,
+    "topic": "Position of Parts of Speech",
+    "question": "He became rich overnight. The underlined word is-",
+    "options": [
+      "a noun",
+      "an adjective",
+      "an adverb",
+      "preposition"
+    ]
+  },
+  {
+    "id": 2583,
+    "serial": "POSN-0179",
+    "topicSerial": 179,
+    "topic": "Position of Parts of Speech",
+    "question": "Medha wants to go shopping tomorrow. The word ‘tomorrow’ is:",
+    "options": [
+      "Adverb",
+      "Noun",
+      "Verb",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 2584,
+    "serial": "POSN-0180",
+    "topicSerial": 180,
+    "topic": "Position of Parts of Speech",
+    "question": "She looks very beautiful. Here ‘very’ is-",
+    "options": [
+      "adjective",
+      "verb",
+      "pronoun",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2585,
+    "serial": "POSN-0181",
+    "topicSerial": 181,
+    "topic": "Position of Parts of Speech",
+    "question": "The warning of the authority falls on deaf ears. Here ‘warning’ does the function of.",
+    "options": [
+      "adverb",
+      "adjective",
+      "verb",
+      "noun"
+    ]
+  },
+  {
+    "id": 2586,
+    "serial": "POSN-0182",
+    "topicSerial": 182,
+    "topic": "Position of Parts of Speech",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "He looked angry but did not speak angrily",
+      "He looked angrily but did not speak angrily",
+      "He looked angry but did not speak angry",
+      "He looked angrily but he did not speak angrily"
+    ]
+  },
+  {
+    "id": 2587,
+    "serial": "POSN-0183",
+    "topicSerial": 183,
+    "topic": "Position of Parts of Speech",
+    "question": "The candidate did — and felt —.",
+    "options": [
+      "so bad, badly",
+      "bad, badly",
+      "badly, bad",
+      "worse, worst"
+    ]
+  },
+  {
+    "id": 2588,
+    "serial": "POSN-0184",
+    "topicSerial": 184,
+    "topic": "Position of Parts of Speech",
+    "question": "Jerry was deprived of motherly affection. Here the word ‘motherly’ is—",
+    "options": [
+      "an adverb",
+      "an adjective",
+      "a noun",
+      "none"
+    ]
+  },
+  {
+    "id": 2589,
+    "serial": "POSN-0185",
+    "topicSerial": 185,
+    "topic": "Position of Parts of Speech",
+    "question": "Upoma came here late. Here ‘late’ is -",
+    "options": [
+      "adjective",
+      "adverb",
+      "verb",
+      "noun"
+    ]
+  },
+  {
+    "id": 2590,
+    "serial": "POSN-0186",
+    "topicSerial": 186,
+    "topic": "Position of Parts of Speech",
+    "question": "The children who play near the garden water the saplings. Here ‘water’ is — a/an",
+    "options": [
+      "noun",
+      "adjective",
+      "verb",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2591,
+    "serial": "POSN-0187",
+    "topicSerial": 187,
+    "topic": "Position of Parts of Speech",
+    "question": "In the sentence ‘Shamim looked around but could not spot the man’, the word ‘around’ is:",
+    "options": [
+      "an adjective",
+      "a preposition",
+      "an adverb",
+      "a noun"
+    ]
+  },
+  {
+    "id": 2592,
+    "serial": "POSN-0188",
+    "topicSerial": 188,
+    "topic": "Position of Parts of Speech",
+    "question": "‘To and fro’ is an idiom. Here ‘to’ is used as a/an-",
+    "options": [
+      "adjective",
+      "preposition",
+      "adverb",
+      "infinitive maker"
+    ]
+  },
+  {
+    "id": 2593,
+    "serial": "POSN-0189",
+    "topicSerial": 189,
+    "topic": "Position of Parts of Speech",
+    "question": "‘He came to office late’. Here ‘late’ is–",
+    "options": [
+      "a preposition",
+      "a noun",
+      "an adverb",
+      "an adjective"
+    ]
+  },
+  {
+    "id": 2594,
+    "serial": "POSN-0190",
+    "topicSerial": 190,
+    "topic": "Position of Parts of Speech",
+    "question": "The underlined word ‘after’ in the sentence ‘The guests arrived after we had left for the market’ is -",
+    "options": [
+      "a preposition",
+      "a conjunction",
+      "an adverb",
+      "an adjective"
+    ]
+  },
+  {
+    "id": 2595,
+    "serial": "POSN-0191",
+    "topicSerial": 191,
+    "topic": "Position of Parts of Speech",
+    "question": "She sings well enough. Here ‘enough’ is -",
+    "options": [
+      "a verb",
+      "an adjective",
+      "an adverb",
+      "noun"
+    ]
+  },
+  {
+    "id": 2596,
+    "serial": "POSN-0192",
+    "topicSerial": 192,
+    "topic": "Position of Parts of Speech",
+    "question": "They organized a volunteer corps. Here ‘corps’ is a -",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Pronoun"
+    ]
+  },
+  {
+    "id": 2597,
+    "serial": "POSN-0193",
+    "topicSerial": 193,
+    "topic": "Position of Parts of Speech",
+    "question": "People from all walks of life all ended the meaning. The underlined word is a/an- In the sentence ‘Copying is prohibited in the examination.’ ‘copying’ is a/an –",
+    "options": [
+      "noun",
+      "adjective",
+      "adverb",
+      "verb"
+    ]
+  },
+  {
+    "id": 2598,
+    "serial": "POSN-0194",
+    "topicSerial": 194,
+    "topic": "Position of Parts of Speech",
+    "question": "The flower smells —.",
+    "options": [
+      "sweet",
+      "sweetly",
+      "fragrantly",
+      "pleasant"
+    ]
+  },
+  {
+    "id": 2599,
+    "serial": "POSN-0195",
+    "topicSerial": 195,
+    "topic": "Position of Parts of Speech",
+    "question": "Cycling is certainly healthier than driving.:",
+    "options": [
+      "adjective",
+      "adverb",
+      "interjection",
+      "preposition"
+    ]
+  },
+  {
+    "id": 2600,
+    "serial": "POSN-0196",
+    "topicSerial": 196,
+    "topic": "Position of Parts of Speech",
+    "question": "An elected member can take the decision. The bold faced word is used as a/an-",
+    "options": [
+      "verb",
+      "adverb",
+      "conjunction",
+      "adjective"
+    ]
+  },
+  {
+    "id": 2601,
+    "serial": "POSN-0197",
+    "topicSerial": 197,
+    "topic": "Position of Parts of Speech",
+    "question": "There has been a breakthrough in the treatment of dengue (Gof). Here ‘breakthrough’ is a/an:",
+    "options": [
+      "adjective",
+      "verb",
+      "noun",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2602,
+    "serial": "POSN-0198",
+    "topicSerial": 198,
+    "topic": "Position of Parts of Speech",
+    "question": "We live upstairs. Here ‘upstairs’ is a/an:",
+    "options": [
+      "noun",
+      "pronoun",
+      "adjective",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2603,
+    "serial": "POSN-0199",
+    "topicSerial": 199,
+    "topic": "Position of Parts of Speech",
+    "question": "Their house is opposite the Red Cresecnt Hospital. Here ‘opposite’ is used a/an",
+    "options": [
+      "preposition",
+      "adjective",
+      "noun",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2604,
+    "serial": "POSN-0200",
+    "topicSerial": 200,
+    "topic": "Position of Parts of Speech",
+    "question": "I hardly understand him. The underlined word is",
+    "options": [
+      "a noun",
+      "a verb",
+      "An adjective",
+      "An adverb"
+    ]
+  },
+  {
+    "id": 2605,
+    "serial": "POSN-0201",
+    "topicSerial": 201,
+    "topic": "Position of Parts of Speech",
+    "question": "‘The post must be manned immediately.’ Here the underlined word is",
+    "options": [
+      "a noun",
+      "a verb",
+      "an adverb",
+      "an adjective"
+    ]
+  },
+  {
+    "id": 2606,
+    "serial": "POSN-0202",
+    "topicSerial": 202,
+    "topic": "Position of Parts of Speech",
+    "question": "The child sat mute in the corner of the park. Here, ‘mute’ is a/an-",
+    "options": [
+      "noun",
+      "adjective",
+      "adverb",
+      "verb"
+    ]
+  },
+  {
+    "id": 2607,
+    "serial": "POSN-0203",
+    "topicSerial": 203,
+    "topic": "Position of Parts of Speech",
+    "question": "The flight is leaving shortly. Here ‘shortly’ is:",
+    "options": [
+      "a complement",
+      "an object",
+      "a. subject",
+      "an adverbial"
+    ]
+  },
+  {
+    "id": 2608,
+    "serial": "POSN-0204",
+    "topicSerial": 204,
+    "topic": "Position of Parts of Speech",
+    "question": "His answer was a decided no.",
+    "options": [
+      "adverb",
+      "adjective",
+      "noun",
+      "verb"
+    ]
+  },
+  {
+    "id": 2609,
+    "serial": "POSN-0205",
+    "topicSerial": 205,
+    "topic": "Position of Parts of Speech",
+    "question": "Man’s intellectual has a natural pride in its own aristocracy.",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Pronoun"
+    ]
+  },
+  {
+    "id": 2610,
+    "serial": "POSN-0206",
+    "topicSerial": 206,
+    "topic": "Position of Parts of Speech",
+    "question": "I have a laptop computer. The underlined word is a/an-",
+    "options": [
+      "Noun",
+      "Adverb",
+      "Verb",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 2611,
+    "serial": "POSN-0207",
+    "topicSerial": 207,
+    "topic": "Position of Parts of Speech",
+    "question": "He knows English better than I.",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Verb",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2612,
+    "serial": "POSN-0208",
+    "topicSerial": 208,
+    "topic": "Position of Parts of Speech",
+    "question": "In my opinion, she should have resigned earlier. The underlined word is a/an-",
+    "options": [
+      "Adverb",
+      "Conjunction",
+      "Preposition",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 2613,
+    "serial": "POSN-0209",
+    "topicSerial": 209,
+    "topic": "Position of Parts of Speech",
+    "question": "The aircraft has four emergency exits. Here ‘exits’ is a/an-",
+    "options": [
+      "adverb",
+      "adjective",
+      "verb",
+      "noun"
+    ]
+  },
+  {
+    "id": 2614,
+    "serial": "POSN-0210",
+    "topicSerial": 210,
+    "topic": "Position of Parts of Speech",
+    "question": "The dog was running behind. The underlined word is- The weather was rather worse than I had expected.",
+    "options": [
+      "noun",
+      "adjective",
+      "adverb",
+      "preposition"
+    ]
+  },
+  {
+    "id": 2615,
+    "serial": "POSN-0211",
+    "topicSerial": 211,
+    "topic": "Position of Parts of Speech",
+    "question": "Babu is meritorious. Here the word ‘meritorious’ is-",
+    "options": [
+      "an adjective",
+      "a conjunction",
+      "an adverb",
+      "a pronoun"
+    ]
+  },
+  {
+    "id": 2616,
+    "serial": "POSN-0212",
+    "topicSerial": 212,
+    "topic": "Position of Parts of Speech",
+    "question": "‘The student speaks softly.’ The underlined word is –",
+    "options": [
+      "adjective",
+      "adverb",
+      "verb",
+      "noun"
+    ]
+  },
+  {
+    "id": 2617,
+    "serial": "POSN-0213",
+    "topicSerial": 213,
+    "topic": "Position of Parts of Speech",
+    "question": "I accompanied every student ‘except’ you. What part of speech is it?",
+    "options": [
+      "adjective",
+      "preposition",
+      "conjunction",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2618,
+    "serial": "POSN-0214",
+    "topicSerial": 214,
+    "topic": "Position of Parts of Speech",
+    "question": "‘Let us beautify the room.’ The underlined part is a/an–",
+    "options": [
+      "Noun",
+      "Conjunction",
+      "Adverb",
+      "Verb"
+    ]
+  },
+  {
+    "id": 2619,
+    "serial": "POSN-0215",
+    "topicSerial": 215,
+    "topic": "Position of Parts of Speech",
+    "question": "We go to our university by our university bus. The underlined word is a/an–",
+    "options": [
+      "Verb",
+      "Adverb",
+      "Adjective",
+      "Noun"
+    ]
+  },
+  {
+    "id": 2620,
+    "serial": "POSN-0216",
+    "topicSerial": 216,
+    "topic": "Position of Parts of Speech",
+    "question": "He is not enjoying this activity. Here not is–",
+    "options": [
+      "a verb",
+      "an adverb",
+      "a clause",
+      "an adjective"
+    ]
+  },
+  {
+    "id": 2621,
+    "serial": "POSN-0217",
+    "topicSerial": 217,
+    "topic": "Position of Parts of Speech",
+    "question": "‘Kuakata is a sanctuary of migratory birds.’ Here ‘migratory’ is a:",
+    "options": [
+      "Verb",
+      "Adjective",
+      "Noun",
+      "Adverb"
+    ]
+  },
+  {
+    "id": 2622,
+    "serial": "POSN-0218",
+    "topicSerial": 218,
+    "topic": "Position of Parts of Speech",
+    "question": "May you live long. Here ‘long? is a/an:",
+    "options": [
+      "adjective",
+      "noun",
+      "determiner",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2623,
+    "serial": "POSN-0219",
+    "topicSerial": 219,
+    "topic": "Position of Parts of Speech",
+    "question": "How long will it take to get there? The underlined word is–",
+    "options": [
+      "a conjunction",
+      "an adjective",
+      "an adverb",
+      "a reflexive pronoun"
+    ]
+  },
+  {
+    "id": 2624,
+    "serial": "POSN-0220",
+    "topicSerial": 220,
+    "topic": "Position of Parts of Speech",
+    "question": "‘Please, come again.’ Here ‘please’ is –",
+    "options": [
+      "verb",
+      "Adverb",
+      "conjunction",
+      "pronoun"
+    ]
+  },
+  {
+    "id": 2625,
+    "serial": "POSN-0221",
+    "topicSerial": 221,
+    "topic": "Position of Parts of Speech",
+    "question": "I quite agree with you. The underlined word is I usually study in the library. What parts of speech is the underlined word?",
+    "options": [
+      "verb",
+      "adverb",
+      "adjective",
+      "conjunction"
+    ]
+  },
+  {
+    "id": 2626,
+    "serial": "POSN-0222",
+    "topicSerial": 222,
+    "topic": "Position of Parts of Speech",
+    "question": "Rahim came later than Karim. The underlined! word is",
+    "options": [
+      "an adjective",
+      "a verb",
+      "an adverb",
+      "a preposition"
+    ]
+  },
+  {
+    "id": 2627,
+    "serial": "POSN-0223",
+    "topicSerial": 223,
+    "topic": "Position of Parts of Speech",
+    "question": "It seems to me that I have seen him before.",
+    "options": [
+      "an adverb",
+      "conjunction",
+      "preposition",
+      "adjective"
+    ]
+  },
+  {
+    "id": 2628,
+    "serial": "POSN-0224",
+    "topicSerial": 224,
+    "topic": "Position of Parts of Speech",
+    "question": "'Please do not look back. ' The underlined word is -",
+    "options": [
+      "Pronoun",
+      "Noun",
+      "Adverb",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 2629,
+    "serial": "POSN-0225",
+    "topicSerial": 225,
+    "topic": "Position of Parts of Speech",
+    "question": "My father is an English teacher. Here ‘English’ is-",
+    "options": [
+      "A noun",
+      "An adjective",
+      "An adverb",
+      "A conjunction"
+    ]
+  },
+  {
+    "id": 2630,
+    "serial": "POSN-0226",
+    "topicSerial": 226,
+    "topic": "Position of Parts of Speech",
+    "question": "Identify the pars of speech. Don’t aim too high.",
+    "options": [
+      "noun",
+      "adjective",
+      "verb",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2631,
+    "serial": "POSN-0227",
+    "topicSerial": 227,
+    "topic": "Position of Parts of Speech",
+    "question": "The meeting came to a close. Here the word ‘close’ is:",
+    "options": [
+      "a noun",
+      "an adverb",
+      "an adjective",
+      "a verb"
+    ]
+  },
+  {
+    "id": 2632,
+    "serial": "POSN-0228",
+    "topicSerial": 228,
+    "topic": "Position of Parts of Speech",
+    "question": "He is very generous. Here ‘generous’ is – His treatment was friendly. Here ‘friendly’ is –",
+    "options": [
+      "Adverb",
+      "Verb",
+      "Noun",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 2633,
+    "serial": "POSN-0229",
+    "topicSerial": 229,
+    "topic": "Position of Parts of Speech",
+    "question": "The girl in blue is cooking. Here ‘blue’ is –",
+    "options": [
+      "noun",
+      "adjective",
+      "participle",
+      "both a and b"
+    ]
+  },
+  {
+    "id": 2634,
+    "serial": "POSN-0230",
+    "topicSerial": 230,
+    "topic": "Position of Parts of Speech",
+    "question": "He drives zigzag on the way. Here ‘zigzag’ is -",
+    "options": [
+      "a noun",
+      "an adjective",
+      "a verb",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 2635,
+    "serial": "POSN-0231",
+    "topicSerial": 231,
+    "topic": "Position of Parts of Speech",
+    "question": "I do not have much money to purchase a car. The word ‘much’ is–",
+    "options": [
+      "Adverb",
+      "Noun",
+      "Adjective",
+      "Pronoum"
+    ]
+  },
+  {
+    "id": 2636,
+    "serial": "POSN-0232",
+    "topicSerial": 232,
+    "topic": "Position of Parts of Speech",
+    "question": "Emily has to clean her messy room before she goes out.",
+    "options": [
+      "Adjective",
+      "Verb",
+      "Noun",
+      "Adverb"
+    ]
+  }
+]

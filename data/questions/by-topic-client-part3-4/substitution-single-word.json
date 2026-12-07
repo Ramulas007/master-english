@@ -1,0 +1,5293 @@
+[
+  {
+    "id": 9294,
+    "serial": "SUBST-0001",
+    "topicSerial": 1,
+    "topic": "Substitution/Single Word",
+    "question": "A person who has come to live permanently in a country from his own is called - “ ; a . _—",
+    "options": [
+      "an immigrant",
+      "an emigrant",
+      "a foreigner",
+      "a traveler"
+    ]
+  },
+  {
+    "id": 9295,
+    "serial": "SUBST-0002",
+    "topicSerial": 2,
+    "topic": "Substitution/Single Word",
+    "question": "One who converts hide into Jeather is a/an-",
+    "options": [
+      "tanner",
+      "usurer",
+      "plumber",
+      "janitor"
+    ]
+  },
+  {
+    "id": 9296,
+    "serial": "SUBST-0003",
+    "topicSerial": 3,
+    "topic": "Substitution/Single Word",
+    "question": "One who walks on foot.",
+    "options": [
+      "traveller",
+      "pedestrian",
+      "rider",
+      "omnipotent"
+    ]
+  },
+  {
+    "id": 9297,
+    "serial": "SUBST-0004",
+    "topicSerial": 4,
+    "topic": "Substitution/Single Word",
+    "question": "| One who mends shoes is a-",
+    "options": [
+      "carpenter",
+      "butcher",
+      "cobbler",
+      "potter"
+    ]
+  },
+  {
+    "id": 9298,
+    "serial": "SUBST-0005",
+    "topicSerial": 5,
+    "topic": "Substitution/Single Word",
+    "question": "A person who sells flowers — as",
+    "options": [
+      "flowerist",
+      "florist",
+      "gardener",
+      "hawker"
+    ]
+  },
+  {
+    "id": 9299,
+    "serial": "SUBST-0006",
+    "topicSerial": 6,
+    "topic": "Substitution/Single Word",
+    "question": "= ‘Philogyny ? implies the meaning -",
+    "options": [
+      "One who loves women",
+      "The study of women",
+      "One who hates women",
+      "Theory of feminism"
+    ]
+  },
+  {
+    "id": 9300,
+    "serial": "SUBST-0007",
+    "topicSerial": 7,
+    "topic": "Substitution/Single Word",
+    "question": "He sacrificed his life for the country.",
+    "options": [
+      "interpreter",
+      "worker",
+      "martyr",
+      "patriot"
+    ]
+  },
+  {
+    "id": 9301,
+    "serial": "SUBST-0008",
+    "topicSerial": 8,
+    "topic": "Substitution/Single Word",
+    "question": "One who sacrifices his life for a noble cause —",
+    "options": [
+      "Revolutionary",
+      "Martyr",
+      "Patriot",
+      "Soldier"
+    ]
+  },
+  {
+    "id": 9302,
+    "serial": "SUBST-0009",
+    "topicSerial": 9,
+    "topic": "Substitution/Single Word",
+    "question": "One who is the hater of women is a/an-",
+    "options": [
+      "somnambulist",
+      "imposter",
+      "misogynist",
+      "pilgrim"
+    ]
+  },
+  {
+    "id": 9303,
+    "serial": "SUBST-0010",
+    "topicSerial": 10,
+    "topic": "Substitution/Single Word",
+    "question": "One who studies heavenly bodies is called /",
+    "options": [
+      "Astrologer",
+      "Astronomer",
+      "Palmist",
+      "Vintner"
+    ]
+  },
+  {
+    "id": 9304,
+    "serial": "SUBST-0011",
+    "topicSerial": 11,
+    "topic": "Substitution/Single Word",
+    "question": "A patriot is -",
+    "options": [
+      "who loves his country",
+      "who loves his family",
+      "who loves his comrades",
+      "who loves his children"
+    ]
+  },
+  {
+    "id": 9305,
+    "serial": "SUBST-0012",
+    "topicSerial": 12,
+    "topic": "Substitution/Single Word",
+    "question": "A philanthropist is someone who —",
+    "options": [
+      "is extremely intelligent",
+      "is rich and helps the poor and the needy \"",
+      "studies philology",
+      "understands the secret of life ~"
+    ]
+  },
+  {
+    "id": 9306,
+    "serial": "SUBST-0013",
+    "topicSerial": 13,
+    "topic": "Substitution/Single Word",
+    "question": "Philanthropist means -",
+    "options": [
+      "a person of charity",
+      "a person of wide views",
+      "an expert",
+      "a man of wisdom"
+    ]
+  },
+  {
+    "id": 9307,
+    "serial": "SUBST-0014",
+    "topicSerial": 14,
+    "topic": "Substitution/Single Word",
+    "question": "A person who eats human flesh is a-",
+    "options": [
+      "carnivore",
+      "cobbler",
+      "cannibal —_—‘",
+      "cartographer"
+    ]
+  },
+  {
+    "id": 9308,
+    "serial": "SUBST-0015",
+    "topicSerial": 15,
+    "topic": "Substitution/Single Word",
+    "question": "Misanthropist means--.",
+    "options": [
+      "One who flirts with ladies",
+      "One who believe that God is in everything",
+      "A hater of mankind",
+      "A person of narrow views"
+    ]
+  },
+  {
+    "id": 9309,
+    "serial": "SUBST-0016",
+    "topicSerial": 16,
+    "topic": "Substitution/Single Word",
+    "question": "One who tries to do good to mankind is a —",
+    "options": [
+      "Misogynist",
+      "Misanthropiste",
+      "Cosmopolitan",
+      "Philanthropist"
+    ]
+  },
+  {
+    "id": 9310,
+    "serial": "SUBST-0017",
+    "topicSerial": 17,
+    "topic": "Substitution/Single Word",
+    "question": "One who loves and serves mankind is — ;",
+    "options": [
+      "a philanthropist",
+      "an optimist",
+      "asocialist",
+      "a misanthropist"
+    ]
+  },
+  {
+    "id": 9311,
+    "serial": "SUBST-0018",
+    "topicSerial": 18,
+    "topic": "Substitution/Single Word",
+    "question": "What is the single word for ‘A hater of mankind’?",
+    "options": [
+      "Hatred",
+      "Enemy",
+      "Misanthrope",
+      "None of these"
+    ]
+  },
+  {
+    "id": 9312,
+    "serial": "SUBST-0019",
+    "topicSerial": 19,
+    "topic": "Substitution/Single Word",
+    "question": "One who hates mankind is a/an-",
+    "options": [
+      "misanthrope",
+      "sadist",
+      "philanthropist",
+      "atheist"
+    ]
+  },
+  {
+    "id": 9313,
+    "serial": "SUBST-0020",
+    "topicSerial": 20,
+    "topic": "Substitution/Single Word",
+    "question": "A sadist is-",
+    "options": [
+      "a person sad by nature",
+      "something that makes one sad",
+      "one addicted to drinking",
+      "one who gets pleasure from hurting others"
+    ]
+  },
+  {
+    "id": 9314,
+    "serial": "SUBST-0021",
+    "topicSerial": 21,
+    "topic": "Substitution/Single Word",
+    "question": "Who is a misogynist ? | ;",
+    "options": [
+      "A man who loves women",
+      "A man who hates women",
+      "Aman who lives with women",
+      "A man who kills women"
+    ]
+  },
+  {
+    "id": 9315,
+    "serial": "SUBST-0022",
+    "topicSerial": 22,
+    "topic": "Substitution/Single Word",
+    "question": "A misogynist hates |",
+    "options": [
+      "women",
+      "people",
+      "men",
+      "liars"
+    ]
+  },
+  {
+    "id": 9316,
+    "serial": "SUBST-0023",
+    "topicSerial": 23,
+    "topic": "Substitution/Single Word",
+    "question": "‘A hater of women’ means —",
+    "options": [
+      "Iconoclast",
+      "aviary",
+      "vintner",
+      "misogynist"
+    ]
+  },
+  {
+    "id": 9317,
+    "serial": "SUBST-0024",
+    "topicSerial": 24,
+    "topic": "Substitution/Single Word",
+    "question": "| ‘One who breaks images’ is called —",
+    "options": [
+      "Imposter",
+      "Iconoclast",
+      "Cannibal",
+      "Aviary"
+    ]
+  },
+  {
+    "id": 9318,
+    "serial": "SUBST-0025",
+    "topicSerial": 25,
+    "topic": "Substitution/Single Word",
+    "question": "“A misanthrope” is one ----.",
+    "options": [
+      "flirts with ladies",
+      "who hates women oo",
+      "who disbelieves in God",
+      "who hates mankind"
+    ]
+  },
+  {
+    "id": 9319,
+    "serial": "SUBST-0026",
+    "topicSerial": 26,
+    "topic": "Substitution/Single Word",
+    "question": "A person pretending to be somebody he is not =",
+    "options": [
+      "Magician",
+      "Rogue",
+      "Liar",
+      "Imposter"
+    ]
+  },
+  {
+    "id": 9320,
+    "serial": "SUBST-0027",
+    "topicSerial": 27,
+    "topic": "Substitution/Single Word",
+    "question": "One working in the same place is a — a. \" ;",
+    "options": [
+      "friend",
+      "colleague",
+      "leader",
+      "contemporary ~ “ _ Choose the right word for ‘One who has been before another’"
+    ]
+  },
+  {
+    "id": 9321,
+    "serial": "SUBST-0028",
+    "topicSerial": 28,
+    "topic": "Substitution/Single Word",
+    "question": "yeebey One who deals in eattle is —",
+    "options": [
+      "Drover",
+      "Auctioneer",
+      "Jockey",
+      "Seller"
+    ]
+  },
+  {
+    "id": 9322,
+    "serial": "SUBST-0029",
+    "topicSerial": 29,
+    "topic": "Substitution/Single Word",
+    "question": "j One versed in horsemanship is called -—---. |",
+    "options": [
+      "Horseman",
+      "Rider",
+      "Jockey",
+      "Lancer"
+    ]
+  },
+  {
+    "id": 9323,
+    "serial": "SUBST-0030",
+    "topicSerial": 30,
+    "topic": "Substitution/Single Word",
+    "question": "; One who collects postage stamps- —",
+    "options": [
+      "Lexicographer",
+      "Philatelist",
+      "Vendor",
+      "Stamp collector"
+    ]
+  },
+  {
+    "id": 9324,
+    "serial": "SUBST-0031",
+    "topicSerial": 31,
+    "topic": "Substitution/Single Word",
+    "question": "‘Philatelist? means a -- .",
+    "options": [
+      "person involved in charity",
+      "stamp collector ate",
+      "coin collector",
+      "good story teller"
+    ]
+  },
+  {
+    "id": 9325,
+    "serial": "SUBST-0032",
+    "topicSerial": 32,
+    "topic": "Substitution/Single Word",
+    "question": "A ‘Philatclist’ is one who collects ---",
+    "options": [
+      "pictures",
+      "stamps",
+      "coins",
+      "stones"
+    ]
+  },
+  {
+    "id": 9326,
+    "serial": "SUBST-0033",
+    "topicSerial": 33,
+    "topic": "Substitution/Single Word",
+    "question": "A person who insists on something is —",
+    "options": [
+      "Disciplinarian",
+      "Stickler",
+      "Instantaneous",
+      "Boaster Seen One who draws maps"
+    ]
+  },
+  {
+    "id": 9327,
+    "serial": "SUBST-0034",
+    "topicSerial": 34,
+    "topic": "Substitution/Single Word",
+    "question": "A cobbler is a person —",
+    "options": [
+      "sells shoes",
+      "mends shoes",
+      "imports shoes",
+      "exports shoes"
+    ]
+  },
+  {
+    "id": 9328,
+    "serial": "SUBST-0035",
+    "topicSerial": 35,
+    "topic": "Substitution/Single Word",
+    "question": "He knows and speaks many languages. Choose the appropriate sentence that best matches the above description.",
+    "options": [
+      "He is a interpreter",
+      "He is a polyglot",
+      "He is an infidel",
+      "He is a tycoon"
+    ]
+  },
+  {
+    "id": 9329,
+    "serial": "SUBST-0036",
+    "topicSerial": 36,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘teetotaler’ means --",
+    "options": [
+      "Person who abstains completely from alcoholic liquor",
+      "Person who likes drinking wine",
+      "Person who hates drinking wine",
+      "Person who is heavily drunk"
+    ]
+  },
+  {
+    "id": 9330,
+    "serial": "SUBST-0037",
+    "topicSerial": 37,
+    "topic": "Substitution/Single Word",
+    "question": "The person speaking many languages ——",
+    "options": [
+      "Linguist",
+      "Linguistic",
+      "Polyglot",
+      "Alien"
+    ]
+  },
+  {
+    "id": 9331,
+    "serial": "SUBST-0038",
+    "topicSerial": 38,
+    "topic": "Substitution/Single Word",
+    "question": "A person who knows many languages is called",
+    "options": [
+      "a multi-lingual",
+      "bilingual",
+      "polyglot",
+      "monolingual"
+    ]
+  },
+  {
+    "id": 9332,
+    "serial": "SUBST-0039",
+    "topicSerial": 39,
+    "topic": "Substitution/Single Word",
+    "question": "A person who knows many foreign languages =",
+    "options": [
+      "Linguist",
+      "Grammarian",
+      "Polyglot",
+      "Bilingual"
+    ]
+  },
+  {
+    "id": 9333,
+    "serial": "SUBST-0040",
+    "topicSerial": 40,
+    "topic": "Substitution/Single Word",
+    "question": "A person who is skilled in foreign languages-",
+    "options": [
+      "Rhetorician",
+      "Linguist",
+      "Linguistic",
+      "Prosodist"
+    ]
+  },
+  {
+    "id": 9334,
+    "serial": "SUBST-0041",
+    "topicSerial": 41,
+    "topic": "Substitution/Single Word",
+    "question": "A person who writes plays is called a—",
+    "options": [
+      "play-write",
+      "playwright",
+      "play writer",
+      "player"
+    ]
+  },
+  {
+    "id": 9335,
+    "serial": "SUBST-0042",
+    "topicSerial": 42,
+    "topic": "Substitution/Single Word",
+    "question": "One who compiles dictionary",
+    "options": [
+      "Calligrapher",
+      "Editor",
+      "Compiler",
+      "Lexicographer"
+    ]
+  },
+  {
+    "id": 9336,
+    "serial": "SUBST-0043",
+    "topicSerial": 43,
+    "topic": "Substitution/Single Word",
+    "question": "A lexicographer is a person who writes-",
+    "options": [
+      "Novels",
+      "Dictionaries",
+      "Graphs",
+      "Medical books"
+    ]
+  },
+  {
+    "id": 9337,
+    "serial": "SUBST-0044",
+    "topicSerial": 44,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘lexicography’ relates --------------—--_—",
+    "options": [
+      "Geography",
+      "Psychology",
+      "Dictionary",
+      "Biology"
+    ]
+  },
+  {
+    "id": 9338,
+    "serial": "SUBST-0045",
+    "topicSerial": 45,
+    "topic": "Substitution/Single Word",
+    "question": "A person who writes dictionary is a—",
+    "options": [
+      "Lexicographer",
+      "Linguist",
+      "Dictator",
+      "Dictionary writer"
+    ]
+  },
+  {
+    "id": 9339,
+    "serial": "SUBST-0046",
+    "topicSerial": 46,
+    "topic": "Substitution/Single Word",
+    "question": "A strict vegetarian",
+    "options": [
+      "rarely eats animal products",
+      "sometimes eats eggs",
+      "never eats any animal products",
+      "never eats protein - ™~"
+    ]
+  },
+  {
+    "id": 9340,
+    "serial": "SUBST-0047",
+    "topicSerial": 47,
+    "topic": "Substitution/Single Word",
+    "question": "A geologist studies -",
+    "options": [
+      "insects",
+      "plant life",
+      "the earth",
+      "community and family life"
+    ]
+  },
+  {
+    "id": 9341,
+    "serial": "SUBST-0048",
+    "topicSerial": 48,
+    "topic": "Substitution/Single Word",
+    "question": "A person who helps you break the law-",
+    "options": [
+      "Spy",
+      "Collaborator",
+      "Ally",
+      "Accomplice"
+    ]
+  },
+  {
+    "id": 9342,
+    "serial": "SUBST-0049",
+    "topicSerial": 49,
+    "topic": "Substitution/Single Word",
+    "question": "sib He was very fond of his wife, so his friends called him- satan,",
+    "options": [
+      "hen-pecked",
+      "unmanly",
+      "effeminate",
+      "social"
+    ]
+  },
+  {
+    "id": 9343,
+    "serial": "SUBST-0050",
+    "topicSerial": 50,
+    "topic": "Substitution/Single Word",
+    "question": ": A person who speaks for others .",
+    "options": [
+      "Representative",
+      "Spokesman",
+      "Alien",
+      "Supporter"
+    ]
+  },
+  {
+    "id": 9344,
+    "serial": "SUBST-0051",
+    "topicSerial": 51,
+    "topic": "Substitution/Single Word",
+    "question": "The thief was apprehended, but his accomplice had disappeared.",
+    "options": [
+      "people who saw him",
+      "guns and knives",
+      "person who helped him",
+      "family members"
+    ]
+  },
+  {
+    "id": 9345,
+    "serial": "SUBST-0052",
+    "topicSerial": 52,
+    "topic": "Substitution/Single Word",
+    "question": "One who believes that all things and events in life are predetermined=",
+    "options": [
+      "Egoist",
+      "Puritan",
+      "Tyrant",
+      "Fatalist"
+    ]
+  },
+  {
+    "id": 9346,
+    "serial": "SUBST-0053",
+    "topicSerial": 53,
+    "topic": "Substitution/Single Word",
+    "question": "One who pretends illness to escape duty,",
+    "options": [
+      "Truant",
+      "Malingerer",
+      "Hypocrite",
+      "Concubine"
+    ]
+  },
+  {
+    "id": 9347,
+    "serial": "SUBST-0054",
+    "topicSerial": 54,
+    "topic": "Substitution/Single Word",
+    "question": "One whose attitude is: ‘eat, drink, and be merry’",
+    "options": [
+      "Epicurean",
+      "Cynic",
+      "Materialistic",
+      "Stoic"
+    ]
+  },
+  {
+    "id": 9348,
+    "serial": "SUBST-0055",
+    "topicSerial": 55,
+    "topic": "Substitution/Single Word",
+    "question": "One who rarely speaks the truth",
+    "options": [
+      "Scoundrel",
+      "Liar",
+      "Crook",
+      "Hypocrite"
+    ]
+  },
+  {
+    "id": 9349,
+    "serial": "SUBST-0056",
+    "topicSerial": 56,
+    "topic": "Substitution/Single Word",
+    "question": "Person who is indifferent to both pleasure and",
+    "options": [
+      "Saint",
+      "Ascetic",
+      "Stoic",
+      "Hermit"
+    ]
+  },
+  {
+    "id": 9350,
+    "serial": "SUBST-0057",
+    "topicSerial": 57,
+    "topic": "Substitution/Single Word",
+    "question": "Talking disrespectfully of sacred things is called",
+    "options": [
+      "blasphemy",
+      "herey",
+      "atheism",
+      "apostasy - ™~ (F) ect Berceett after fare wee) :"
+    ]
+  },
+  {
+    "id": 9351,
+    "serial": "SUBST-0058",
+    "topicSerial": 58,
+    "topic": "Substitution/Single Word",
+    "question": "] Monotheism means-- :",
+    "options": [
+      "monolithic",
+      "belief in a single god /",
+      "belief in a giant like god",
+      "belief in a single headed god"
+    ]
+  },
+  {
+    "id": 9352,
+    "serial": "SUBST-0059",
+    "topicSerial": 59,
+    "topic": "Substitution/Single Word",
+    "question": "steer | A person who treats mental illness is called —",
+    "options": [
+      "a psychiatrist",
+      "a psychologist",
+      "a therapist",
+      "a psychoanalyst"
+    ]
+  },
+  {
+    "id": 9353,
+    "serial": "SUBST-0060",
+    "topicSerial": 60,
+    "topic": "Substitution/Single Word",
+    "question": "i a One who studies and treats the diseases of the eye is (arerr (Law)",
+    "options": [
+      "an orthodontist",
+      "a radiologist",
+      "a neurologist",
+      "an ophthalmologist"
+    ]
+  },
+  {
+    "id": 9354,
+    "serial": "SUBST-0061",
+    "topicSerial": 61,
+    "topic": "Substitution/Single Word",
+    "question": "i y A doctor who studies and treats the medical condition of women is = in j",
+    "options": [
+      "a gynaecologist",
+      "a neurologist",
+      "an oncologist",
+      "an orthopaedic surgeon"
+    ]
+  },
+  {
+    "id": 9355,
+    "serial": "SUBST-0062",
+    "topicSerial": 62,
+    "topic": "Substitution/Single Word",
+    "question": "| - One who is a specialist in heart and its diseases is called - Z .",
+    "options": [
+      "a pharmacologist",
+      "a neurologist",
+      "a cardiologist",
+      "an ophthalmologist"
+    ]
+  },
+  {
+    "id": 9356,
+    "serial": "SUBST-0063",
+    "topicSerial": 63,
+    "topic": "Substitution/Single Word",
+    "question": "A cardiologist treats patients with —— problems.",
+    "options": [
+      "heart",
+      "kidney",
+      "urine",
+      "stomach"
+    ]
+  },
+  {
+    "id": 9357,
+    "serial": "SUBST-0064",
+    "topicSerial": 64,
+    "topic": "Substitution/Single Word",
+    "question": "A specialist in eye diseases is called a/an—",
+    "options": [
+      "Optician",
+      "Neurologist",
+      "Cardiologist",
+      "Ophthalmologist"
+    ]
+  },
+  {
+    "id": 9358,
+    "serial": "SUBST-0065",
+    "topicSerial": 65,
+    "topic": "Substitution/Single Word",
+    "question": "A doctor who studies and treats disease of the nerve is-",
+    "options": [
+      "a paediatrician",
+      "an oncologist",
+      "a nephrologists",
+      "a neurologist"
+    ]
+  },
+  {
+    "id": 9359,
+    "serial": "SUBST-0066",
+    "topicSerial": 66,
+    "topic": "Substitution/Single Word",
+    "question": "Substitution for a neurologist will be - |",
+    "options": [
+      "heart specialist",
+      "bone specialist",
+      "nerve specialist",
+      "cye specialist"
+    ]
+  },
+  {
+    "id": 9360,
+    "serial": "SUBST-0067",
+    "topicSerial": 67,
+    "topic": "Substitution/Single Word",
+    "question": "Which one means ‘unlimited power’?",
+    "options": [
+      "omnipresent",
+      "Omniscient",
+      "Omnipotent",
+      "Omnibus"
+    ]
+  },
+  {
+    "id": 9361,
+    "serial": "SUBST-0068",
+    "topicSerial": 68,
+    "topic": "Substitution/Single Word",
+    "question": "i ‘Omniscient’ is —",
+    "options": [
+      "one who knows everything",
+      "one who has total power",
+      "one who is present everywhere",
+      "one who eats all types of food"
+    ]
+  },
+  {
+    "id": 9362,
+    "serial": "SUBST-0069",
+    "topicSerial": 69,
+    "topic": "Substitution/Single Word",
+    "question": "One who eats everything is called —",
+    "options": [
+      "Omniscient",
+      "omnipresent",
+      "Omnipotent",
+      "Omnivorous , Graminivorous animals | Animals living on grass"
+    ]
+  },
+  {
+    "id": 9363,
+    "serial": "SUBST-0070",
+    "topicSerial": 70,
+    "topic": "Substitution/Single Word",
+    "question": "i The word 'omnivorous' means: '",
+    "options": [
+      "eating all types of food",
+      "eating only fruits",
+      "eating only meat",
+      "eating grass and plants"
+    ]
+  },
+  {
+    "id": 9364,
+    "serial": "SUBST-0071",
+    "topicSerial": 71,
+    "topic": "Substitution/Single Word",
+    "question": "| Animals that can live on land and water are",
+    "options": [
+      "insectivorous",
+      "dinosaurs",
+      "amphibians",
+      "reptiles"
+    ]
+  },
+  {
+    "id": 9365,
+    "serial": "SUBST-0072",
+    "topicSerial": 72,
+    "topic": "Substitution/Single Word",
+    "question": "A vegetarian animal is called —_. C :",
+    "options": [
+      "aherbivore",
+      "acarnivore",
+      "a vegetarian",
+      "omnivore"
+    ]
+  },
+  {
+    "id": 9366,
+    "serial": "SUBST-0073",
+    "topicSerial": 73,
+    "topic": "Substitution/Single Word",
+    "question": "| Animal that eats flesh of other animals | Animals who eat flesh of another animal iat : i. . .",
+    "options": [
+      "carnivorous",
+      "benevolent",
+      "insectivorous",
+      "omnivorous —™"
+    ]
+  },
+  {
+    "id": 9367,
+    "serial": "SUBST-0074",
+    "topicSerial": 74,
+    "topic": "Substitution/Single Word",
+    "question": "Person who eats haman flesh and animals that eats its own kind is called Animals living on human flesh is called -—-",
+    "options": [
+      "cannibal",
+      "flesh cater",
+      "meat cater",
+      "non vegetarian wees Biography (Safi,"
+    ]
+  },
+  {
+    "id": 9368,
+    "serial": "SUBST-0075",
+    "topicSerial": 75,
+    "topic": "Substitution/Single Word",
+    "question": "o oak d A person who writes about his own life writes-- :",
+    "options": [
+      "a diary",
+      "a biography",
+      "achronicle",
+      "an autobiography"
+    ]
+  },
+  {
+    "id": 9369,
+    "serial": "SUBST-0076",
+    "topicSerial": 76,
+    "topic": "Substitution/Single Word",
+    "question": "The history of a man written by others -",
+    "options": [
+      "Biography",
+      "History",
+      "Manuscript",
+      "Autobiography"
+    ]
+  },
+  {
+    "id": 9370,
+    "serial": "SUBST-0077",
+    "topicSerial": 77,
+    "topic": "Substitution/Single Word",
+    "question": "List of the business or subjects to be considered at a Meeting —",
+    "options": [
+      "Schedule",
+      "Timetable",
+      "Agenda",
+      "Plan"
+    ]
+  },
+  {
+    "id": 9371,
+    "serial": "SUBST-0078",
+    "topicSerial": 78,
+    "topic": "Substitution/Single Word",
+    "question": "via, An inscription on a tomb or a monument is — Words inscribed on a tomb is an —",
+    "options": [
+      "epitome",
+      "epithet",
+      "epitaph",
+      "episode"
+    ]
+  },
+  {
+    "id": 9372,
+    "serial": "SUBST-0079",
+    "topicSerial": 79,
+    "topic": "Substitution/Single Word",
+    "question": "A speech full of too many words is-",
+    "options": [
+      "An unimportant speech",
+      "A big speech Biot",
+      "Maiden speech",
+      "A verbose speech"
+    ]
+  },
+  {
+    "id": 9373,
+    "serial": "SUBST-0080",
+    "topicSerial": 80,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘bibliography’ is concerned wilh",
+    "options": [
+      "book",
+      "biography",
+      "internet",
+      "biology"
+    ]
+  },
+  {
+    "id": 9374,
+    "serial": "SUBST-0081",
+    "topicSerial": 81,
+    "topic": "Substitution/Single Word",
+    "question": "When some thing is in the agenda it is ----",
+    "options": [
+      "an additional item",
+      "a cause of agitation",
+      "in the list of things to be done",
+      "included as an oversight"
+    ]
+  },
+  {
+    "id": 9375,
+    "serial": "SUBST-0082",
+    "topicSerial": 82,
+    "topic": "Substitution/Single Word",
+    "question": "Bibliography means —",
+    "options": [
+      "History of book",
+      "Book on biology",
+      "Worshipper of books",
+      "Collection/List of books"
+    ]
+  },
+  {
+    "id": 9376,
+    "serial": "SUBST-0083",
+    "topicSerial": 83,
+    "topic": "Substitution/Single Word",
+    "question": "Select the right word for ‘A speech made without previous preparation’",
+    "options": [
+      "Extempore speech",
+      "Memorised speech (C)",
+      "Instant speech",
+      "Composed speech"
+    ]
+  },
+  {
+    "id": 9377,
+    "serial": "SUBST-0084",
+    "topicSerial": 84,
+    "topic": "Substitution/Single Word",
+    "question": "A ledger is —",
+    "options": [
+      "book",
+      "book of accounts showing debits and credits",
+      "book of accounts",
+      "book only for business"
+    ]
+  },
+  {
+    "id": 9378,
+    "serial": "SUBST-0085",
+    "topicSerial": 85,
+    "topic": "Substitution/Single Word",
+    "question": "A book containing information on all subjects -",
+    "options": [
+      "Dictionary",
+      "Appendix",
+      "Informatics",
+      "Encyclopaedia Infanticide FORT"
+    ]
+  },
+  {
+    "id": 9379,
+    "serial": "SUBST-0086",
+    "topicSerial": 86,
+    "topic": "Substitution/Single Word",
+    "question": "The murder of the king is called a",
+    "options": [
+      "homicide",
+      "matricide",
+      "patricide",
+      "regicide"
+    ]
+  },
+  {
+    "id": 9380,
+    "serial": "SUBST-0087",
+    "topicSerial": 87,
+    "topic": "Substitution/Single Word",
+    "question": "Systematic killing of a racial or cultural group = Elimination of racial group by killing-",
+    "options": [
+      "Regicide",
+      "Patricide",
+      "Genocide",
+      "Homicide"
+    ]
+  },
+  {
+    "id": 9381,
+    "serial": "SUBST-0088",
+    "topicSerial": 88,
+    "topic": "Substitution/Single Word",
+    "question": "What does ‘regicide’ mean?",
+    "options": [
+      "killing someone of a royal family",
+      "the act of killing of a king or queen",
+      "destroying a kingdom",
+      "mass killing"
+    ]
+  },
+  {
+    "id": 9382,
+    "serial": "SUBST-0089",
+    "topicSerial": 89,
+    "topic": "Substitution/Single Word",
+    "question": "Murder or murderer of one’s brother - —",
+    "options": [
+      "Homicide",
+      "Parricide",
+      "Matricide",
+      "Fratricide a) king b) father child d) man A"
+    ]
+  },
+  {
+    "id": 9383,
+    "serial": "SUBST-0090",
+    "topicSerial": 90,
+    "topic": "Substitution/Single Word",
+    "question": "! Aru ‘Homicide’ means —",
+    "options": [
+      "the killing of one person by another",
+      "a person, an animal or a thing that kill,” pete",
+      "the crime of killing of a king or a queen",
+      "the killing of a baby"
+    ]
+  },
+  {
+    "id": 9384,
+    "serial": "SUBST-0091",
+    "topicSerial": 91,
+    "topic": "Substitution/Single Word",
+    "question": "| Single word for ‘the man who is not married’ is- j",
+    "options": [
+      "spinster",
+      "virgin",
+      "bachelor",
+      "non-married"
+    ]
+  },
+  {
+    "id": 9385,
+    "serial": "SUBST-0092",
+    "topicSerial": 92,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘Monogamy’ relates to - Moga",
+    "options": [
+      "marriage",
+      "divorce",
+      "dower",
+      "maintenance"
+    ]
+  },
+  {
+    "id": 9386,
+    "serial": "SUBST-0093",
+    "topicSerial": 93,
+    "topic": "Substitution/Single Word",
+    "question": "| The appropriate meaning of the word ‘polygamy’ is --- |",
+    "options": [
+      "the crime of marrying somebody when you are still married to somebody",
+      "the custom of being married to only one person at a particular time",
+      "custom of having more than one husband at the same time",
+      "custom of having more than one wife at the same time"
+    ]
+  },
+  {
+    "id": 9387,
+    "serial": "SUBST-0094",
+    "topicSerial": 94,
+    "topic": "Substitution/Single Word",
+    "question": "The practice of keeping one wife or hushand is called: ‘",
+    "options": [
+      "Monogamy",
+      "Polygamy",
+      "Polyandry",
+      "Paramour"
+    ]
+  },
+  {
+    "id": 9388,
+    "serial": "SUBST-0095",
+    "topicSerial": 95,
+    "topic": "Substitution/Single Word",
+    "question": "An unmarried woman is called -",
+    "options": [
+      "seamstress",
+      "bachelor",
+      "nurse",
+      "spinster"
+    ]
+  },
+  {
+    "id": 9389,
+    "serial": "SUBST-0096",
+    "topicSerial": 96,
+    "topic": "Substitution/Single Word",
+    "question": "A man who has not remarried after his wife’s death is called-",
+    "options": [
+      "Widow",
+      "Wifeless",
+      "Divorced",
+      "Widower"
+    ]
+  },
+  {
+    "id": 9390,
+    "serial": "SUBST-0097",
+    "topicSerial": 97,
+    "topic": "Substitution/Single Word",
+    "question": "A place for keeping bees is —",
+    "options": [
+      "Apiary",
+      "Nest",
+      "Den",
+      "Acric"
+    ]
+  },
+  {
+    "id": 9391,
+    "serial": "SUBST-0098",
+    "topicSerial": 98,
+    "topic": "Substitution/Single Word",
+    "question": "A place for keeping dogs is known as-",
+    "options": [
+      "Hutch",
+      "Kennel",
+      "Sty",
+      "Stable"
+    ]
+  },
+  {
+    "id": 9392,
+    "serial": "SUBST-0099",
+    "topicSerial": 99,
+    "topic": "Substitution/Single Word",
+    "question": "in A place for keeping aero planes is called it",
+    "options": [
+      "hangar",
+      "terminal",
+      "harbour",
+      "stable"
+    ]
+  },
+  {
+    "id": 9393,
+    "serial": "SUBST-0100",
+    "topicSerial": 100,
+    "topic": "Substitution/Single Word",
+    "question": "A place for keeping rabbits is — |",
+    "options": [
+      "Hutch",
+      "Stable",
+      "Sty",
+      "Kennel"
+    ]
+  },
+  {
+    "id": 9394,
+    "serial": "SUBST-0101",
+    "topicSerial": 101,
+    "topic": "Substitution/Single Word",
+    "question": "A place to keep grains —",
+    "options": [
+      "Store room",
+      "Storage",
+      "Granary",
+      "Pantry"
+    ]
+  },
+  {
+    "id": 9395,
+    "serial": "SUBST-0102",
+    "topicSerial": 102,
+    "topic": "Substitution/Single Word",
+    "question": "a The lying place of the wild beasts is called —",
+    "options": [
+      "Igloo",
+      "burrow",
+      "aviary",
+      "den"
+    ]
+  },
+  {
+    "id": 9396,
+    "serial": "SUBST-0103",
+    "topicSerial": 103,
+    "topic": "Substitution/Single Word",
+    "question": "AIRPLANE : HANGAR ::",
+    "options": [
+      "ship: channel) jet : run way",
+      "helicopter :pad",
+      "automobile : garage",
+      "a remedy/cure for all diseases, a universal medicine"
+    ]
+  },
+  {
+    "id": 9397,
+    "serial": "SUBST-0104",
+    "topicSerial": 104,
+    "topic": "Substitution/Single Word",
+    "question": "ss os Something beyond scientific explanation is called- ag :",
+    "options": [
+      "international",
+      "traditional",
+      "ceremonial",
+      "supernatural"
+    ]
+  },
+  {
+    "id": 9398,
+    "serial": "SUBST-0105",
+    "topicSerial": 105,
+    "topic": "Substitution/Single Word",
+    "question": "i An office or post with no work but high pay-",
+    "options": [
+      "Honorary",
+      "Sinecure",
+      "Gratis",
+      "Ex-officio"
+    ]
+  },
+  {
+    "id": 9399,
+    "serial": "SUBST-0106",
+    "topicSerial": 106,
+    "topic": "Substitution/Single Word",
+    "question": "Work for which no regular salary is paid -",
+    "options": [
+      "Honorable",
+      "Honorary",
+      "Temporary",
+      "Ad-hoc"
+    ]
+  },
+  {
+    "id": 9400,
+    "serial": "SUBST-0107",
+    "topicSerial": 107,
+    "topic": "Substitution/Single Word",
+    "question": "Which of the words means ‘a cure for all diseases’",
+    "options": [
+      "Exorcism",
+      "Incantation",
+      "Panacea",
+      "antibiotic"
+    ]
+  },
+  {
+    "id": 9401,
+    "serial": "SUBST-0108",
+    "topicSerial": 108,
+    "topic": "Substitution/Single Word",
+    "question": "| Incapable of being elected ----",
+    "options": [
+      "worthlers",
+      "defaulter",
+      "rejected",
+      "punishment"
+    ]
+  },
+  {
+    "id": 9402,
+    "serial": "SUBST-0109",
+    "topicSerial": 109,
+    "topic": "Substitution/Single Word",
+    "question": "Decision that cannot be taken back- , :",
+    "options": [
+      "irrevocable",
+      "rigid",
+      "order",
+      "brief"
+    ]
+  },
+  {
+    "id": 9403,
+    "serial": "SUBST-0110",
+    "topicSerial": 110,
+    "topic": "Substitution/Single Word",
+    "question": "& a That cannot be corrected or improved --- —_ re!",
+    "options": [
+      "incredible",
+      "inevitable",
+      "incorrigible",
+      "inauspicious"
+    ]
+  },
+  {
+    "id": 9404,
+    "serial": "SUBST-0111",
+    "topicSerial": 111,
+    "topic": "Substitution/Single Word",
+    "question": "‘=~ A sound which cannot be heard —— oo",
+    "options": [
+      "Audible",
+      "Inaudible",
+      "Obsolete",
+      "Whisper"
+    ]
+  },
+  {
+    "id": 9405,
+    "serial": "SUBST-0112",
+    "topicSerial": 112,
+    "topic": "Substitution/Single Word",
+    "question": "ay Indicate the word that expresses ‘cannot be resisted’?",
+    "options": [
+      "Incredible",
+      "Invisible",
+      "Inaudible",
+      "Irresistible"
+    ]
+  },
+  {
+    "id": 9406,
+    "serial": "SUBST-0113",
+    "topicSerial": 113,
+    "topic": "Substitution/Single Word",
+    "question": "; Incapable of being seen through=",
+    "options": [
+      "Ductile",
+      "Opaque",
+      "Obsoleted",
+      "Potable"
+    ]
+  },
+  {
+    "id": 9407,
+    "serial": "SUBST-0114",
+    "topicSerial": 114,
+    "topic": "Substitution/Single Word",
+    "question": "Brittle is a substance -- i :",
+    "options": [
+      "which is very bright",
+      "which can be easily broken : : ‘",
+      "which cannot be easily broken",
+      "which is used for making bars"
+    ]
+  },
+  {
+    "id": 9408,
+    "serial": "SUBST-0115",
+    "topicSerial": 115,
+    "topic": "Substitution/Single Word",
+    "question": "vs The hand writing that you cannot read is-.",
+    "options": [
+      "messy",
+      "dark illegible",
+      "spotted",
+      "difficult"
+    ]
+  },
+  {
+    "id": 9409,
+    "serial": "SUBST-0116",
+    "topicSerial": 116,
+    "topic": "Substitution/Single Word",
+    "question": "| The word ‘inaudible’ means- _ a",
+    "options": [
+      "That cannot be talked about",
+      "That cannot be seen",
+      "That cannot be heard",
+      "That cannot be left"
+    ]
+  },
+  {
+    "id": 9410,
+    "serial": "SUBST-0117",
+    "topicSerial": 117,
+    "topic": "Substitution/Single Word",
+    "question": "What is the meaning of the word ‘etymology’?",
+    "options": [
+      "the study of the relationship between ecology and words",
+      "the study of the origin of the words",
+      "the study of the relationship between biology and words",
+      "the study of the psychological meaning of words"
+    ]
+  },
+  {
+    "id": 9411,
+    "serial": "SUBST-0118",
+    "topicSerial": 118,
+    "topic": "Substitution/Single Word",
+    "question": "Anatomy is the branch of science which deals with- (Standard",
+    "options": [
+      "structure of animal and plants",
+      "functioning of body organs if I\"",
+      "animal behaviour",
+      "cells and tissues"
+    ]
+  },
+  {
+    "id": 9412,
+    "serial": "SUBST-0119",
+    "topicSerial": 119,
+    "topic": "Substitution/Single Word",
+    "question": "wit Philology is the-",
+    "options": [
+      "study of bones",
+      "study of muscles",
+      "study of languages",
+      "study of architecture"
+    ]
+  },
+  {
+    "id": 9413,
+    "serial": "SUBST-0120",
+    "topicSerial": 120,
+    "topic": "Substitution/Single Word",
+    "question": "A myth (fr-cotattte at aft A) is-",
+    "options": [
+      "an adventurous story",
+      "a mysterious story",
+      "a detective story",
+      "a legend"
+    ]
+  },
+  {
+    "id": 9414,
+    "serial": "SUBST-0121",
+    "topicSerial": 121,
+    "topic": "Substitution/Single Word",
+    "question": "Mythology is the study of various beliefs about ---- \"",
+    "options": [
+      "monsters and fairies",
+      "kings and queens",
+      "gods and goddesses",
+      "knights and acquires"
+    ]
+  },
+  {
+    "id": 9415,
+    "serial": "SUBST-0122",
+    "topicSerial": 122,
+    "topic": "Substitution/Single Word",
+    "question": "a Cosmology deals with :",
+    "options": [
+      "Creation of the universe",
+      "Origin of life ‘a",
+      "Cell formation",
+      "Origin of plants"
+    ]
+  },
+  {
+    "id": 9416,
+    "serial": "SUBST-0123",
+    "topicSerial": 123,
+    "topic": "Substitution/Single Word",
+    "question": "ae The word ‘Anthropology’ is related to— a",
+    "options": [
+      "the study of diseases",
+      "the study of evolution",
+      "the study of minerals",
+      "the study of mankind"
+    ]
+  },
+  {
+    "id": 9417,
+    "serial": "SUBST-0124",
+    "topicSerial": 124,
+    "topic": "Substitution/Single Word",
+    "question": "The study of mankind Poste re SPES ofiea,",
+    "options": [
+      "Elocution",
+      "Physiology",
+      "Anatomy",
+      "Anthropology"
+    ]
+  },
+  {
+    "id": 9418,
+    "serial": "SUBST-0125",
+    "topicSerial": 125,
+    "topic": "Substitution/Single Word",
+    "question": "z ’ ‘Oncology’ relates to -",
+    "options": [
+      "law",
+      "medicine",
+      "ecology",
+      "environment"
+    ]
+  },
+  {
+    "id": 9419,
+    "serial": "SUBST-0126",
+    "topicSerial": 126,
+    "topic": "Substitution/Single Word",
+    "question": "Oncology means a doctor who treats-",
+    "options": [
+      "kidney diseases",
+      "stomach diseases",
+      "cancer",
+      "brain diseases"
+    ]
+  },
+  {
+    "id": 9420,
+    "serial": "SUBST-0127",
+    "topicSerial": 127,
+    "topic": "Substitution/Single Word",
+    "question": "The study of ancient societies —",
+    "options": [
+      "Anthropology",
+      "Archaeology",
+      "History",
+      "Ethnology"
+    ]
+  },
+  {
+    "id": 9421,
+    "serial": "SUBST-0128",
+    "topicSerial": 128,
+    "topic": "Substitution/Single Word",
+    "question": "| Ornithology is the study of - |",
+    "options": [
+      "bones",
+      "birds",
+      "smells",
+      "ecology"
+    ]
+  },
+  {
+    "id": 9422,
+    "serial": "SUBST-0129",
+    "topicSerial": 129,
+    "topic": "Substitution/Single Word",
+    "question": "| ‘Entomology’ is a study of - Entomology is the science that studies ---- | Entomology deals with ----",
+    "options": [
+      "the universe",
+      "insects",
+      "magnetism",
+      "wireless telegraphy"
+    ]
+  },
+  {
+    "id": 9423,
+    "serial": "SUBST-0130",
+    "topicSerial": 130,
+    "topic": "Substitution/Single Word",
+    "question": "The science of heredity is-",
+    "options": [
+      "Pathology",
+      "Genetics",
+      "Haematogy",
+      "Orthopaedics"
+    ]
+  },
+  {
+    "id": 9424,
+    "serial": "SUBST-0131",
+    "topicSerial": 131,
+    "topic": "Substitution/Single Word",
+    "question": "The study of religion is- (Sts “freon",
+    "options": [
+      "Phonology",
+      "Etymology",
+      "Theology",
+      "Morphology"
+    ]
+  },
+  {
+    "id": 9425,
+    "serial": "SUBST-0132",
+    "topicSerial": 132,
+    "topic": "Substitution/Single Word",
+    "question": "---—- is the science of the origin and history of words.",
+    "options": [
+      "Etymology",
+      "Phonetics",
+      "Rhetoric",
+      "Prosody"
+    ]
+  },
+  {
+    "id": 9426,
+    "serial": "SUBST-0133",
+    "topicSerial": 133,
+    "topic": "Substitution/Single Word",
+    "question": "Give one word for science of the structure of animal bodies.",
+    "options": [
+      "Biology",
+      "Psychology",
+      "Physiology",
+      "Anatomy"
+    ]
+  },
+  {
+    "id": 9427,
+    "serial": "SUBST-0134",
+    "topicSerial": 134,
+    "topic": "Substitution/Single Word",
+    "question": "‘Paediatric/Pediatric ’ related to the treatment of- (C) (E) srafire meh Frere-otr, MITE erat sfteretta Sanrts-se, after",
+    "options": [
+      "Adults",
+      "Children",
+      "Women",
+      "Old people"
+    ]
+  },
+  {
+    "id": 9428,
+    "serial": "SUBST-0135",
+    "topicSerial": 135,
+    "topic": "Substitution/Single Word",
+    "question": "Study of weather is called ----",
+    "options": [
+      "hydrology",
+      "ecology",
+      "petrology",
+      "meteorology"
+    ]
+  },
+  {
+    "id": 9429,
+    "serial": "SUBST-0136",
+    "topicSerial": 136,
+    "topic": "Substitution/Single Word",
+    "question": "The science of judging a person’s character, capabilities etc. from an examination of the shape of his scull.",
+    "options": [
+      "Anthropology",
+      "Physiology",
+      "Phrenology",
+      "Morphology"
+    ]
+  },
+  {
+    "id": 9430,
+    "serial": "SUBST-0137",
+    "topicSerial": 137,
+    "topic": "Substitution/Single Word",
+    "question": "‘Meteorology’ is the science of --",
+    "options": [
+      "Weather",
+      "Meteors(t=t)",
+      "Metals",
+      "Earthquakes (=f)"
+    ]
+  },
+  {
+    "id": 9431,
+    "serial": "SUBST-0138",
+    "topicSerial": 138,
+    "topic": "Substitution/Single Word",
+    "question": "Science dealing with the behaviour of bodies in motion is called—",
+    "options": [
+      "Statics",
+      "Semantics",
+      "Kinetics",
+      "Mnemonics"
+    ]
+  },
+  {
+    "id": 9432,
+    "serial": "SUBST-0139",
+    "topicSerial": 139,
+    "topic": "Substitution/Single Word",
+    "question": "Ecology is a word mostly used in the field of-",
+    "options": [
+      "Politics",
+      "Business",
+      "Environment",
+      "Theology"
+    ]
+  },
+  {
+    "id": 9433,
+    "serial": "SUBST-0140",
+    "topicSerial": 140,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘ecological’ is related to —.",
+    "options": [
+      "Demography",
+      "Pollution",
+      "Atmosphere",
+      "Environment"
+    ]
+  },
+  {
+    "id": 9434,
+    "serial": "SUBST-0141",
+    "topicSerial": 141,
+    "topic": "Substitution/Single Word",
+    "question": "Study of language is",
+    "options": [
+      "Philosophy",
+      "Philology",
+      "Theology",
+      "Anthropology (f=)"
+    ]
+  },
+  {
+    "id": 9435,
+    "serial": "SUBST-0142",
+    "topicSerial": 142,
+    "topic": "Substitution/Single Word",
+    "question": "Linguistics is the science of:",
+    "options": [
+      "Music",
+      "Language",
+      "Behaviour",
+      "Visuals"
+    ]
+  },
+  {
+    "id": 9436,
+    "serial": "SUBST-0143",
+    "topicSerial": 143,
+    "topic": "Substitution/Single Word",
+    "question": "Philologist is the person who deals with-",
+    "options": [
+      "Parasites",
+      "Language",
+      "Music",
+      "Ancient philosophy"
+    ]
+  },
+  {
+    "id": 9437,
+    "serial": "SUBST-0144",
+    "topicSerial": 144,
+    "topic": "Substitution/Single Word",
+    "question": "‘The study of origin of words is ealled:",
+    "options": [
+      "anthology",
+      "epitaph",
+      "vocabulary",
+      "etymology"
+    ]
+  },
+  {
+    "id": 9438,
+    "serial": "SUBST-0145",
+    "topicSerial": 145,
+    "topic": "Substitution/Single Word",
+    "question": "In English grammar, — deals with formation of sentences.",
+    "options": [
+      "Morphology",
+      "Etymology",
+      "Syntax",
+      "Semantics"
+    ]
+  },
+  {
+    "id": 9439,
+    "serial": "SUBST-0146",
+    "topicSerial": 146,
+    "topic": "Substitution/Single Word",
+    "question": "Syntax is concerned with —",
+    "options": [
+      "word",
+      "letter",
+      "passage",
+      "sentence"
+    ]
+  },
+  {
+    "id": 9440,
+    "serial": "SUBST-0147",
+    "topicSerial": 147,
+    "topic": "Substitution/Single Word",
+    "question": "Syntax denotes --—-",
+    "options": [
+      "rules for writing paragraph",
+      "rules for building sentence",
+      "rules for correct pronunciation",
+      "rules for writing an essay"
+    ]
+  },
+  {
+    "id": 9441,
+    "serial": "SUBST-0148",
+    "topicSerial": 148,
+    "topic": "Substitution/Single Word",
+    "question": "Syntax means —",
+    "options": [
+      "manner of speech",
+      "supplementary tax",
+      "sentence construction",
+      "None"
+    ]
+  },
+  {
+    "id": 9442,
+    "serial": "SUBST-0149",
+    "topicSerial": 149,
+    "topic": "Substitution/Single Word",
+    "question": "Phonetics is concerned with-",
+    "options": [
+      "Pronunciation",
+      "Word building a",
+      "Sentence making",
+      "Passage i r"
+    ]
+  },
+  {
+    "id": 9443,
+    "serial": "SUBST-0150",
+    "topicSerial": 150,
+    "topic": "Substitution/Single Word",
+    "question": "‘Androcracy’ refers to -",
+    "options": [
+      "a social system dominated by female",
+      "a social system dominated by male",
+      "a social system dominated by democratic values",
+      "a social system dominated solely by democrats"
+    ]
+  },
+  {
+    "id": 9444,
+    "serial": "SUBST-0151",
+    "topicSerial": 151,
+    "topic": "Substitution/Single Word",
+    "question": "A state where all religions are respected is in nature:",
+    "options": [
+      "democratic",
+      "secular",
+      "holy state",
+      "socialist"
+    ]
+  },
+  {
+    "id": 9445,
+    "serial": "SUBST-0152",
+    "topicSerial": 152,
+    "topic": "Substitution/Single Word",
+    "question": "A government in which all religions are equally honoured is :",
+    "options": [
+      "equitable",
+      "democratic",
+      "socialistic",
+      "secular"
+    ]
+  },
+  {
+    "id": 9446,
+    "serial": "SUBST-0153",
+    "topicSerial": 153,
+    "topic": "Substitution/Single Word",
+    "question": "A government by one man is:",
+    "options": [
+      "Oligarchy",
+      "Autocracy",
+      "Plutocracy Aristocracy",
+      "Theocracy"
+    ]
+  },
+  {
+    "id": 9447,
+    "serial": "SUBST-0154",
+    "topicSerial": 154,
+    "topic": "Substitution/Single Word",
+    "question": "A government of the people, by the people and for the people is called: —_",
+    "options": [
+      "democracy",
+      "monarchy",
+      "autocracy",
+      "rebellion"
+    ]
+  },
+  {
+    "id": 9448,
+    "serial": "SUBST-0155",
+    "topicSerial": 155,
+    "topic": "Substitution/Single Word",
+    "question": "Theocracy is the rule by the -",
+    "options": [
+      "military",
+      "nobility",
+      "people",
+      "church authorities"
+    ]
+  },
+  {
+    "id": 9449,
+    "serial": "SUBST-0156",
+    "topicSerial": 156,
+    "topic": "Substitution/Single Word",
+    "question": "‘Government by the few for many’ in one word is-",
+    "options": [
+      "Oligarchy",
+      "Democracy",
+      "Socialism",
+      "Capitalism"
+    ]
+  },
+  {
+    "id": 9450,
+    "serial": "SUBST-0157",
+    "topicSerial": 157,
+    "topic": "Substitution/Single Word",
+    "question": "State in which the few govern the many ---",
+    "options": [
+      "Monarchy",
+      "Plutocracy",
+      "Oligarchy",
+      "Autocracy"
+    ]
+  },
+  {
+    "id": 9451,
+    "serial": "SUBST-0158",
+    "topicSerial": 158,
+    "topic": "Substitution/Single Word",
+    "question": "A statesman practices the art of-",
+    "options": [
+      "bureaucracy",
+      "plutocracy",
+      "theocracy",
+      "diplomacy"
+    ]
+  },
+  {
+    "id": 9452,
+    "serial": "SUBST-0159",
+    "topicSerial": 159,
+    "topic": "Substitution/Single Word",
+    "question": "Ina meritocracy :",
+    "options": [
+      "the advancement of individuals is based on their performance",
+      "there is a strict hierarchy",
+      "the head of the government is elected by the population",
+      "the senate is responsible for approval of federal laws"
+    ]
+  },
+  {
+    "id": 9453,
+    "serial": "SUBST-0160",
+    "topicSerial": 160,
+    "topic": "Substitution/Single Word",
+    "question": "A place that provides refuge ( SRN St",
+    "options": [
+      "Asylum",
+      "Sanatorium",
+      "Shelter",
+      "Orphanage"
+    ]
+  },
+  {
+    "id": 9454,
+    "serial": "SUBST-0161",
+    "topicSerial": 161,
+    "topic": "Substitution/Single Word",
+    "question": "Dogs bark, what do horses do?",
+    "options": [
+      "Hum",
+      "Neigh",
+      "Hiss",
+      "Croak"
+    ]
+  },
+  {
+    "id": 9455,
+    "serial": "SUBST-0162",
+    "topicSerial": 162,
+    "topic": "Substitution/Single Word",
+    "question": "Dogs bark, what do asses do?",
+    "options": [
+      "Hum",
+      "Croak",
+      "Bray",
+      "Hiss"
+    ]
+  },
+  {
+    "id": 9456,
+    "serial": "SUBST-0163",
+    "topicSerial": 163,
+    "topic": "Substitution/Single Word",
+    "question": "What is the sound made by a goat? m",
+    "options": [
+      "Hooting",
+      "Cooing",
+      "Squeaking",
+      "Bleating"
+    ]
+  },
+  {
+    "id": 9457,
+    "serial": "SUBST-0164",
+    "topicSerial": 164,
+    "topic": "Substitution/Single Word",
+    "question": "Neigh is the cry of _",
+    "options": [
+      "horse",
+      "dog",
+      "cow",
+      "pig"
+    ]
+  },
+  {
+    "id": 9458,
+    "serial": "SUBST-0165",
+    "topicSerial": 165,
+    "topic": "Substitution/Single Word",
+    "question": "The sound ofa lamb is - = :",
+    "options": [
+      "bleat",
+      "roar",
+      "scream",
+      "grunt"
+    ]
+  },
+  {
+    "id": 9459,
+    "serial": "SUBST-0166",
+    "topicSerial": 166,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘Grow?’ is related to- =",
+    "options": [
+      "Wolf",
+      "Hounds",
+      "Tiger",
+      "Elephant i ‘A"
+    ]
+  },
+  {
+    "id": 9460,
+    "serial": "SUBST-0167",
+    "topicSerial": 167,
+    "topic": "Substitution/Single Word",
+    "question": "The baby fish is called - _ TRU",
+    "options": [
+      "fry",
+      "chick",
+      "kit",
+      "kid ‘A baby cat is called"
+    ]
+  },
+  {
+    "id": 9461,
+    "serial": "SUBST-0168",
+    "topicSerial": 168,
+    "topic": "Substitution/Single Word",
+    "question": "Ayoungeatis—",
+    "options": [
+      "a cub",
+      "a calf",
+      "a colt",
+      "a kitten A book with blank pages for keeping photograph or stamps"
+    ]
+  },
+  {
+    "id": 9462,
+    "serial": "SUBST-0169",
+    "topicSerial": 169,
+    "topic": "Substitution/Single Word",
+    "question": "sea ,) Choose the meaning of the word ‘ruminant’:",
+    "options": [
+      "cud chewing animal",
+      "grass eating animal id",
+      "soup eating animal",
+      "noise making animal"
+    ]
+  },
+  {
+    "id": 9463,
+    "serial": "SUBST-0170",
+    "topicSerial": 170,
+    "topic": "Substitution/Single Word",
+    "question": "‘Itinerary’ Means -—— a",
+    "options": [
+      "plan of journey",
+      "list of items to be discussed in a meeting",
+      "list of events a fixed times",
+      "record of events occurred in a day"
+    ]
+  },
+  {
+    "id": 9464,
+    "serial": "SUBST-0171",
+    "topicSerial": 171,
+    "topic": "Substitution/Single Word",
+    "question": ". The word ‘infinity’ means -- a ae",
+    "options": [
+      "the basic form of a verb",
+      "a large number but possible to count",
+      "the state of having no end or limit",
+      "a number smaller than any other"
+    ]
+  },
+  {
+    "id": 9465,
+    "serial": "SUBST-0172",
+    "topicSerial": 172,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘Homogeneous’ means-",
+    "options": [
+      "Of the same kind",
+      "Of the same place sewn Pires FaGT-s>",
+      "Of the same race",
+      "Of the same density"
+    ]
+  },
+  {
+    "id": 9466,
+    "serial": "SUBST-0173",
+    "topicSerial": 173,
+    "topic": "Substitution/Single Word",
+    "question": "“Equivocation” means—",
+    "options": [
+      "A true statement",
+      "Equal opportunity to get a job",
+      "Free expression of opinions",
+      "Two contrary things in the same statement"
+    ]
+  },
+  {
+    "id": 9467,
+    "serial": "SUBST-0174",
+    "topicSerial": 174,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘wink’ means -",
+    "options": [
+      "to close one eye briefly",
+      "to close two eye briefly",
+      "to bob the head up and down",
+      "to shake the head from side to side"
+    ]
+  },
+  {
+    "id": 9468,
+    "serial": "SUBST-0175",
+    "topicSerial": 175,
+    "topic": "Substitution/Single Word",
+    "question": "‘Ring Master’ is a person in charge of ---",
+    "options": [
+      "A bus counter",
+      "a circus performance",
+      "a cinema hall",
+      "a dramatic performance"
+    ]
+  },
+  {
+    "id": 9469,
+    "serial": "SUBST-0176",
+    "topicSerial": 176,
+    "topic": "Substitution/Single Word",
+    "question": "Feat orTs-ow, aNGfirs WaT PeFs-ob, (B)",
+    "options": [
+      "Medicine",
+      "Politics",
+      "Law",
+      "Technology"
+    ]
+  },
+  {
+    "id": 9470,
+    "serial": "SUBST-0177",
+    "topicSerial": 177,
+    "topic": "Substitution/Single Word",
+    "question": "If a person cannot stop taking drugs, he or she is-",
+    "options": [
+      "attached to them",
+      "committed to them",
+      "addicted to them",
+      "devoted to them"
+    ]
+  },
+  {
+    "id": 9471,
+    "serial": "SUBST-0178",
+    "topicSerial": 178,
+    "topic": "Substitution/Single Word",
+    "question": "The meaning of the word ‘Blasphemy’ is -",
+    "options": [
+      "invious utterance",
+      "impious utterance",
+      "imperfect action",
+      "envious utterance"
+    ]
+  },
+  {
+    "id": 9472,
+    "serial": "SUBST-0179",
+    "topicSerial": 179,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘officialese’ means-",
+    "options": [
+      "plural number of official",
+      "language used in offices",
+      "plural number of office",
+      "vague expression"
+    ]
+  },
+  {
+    "id": 9473,
+    "serial": "SUBST-0180",
+    "topicSerial": 180,
+    "topic": "Substitution/Single Word",
+    "question": "‘Razzmatazz’ means-",
+    "options": [
+      "A musical instrument",
+      "A well-planned programmer",
+      "A noisy activity",
+      "A musical drama | Razzmatazz"
+    ]
+  },
+  {
+    "id": 9474,
+    "serial": "SUBST-0181",
+    "topicSerial": 181,
+    "topic": "Substitution/Single Word",
+    "question": "Many islands make up-—- Jia\" CSL (Law)",
+    "options": [
+      "an isles",
+      "an archipelago",
+      "a peninsula",
+      "a continent"
+    ]
+  },
+  {
+    "id": 9475,
+    "serial": "SUBST-0182",
+    "topicSerial": 182,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘Dilemma’ means -——._ _",
+    "options": [
+      "Choice only between unfavourable alternatives",
+      "Choice only between favourable alternatives",
+      "Discard anything only between alternatives, rT",
+      "Discard everything among all available alternatives"
+    ]
+  },
+  {
+    "id": 9476,
+    "serial": "SUBST-0183",
+    "topicSerial": 183,
+    "topic": "Substitution/Single Word",
+    "question": "If a substance is cohesive, it tends to — ‘",
+    "options": [
+      "retain heat",
+      "bend without too much difficulty",
+      "stick together",
+      "break easily"
+    ]
+  },
+  {
+    "id": 9477,
+    "serial": "SUBST-0184",
+    "topicSerial": 184,
+    "topic": "Substitution/Single Word",
+    "question": "‘Stagflation’ means ----",
+    "options": [
+      "Prices controls",
+      "Rising prices",
+      "Galloping",
+      "Economic slow down"
+    ]
+  },
+  {
+    "id": 9478,
+    "serial": "SUBST-0185",
+    "topicSerial": 185,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘plurality’ means --- - dj",
+    "options": [
+      "plural number",
+      "men and women \"",
+      "The holding of more than one office at a time",
+      "Chaos and confusion"
+    ]
+  },
+  {
+    "id": 9479,
+    "serial": "SUBST-0186",
+    "topicSerial": 186,
+    "topic": "Substitution/Single Word",
+    "question": "‘Nepotism means - “ |",
+    "options": [
+      "a person noted for bad reputation",
+      "to provide rights to a person",
+      "undue favour shown by a person in power",
+      "the belief that there is only one God"
+    ]
+  },
+  {
+    "id": 9480,
+    "serial": "SUBST-0187",
+    "topicSerial": 187,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘electorate’ means —_—_",
+    "options": [
+      "election office",
+      "a body of voters",
+      "many elections",
+      "candidates"
+    ]
+  },
+  {
+    "id": 9481,
+    "serial": "SUBST-0188",
+    "topicSerial": 188,
+    "topic": "Substitution/Single Word",
+    "question": "Ruminant means —",
+    "options": [
+      "Cud-chewing animal",
+      "Soup",
+      "Gossip",
+      "Noise-maker"
+    ]
+  },
+  {
+    "id": 9482,
+    "serial": "SUBST-0189",
+    "topicSerial": 189,
+    "topic": "Substitution/Single Word",
+    "question": "Climate is a— of the environment.",
+    "options": [
+      "state",
+      "situation",
+      "rank",
+      "size"
+    ]
+  },
+  {
+    "id": 9483,
+    "serial": "SUBST-0190",
+    "topicSerial": 190,
+    "topic": "Substitution/Single Word",
+    "question": "The people who carry a coffin at a funeral are called",
+    "options": [
+      "Undertakers",
+      "Supporter",
+      "Pallbearers",
+      "Mourners"
+    ]
+  },
+  {
+    "id": 9484,
+    "serial": "SUBST-0191",
+    "topicSerial": 191,
+    "topic": "Substitution/Single Word",
+    "question": "Stockings are — socks.",
+    "options": [
+      "long",
+      "small",
+      "big",
+      "short"
+    ]
+  },
+  {
+    "id": 9485,
+    "serial": "SUBST-0192",
+    "topicSerial": 192,
+    "topic": "Substitution/Single Word",
+    "question": "Time after twilight and before night -—-.",
+    "options": [
+      "Evening",
+      "Dawn",
+      "Dusk",
+      "Eclipse"
+    ]
+  },
+  {
+    "id": 9486,
+    "serial": "SUBST-0193",
+    "topicSerial": 193,
+    "topic": "Substitution/Single Word",
+    "question": "Blue Chips are -------",
+    "options": [
+      "Industrial Shares considered to be a safe investment",
+      "Industrial Shares considered to be a risky investment",
+      "Securities issued by the government",
+      "Flat plastic counters used as many tokens"
+    ]
+  },
+  {
+    "id": 9487,
+    "serial": "SUBST-0194",
+    "topicSerial": 194,
+    "topic": "Substitution/Single Word",
+    "question": "A piece of music played or sung by one person -",
+    "options": [
+      "mono",
+      "lone",
+      "solo",
+      "melodious"
+    ]
+  },
+  {
+    "id": 9488,
+    "serial": "SUBST-0195",
+    "topicSerial": 195,
+    "topic": "Substitution/Single Word",
+    "question": "The word which means two people singing together is -",
+    "options": [
+      "a duet",
+      "a duo",
+      "a twosome",
+      "a due"
+    ]
+  },
+  {
+    "id": 9489,
+    "serial": "SUBST-0196",
+    "topicSerial": 196,
+    "topic": "Substitution/Single Word",
+    "question": "‘Malignancy’ is - EDU (A)",
+    "options": [
+      "the feeling of hatred",
+      "the science of maleness",
+      "the belief in life after death",
+      "the state of a disease likely to cause death"
+    ]
+  },
+  {
+    "id": 9490,
+    "serial": "SUBST-0197",
+    "topicSerial": 197,
+    "topic": "Substitution/Single Word",
+    "question": "‘Manifesto’ means -",
+    "options": [
+      "various forms",
+      "manifold thing \"a",
+      "policy statement",
+      "well behaved"
+    ]
+  },
+  {
+    "id": 9491,
+    "serial": "SUBST-0198",
+    "topicSerial": 198,
+    "topic": "Substitution/Single Word",
+    "question": "st Choose the correct meaning of the word ‘frighten’.",
+    "options": [
+      "to make someone feel angry",
+      "to make someone feel] happy",
+      "to make someone feel fear",
+      "to make someone feel sad"
+    ]
+  },
+  {
+    "id": 9492,
+    "serial": "SUBST-0199",
+    "topicSerial": 199,
+    "topic": "Substitution/Single Word",
+    "question": "Plenipotentiary means - ;",
+    "options": [
+      "a person who has full powers to take action and decision",
+      "a person who has mentality to help others. : °",
+      "a person who knows how to earn money",
+      "a person who has full faith in his own action. \\"
+    ]
+  },
+  {
+    "id": 9493,
+    "serial": "SUBST-0200",
+    "topicSerial": 200,
+    "topic": "Substitution/Single Word",
+    "question": "\" The word “Rendezvous” means --- ane",
+    "options": [
+      "an appointed meeting place for troops",
+      "an appointed meeting place for teachers",
+      "an appointed meeting place for political leaders",
+      "an appointed meeting place for students"
+    ]
+  },
+  {
+    "id": 9494,
+    "serial": "SUBST-0201",
+    "topicSerial": 201,
+    "topic": "Substitution/Single Word",
+    "question": "Under the Marxist theory, Bourgeois is an adjective that refers -",
+    "options": [
+      "people who own property",
+      "people who are rich My",
+      "people who have power",
+      "people who work for others"
+    ]
+  },
+  {
+    "id": 9495,
+    "serial": "SUBST-0202",
+    "topicSerial": 202,
+    "topic": "Substitution/Single Word",
+    "question": "| “Mutation” is a process ---",
+    "options": [
+      "in which due to genetic changes new forms of structures are developed",
+      "when a person is unable to speak because‘of facial paralysis",
+      "when people refuse to obey orders",
+      "in which the body is damaged severely"
+    ]
+  },
+  {
+    "id": 9496,
+    "serial": "SUBST-0203",
+    "topicSerial": 203,
+    "topic": "Substitution/Single Word",
+    "question": "A bipartisan act @Raa",
+    "options": [
+      "must be proved by popular referendum",
+      "is supported by both parties",
+      "aims to reduce corruption inside the government",
+      "can have only two degrees"
+    ]
+  },
+  {
+    "id": 9497,
+    "serial": "SUBST-0204",
+    "topicSerial": 204,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘prerogative’ most nearly means",
+    "options": [
+      "a harsh, grating sound",
+      "a trite, common or flat remark",
+      "a slight or surface burn",
+      "an exclusive right or privilege"
+    ]
+  },
+  {
+    "id": 9498,
+    "serial": "SUBST-0205",
+    "topicSerial": 205,
+    "topic": "Substitution/Single Word",
+    "question": "The ‘gypsies’ are people who-",
+    "options": [
+      "came originally from Egypt to England",
+      "have a settled way of life",
+      "are always on the move",
+      "steal children to train them in their way of life"
+    ]
+  },
+  {
+    "id": 9499,
+    "serial": "SUBST-0206",
+    "topicSerial": 206,
+    "topic": "Substitution/Single Word",
+    "question": "“Police state” means a country where -----",
+    "options": [
+      "People’s freedom is highly restricted by government",
+      "People find the police very friendly",
+      "Police become the most powerful agent",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 9500,
+    "serial": "SUBST-0207",
+    "topicSerial": 207,
+    "topic": "Substitution/Single Word",
+    "question": "The expression ‘Midas Touch’ has come from the Greek myth that indicates ---",
+    "options": [
+      "the ability to make a financial success of everything",
+      "the ability to destroy everything",
+      "the ability to draw anything",
+      "the ability to capture everything"
+    ]
+  },
+  {
+    "id": 9501,
+    "serial": "SUBST-0208",
+    "topicSerial": 208,
+    "topic": "Substitution/Single Word",
+    "question": "Protocol means-",
+    "options": [
+      "the first ambassador to a country",
+      "the first draft of a diplomatic document",
+      "a list of precedence",
+      "an agreement between two countries"
+    ]
+  },
+  {
+    "id": 9502,
+    "serial": "SUBST-0209",
+    "topicSerial": 209,
+    "topic": "Substitution/Single Word",
+    "question": "‘Cock pit? means—",
+    "options": [
+      "Bottom of an aircraft",
+      "Front of an aircraft",
+      "Safety doors of an aircraft",
+      "An enclosed area of an aircraft where the pilot sils and steers the plane"
+    ]
+  },
+  {
+    "id": 9503,
+    "serial": "SUBST-0210",
+    "topicSerial": 210,
+    "topic": "Substitution/Single Word",
+    "question": "! Rhetoric means........ (",
+    "options": [
+      "The art of effective or persuasive delivery of speech",
+      "The art of taking effective picture",
+      "The art of interpreting abstract painting",
+      "The art of effective reading"
+    ]
+  },
+  {
+    "id": 9504,
+    "serial": "SUBST-0211",
+    "topicSerial": 211,
+    "topic": "Substitution/Single Word",
+    "question": "A person who believes easily is said to be-",
+    "options": [
+      "Simple",
+      "Innocent",
+      "Credulous",
+      "Faithful"
+    ]
+  },
+  {
+    "id": 9505,
+    "serial": "SUBST-0212",
+    "topicSerial": 212,
+    "topic": "Substitution/Single Word",
+    "question": "A person suffering from neryous breakdown is called:",
+    "options": [
+      "Lunatic",
+      "Nervous",
+      "Neurotic",
+      "Lunate"
+    ]
+  },
+  {
+    "id": 9506,
+    "serial": "SUBST-0213",
+    "topicSerial": 213,
+    "topic": "Substitution/Single Word",
+    "question": "— chart the movement of stars and planets.",
+    "options": [
+      "Astronauts",
+      "Magicians",
+      "Wizards",
+      "Astronomers"
+    ]
+  },
+  {
+    "id": 9507,
+    "serial": "SUBST-0214",
+    "topicSerial": 214,
+    "topic": "Substitution/Single Word",
+    "question": "‘Food obsessed person”",
+    "options": [
+      "A person who is much interested in food",
+      "A person who dislikes food",
+      "A person who is overweight due to overeating",
+      "A fat person who likes food"
+    ]
+  },
+  {
+    "id": 9508,
+    "serial": "SUBST-0215",
+    "topicSerial": 215,
+    "topic": "Substitution/Single Word",
+    "question": "Powerful mother figure in a ruling position is called -----",
+    "options": [
+      "maternal",
+      "matrimony",
+      "maternity",
+      "matriarch"
+    ]
+  },
+  {
+    "id": 9509,
+    "serial": "SUBST-0216",
+    "topicSerial": 216,
+    "topic": "Substitution/Single Word",
+    "question": "Lack of equality means —-—-",
+    "options": [
+      "disparagement",
+      "equivocal",
+      "unequivocal",
+      "disparity"
+    ]
+  },
+  {
+    "id": 9510,
+    "serial": "SUBST-0217",
+    "topicSerial": 217,
+    "topic": "Substitution/Single Word",
+    "question": "Versatile is related to -",
+    "options": [
+      "single",
+      "many",
+      "few",
+      "narrow"
+    ]
+  },
+  {
+    "id": 9511,
+    "serial": "SUBST-0218",
+    "topicSerial": 218,
+    "topic": "Substitution/Single Word",
+    "question": "One who possesses many talents- i",
+    "options": [
+      "Versatile",
+      "Gifted",
+      "Exceptional",
+      "Nubile"
+    ]
+  },
+  {
+    "id": 9512,
+    "serial": "SUBST-0219",
+    "topicSerial": 219,
+    "topic": "Substitution/Single Word",
+    "question": "A versatile person — many things well.",
+    "options": [
+      "may do",
+      "will do",
+      "always does",
+      "has done"
+    ]
+  },
+  {
+    "id": 9513,
+    "serial": "SUBST-0220",
+    "topicSerial": 220,
+    "topic": "Substitution/Single Word",
+    "question": "A person who is able to do many different things is called-",
+    "options": [
+      "Exceptional",
+      "talented",
+      "brilliant",
+      "versatile"
+    ]
+  },
+  {
+    "id": 9514,
+    "serial": "SUBST-0221",
+    "topicSerial": 221,
+    "topic": "Substitution/Single Word",
+    "question": "One who cheats others is called —",
+    "options": [
+      "a cheater",
+      "a deceive",
+      "a liar",
+      "a cheat é a fraud"
+    ]
+  },
+  {
+    "id": 9515,
+    "serial": "SUBST-0222",
+    "topicSerial": 222,
+    "topic": "Substitution/Single Word",
+    "question": "A child who hits smaller or weaker children is called —",
+    "options": [
+      "an enemy",
+      "a rascal",
+      "a tyrant djabully",
+      "a vagrant"
+    ]
+  },
+  {
+    "id": 9516,
+    "serial": "SUBST-0223",
+    "topicSerial": 223,
+    "topic": "Substitution/Single Word",
+    "question": "What is the grammatical term of “dividing a sentence into parts and describing the grammar of each word or part”? ;",
+    "options": [
+      "Parse",
+      "Parsee",
+      "Deictic",
+      "Deep structure"
+    ]
+  },
+  {
+    "id": 9517,
+    "serial": "SUBST-0224",
+    "topicSerial": 224,
+    "topic": "Substitution/Single Word",
+    "question": "The violation of correct grammatical structure is called :",
+    "options": [
+      "slang",
+      "colloquiation",
+      "jargon",
+      "solecism"
+    ]
+  },
+  {
+    "id": 9518,
+    "serial": "SUBST-0225",
+    "topicSerial": 225,
+    "topic": "Substitution/Single Word",
+    "question": "Have enough money to be able to buy” _ _",
+    "options": [
+      "afford",
+      "borrow",
+      "offer",
+      "owe >"
+    ]
+  },
+  {
+    "id": 9519,
+    "serial": "SUBST-0226",
+    "topicSerial": 226,
+    "topic": "Substitution/Single Word",
+    "question": "The profession of teaching is --",
+    "options": [
+      "Pedagogy",
+      "Teachership",
+      "Linguistic",
+      "History"
+    ]
+  },
+  {
+    "id": 9520,
+    "serial": "SUBST-0227",
+    "topicSerial": 227,
+    "topic": "Substitution/Single Word",
+    "question": "Cessation of arms before a formal treaty signed during war.",
+    "options": [
+      "truce",
+      "accord",
+      "armistice",
+      "retreat"
+    ]
+  },
+  {
+    "id": 9521,
+    "serial": "SUBST-0228",
+    "topicSerial": 228,
+    "topic": "Substitution/Single Word",
+    "question": "\"i ‘A mental illness in which somebody has a strong desire, which they cannot control i to steal things’ is expressed by--",
+    "options": [
+      "insomnia",
+      "kleptomania",
+      "anemia",
+      "amnesia"
+    ]
+  },
+  {
+    "id": 9522,
+    "serial": "SUBST-0229",
+    "topicSerial": 229,
+    "topic": "Substitution/Single Word",
+    "question": "A — is someone who sees a crime being committed.",
+    "options": [
+      "criminal",
+      "lawyer",
+      "witness",
+      "judge"
+    ]
+  },
+  {
+    "id": 9523,
+    "serial": "SUBST-0230",
+    "topicSerial": 230,
+    "topic": "Substitution/Single Word",
+    "question": "One who is pathologically self interested is called -—-.",
+    "options": [
+      "egomaniac",
+      "psychopath psychotic",
+      "taxidermist",
+      "bibliophile"
+    ]
+  },
+  {
+    "id": 9524,
+    "serial": "SUBST-0231",
+    "topicSerial": 231,
+    "topic": "Substitution/Single Word",
+    "question": "A person who rules without consulting other —..",
+    "options": [
+      "democrat",
+      "bureaucrat",
+      "autocrat",
+      "fanatic"
+    ]
+  },
+  {
+    "id": 9525,
+    "serial": "SUBST-0232",
+    "topicSerial": 232,
+    "topic": "Substitution/Single Word",
+    "question": "Aphobiais—-—~~—~S~SOC~C~CSSTTS (BY",
+    "options": [
+      "a psychologist",
+      "asymbol",
+      "a fear",
+      "a psychic treatment"
+    ]
+  },
+  {
+    "id": 9526,
+    "serial": "SUBST-0233",
+    "topicSerial": 233,
+    "topic": "Substitution/Single Word",
+    "question": "‘Hydrophobia’ is the fear of —",
+    "options": [
+      "closed space",
+      "examination",
+      "water",
+      "snakes €) ghosts"
+    ]
+  },
+  {
+    "id": 9527,
+    "serial": "SUBST-0234",
+    "topicSerial": 234,
+    "topic": "Substitution/Single Word",
+    "question": "Fear of being enclosed in a small closed space.",
+    "options": [
+      "agoraphobia",
+      "claustrophobia",
+      "xenophobia",
+      "paranoia"
+    ]
+  },
+  {
+    "id": 9528,
+    "serial": "SUBST-0235",
+    "topicSerial": 235,
+    "topic": "Substitution/Single Word",
+    "question": "‘Tertiary’ means -",
+    "options": [
+      "primary",
+      "territorial",
+      "terrible",
+      "third in order '"
+    ]
+  },
+  {
+    "id": 9529,
+    "serial": "SUBST-0236",
+    "topicSerial": 236,
+    "topic": "Substitution/Single Word",
+    "question": "Courteous and attentive to women means ----",
+    "options": [
+      "querulous",
+      "chivalrous",
+      "supercilious",
+      "dolorous obsequious"
+    ]
+  },
+  {
+    "id": 9530,
+    "serial": "SUBST-0237",
+    "topicSerial": 237,
+    "topic": "Substitution/Single Word",
+    "question": "A person who studies the scientific development of language is a ---—- ' frtreata Greats (G) InU",
+    "options": [
+      "Philatelist",
+      "Philanthropist",
+      "Philologist",
+      "Pharmacologist"
+    ]
+  },
+  {
+    "id": 9531,
+    "serial": "SUBST-0238",
+    "topicSerial": 238,
+    "topic": "Substitution/Single Word",
+    "question": "‘Megalomania’ is a kind of condition in which a person has an exaggerated view of her or his own-",
+    "options": [
+      "family",
+      "power",
+      "mental illness",
+      "blue blood —*"
+    ]
+  },
+  {
+    "id": 9532,
+    "serial": "SUBST-0239",
+    "topicSerial": 239,
+    "topic": "Substitution/Single Word",
+    "question": "A tax paid to the government, especially on things you import into a country, is a -",
+    "options": [
+      "fare",
+      "duty",
+      "fees",
+      "charges"
+    ]
+  },
+  {
+    "id": 9533,
+    "serial": "SUBST-0240",
+    "topicSerial": 240,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘Domicile ’ means —",
+    "options": [
+      "permanent residence of a person",
+      "non-resident",
+      "immigrant",
+      "foreigner"
+    ]
+  },
+  {
+    "id": 9534,
+    "serial": "SUBST-0241",
+    "topicSerial": 241,
+    "topic": "Substitution/Single Word",
+    "question": "nnlns Pertaining to handwriting as an artistic expression is -----. -",
+    "options": [
+      "cacophony",
+      "callipygian",
+      "calligraphy",
+      "graphology"
+    ]
+  },
+  {
+    "id": 9535,
+    "serial": "SUBST-0242",
+    "topicSerial": 242,
+    "topic": "Substitution/Single Word",
+    "question": "One who creates fear as a weapon for",
+    "options": [
+      "terrorist",
+      "militant",
+      "extremist",
+      "anarchist \\ ‘| terrorist"
+    ]
+  },
+  {
+    "id": 9536,
+    "serial": "SUBST-0243",
+    "topicSerial": 243,
+    "topic": "Substitution/Single Word",
+    "question": ": A civil servant is a person who-",
+    "options": [
+      "has many servants",
+      "has a lot of money i",
+      "works for the government",
+      "lives in a civil society"
+    ]
+  },
+  {
+    "id": 9537,
+    "serial": "SUBST-0244",
+    "topicSerial": 244,
+    "topic": "Substitution/Single Word",
+    "question": "A gastronome is a person who ----.",
+    "options": [
+      "loves good food",
+      "works in a gas-field",
+      "knows astronomy",
+      "suffers from gastric ulcer"
+    ]
+  },
+  {
+    "id": 9538,
+    "serial": "SUBST-0245",
+    "topicSerial": 245,
+    "topic": "Substitution/Single Word",
+    "question": "What is the meaning of ‘Die hard’?",
+    "options": [
+      "A dead soul",
+      "A dead cow",
+      "A strong supporter",
+      "A weak supporter"
+    ]
+  },
+  {
+    "id": 9539,
+    "serial": "SUBST-0246",
+    "topicSerial": 246,
+    "topic": "Substitution/Single Word",
+    "question": "‘stalwart! means in politics --- parr afer",
+    "options": [
+      "a bad supporter",
+      "No supporter",
+      "light supporter",
+      "reliable supporter"
+    ]
+  },
+  {
+    "id": 9540,
+    "serial": "SUBST-0247",
+    "topicSerial": 247,
+    "topic": "Substitution/Single Word",
+    "question": "The real meaning of literacy is-",
+    "options": [
+      "The ability to read and write",
+      "The ability to use standard language ”",
+      "The ability to formulate ideas",
+      "The ability to exchange ideas"
+    ]
+  },
+  {
+    "id": 9541,
+    "serial": "SUBST-0248",
+    "topicSerial": 248,
+    "topic": "Substitution/Single Word",
+    "question": "A person who thinks and reads a lot is ----.",
+    "options": [
+      "a spiritual person",
+      "an intellectual",
+      "a humorous person",
+      "an ignorant person ) a sad person"
+    ]
+  },
+  {
+    "id": 9542,
+    "serial": "SUBST-0249",
+    "topicSerial": 249,
+    "topic": "Substitution/Single Word",
+    "question": "‘An extrovert’ is a person who ---",
+    "options": [
+      "likes isolation",
+      "shares his cheerful feelings with others",
+      "behaves like a stoic",
+      "keeps himself aloof from other ~"
+    ]
+  },
+  {
+    "id": 9543,
+    "serial": "SUBST-0250",
+    "topicSerial": 250,
+    "topic": "Substitution/Single Word",
+    "question": "An introvert is one who is mostly -",
+    "options": [
+      "social",
+      "interesting",
+      "interactive",
+      "self-absorbed"
+    ]
+  },
+  {
+    "id": 9544,
+    "serial": "SUBST-0251",
+    "topicSerial": 251,
+    "topic": "Substitution/Single Word",
+    "question": "An economic embargo is widely exercised by the influential countries. Select the closet meaning of ‘embargo’",
+    "options": [
+      "Expansion of armed forces",
+      "Restriction on foreign trade and investment",
+      "Free trade",
+      "Alliance with superpower"
+    ]
+  },
+  {
+    "id": 9545,
+    "serial": "SUBST-0252",
+    "topicSerial": 252,
+    "topic": "Substitution/Single Word",
+    "question": "Choose the meaning of ‘durable’. .",
+    "options": [
+      "capable of lasting",
+      "unsustainable",
+      "incapable of lasting",
+      "incompatible ‘oo"
+    ]
+  },
+  {
+    "id": 9546,
+    "serial": "SUBST-0253",
+    "topicSerial": 253,
+    "topic": "Substitution/Single Word",
+    "question": "Choose the correct meaning of ambition’",
+    "options": [
+      "knowledge of different things",
+      "a desire to be successful",
+      "to do something for pleasure",
+      "to work together ¢"
+    ]
+  },
+  {
+    "id": 9547,
+    "serial": "SUBST-0254",
+    "topicSerial": 254,
+    "topic": "Substitution/Single Word",
+    "question": "Choose the correct meaning of ‘revenge’",
+    "options": [
+      "a place of living",
+      "an action against harassment",
+      "work without any aim",
+      "meaningless work"
+    ]
+  },
+  {
+    "id": 9548,
+    "serial": "SUBST-0255",
+    "topicSerial": 255,
+    "topic": "Substitution/Single Word",
+    "question": "A phlegmatic person is someone who-",
+    "options": [
+      "quarrels with everybody",
+      "helps poor people",
+      "remains calm and does not get excited easily",
+      "does not believe in God"
+    ]
+  },
+  {
+    "id": 9549,
+    "serial": "SUBST-0256",
+    "topicSerial": 256,
+    "topic": "Substitution/Single Word",
+    "question": "‘Juvenile delinquency’? means —.",
+    "options": [
+      "crimes done by adolescents",
+      "crimes committed by adolescents P",
+      "ctimes accomplished by adolescents",
+      "crimes performed by elderly people"
+    ]
+  },
+  {
+    "id": 9550,
+    "serial": "SUBST-0257",
+    "topicSerial": 257,
+    "topic": "Substitution/Single Word",
+    "question": "Juvenile delinquency is a much talked about issue of the day. Here ‘Juvenile delinquency’ refers to -",
+    "options": [
+      "crime committed by adults",
+      "crime committed by young people",
+      "crime committed by women",
+      "crime committed by men"
+    ]
+  },
+  {
+    "id": 9551,
+    "serial": "SUBST-0258",
+    "topicSerial": 258,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘Pneumatic’ means-",
+    "options": [
+      "Supernatural",
+      "Bronchaitic",
+      "Filled with cold water",
+      "Filled with compressed air"
+    ]
+  },
+  {
+    "id": 9552,
+    "serial": "SUBST-0259",
+    "topicSerial": 259,
+    "topic": "Substitution/Single Word",
+    "question": "-\\ The word ‘inauguration’ means nearly the same as ---",
+    "options": [
+      "a special ceremony",
+      "an opening ceremony",
+      "acceptance speech",
+      "staring speech"
+    ]
+  },
+  {
+    "id": 9553,
+    "serial": "SUBST-0260",
+    "topicSerial": 260,
+    "topic": "Substitution/Single Word",
+    "question": "‘A beneficiary’ is someone who —",
+    "options": [
+      "benefits others",
+      "misuses benefits",
+      "benefits from an investment",
+      "derives advantage from something"
+    ]
+  },
+  {
+    "id": 9554,
+    "serial": "SUBST-0261",
+    "topicSerial": 261,
+    "topic": "Substitution/Single Word",
+    "question": "Kindred means—-~~—~SCSC“CsSSSSOCCCCO _",
+    "options": [
+      "relationship by birth or descent",
+      "social relationship",
+      "distant relationship",
+      "unaffiliated relationship"
+    ]
+  },
+  {
+    "id": 9555,
+    "serial": "SUBST-0262",
+    "topicSerial": 262,
+    "topic": "Substitution/Single Word",
+    "question": "T he Shatgambuj mosque is an Islamic edifice. The word ‘edifice’ means:",
+    "options": [
+      "a large monument",
+      "a beautiful heritage",
+      "a large impressive building",
+      "a big religious symbol"
+    ]
+  },
+  {
+    "id": 9556,
+    "serial": "SUBST-0263",
+    "topicSerial": 263,
+    "topic": "Substitution/Single Word",
+    "question": "‘A prodigy’ is - |",
+    "options": [
+      "an extra-ordinary person",
+      "a wasteful person",
+      "a common man",
+      "a musician"
+    ]
+  },
+  {
+    "id": 9557,
+    "serial": "SUBST-0264",
+    "topicSerial": 264,
+    "topic": "Substitution/Single Word",
+    "question": "A ‘Dictum’ refer to a-",
+    "options": [
+      "well known statement",
+      "a false statement",
+      "a negative statement",
+      "a true statement Dictum"
+    ]
+  },
+  {
+    "id": 9558,
+    "serial": "SUBST-0265",
+    "topicSerial": 265,
+    "topic": "Substitution/Single Word",
+    "question": "What is the meaning of the word ‘putsch (*%>)’?",
+    "options": [
+      "baby bear",
+      "sweet biscuit",
+      "spoiled food",
+      "a political overthrow"
+    ]
+  },
+  {
+    "id": 9559,
+    "serial": "SUBST-0266",
+    "topicSerial": 266,
+    "topic": "Substitution/Single Word",
+    "question": "| ‘Flora’ means -",
+    "options": [
+      "all the flowers of an area",
+      "elaborate decoration with flowers",
+      "a garland of flowers",
+      "all the plants of an area/a particular area"
+    ]
+  },
+  {
+    "id": 9560,
+    "serial": "SUBST-0267",
+    "topicSerial": 267,
+    "topic": "Substitution/Single Word",
+    "question": "The plants and vegetation of a region - '",
+    "options": [
+      "Fauna",
+      "Flora",
+      "Landscape",
+      "Climate"
+    ]
+  },
+  {
+    "id": 9561,
+    "serial": "SUBST-0268",
+    "topicSerial": 268,
+    "topic": "Substitution/Single Word",
+    "question": "‘Corpus’ means-",
+    "options": [
+      "a dead body",
+      "a collection of written texts",
+      "red or white cells in blood",
+      "one of the technical branches of an army"
+    ]
+  },
+  {
+    "id": 9562,
+    "serial": "SUBST-0269",
+    "topicSerial": 269,
+    "topic": "Substitution/Single Word",
+    "question": "Camouflage (SIGHT) is-",
+    "options": [
+      "an important means of defence",
+      "a tribe Camouflage",
+      "an insect",
+      "a kind of vegetables Camouflage"
+    ]
+  },
+  {
+    "id": 9563,
+    "serial": "SUBST-0270",
+    "topicSerial": 270,
+    "topic": "Substitution/Single Word",
+    "question": "‘Narcissism’ means —",
+    "options": [
+      "drug addiction",
+      "the habit of admiring one’s own appearance",
+      "resisting anything harmful",
+      "law abiding he Narcissism"
+    ]
+  },
+  {
+    "id": 9564,
+    "serial": "SUBST-0271",
+    "topicSerial": 271,
+    "topic": "Substitution/Single Word",
+    "question": "Mrs. *Y? is known as a shoplifter in a Chittagong commercial centre. In this sentence, ‘shoplifter’ refres to-",
+    "options": [
+      "a smuggler",
+      "a thief in the guise of a customer lla",
+      "a buyer of all new things",
+      "daily visitor"
+    ]
+  },
+  {
+    "id": 9565,
+    "serial": "SUBST-0272",
+    "topicSerial": 272,
+    "topic": "Substitution/Single Word",
+    "question": "‘Comprehension’ means — i",
+    "options": [
+      "A passage in an examination paper",
+      "Question and answer written in English",
+      "The ability to understand completely",
+      "The ability to write correctly"
+    ]
+  },
+  {
+    "id": 9566,
+    "serial": "SUBST-0273",
+    "topicSerial": 273,
+    "topic": "Substitution/Single Word",
+    "question": "j ‘Mammal’ means --",
+    "options": [
+      "An animal that lives on milk",
+      "A reptile living on milk",
+      "An animal that feeds its baby with its milk",
+      "All of the above"
+    ]
+  },
+  {
+    "id": 9567,
+    "serial": "SUBST-0274",
+    "topicSerial": 274,
+    "topic": "Substitution/Single Word",
+    "question": "‘Scourge’ means —",
+    "options": [
+      "person or thing that causes suffering",
+      "blessing",
+      "contribution",
+      "aftermath"
+    ]
+  },
+  {
+    "id": 9568,
+    "serial": "SUBST-0275",
+    "topicSerial": 275,
+    "topic": "Substitution/Single Word",
+    "question": "Dessert is- —",
+    "options": [
+      "course of fruit, etc. at the end of a meal",
+      "barren land",
+      "go away from",
+      "to be rewarded"
+    ]
+  },
+  {
+    "id": 9569,
+    "serial": "SUBST-0276",
+    "topicSerial": 276,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘decade means —",
+    "options": [
+      "rotten objects",
+      "decaying old age",
+      "a group of ten people",
+      "a period of ten years"
+    ]
+  },
+  {
+    "id": 9570,
+    "serial": "SUBST-0277",
+    "topicSerial": 277,
+    "topic": "Substitution/Single Word",
+    "question": "A ‘decade’ is a period of/the same as :",
+    "options": [
+      "twelve years",
+      "ten years",
+      "twenty years",
+      "thirty years"
+    ]
+  },
+  {
+    "id": 9571,
+    "serial": "SUBST-0278",
+    "topicSerial": 278,
+    "topic": "Substitution/Single Word",
+    "question": "‘Decennial’ means consisting of or occurring every — !",
+    "options": [
+      "five years",
+      "ten years",
+      "six years",
+      "twenty years"
+    ]
+  },
+  {
+    "id": 9572,
+    "serial": "SUBST-0279",
+    "topicSerial": 279,
+    "topic": "Substitution/Single Word",
+    "question": "The word unprecedented, is closet in meaning to:",
+    "options": [
+      "without any example set before",
+      "having precedence",
+      "having many previous models",
+      "with an excellent é) exemplary"
+    ]
+  },
+  {
+    "id": 9573,
+    "serial": "SUBST-0280",
+    "topicSerial": 280,
+    "topic": "Substitution/Single Word",
+    "question": "‘Fatal’ means-",
+    "options": [
+      "that which ends in happiness",
+      "that which ends in sorrow",
+      "that which ends in death",
+      "that which ends in"
+    ]
+  },
+  {
+    "id": 9574,
+    "serial": "SUBST-0281",
+    "topicSerial": 281,
+    "topic": "Substitution/Single Word",
+    "question": "‘Mayhem’ means- - .",
+    "options": [
+      "a bizarre situation",
+      "a May Day event",
+      "Confusion and fear caused by violent behaviour",
+      "a sudden collapse"
+    ]
+  },
+  {
+    "id": 9575,
+    "serial": "SUBST-0282",
+    "topicSerial": 282,
+    "topic": "Substitution/Single Word",
+    "question": "A judgement made before all the facts are known must be called --.",
+    "options": [
+      "harsh",
+      "deliberate",
+      "sensible",
+      "premature"
+    ]
+  },
+  {
+    "id": 9576,
+    "serial": "SUBST-0283",
+    "topicSerial": 283,
+    "topic": "Substitution/Single Word",
+    "question": "re A person who is appointed by two parties to solve a dispute-",
+    "options": [
+      "judge",
+      "arbitrator",
+      "advocate",
+      "barrister"
+    ]
+  },
+  {
+    "id": 9577,
+    "serial": "SUBST-0284",
+    "topicSerial": 284,
+    "topic": "Substitution/Single Word",
+    "question": "Extreme old age when a man behaves like a fool=",
+    "options": [
+      "Imbecility",
+      "Senility",
+      "Dotage",
+      "Superannuation"
+    ]
+  },
+  {
+    "id": 9578,
+    "serial": "SUBST-0285",
+    "topicSerial": 285,
+    "topic": "Substitution/Single Word",
+    "question": "A person who reads and thinks a Jot ----.",
+    "options": [
+      "spiritual",
+      "intellectual",
+      "witty",
+      "angry"
+    ]
+  },
+  {
+    "id": 9579,
+    "serial": "SUBST-0286",
+    "topicSerial": 286,
+    "topic": "Substitution/Single Word",
+    "question": "i A knowledgeable person with reasoning power= ‘",
+    "options": [
+      "Expert",
+      "Intellectual",
+      "Snob",
+      "Literate"
+    ]
+  },
+  {
+    "id": 9580,
+    "serial": "SUBST-0287",
+    "topicSerial": 287,
+    "topic": "Substitution/Single Word",
+    "question": "What is the single word for ‘the inability to see things clearly when they are far | away?",
+    "options": [
+      "myopia",
+      "myefoma",
+      "myalgia",
+      "anelmia"
+    ]
+  },
+  {
+    "id": 9581,
+    "serial": "SUBST-0288",
+    "topicSerial": 288,
+    "topic": "Substitution/Single Word",
+    "question": "iF A place of ideal peace and happiness i!",
+    "options": [
+      "Asylum",
+      "Utopia",
+      "Dorado",
+      "Elysium"
+    ]
+  },
+  {
+    "id": 9582,
+    "serial": "SUBST-0289",
+    "topicSerial": 289,
+    "topic": "Substitution/Single Word",
+    "question": "A heavy unnatural slumber PHRSIETT DTT",
+    "options": [
+      "Nap",
+      "Insomnia",
+      "Coma",
+      "Stupor"
+    ]
+  },
+  {
+    "id": 9583,
+    "serial": "SUBST-0290",
+    "topicSerial": 290,
+    "topic": "Substitution/Single Word",
+    "question": "Parts of a country behind the coast or a river’s",
+    "options": [
+      "Swamps",
+      "Archipelago",
+      "Hinterland",
+      "Isthmus"
+    ]
+  },
+  {
+    "id": 9584,
+    "serial": "SUBST-0291",
+    "topicSerial": 291,
+    "topic": "Substitution/Single Word",
+    "question": "One who promotes the idea of absence of government of any kind, when everyman should be a law unto himself.",
+    "options": [
+      "Anarchist",
+      "Belligerent",
+      "Iconoclast",
+      "Agnostic"
+    ]
+  },
+  {
+    "id": 9585,
+    "serial": "SUBST-0292",
+    "topicSerial": 292,
+    "topic": "Substitution/Single Word",
+    "question": "A man who pays too much attention to his clothes and personal appearance",
+    "options": [
+      "Snob",
+      "Duffer",
+      "Dandy",
+      "Licentious"
+    ]
+  },
+  {
+    "id": 9586,
+    "serial": "SUBST-0293",
+    "topicSerial": 293,
+    "topic": "Substitution/Single Word",
+    "question": "The piece of string in the centre of a candle= :",
+    "options": [
+      "Yoke",
+      "Wick",
+      "Vane",
+      "Tenor"
+    ]
+  },
+  {
+    "id": 9587,
+    "serial": "SUBST-0294",
+    "topicSerial": 294,
+    "topic": "Substitution/Single Word",
+    "question": "A dwarfed ornamental tree or shrub grown in a tray or swallow pot= —",
+    "options": [
+      "Topiary",
+      "Fabrication",
+      "Gardening",
+      "Bonsai"
+    ]
+  },
+  {
+    "id": 9588,
+    "serial": "SUBST-0295",
+    "topicSerial": 295,
+    "topic": "Substitution/Single Word",
+    "question": "Something that lasts only for a while=",
+    "options": [
+      "Perpetual",
+      "Vivid",
+      "Venal",
+      "Transient"
+    ]
+  },
+  {
+    "id": 9589,
+    "serial": "SUBST-0296",
+    "topicSerial": 296,
+    "topic": "Substitution/Single Word",
+    "question": "Someone who enjoys or good at talking with people=",
+    "options": [
+      "Commentator",
+      "Loudmouth",
+      "Orator",
+      "Conversationalist"
+    ]
+  },
+  {
+    "id": 9590,
+    "serial": "SUBST-0297",
+    "topicSerial": 297,
+    "topic": "Substitution/Single Word",
+    "question": "Someone who attempts to be united with God through prayer",
+    "options": [
+      "Pious (*f@=™)",
+      "Saint",
+      "Honourary",
+      "Mystic (Free)"
+    ]
+  },
+  {
+    "id": 9591,
+    "serial": "SUBST-0298",
+    "topicSerial": 298,
+    "topic": "Substitution/Single Word",
+    "question": "Anything written in a letter after it is signed.",
+    "options": [
+      "Posterity",
+      "Post diction",
+      "Postscript",
+      "Corrigendum"
+    ]
+  },
+  {
+    "id": 9592,
+    "serial": "SUBST-0299",
+    "topicSerial": 299,
+    "topic": "Substitution/Single Word",
+    "question": "A person who believes that pleasure is the chief good.",
+    "options": [
+      "Stoic",
+      "Hedonist",
+      "Epicure",
+      "Sensual"
+    ]
+  },
+  {
+    "id": 9593,
+    "serial": "SUBST-0300",
+    "topicSerial": 300,
+    "topic": "Substitution/Single Word",
+    "question": "The tailoring of globally produced products to make them suitable to local tastes and needs=",
+    "options": [
+      "Globalization",
+      "Glocalization",
+      "Localization",
+      "Commoditization"
+    ]
+  },
+  {
+    "id": 9594,
+    "serial": "SUBST-0301",
+    "topicSerial": 301,
+    "topic": "Substitution/Single Word",
+    "question": "Belief or opinion contrary to what is generally accepted.",
+    "options": [
+      "Unbelief",
+      "Superstition",
+      "Heresy",
+      "Noncorformity"
+    ]
+  },
+  {
+    "id": 9595,
+    "serial": "SUBST-0302",
+    "topicSerial": 302,
+    "topic": "Substitution/Single Word",
+    "question": "Longing for something past =",
+    "options": [
+      "Heuristic",
+      "Nostalgia",
+      "Outdated",
+      "Radical"
+    ]
+  },
+  {
+    "id": 9596,
+    "serial": "SUBST-0303",
+    "topicSerial": 303,
+    "topic": "Substitution/Single Word",
+    "question": "An inclination to do kind or charitable acts=",
+    "options": [
+      "Deference",
+      "Besmirah",
+      "Honorary",
+      "Benevolence"
+    ]
+  },
+  {
+    "id": 9597,
+    "serial": "SUBST-0304",
+    "topicSerial": 304,
+    "topic": "Substitution/Single Word",
+    "question": "Very confident in De uiced, especially by being brightly —",
+    "options": [
+      "Flamboyant",
+      "Charlatan",
+      "Exhibitionist",
+      "Novice"
+    ]
+  },
+  {
+    "id": 9598,
+    "serial": "SUBST-0305",
+    "topicSerial": 305,
+    "topic": "Substitution/Single Word",
+    "question": "The part of the government which is concerned with making of rules=",
+    "options": [
+      "Court",
+      "Legislature",
+      "Tribunal",
+      "Bar"
+    ]
+  },
+  {
+    "id": 9599,
+    "serial": "SUBST-0306",
+    "topicSerial": 306,
+    "topic": "Substitution/Single Word",
+    "question": "The policy of extending a country’s empire and influence= r",
+    "options": [
+      "Communism",
+      "Capitalism",
+      "Imperialism",
+      "Internationalism"
+    ]
+  },
+  {
+    "id": 9600,
+    "serial": "SUBST-0307",
+    "topicSerial": 307,
+    "topic": "Substitution/Single Word",
+    "question": "Highly attractive and able to arouse hope or desire=",
+    "options": [
+      "Alluring",
+      "Elusiveness",
+      "Tenacity",
+      "Knotty"
+    ]
+  },
+  {
+    "id": 9601,
+    "serial": "SUBST-0308",
+    "topicSerial": 308,
+    "topic": "Substitution/Single Word",
+    "question": "; Moncey or property brought by a woman to her husband at marriage",
+    "options": [
+      "Ornament",
+      "Honorary",
+      "Adornment",
+      "Dowry"
+    ]
+  },
+  {
+    "id": 9602,
+    "serial": "SUBST-0309",
+    "topicSerial": 309,
+    "topic": "Substitution/Single Word",
+    "question": "An act of mass destruction and loss of life= '\\",
+    "options": [
+      "Oregeon",
+      "Cannibal",
+      "Holocaust",
+      "Homicide"
+    ]
+  },
+  {
+    "id": 9603,
+    "serial": "SUBST-0310",
+    "topicSerial": 310,
+    "topic": "Substitution/Single Word",
+    "question": "The right and power to apply the law= ;",
+    "options": [
+      "Nugatory",
+      "Jurisdiction",
+      "Lawrence",
+      "Judiciary"
+    ]
+  },
+  {
+    "id": 9604,
+    "serial": "SUBST-0311",
+    "topicSerial": 311,
+    "topic": "Substitution/Single Word",
+    "question": "A commonplace remark -",
+    "options": [
+      "Dialogue",
+      "Platitude",
+      "Epigram",
+      "Statement"
+    ]
+  },
+  {
+    "id": 9605,
+    "serial": "SUBST-0312",
+    "topicSerial": 312,
+    "topic": "Substitution/Single Word",
+    "question": "A person who is always dissatisfied- if,",
+    "options": [
+      "Heretic",
+      "Felon",
+      "Malcontent",
+      "Surrogate"
+    ]
+  },
+  {
+    "id": 9606,
+    "serial": "SUBST-0313",
+    "topicSerial": 313,
+    "topic": "Substitution/Single Word",
+    "question": "A name adopted by an author in his writings=",
+    "options": [
+      "Pscudonym",
+      "Nickname",
+      "Title",
+      "Nomenclature"
+    ]
+  },
+  {
+    "id": 9607,
+    "serial": "SUBST-0314",
+    "topicSerial": 314,
+    "topic": "Substitution/Single Word",
+    "question": "One who conceals his identity as a writer under an assumed pen-name.",
+    "options": [
+      "pompous",
+      "plagiarist",
+      "pscudonym",
+      "philistine"
+    ]
+  },
+  {
+    "id": 9608,
+    "serial": "SUBST-0315",
+    "topicSerial": 315,
+    "topic": "Substitution/Single Word",
+    "question": "A person with the same name as another=",
+    "options": [
+      "Nickname",
+      "Namesake",
+      "Anonymous",
+      "Pscudonym"
+    ]
+  },
+  {
+    "id": 9609,
+    "serial": "SUBST-0316",
+    "topicSerial": 316,
+    "topic": "Substitution/Single Word",
+    "question": "To break off proceedings of a meeting for a time-",
+    "options": [
+      "Convene",
+      "Terminate",
+      "Adjourn",
+      "Procrastinate"
+    ]
+  },
+  {
+    "id": 9610,
+    "serial": "SUBST-0317",
+    "topicSerial": 317,
+    "topic": "Substitution/Single Word",
+    "question": "One who is neither intelligent nor dull- (Social Islami PSTU (BSc)",
+    "options": [
+      "Tolerable",
+      "Commoner",
+      "Mediocre",
+      "Diligent"
+    ]
+  },
+  {
+    "id": 9611,
+    "serial": "SUBST-0318",
+    "topicSerial": 318,
+    "topic": "Substitution/Single Word",
+    "question": "An imaginary state of society is called-",
+    "options": [
+      "Socialism",
+      "Communism",
+      "Utopia",
+      "Europia"
+    ]
+  },
+  {
+    "id": 9612,
+    "serial": "SUBST-0319",
+    "topicSerial": 319,
+    "topic": "Substitution/Single Word",
+    "question": "A person claiming to be superior in culture and intellect to others.",
+    "options": [
+      "highbrow",
+      "elite",
+      "aristocrat",
+      "intellectual @crega) Highbrow — a ate gia"
+    ]
+  },
+  {
+    "id": 9613,
+    "serial": "SUBST-0320",
+    "topicSerial": 320,
+    "topic": "Substitution/Single Word",
+    "question": "Having superior intellectual interests and taste=",
+    "options": [
+      "Elite",
+      "Highbrow",
+      "Sophisticated",
+      "Fastidious"
+    ]
+  },
+  {
+    "id": 9614,
+    "serial": "SUBST-0321",
+    "topicSerial": 321,
+    "topic": "Substitution/Single Word",
+    "question": "A thing kept in the memory of a person",
+    "options": [
+      "memento",
+      "epitaph",
+      "elegy",
+      "gift"
+    ]
+  },
+  {
+    "id": 9615,
+    "serial": "SUBST-0322",
+    "topicSerial": 322,
+    "topic": "Substitution/Single Word",
+    "question": "A place where everything is perfect",
+    "options": [
+      "Heaven",
+      "Platoon",
+      "Cosmos",
+      "Utopia"
+    ]
+  },
+  {
+    "id": 9616,
+    "serial": "SUBST-0323",
+    "topicSerial": 323,
+    "topic": "Substitution/Single Word",
+    "question": "A person with a Jong experience of any occupation.",
+    "options": [
+      "veteran",
+      "genius",
+      "seasoned",
+      "ambidextrous"
+    ]
+  },
+  {
+    "id": 9617,
+    "serial": "SUBST-0324",
+    "topicSerial": 324,
+    "topic": "Substitution/Single Word",
+    "question": "One who plays game for pleasure and not professionally-",
+    "options": [
+      "Veteran",
+      "Player",
+      "Connoisseur",
+      "Amateur"
+    ]
+  },
+  {
+    "id": 9618,
+    "serial": "SUBST-0325",
+    "topicSerial": 325,
+    "topic": "Substitution/Single Word",
+    "question": "The branch of science of which deals with the problems of the old- -",
+    "options": [
+      "Oncology",
+      "Geriatrics",
+      "Obstetrics",
+      "Endrocrinolgy ‘i"
+    ]
+  },
+  {
+    "id": 9619,
+    "serial": "SUBST-0326",
+    "topicSerial": 326,
+    "topic": "Substitution/Single Word",
+    "question": "fi, Explicit undertaking to do something.",
+    "options": [
+      "Agreement",
+      "Decision",
+      "Settlement",
+      "Promise"
+    ]
+  },
+  {
+    "id": 9620,
+    "serial": "SUBST-0327",
+    "topicSerial": 327,
+    "topic": "Substitution/Single Word",
+    "question": "The act of spying",
+    "options": [
+      "Espionage",
+      "Intelligent",
+      "Investigation",
+      "All of these"
+    ]
+  },
+  {
+    "id": 9621,
+    "serial": "SUBST-0328",
+    "topicSerial": 328,
+    "topic": "Substitution/Single Word",
+    "question": "One who travels from place to place ;",
+    "options": [
+      "Itinerant",
+      "Mendicant",
+      "Journeyman",
+      "Tramp"
+    ]
+  },
+  {
+    "id": 9622,
+    "serial": "SUBST-0329",
+    "topicSerial": 329,
+    "topic": "Substitution/Single Word",
+    "question": "Large scale departure of people -",
+    "options": [
+      "Emigration",
+      "Migration",
+      "Immigration",
+      "Exodus"
+    ]
+  },
+  {
+    "id": 9623,
+    "serial": "SUBST-0330",
+    "topicSerial": 330,
+    "topic": "Substitution/Single Word",
+    "question": "A government by the nobles -——",
+    "options": [
+      "Democracy",
+      "Bureaucracy",
+      "Autocracy",
+      "Aristocracy"
+    ]
+  },
+  {
+    "id": 9624,
+    "serial": "SUBST-0331",
+    "topicSerial": 331,
+    "topic": "Substitution/Single Word",
+    "question": "Something given or done as an expression of esteem - I",
+    "options": [
+      "Stampede",
+      "Tribute",
+      "Verbatim",
+      "Lullaby"
+    ]
+  },
+  {
+    "id": 9625,
+    "serial": "SUBST-0332",
+    "topicSerial": 332,
+    "topic": "Substitution/Single Word",
+    "question": "The deliberate destruction of the natural environment is -",
+    "options": [
+      "herbicide",
+      "pesticide",
+      "insecticide",
+      "ecocide (@t#me)"
+    ]
+  },
+  {
+    "id": 9626,
+    "serial": "SUBST-0333",
+    "topicSerial": 333,
+    "topic": "Substitution/Single Word",
+    "question": "The power of reading the thoughts of others -",
+    "options": [
+      "Psychopathy",
+      "Psychology",
+      "Telepathy",
+      "Telecommunication"
+    ]
+  },
+  {
+    "id": 9627,
+    "serial": "SUBST-0334",
+    "topicSerial": 334,
+    "topic": "Substitution/Single Word",
+    "question": "A person who hates the company of",
+    "options": [
+      "unknown",
+      "gregarious",
+      "antisocial",
+      "unsociable += ‘i"
+    ]
+  },
+  {
+    "id": 9628,
+    "serial": "SUBST-0335",
+    "topicSerial": 335,
+    "topic": "Substitution/Single Word",
+    "question": "Tending to move away from the center or axis:",
+    "options": [
+      "Centrifugal",
+      "Centripetal",
+      "Axiomatic",
+      "Awry"
+    ]
+  },
+  {
+    "id": 9629,
+    "serial": "SUBST-0336",
+    "topicSerial": 336,
+    "topic": "Substitution/Single Word",
+    "question": "A ‘Mild-mannered’ person is a person who is -",
+    "options": [
+      "nervous",
+      "temperate ‘",
+      "immoderate",
+      "unfriendly"
+    ]
+  },
+  {
+    "id": 9630,
+    "serial": "SUBST-0337",
+    "topicSerial": 337,
+    "topic": "Substitution/Single Word",
+    "question": "The words fish, feed and pond all have something to do with -",
+    "options": [
+      "Poultry farming",
+      "Horticulture",
+      "Aquaculture",
+      "Pisciculture"
+    ]
+  },
+  {
+    "id": 9631,
+    "serial": "SUBST-0338",
+    "topicSerial": 338,
+    "topic": "Substitution/Single Word",
+    "question": "The study or activity of growing garden plants= |",
+    "options": [
+      "Agriculture",
+      "Apiculture",
+      "Horticulture",
+      "Viniculture"
+    ]
+  },
+  {
+    "id": 9632,
+    "serial": "SUBST-0339",
+    "topicSerial": 339,
+    "topic": "Substitution/Single Word",
+    "question": "Investment is always for good returns. Here ‘returns’ means-",
+    "options": [
+      "returning a purchased article",
+      "getting money as profit returns",
+      "enjoying good will",
+      "economic system"
+    ]
+  },
+  {
+    "id": 9633,
+    "serial": "SUBST-0340",
+    "topicSerial": 340,
+    "topic": "Substitution/Single Word",
+    "question": "A cliche is - =",
+    "options": [
+      "a novel expression",
+      "an exception to the rule",
+      "a universal truth",
+      "an overused expression"
+    ]
+  },
+  {
+    "id": 9634,
+    "serial": "SUBST-0341",
+    "topicSerial": 341,
+    "topic": "Substitution/Single Word",
+    "question": "Acliche isa -",
+    "options": [
+      "a witty statement",
+      "a worn out statement",
+      "a false evidence",
+      "Irish humour"
+    ]
+  },
+  {
+    "id": 9635,
+    "serial": "SUBST-0342",
+    "topicSerial": 342,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘Blue-book’ means - ;",
+    "options": [
+      "Literary work",
+      "Government Publication",
+      "Records of Court",
+      "Copy of Judgement"
+    ]
+  },
+  {
+    "id": 9636,
+    "serial": "SUBST-0343",
+    "topicSerial": 343,
+    "topic": "Substitution/Single Word",
+    "question": "A process involving too much official formality-",
+    "options": [
+      "Nepotism",
+      "Diplomacy",
+      "Red-tapism",
+      "Bureaucracy"
+    ]
+  },
+  {
+    "id": 9637,
+    "serial": "SUBST-0344",
+    "topicSerial": 344,
+    "topic": "Substitution/Single Word",
+    "question": "A person who performs the art of making statues using clay-",
+    "options": [
+      "Mediator",
+      "Arbitrator",
+      "Sculptor",
+      "Miniature f , ~"
+    ]
+  },
+  {
+    "id": 9638,
+    "serial": "SUBST-0345",
+    "topicSerial": 345,
+    "topic": "Substitution/Single Word",
+    "question": "A man who is averse to change and progress is said to be—",
+    "options": [
+      "liberal",
+      "democratic",
+      "conservative",
+      "radical"
+    ]
+  },
+  {
+    "id": 9639,
+    "serial": "SUBST-0346",
+    "topicSerial": 346,
+    "topic": "Substitution/Single Word",
+    "question": "The term “deja is associated with - _",
+    "options": [
+      "amnesia",
+      "recollection",
+      "prediction",
+      "day dreaming The feeling of having seen or experienced before is called"
+    ]
+  },
+  {
+    "id": 9640,
+    "serial": "SUBST-0347",
+    "topicSerial": 347,
+    "topic": "Substitution/Single Word",
+    "question": "Easy to shape in desired form.",
+    "options": [
+      "malleable",
+      "stiff",
+      "rigid",
+      "brittle"
+    ]
+  },
+  {
+    "id": 9641,
+    "serial": "SUBST-0348",
+    "topicSerial": 348,
+    "topic": "Substitution/Single Word",
+    "question": "Giving undue favour to one’s own kith and kin= i",
+    "options": [
+      "Nepotism",
+      "Favouritism",
+      "Worldliness",
+      "Corruption"
+    ]
+  },
+  {
+    "id": 9642,
+    "serial": "SUBST-0349",
+    "topicSerial": 349,
+    "topic": "Substitution/Single Word",
+    "question": ", Code of diplomatic etiquette and precedence = :",
+    "options": [
+      "Formalism",
+      "Statemanshipe",
+      "Hierarchy",
+      "Protocol"
+    ]
+  },
+  {
+    "id": 9643,
+    "serial": "SUBST-0350",
+    "topicSerial": 350,
+    "topic": "Substitution/Single Word",
+    "question": "os One looking only to the drak side of things =",
+    "options": [
+      "Optimist",
+      "Pessimist",
+      "Theist",
+      "ay Atheist"
+    ]
+  },
+  {
+    "id": 9644,
+    "serial": "SUBST-0351",
+    "topicSerial": 351,
+    "topic": "Substitution/Single Word",
+    "question": "An unexpected piece of good fortune. :",
+    "options": [
+      "turnstile",
+      "windfall",
+      "philanthropy",
+      "benevolence"
+    ]
+  },
+  {
+    "id": 9645,
+    "serial": "SUBST-0352",
+    "topicSerial": 352,
+    "topic": "Substitution/Single Word",
+    "question": "A small shop that sells fashionable clothes, cosmetics etc. i",
+    "options": [
+      "Taciturn",
+      "Servile",
+      "Unequivocal dj Synoptic ®) Quiet",
+      "Booth é) Superstore _Habitually silent or talk less"
+    ]
+  },
+  {
+    "id": 9646,
+    "serial": "SUBST-0353",
+    "topicSerial": 353,
+    "topic": "Substitution/Single Word",
+    "question": "An area or individual that is not well-known’ is:",
+    "options": [
+      "unknown",
+      "common",
+      "obvious",
+      "obscure"
+    ]
+  },
+  {
+    "id": 9647,
+    "serial": "SUBST-0354",
+    "topicSerial": 354,
+    "topic": "Substitution/Single Word",
+    "question": "The ability to use language appropriately in different circumtances is called -",
+    "options": [
+      "communicative capability",
+      "communicative competence",
+      "communicative skill",
+      "linguistic skill"
+    ]
+  },
+  {
+    "id": 9648,
+    "serial": "SUBST-0355",
+    "topicSerial": 355,
+    "topic": "Substitution/Single Word",
+    "question": "Be the embodiment of perfect example of.",
+    "options": [
+      "Idol",
+      "Characterise",
+      "Personify",
+      "Signify"
+    ]
+  },
+  {
+    "id": 9649,
+    "serial": "SUBST-0356",
+    "topicSerial": 356,
+    "topic": "Substitution/Single Word",
+    "question": "To doctor an animal means- _ :",
+    "options": [
+      "To treat it",
+      "To sterilize it",
+      "To poison it",
+      "To cure it"
+    ]
+  },
+  {
+    "id": 9650,
+    "serial": "SUBST-0357",
+    "topicSerial": 357,
+    "topic": "Substitution/Single Word",
+    "question": "What is the meaning of ‘musk _ i",
+    "options": [
+      "A form of drama",
+      "face cover !",
+      "a substance used in making perfume",
+      "a disguise"
+    ]
+  },
+  {
+    "id": 9651,
+    "serial": "SUBST-0358",
+    "topicSerial": 358,
+    "topic": "Substitution/Single Word",
+    "question": ". A man whose wife has died is called a —",
+    "options": [
+      "widow",
+      "widower",
+      "spinster",
+      "bachelor"
+    ]
+  },
+  {
+    "id": 9652,
+    "serial": "SUBST-0359",
+    "topicSerial": 359,
+    "topic": "Substitution/Single Word",
+    "question": "\" Some one who is capricious is -",
+    "options": [
+      "easily irritated",
+      "wise and willing to cooperate",
+      "exceedingly conceited and arrogant",
+      "known for sudden changes in attitude or behaviour"
+    ]
+  },
+  {
+    "id": 9653,
+    "serial": "SUBST-0360",
+    "topicSerial": 360,
+    "topic": "Substitution/Single Word",
+    "question": "‘Theocracy’ is the rule of - |",
+    "options": [
+      "Military",
+      "Nobility",
+      "Aristocrats",
+      "Church"
+    ]
+  },
+  {
+    "id": 9654,
+    "serial": "SUBST-0361",
+    "topicSerial": 361,
+    "topic": "Substitution/Single Word",
+    "question": "a ‘Howl’ is the sound of - a",
+    "options": [
+      "Apes",
+      "Dogs",
+      "Jackals",
+      "Tigers"
+    ]
+  },
+  {
+    "id": 9655,
+    "serial": "SUBST-0362",
+    "topicSerial": 362,
+    "topic": "Substitution/Single Word",
+    "question": "d ‘A person habitually silent or talking little’ is called:",
+    "options": [
+      "Taciturn",
+      "Servile",
+      "Unequivocal",
+      "Synoptic"
+    ]
+  },
+  {
+    "id": 9656,
+    "serial": "SUBST-0363",
+    "topicSerial": 363,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘Omnipotent’ refers to one who —",
+    "options": [
+      "knows everything",
+      "has total power",
+      "is present everywhere",
+      "eats all types of food s"
+    ]
+  },
+  {
+    "id": 9657,
+    "serial": "SUBST-0364",
+    "topicSerial": 364,
+    "topic": "Substitution/Single Word",
+    "question": "The treatment of skin disease is known as —.",
+    "options": [
+      "Darmitology",
+      "Demitology",
+      "Dermatology",
+      "Dormitology"
+    ]
+  },
+  {
+    "id": 9658,
+    "serial": "SUBST-0365",
+    "topicSerial": 365,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘urbane’ is related to:",
+    "options": [
+      "city life",
+      "manners",
+      "village life",
+      "slum dwellers"
+    ]
+  },
+  {
+    "id": 9659,
+    "serial": "SUBST-0366",
+    "topicSerial": 366,
+    "topic": "Substitution/Single Word",
+    "question": "Etymology is the branch of",
+    "options": [
+      "Economics",
+      "linguistics",
+      "statistics",
+      "history"
+    ]
+  },
+  {
+    "id": 9660,
+    "serial": "SUBST-0367",
+    "topicSerial": 367,
+    "topic": "Substitution/Single Word",
+    "question": "A ‘sceptic’ is one who ---",
+    "options": [
+      "is considered to be strange or unusual",
+      "always expects bad things to happen",
+      "believe that people are motivated purely by self-interest",
+      "has doubts about things that other people believe"
+    ]
+  },
+  {
+    "id": 9661,
+    "serial": "SUBST-0368",
+    "topicSerial": 368,
+    "topic": "Substitution/Single Word",
+    "question": "‘A maiden journey’ means |",
+    "options": [
+      "a journey made by a young man",
+      "a journey made by a new ship",
+      "bridegroom",
+      "the first journey made by a ship"
+    ]
+  },
+  {
+    "id": 9662,
+    "serial": "SUBST-0369",
+    "topicSerial": 369,
+    "topic": "Substitution/Single Word",
+    "question": "Having two possible meanings and not very clear is called",
+    "options": [
+      "amphibious",
+      "anonymous",
+      "confiscate",
+      "ambiguous"
+    ]
+  },
+  {
+    "id": 9663,
+    "serial": "SUBST-0370",
+    "topicSerial": 370,
+    "topic": "Substitution/Single Word",
+    "question": "The science of teaching is called --",
+    "options": [
+      "Phonetics",
+      "Pedagogy",
+      "Ethics",
+      "Biology"
+    ]
+  },
+  {
+    "id": 9664,
+    "serial": "SUBST-0371",
+    "topicSerial": 371,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘adulteration’ can be best explained as -",
+    "options": [
+      "to mix something intensely",
+      "to use unsual methods",
+      "to make impure by adding inferior ingredients",
+      "to mix poison"
+    ]
+  },
+  {
+    "id": 9665,
+    "serial": "SUBST-0372",
+    "topicSerial": 372,
+    "topic": "Substitution/Single Word",
+    "question": "Stage of growth between boyhood and youth.",
+    "options": [
+      "infancy",
+      "teenage",
+      "adolescence",
+      "old age"
+    ]
+  },
+  {
+    "id": 9666,
+    "serial": "SUBST-0373",
+    "topicSerial": 373,
+    "topic": "Substitution/Single Word",
+    "question": "A way of making a group of people all think about something at the same time to solve a problem is known as:",
+    "options": [
+      "cooperation",
+      "instruction",
+      "collaborating",
+      "brainstorming"
+    ]
+  },
+  {
+    "id": 9667,
+    "serial": "SUBST-0374",
+    "topicSerial": 374,
+    "topic": "Substitution/Single Word",
+    "question": "An organ of body cut off by surgery.",
+    "options": [
+      "imitation",
+      "amputation",
+      "adaptation",
+      "impartial"
+    ]
+  },
+  {
+    "id": 9668,
+    "serial": "SUBST-0375",
+    "topicSerial": 375,
+    "topic": "Substitution/Single Word",
+    "question": "Yearly celebration of a date or an event.",
+    "options": [
+      "anniversary",
+      "birthday",
+      "jubilee",
+      "centenary"
+    ]
+  },
+  {
+    "id": 9669,
+    "serial": "SUBST-0376",
+    "topicSerial": 376,
+    "topic": "Substitution/Single Word",
+    "question": "The branch of science that studies cells is",
+    "options": [
+      "cytology",
+      "entomology",
+      "homoplasty",
+      "hormonology"
+    ]
+  },
+  {
+    "id": 9670,
+    "serial": "SUBST-0377",
+    "topicSerial": 377,
+    "topic": "Substitution/Single Word",
+    "question": "‘Pay careful attention to something?",
+    "options": [
+      "look",
+      "see",
+      "feel",
+      "heed (aearcatt rat)"
+    ]
+  },
+  {
+    "id": 9671,
+    "serial": "SUBST-0378",
+    "topicSerial": 378,
+    "topic": "Substitution/Single Word",
+    "question": "Person who looks at the dark side of everything. _",
+    "options": [
+      "optimist",
+      "idealist",
+      "pessimist §",
+      "Naturalism"
+    ]
+  },
+  {
+    "id": 9672,
+    "serial": "SUBST-0379",
+    "topicSerial": 379,
+    "topic": "Substitution/Single Word",
+    "question": "‘ A person who performs tricks with hands is called a- -.",
+    "options": [
+      "conspirator",
+      "magician",
+      "conjurer",
+      "juggler"
+    ]
+  },
+  {
+    "id": 9673,
+    "serial": "SUBST-0380",
+    "topicSerial": 380,
+    "topic": "Substitution/Single Word",
+    "question": "A person who tries to deceive people by claiming to be able to do wonderful things. -",
+    "options": [
+      "trickster",
+      "imposter",
+      "magician",
+      "mountebank"
+    ]
+  },
+  {
+    "id": 9674,
+    "serial": "SUBST-0381",
+    "topicSerial": 381,
+    "topic": "Substitution/Single Word",
+    "question": "i The doctor who treats diseases of the brain is known as a/an- a",
+    "options": [
+      "pathologist",
+      "cardiologist",
+      "nephrologist",
+      "neurologist"
+    ]
+  },
+  {
+    "id": 9675,
+    "serial": "SUBST-0382",
+    "topicSerial": 382,
+    "topic": "Substitution/Single Word",
+    "question": "‘Geriatrics is the branch of medicine concerned with the diseases and care of —",
+    "options": [
+      "newly-weds",
+      "old women",
+      "newborn babies",
+      "old people"
+    ]
+  },
+  {
+    "id": 9676,
+    "serial": "SUBST-0383",
+    "topicSerial": 383,
+    "topic": "Substitution/Single Word",
+    "question": "When we want ana ® government by the richest class we use term —-",
+    "options": [
+      "Aristocracy",
+      "Oligarchy",
+      "Plutocracy",
+      "Cryptocracy ¢"
+    ]
+  },
+  {
+    "id": 9677,
+    "serial": "SUBST-0384",
+    "topicSerial": 384,
+    "topic": "Substitution/Single Word",
+    "question": "The word culinary’ is related to",
+    "options": [
+      "printing",
+      "cooking",
+      "dress",
+      "musical instruments"
+    ]
+  },
+  {
+    "id": 9678,
+    "serial": "SUBST-0385",
+    "topicSerial": 385,
+    "topic": "Substitution/Single Word",
+    "question": "A person who always doubts is called a/an:",
+    "options": [
+      "anarchist",
+      "stoic",
+      "sceptic",
+      "pessimist"
+    ]
+  },
+  {
+    "id": 9679,
+    "serial": "SUBST-0386",
+    "topicSerial": 386,
+    "topic": "Substitution/Single Word",
+    "question": "Aman who catches fish as a hobby is called a/an-",
+    "options": [
+      "fisherman",
+      "angler",
+      "hunter",
+      "fishmonger"
+    ]
+  },
+  {
+    "id": 9680,
+    "serial": "SUBST-0387",
+    "topicSerial": 387,
+    "topic": "Substitution/Single Word",
+    "question": "A disease that cannot be cured is called a/an—",
+    "options": [
+      "incurable disease",
+      "uncurable disease",
+      "incorrigible disease",
+      "discurable disease * ? *"
+    ]
+  },
+  {
+    "id": 9681,
+    "serial": "SUBST-0388",
+    "topicSerial": 388,
+    "topic": "Substitution/Single Word",
+    "question": "‘Sedative’ means—",
+    "options": [
+      "to criticize",
+      "a drug used to'calm a person or animal to make them sleep.”",
+      "very energetic behaviour of people",
+      "in a frightening, violent and powerful way"
+    ]
+  },
+  {
+    "id": 9682,
+    "serial": "SUBST-0389",
+    "topicSerial": 389,
+    "topic": "Substitution/Single Word",
+    "question": "One millionth of a second is",
+    "options": [
+      "nano-second",
+      "micro-second",
+      "mini-second",
+      "mili-second"
+    ]
+  },
+  {
+    "id": 9683,
+    "serial": "SUBST-0390",
+    "topicSerial": 390,
+    "topic": "Substitution/Single Word",
+    "question": "Drawing or writing on a wall, etc, in a public place is called:",
+    "options": [
+      "graffiti",
+      "painting",
+      "wall writing",
+      "chika mara"
+    ]
+  },
+  {
+    "id": 9684,
+    "serial": "SUBST-0391",
+    "topicSerial": 391,
+    "topic": "Substitution/Single Word",
+    "question": "speech delivered without previous preparation is called- (alertor!",
+    "options": [
+      "verbose",
+      "maiden",
+      "extempore",
+      "straightforward"
+    ]
+  },
+  {
+    "id": 9685,
+    "serial": "SUBST-0392",
+    "topicSerial": 392,
+    "topic": "Substitution/Single Word",
+    "question": "The social environment in which people work or live is called:",
+    "options": [
+      "workplace",
+      "work setting",
+      "context",
+      "milieu"
+    ]
+  },
+  {
+    "id": 9686,
+    "serial": "SUBST-0393",
+    "topicSerial": 393,
+    "topic": "Substitution/Single Word",
+    "question": "mgt A person who thinks and talks too much about himself is called a/an- \" (car Fer aut ores CaP eR ALA I AT A) wat!",
+    "options": [
+      "selfish",
+      "egocentric",
+      "egotism",
+      "egoist"
+    ]
+  },
+  {
+    "id": 9687,
+    "serial": "SUBST-0394",
+    "topicSerial": 394,
+    "topic": "Substitution/Single Word",
+    "question": "‘A person in a family who lived a long time ago’ is called:",
+    "options": [
+      "Ancestor",
+      "Follower",
+      "Relative",
+      "Successor"
+    ]
+  },
+  {
+    "id": 9688,
+    "serial": "SUBST-0395",
+    "topicSerial": 395,
+    "topic": "Substitution/Single Word",
+    "question": "A-—makes no difference between man and man in spreading his love.",
+    "options": [
+      "philander",
+      "philistine",
+      "philosopher",
+      "philanthropist"
+    ]
+  },
+  {
+    "id": 9689,
+    "serial": "SUBST-0396",
+    "topicSerial": 396,
+    "topic": "Substitution/Single Word",
+    "question": "Substitute in one word : “The study and treatment of mental illness.” \"",
+    "options": [
+      "Psychology",
+      "Psychosis",
+      "psychiatry",
+      "Psycholinguistics"
+    ]
+  },
+  {
+    "id": 9690,
+    "serial": "SUBST-0397",
+    "topicSerial": 397,
+    "topic": "Substitution/Single Word",
+    "question": "ae A Jame duck organization is one which needs ——.",
+    "options": [
+      "authority",
+      "staff",
+      "power",
+      "support"
+    ]
+  },
+  {
+    "id": 9691,
+    "serial": "SUBST-0398",
+    "topicSerial": 398,
+    "topic": "Substitution/Single Word",
+    "question": "The concluding part of a literary. work is called ——.",
+    "options": [
+      "Epigraph",
+      "Epitaph",
+      "Conclusion",
+      "Epilogue ae People who believe anything told to them are called"
+    ]
+  },
+  {
+    "id": 9692,
+    "serial": "SUBST-0399",
+    "topicSerial": 399,
+    "topic": "Substitution/Single Word",
+    "question": "A person who knows several foreign Janguages well is called- . ;",
+    "options": [
+      "spokesman",
+      "linguist",
+      "geologist",
+      "polyglot"
+    ]
+  },
+  {
+    "id": 9693,
+    "serial": "SUBST-0400",
+    "topicSerial": 400,
+    "topic": "Substitution/Single Word",
+    "question": "Who is a misogynist? A man who-",
+    "options": [
+      "hates women",
+      "hates children",
+      "is afraid of women",
+      "adores women"
+    ]
+  },
+  {
+    "id": 9694,
+    "serial": "SUBST-0401",
+    "topicSerial": 401,
+    "topic": "Substitution/Single Word",
+    "question": "What you will call the people who are trying to settle in foreign countries by leaving their own?",
+    "options": [
+      "immigrant",
+      "refugee",
+      "invader",
+      "colonist"
+    ]
+  },
+  {
+    "id": 9695,
+    "serial": "SUBST-0402",
+    "topicSerial": 402,
+    "topic": "Substitution/Single Word",
+    "question": "What is the general term for psychological treatment?",
+    "options": [
+      "Psychology",
+      "Psychopathy",
+      "Psychotherapy",
+      "Psychoanalysis"
+    ]
+  },
+  {
+    "id": 9696,
+    "serial": "SUBST-0403",
+    "topicSerial": 403,
+    "topic": "Substitution/Single Word",
+    "question": "The — analyses handwriting to determine character, personality, or aptitudes.",
+    "options": [
+      "gerontologist",
+      "entomologist‘",
+      "anthropologist",
+      "graphologist"
+    ]
+  },
+  {
+    "id": 9697,
+    "serial": "SUBST-0404",
+    "topicSerial": 404,
+    "topic": "Substitution/Single Word",
+    "question": "The word ‘Geriatric’ means- fart Sfrera at HHFSI-De",
+    "options": [
+      "Adults",
+      "Children",
+      "Old people",
+      "Women"
+    ]
+  },
+  {
+    "id": 9698,
+    "serial": "SUBST-0405",
+    "topicSerial": 405,
+    "topic": "Substitution/Single Word",
+    "question": "‘Pedagogue’ is related to- |",
+    "options": [
+      "Politics",
+      "Marriage",
+      "Disease",
+      "Education"
+    ]
+  },
+  {
+    "id": 9699,
+    "serial": "SUBST-0406",
+    "topicSerial": 406,
+    "topic": "Substitution/Single Word",
+    "question": "‘Infallible’ is a person -",
+    "options": [
+      "Who cannot make a mistake",
+      "Who does not get tited",
+      "Who believes in paying debts",
+      "None of the above ‘"
+    ]
+  },
+  {
+    "id": 9700,
+    "serial": "SUBST-0407",
+    "topicSerial": 407,
+    "topic": "Substitution/Single Word",
+    "question": "The term ‘a profiteer’ means:",
+    "options": [
+      "a person who is lucky enough to make easy profit",
+      "a person who makes excessive profits by charging inflated rate",
+      "a product or business that earns huge profit",
+      "a person who is very sure of making profits"
+    ]
+  }
+]

@@ -20,6 +20,7 @@ export default function PricingPage() {
   const [user, setUser] = React.useState(getAuthenticatedUser);
   const [isProcessing, setIsProcessing] = React.useState(false);
   const [successMessage, setSuccessMessage] = React.useState<string | null>(null);
+  const [errorMessage, setErrorMessage] = React.useState<string | null>(null);
 
   const handleSimulateUpgrade = async (plan: 'premium_monthly' | 'premium_season') => {
     if (!user) {
@@ -30,14 +31,17 @@ export default function PricingPage() {
     setIsProcessing(true);
     try {
       const targetPlan = plan === 'premium_season' ? 'academy' : 'pro';
-      await processSimulatedPayment(user.id, targetPlan, 'bKash');
+      setErrorMessage(null);
+      await processSimulatedPayment(targetPlan, 'bKash');
       const refreshed = getAuthenticatedUser();
       setUser(refreshed);
       setSuccessMessage(`Simulated activation successful! You are now on the ${plan === 'premium_season' ? 'Season Pass' : 'Monthly Pass'} (demo_active).`);
       setTimeout(() => {
         router.push('/dashboard');
       }, 1500);
-    } catch {
+    } catch (error) {
+      console.error('Unable to activate the demo subscription.', error);
+      setErrorMessage(error instanceof Error ? error.message : 'The demo subscription could not be activated.');
       setIsProcessing(false);
     }
   };
@@ -78,6 +82,11 @@ export default function PricingPage() {
         {successMessage && (
           <div className="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-700 dark:text-emerald-400 text-sm font-bold animate-in fade-in">
             {successMessage}
+          </div>
+        )}
+        {errorMessage && (
+          <div role="alert" className="p-4 rounded-xl bg-destructive/10 border border-destructive/30 text-destructive text-sm font-bold">
+            {errorMessage}
           </div>
         )}
 

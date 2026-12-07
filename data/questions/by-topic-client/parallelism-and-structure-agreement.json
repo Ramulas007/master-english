@@ -1,0 +1,496 @@
+[
+  {
+    "id": 6583,
+    "serial": "PARALLEL-0001",
+    "topicSerial": 1,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "If services are increased, taxes —.",
+    "options": [
+      "going up probably",
+      "probably go up",
+      "probably up",
+      "will probably go up"
+    ]
+  },
+  {
+    "id": 6584,
+    "serial": "PARALLEL-0002",
+    "topicSerial": 2,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "If you — one box at the regular price, you would receive another one at no extra cost.",
+    "options": [
+      "will buy",
+      "would buy",
+      "bought",
+      "buy"
+    ]
+  },
+  {
+    "id": 6585,
+    "serial": "PARALLEL-0003",
+    "topicSerial": 3,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "I will come tomorrow if I — time. We shall visit her if we — time.",
+    "options": [
+      "had",
+      "will have",
+      "am having",
+      "have"
+    ]
+  },
+  {
+    "id": 6586,
+    "serial": "PARALLEL-0004",
+    "topicSerial": 4,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "If you went away now, your friends — you.",
+    "options": [
+      "missed",
+      "will miss",
+      "would miss",
+      "would have missed"
+    ]
+  },
+  {
+    "id": 6587,
+    "serial": "PARALLEL-0005",
+    "topicSerial": 5,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "if I were you, _ 1 offer.",
+    "options": [
+      "should accept",
+      "accept",
+      "would accept",
+      "would accepted"
+    ]
+  },
+  {
+    "id": 6588,
+    "serial": "PARALLEL-0006",
+    "topicSerial": 6,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "In many ways, dancing to music is similar to —.",
+    "options": [
+      "work out",
+      "when one works out",
+      "working out",
+      "the working out"
+    ]
+  },
+  {
+    "id": 6589,
+    "serial": "PARALLEL-0007",
+    "topicSerial": 7,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Seeing is ———— -",
+    "options": [
+      "to believe",
+      "believed",
+      "believing",
+      "how to believe"
+    ]
+  },
+  {
+    "id": 6590,
+    "serial": "PARALLEL-0008",
+    "topicSerial": 8,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "I missed — my friends and — fun with them, but strangely I missed the lessons and the teachers as well.",
+    "options": [
+      "to see — having",
+      "see — have",
+      "seeing—having",
+      "seeing — to have"
+    ]
+  },
+  {
+    "id": 6591,
+    "serial": "PARALLEL-0009",
+    "topicSerial": 9,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "The lady will wash the clothes, iron the shirts and —— the furniture.",
+    "options": [
+      "dusting",
+      "dusted",
+      "dust",
+      "have dust"
+    ]
+  },
+  {
+    "id": 6592,
+    "serial": "PARALLEL-0010",
+    "topicSerial": 10,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Zerin is a scholar, an athlete and —. _",
+    "options": [
+      "art",
+      "artistic",
+      "an artist",
+      "artist"
+    ]
+  },
+  {
+    "id": 6593,
+    "serial": "PARALLEL-0011",
+    "topicSerial": 11,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Mr. Jaman is young, enthusiastic, and —. _",
+    "options": [
+      "he has talent",
+      "talentful",
+      "talented",
+      "talent"
+    ]
+  },
+  {
+    "id": 6594,
+    "serial": "PARALLEL-0012",
+    "topicSerial": 12,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "The man — down silently and — his food.",
+    "options": [
+      "sits, took",
+      "sat, take",
+      "sat, took",
+      "sat, had taken"
+    ]
+  },
+  {
+    "id": 6595,
+    "serial": "PARALLEL-0013",
+    "topicSerial": 13,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Sabuj entered the room, sat, and — his book.",
+    "options": [
+      "has opened",
+      "had opened",
+      "opened",
+      "opens"
+    ]
+  },
+  {
+    "id": 6596,
+    "serial": "PARALLEL-0014",
+    "topicSerial": 14,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Our host greeted us and — to our seats.",
+    "options": [
+      "led",
+      "leads",
+      "leading",
+      "lead"
+    ]
+  },
+  {
+    "id": 6597,
+    "serial": "PARALLEL-0015",
+    "topicSerial": 15,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "The rain ceased and the birds — its song.",
+    "options": [
+      "are beginning",
+      "begin",
+      "have begun",
+      "began"
+    ]
+  },
+  {
+    "id": 6598,
+    "serial": "PARALLEL-0016",
+    "topicSerial": 16,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Taking the time to eat a good breakfast is a simple way to make the morning — and the day —.",
+    "options": [
+      "a best, easiest",
+      "well, at ease",
+      "better, easier",
+      "easy, easier"
+    ]
+  },
+  {
+    "id": 6599,
+    "serial": "PARALLEL-0017",
+    "topicSerial": 17,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "For better or —, the mobile phone is a very useful device of people's lives.",
+    "options": [
+      "good",
+      "sad",
+      "well",
+      "worse"
+    ]
+  },
+  {
+    "id": 6600,
+    "serial": "PARALLEL-0018",
+    "topicSerial": 18,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "— on this bench is much more plesant than — in the office.",
+    "options": [
+      "Lying, sitting",
+      "Lieing, sitting",
+      "To lie, to sit",
+      "To lie, sitting"
+    ]
+  },
+  {
+    "id": 6601,
+    "serial": "PARALLEL-0019",
+    "topicSerial": 19,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "On Sundays I usually go fishing or — something else interesting.",
+    "options": [
+      "doing",
+      "did",
+      "have done",
+      "do"
+    ]
+  },
+  {
+    "id": 6602,
+    "serial": "PARALLEL-0020",
+    "topicSerial": 20,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "At the weekend I usually go — or — something in order to derive pleasure.",
+    "options": [
+      "shopping; doing",
+      "shopping; did",
+      "to shop; do",
+      "shopping; do"
+    ]
+  },
+  {
+    "id": 6603,
+    "serial": "PARALLEL-0021",
+    "topicSerial": 21,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Identify the correct sentence.",
+    "options": [
+      "Robin enjoys hunting rabbits, socializing with friends, and to read comics",
+      "Robin enjoys to hunt rabbits, socializing with friends, and to read comics",
+      "Robin enjoys hunting rabbits, socializing with friends, and reading comics",
+      "Robin enjoys to hunting rabbits, socializing with friends, and reading comics"
+    ]
+  },
+  {
+    "id": 6604,
+    "serial": "PARALLEL-0022",
+    "topicSerial": 22,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "I use my TV remote control to change channels, —, —.",
+    "options": [
+      "to adjust the volume, and turning the set on and off",
+      "to adjust the volume, and to turn the set on and off",
+      "adjusting the volume, and to turn the set on and off",
+      "adjusting the volume, and turning the set on and off"
+    ]
+  },
+  {
+    "id": 6605,
+    "serial": "PARALLEL-0023",
+    "topicSerial": 23,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Which of the following sentence is correct?",
+    "options": [
+      "It is more better to stay healthy than to have get healthy",
+      "It is better to stay healthy than to have to get healthy",
+      "It is more better to stay healthy than to have health",
+      "It is better to stay healthy than to have health"
+    ]
+  },
+  {
+    "id": 6606,
+    "serial": "PARALLEL-0024",
+    "topicSerial": 24,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Which one is correct?",
+    "options": [
+      "It is more better to be safe than sorry",
+      "It is better to be safer than sorry",
+      "It is better to be safe than more sorry",
+      "It is better to be safe than sorry"
+    ]
+  },
+  {
+    "id": 6607,
+    "serial": "PARALLEL-0025",
+    "topicSerial": 25,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Mr. Robert (Mr. Iqbal/ Mr. Rashed/Mr Delowar) is a noted chemist —",
+    "options": [
+      "and to a very efficient teacher",
+      "but he teaches very good in addition",
+      "however he teaches very good also",
+      "as well as an effective teacher"
+    ]
+  },
+  {
+    "id": 6608,
+    "serial": "PARALLEL-0026",
+    "topicSerial": 26,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I like to swim, playing tennis, and ride",
+      "I like to swimming, play tennis, and ride",
+      "I like to swim, play tennis, and riding",
+      "I like to swim, play tennis, and ride"
+    ]
+  },
+  {
+    "id": 6609,
+    "serial": "PARALLEL-0027",
+    "topicSerial": 27,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Find the correct sentence.",
+    "options": [
+      "She was interested in both plants and animals",
+      "She was interested both in plants and animals",
+      "She was interested both in plants but also in animals",
+      "She was interesting in both plants and animals"
+    ]
+  },
+  {
+    "id": 6610,
+    "serial": "PARALLEL-0028",
+    "topicSerial": 28,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Halim will wash the clothes, __, __.",
+    "options": [
+      "iron the shirts, prepare the meal, and dust the furniture",
+      "iron the shirts, prepare the meal, and dusting the furniture",
+      "ironing the shirts, preparing the meal, and dusting the furniture",
+      "to iron the shirts, prepare the meal, and dust the furniture"
+    ]
+  },
+  {
+    "id": 6611,
+    "serial": "PARALLEL-0029",
+    "topicSerial": 29,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Many people share the same three intense fears:",
+    "options": [
+      "being in high places, working with numbers, and making speeches",
+      "being in high places, working with numbers, and speeches",
+      "high places, worknig with numbers, and making speeches",
+      "being in high places, numbering, and speeches"
+    ]
+  },
+  {
+    "id": 6612,
+    "serial": "PARALLEL-0030",
+    "topicSerial": 30,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Eli’s hobbies include jogging, swimming, and —.",
+    "options": [
+      "to climb mountains",
+      "climb mountains",
+      "to climb",
+      "climbing mountains"
+    ]
+  },
+  {
+    "id": 6613,
+    "serial": "PARALLEL-0031",
+    "topicSerial": 31,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "In many ways, riding a bicycle is similar to —",
+    "options": [
+      "driving a car",
+      "the driving of a car",
+      "when you drive a car",
+      "when driving a car"
+    ]
+  },
+  {
+    "id": 6614,
+    "serial": "PARALLEL-0032",
+    "topicSerial": 32,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "In an admission test, to answer correctly/ accurately is more important than —.",
+    "options": [
+      "you finish quickly",
+      "finishing quickly",
+      "quick finish",
+      "to finish quickly"
+    ]
+  },
+  {
+    "id": 6615,
+    "serial": "PARALLEL-0033",
+    "topicSerial": 33,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "The boys used to like — and — model aeroplanes.",
+    "options": [
+      "making, flying",
+      "to making, to flying",
+      "make, fly",
+      "to make, to flying"
+    ]
+  },
+  {
+    "id": 6616,
+    "serial": "PARALLEL-0034",
+    "topicSerial": 34,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Read the following sentence and select the option that corrects the underlined sentence. She cooks, washes dishes, does her homework and then relaxing.",
+    "options": [
+      "relaxing then",
+      "then relaxing",
+      "relaxing is then",
+      "then relaxes"
+    ]
+  },
+  {
+    "id": 6617,
+    "serial": "PARALLEL-0035",
+    "topicSerial": 35,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Which of the following is correct?",
+    "options": [
+      "He neither speaks English nor French",
+      "He speaks nor English nor French",
+      "He speaks neither English nor French",
+      "Neither he speak English nor French"
+    ]
+  },
+  {
+    "id": 6618,
+    "serial": "PARALLEL-0036",
+    "topicSerial": 36,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Find the incorrect part.",
+    "options": [
+      "The faculty Dean never",
+      "has and ever will take",
+      "such",
+      "strong measures"
+    ]
+  },
+  {
+    "id": 6619,
+    "serial": "PARALLEL-0037",
+    "topicSerial": 37,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "She never has and she never will do any work.",
+    "options": [
+      "She never has and she never will do any work",
+      "She never has and she will do no work",
+      "She never has and she will never do any work",
+      "She never has done and she will never do any work"
+    ]
+  },
+  {
+    "id": 6620,
+    "serial": "PARALLEL-0038",
+    "topicSerial": 38,
+    "topic": "Parallelism & Structure Agreement",
+    "question": "Which one is correct?",
+    "options": [
+      "She is not and does not intend to run for political office",
+      "She is not running and does not intend to run for political office",
+      "She has not and does not intend to run for political office",
+      "She is not running and do not intend to run for political office"
+    ]
+  }
+]

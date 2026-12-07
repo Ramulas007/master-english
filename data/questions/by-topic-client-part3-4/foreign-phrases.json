@@ -1,0 +1,899 @@
+[
+  {
+    "id": 9225,
+    "serial": "FOREIGN-0001",
+    "topicSerial": 1,
+    "topic": "Foreign Phrases",
+    "question": "What does the abbreviation ‘A.D.’ stands for?",
+    "options": [
+      "Anno Domini",
+      "Anti-dote",
+      "After death",
+      "Add data"
+    ]
+  },
+  {
+    "id": 9226,
+    "serial": "FOREIGN-0002",
+    "topicSerial": 2,
+    "topic": "Foreign Phrases",
+    "question": "hoc’ is a — word.",
+    "options": [
+      "French",
+      "German",
+      "English",
+      "Latin"
+    ]
+  },
+  {
+    "id": 9227,
+    "serial": "FOREIGN-0003",
+    "topicSerial": 3,
+    "topic": "Foreign Phrases",
+    "question": "Phrase ‘amicus curiae’ means--",
+    "options": [
+      "an amicuricus dream",
+      "a senior advocate",
+      "a friend of the court",
+      "an arbitrator"
+    ]
+  },
+  {
+    "id": 9228,
+    "serial": "FOREIGN-0004",
+    "topicSerial": 4,
+    "topic": "Foreign Phrases",
+    "question": "Which term is used for a friend of the court?",
+    "options": [
+      "advocate",
+      "prosecutor",
+      "amicus curiae",
+      "amnesty"
+    ]
+  },
+  {
+    "id": 9229,
+    "serial": "FOREIGN-0005",
+    "topicSerial": 5,
+    "topic": "Foreign Phrases",
+    "question": "What is the meaning of the word valorem’?",
+    "options": [
+      "Added value",
+      "Valuable",
+      "Valueless",
+      "According to value"
+    ]
+  },
+  {
+    "id": 9230,
+    "serial": "FOREIGN-0006",
+    "topicSerial": 6,
+    "topic": "Foreign Phrases",
+    "question": "The phrase Bid adieu means-.",
+    "options": [
+      "saying goodbye",
+      "doing forbidden work",
+      "being ardent",
+      "doing arduous works"
+    ]
+  },
+  {
+    "id": 9231,
+    "serial": "FOREIGN-0007",
+    "topicSerial": 7,
+    "topic": "Foreign Phrases",
+    "question": "An affidavit is-",
+    "options": [
+      "oral oath taking in the court",
+      "written statement of a witness",
+      "written statement made under oath",
+      "written statement made in a court é) first information report"
+    ]
+  },
+  {
+    "id": 9232,
+    "serial": "FOREIGN-0008",
+    "topicSerial": 8,
+    "topic": "Foreign Phrases",
+    "question": "‘Ala mode’ means--",
+    "options": [
+      "according to the current fashion",
+      "out of mood",
+      "in the menu",
+      "way of doing"
+    ]
+  },
+  {
+    "id": 9233,
+    "serial": "FOREIGN-0009",
+    "topicSerial": 9,
+    "topic": "Foreign Phrases",
+    "question": "What does ‘CV’ stand for?",
+    "options": [
+      "Curriculum vital",
+      "Curriculum value TAPE ARTA FOF (RT wey",
+      "Current value",
+      "Curriculum vitae for"
+    ]
+  },
+  {
+    "id": 9234,
+    "serial": "FOREIGN-0010",
+    "topicSerial": 10,
+    "topic": "Foreign Phrases",
+    "question": "Cul-de-sac means--",
+    "options": [
+      "selection",
+      "dead end",
+      "error",
+      "bubble"
+    ]
+  },
+  {
+    "id": 9235,
+    "serial": "FOREIGN-0011",
+    "topicSerial": 11,
+    "topic": "Foreign Phrases",
+    "question": "j What is the meaning of ‘Bona fides’? !",
+    "options": [
+      "Bonus",
+      "Good faith",
+      "False belief",
+      "Genuine cultivator"
+    ]
+  },
+  {
+    "id": 9236,
+    "serial": "FOREIGN-0012",
+    "topicSerial": 12,
+    "topic": "Foreign Phrases",
+    "question": "l B.C. stands for— i",
+    "options": [
+      "Before Catastrophe",
+      "Before Christ",
+      "Before Coronation",
+      "British Church"
+    ]
+  },
+  {
+    "id": 9237,
+    "serial": "FOREIGN-0013",
+    "topicSerial": 13,
+    "topic": "Foreign Phrases",
+    "question": "slit The meaning of “cul-de-sac” is -- ; ;",
+    "options": [
+      "a man who is very selfish",
+      "a street closed at one end",
+      "erroneous calculation",
+      "a man who handles sack"
+    ]
+  },
+  {
+    "id": 9238,
+    "serial": "FOREIGN-0014",
+    "topicSerial": 14,
+    "topic": "Foreign Phrases",
+    "question": "‘De facto’ means-",
+    "options": [
+      "de jure",
+      "two friends",
+      "in fact",
+      "surely"
+    ]
+  },
+  {
+    "id": 9239,
+    "serial": "FOREIGN-0015",
+    "topicSerial": 15,
+    "topic": "Foreign Phrases",
+    "question": "‘De facto’ means- eer",
+    "options": [
+      "as per facts",
+      "in reality",
+      "by rights",
+      "evidence"
+    ]
+  },
+  {
+    "id": 9240,
+    "serial": "FOREIGN-0016",
+    "topicSerial": 16,
+    "topic": "Foreign Phrases",
+    "question": "De jure BEB?",
+    "options": [
+      "in fact",
+      "in law",
+      "indeed",
+      "in action a"
+    ]
+  },
+  {
+    "id": 9241,
+    "serial": "FOREIGN-0017",
+    "topicSerial": 17,
+    "topic": "Foreign Phrases",
+    "question": "En masse, a French phrase used in English, means-",
+    "options": [
+      "the masses",
+      "on a massive scale",
+      "the decision of the masses",
+      "in a body"
+    ]
+  },
+  {
+    "id": 9242,
+    "serial": "FOREIGN-0018",
+    "topicSerial": 18,
+    "topic": "Foreign Phrases",
+    "question": "‘e.g.’ stands for-",
+    "options": [
+      "exempli gratia",
+      "exe grat",
+      "exempli grat",
+      "none"
+    ]
+  },
+  {
+    "id": 9243,
+    "serial": "FOREIGN-0019",
+    "topicSerial": 19,
+    "topic": "Foreign Phrases",
+    "question": "Inareport or textbook, ‘e.g. or means-",
+    "options": [
+      "extra",
+      "not equal to",
+      "etcetera",
+      "for example"
+    ]
+  },
+  {
+    "id": 9244,
+    "serial": "FOREIGN-0020",
+    "topicSerial": 20,
+    "topic": "Foreign Phrases",
+    "question": "‘etc’ stand for- /What is the full meaning of ‘etc’?",
+    "options": [
+      "cetera",
+      "etcatra",
+      "etcectra",
+      "none"
+    ]
+  },
+  {
+    "id": 9245,
+    "serial": "FOREIGN-0021",
+    "topicSerial": 21,
+    "topic": "Foreign Phrases",
+    "question": "The expression “en masse” is closest in meaning to --",
+    "options": [
+      "in a body",
+      "a crowd",
+      "huge",
+      "a small gathering"
+    ]
+  },
+  {
+    "id": 9246,
+    "serial": "FOREIGN-0022",
+    "topicSerial": 22,
+    "topic": "Foreign Phrases",
+    "question": "The term “en route” means --",
+    "options": [
+      "Through the way",
+      "In the way °",
+      "On the way",
+      "Through the route"
+    ]
+  },
+  {
+    "id": 9247,
+    "serial": "FOREIGN-0023",
+    "topicSerial": 23,
+    "topic": "Foreign Phrases",
+    "question": "post facto’ means --",
+    "options": [
+      "Near the death",
+      "After the facte",
+      "After the life",
+      "After the retirement"
+    ]
+  },
+  {
+    "id": 9248,
+    "serial": "FOREIGN-0024",
+    "topicSerial": 24,
+    "topic": "Foreign Phrases",
+    "question": "The phrase functus officio means-—",
+    "options": [
+      "officiating",
+      "functional office",
+      "functional authority",
+      "having no further authority"
+    ]
+  },
+  {
+    "id": 9249,
+    "serial": "FOREIGN-0025",
+    "topicSerial": 25,
+    "topic": "Foreign Phrases",
+    "question": "The French expression ‘fait accompli’ means---",
+    "options": [
+      "high achievement",
+      "a thing that has been done and cannot be altered now",
+      "to accomplish a task",
+      "a total accident"
+    ]
+  },
+  {
+    "id": 9250,
+    "serial": "FOREIGN-0026",
+    "topicSerial": 26,
+    "topic": "Foreign Phrases",
+    "question": "The Latin expression ‘i.e’ stands for-",
+    "options": [
+      "id est",
+      "ideal energy",
+      "inner edition",
+      "in Europe"
+    ]
+  },
+  {
+    "id": 9251,
+    "serial": "FOREIGN-0027",
+    "topicSerial": 27,
+    "topic": "Foreign Phrases",
+    "question": "\"In Re’ seiféa wat gata?",
+    "options": [
+      "In reference to",
+      "In matter of",
+      "In the whole",
+      "It id begun"
+    ]
+  },
+  {
+    "id": 9252,
+    "serial": "FOREIGN-0028",
+    "topicSerial": 28,
+    "topic": "Foreign Phrases",
+    "question": "The expression ‘Ipso facto’ means- .",
+    "options": [
+      "By that very law",
+      "By that very fact",
+      "By the law itself",
+      "By the evidence itself"
+    ]
+  },
+  {
+    "id": 9253,
+    "serial": "FOREIGN-0029",
+    "topicSerial": 29,
+    "topic": "Foreign Phrases",
+    "question": "What is the meaning of the word ‘impasse’?",
+    "options": [
+      "insoluble difficulty",
+      "hardship",
+      "impression",
+      "obstacle"
+    ]
+  },
+  {
+    "id": 9254,
+    "serial": "FOREIGN-0030",
+    "topicSerial": 30,
+    "topic": "Foreign Phrases",
+    "question": "What is the meaning of the word ‘inter alia’?",
+    "options": [
+      "Between the place",
+      "Among other things",
+      "Above all",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 9255,
+    "serial": "FOREIGN-0031",
+    "topicSerial": 31,
+    "topic": "Foreign Phrases",
+    "question": "The term “Lingua franca” is related to -",
+    "options": [
+      "Business",
+      "Paintings",
+      "Language",
+      "Literature"
+    ]
+  },
+  {
+    "id": 9256,
+    "serial": "FOREIGN-0032",
+    "topicSerial": 32,
+    "topic": "Foreign Phrases",
+    "question": "The term “Lingua franca” means- seem afimecaa wea AROS, (Law)",
+    "options": [
+      "the French language",
+      "language of brothers",
+      "the common language",
+      "the first language ¢"
+    ]
+  },
+  {
+    "id": 9257,
+    "serial": "FOREIGN-0033",
+    "topicSerial": 33,
+    "topic": "Foreign Phrases",
+    "question": "‘Lingua Franca’ means-",
+    "options": [
+      "French language",
+      "A mixed language",
+      "Latin language",
+      "Translated language"
+    ]
+  },
+  {
+    "id": 9258,
+    "serial": "FOREIGN-0034",
+    "topicSerial": 34,
+    "topic": "Foreign Phrases",
+    "question": "‘Lingua Franca’ means —",
+    "options": [
+      "main language",
+      "language of communication",
+      "special language",
+      "technical language"
+    ]
+  },
+  {
+    "id": 9259,
+    "serial": "FOREIGN-0035",
+    "topicSerial": 35,
+    "topic": "Foreign Phrases",
+    "question": "‘Lingua Franca’ means -—-",
+    "options": [
+      "State language of a country",
+      "French language",
+      "Language adopted for communication where many languages are spoken",
+      "Language spoken by maximum number of people in the world"
+    ]
+  },
+  {
+    "id": 9260,
+    "serial": "FOREIGN-0036",
+    "topicSerial": 36,
+    "topic": "Foreign Phrases",
+    "question": "‘Lingua franca’ means-",
+    "options": [
+      "French language",
+      "Foreign language",
+      "A common language spoken by different peoples",
+      "Main language"
+    ]
+  },
+  {
+    "id": 9261,
+    "serial": "FOREIGN-0037",
+    "topicSerial": 37,
+    "topic": "Foreign Phrases",
+    "question": "me\"",
+    "options": [
+      "misunderstand",
+      "best work",
+      "magnolia",
+      "first work"
+    ]
+  },
+  {
+    "id": 9262,
+    "serial": "FOREIGN-0038",
+    "topicSerial": 38,
+    "topic": "Foreign Phrases",
+    "question": "The phrase “nouveau riche” means-",
+    "options": [
+      "Riche rich",
+      "Well off",
+      "New high class",
+      "New rich"
+    ]
+  },
+  {
+    "id": 9263,
+    "serial": "FOREIGN-0039",
+    "topicSerial": 39,
+    "topic": "Foreign Phrases",
+    "question": "Mens Legis means--",
+    "options": [
+      "Mens rea",
+      "Legal status of the men",
+      "Purpose of the law",
+      "Preamble of the law i"
+    ]
+  },
+  {
+    "id": 9264,
+    "serial": "FOREIGN-0040",
+    "topicSerial": 40,
+    "topic": "Foreign Phrases",
+    "question": "“Novel” means something new and derived from-",
+    "options": [
+      "French",
+      "Arabic",
+      "Latin",
+      "Greek"
+    ]
+  },
+  {
+    "id": 9265,
+    "serial": "FOREIGN-0041",
+    "topicSerial": 41,
+    "topic": "Foreign Phrases",
+    "question": "‘Nota Bene ’-means",
+    "options": [
+      "for example",
+      "not sure",
+      "mark well",
+      "next page"
+    ]
+  },
+  {
+    "id": 9266,
+    "serial": "FOREIGN-0042",
+    "topicSerial": 42,
+    "topic": "Foreign Phrases",
+    "question": "The meaning of ‘modus operandi? is —",
+    "options": [
+      "method of keeping files",
+      "method of thinking",
+      "method of working",
+      "method of dealing with parties"
+    ]
+  },
+  {
+    "id": 9267,
+    "serial": "FOREIGN-0043",
+    "topicSerial": 43,
+    "topic": "Foreign Phrases",
+    "question": "‘Posthumous’ means —",
+    "options": [
+      "human qualities",
+      "occurring before birth",
+      "occurring after death",
+      "being rational"
+    ]
+  },
+  {
+    "id": 9268,
+    "serial": "FOREIGN-0044",
+    "topicSerial": 44,
+    "topic": "Foreign Phrases",
+    "question": "‘Prima facie (ei@st cra)’ means —",
+    "options": [
+      "last supper",
+      "premier value",
+      "famous person",
+      "at the first view"
+    ]
+  },
+  {
+    "id": 9269,
+    "serial": "FOREIGN-0045",
+    "topicSerial": 45,
+    "topic": "Foreign Phrases",
+    "question": "‘Prima facie’? means:",
+    "options": [
+      "Last supper",
+      "famous person",
+      "Premier value",
+      "At the first sight"
+    ]
+  },
+  {
+    "id": 9270,
+    "serial": "FOREIGN-0046",
+    "topicSerial": 46,
+    "topic": "Foreign Phrases",
+    "question": "What is the meaning of the word ‘post mortem’?",
+    "options": [
+      "Before death",
+      "Autopsy",
+      "Declare death",
+      "Surgical operation"
+    ]
+  },
+  {
+    "id": 9271,
+    "serial": "FOREIGN-0047",
+    "topicSerial": 47,
+    "topic": "Foreign Phrases",
+    "question": "What is the meaning of the word ‘Post mortem’?",
+    "options": [
+      "Before operationb",
+      "After death",
+      "Before death",
+      "Surgical operation §"
+    ]
+  },
+  {
+    "id": 9272,
+    "serial": "FOREIGN-0048",
+    "topicSerial": 48,
+    "topic": "Foreign Phrases",
+    "question": ": What are the full forms of the a.m. and p.m.?",
+    "options": [
+      "ante merideam and pre merideam",
+      "after meridieam and post meridieam",
+      "ante meridiem and post meridiem",
+      "ante midnight and post midnight"
+    ]
+  },
+  {
+    "id": 9273,
+    "serial": "FOREIGN-0049",
+    "topicSerial": 49,
+    "topic": "Foreign Phrases",
+    "question": "What is the meaning of the word ‘viva voce’?",
+    "options": [
+      "Examination",
+      "A spoken examination",
+      "Face to face",
+      "Interview"
+    ]
+  },
+  {
+    "id": 9274,
+    "serial": "FOREIGN-0050",
+    "topicSerial": 50,
+    "topic": "Foreign Phrases",
+    "question": "The word ‘Quorum’ means-",
+    "options": [
+      "number",
+      "required number Praati'a aPaeSPS afer",
+      "allowed number",
+      "additional number"
+    ]
+  },
+  {
+    "id": 9275,
+    "serial": "FOREIGN-0051",
+    "topicSerial": 51,
+    "topic": "Foreign Phrases",
+    "question": "‘Status quo ’ means —",
+    "options": [
+      "the existing condition",
+      "for an indefinite period (ammeter",
+      "authentic",
+      "a predicament"
+    ]
+  },
+  {
+    "id": 9276,
+    "serial": "FOREIGN-0052",
+    "topicSerial": 52,
+    "topic": "Foreign Phrases",
+    "question": "He is not for changing things; he is for preserving the —",
+    "options": [
+      "vice versa",
+      "bona fide",
+      "ex officio",
+      "status quo"
+    ]
+  },
+  {
+    "id": 9277,
+    "serial": "FOREIGN-0053",
+    "topicSerial": 53,
+    "topic": "Foreign Phrases",
+    "question": "‘Status quo’ means —",
+    "options": [
+      "to change the present state",
+      "bring about new style »",
+      "to maintain as it is",
+      "destroy"
+    ]
+  },
+  {
+    "id": 9278,
+    "serial": "FOREIGN-0054",
+    "topicSerial": 54,
+    "topic": "Foreign Phrases",
+    "question": "i The meaning of ‘status quo’ is- i",
+    "options": [
+      "equal status",
+      "state of affair are-gratire ears Pres",
+      "high status",
+      "the former state"
+    ]
+  },
+  {
+    "id": 9279,
+    "serial": "FOREIGN-0055",
+    "topicSerial": 55,
+    "topic": "Foreign Phrases",
+    "question": "What does ‘status quo’ means?",
+    "options": [
+      "Situation in the past",
+      "Existing situation without any change",
+      "Changed situation or state",
+      "Rigid Condition"
+    ]
+  },
+  {
+    "id": 9280,
+    "serial": "FOREIGN-0056",
+    "topicSerial": 56,
+    "topic": "Foreign Phrases",
+    "question": "Sub Judice means —",
+    "options": [
+      "judicial substance",
+      "matter already decided by the court",
+      "extra-judicial matter",
+      "matter under judicial consideration"
+    ]
+  },
+  {
+    "id": 9281,
+    "serial": "FOREIGN-0057",
+    "topicSerial": 57,
+    "topic": "Foreign Phrases",
+    "question": "What is the meaning of the word “Ultra vires ”?",
+    "options": [
+      "Hanker after money",
+      "Beyond the legal power",
+      "Within the legal power",
+      "Within the legal authority"
+    ]
+  },
+  {
+    "id": 9282,
+    "serial": "FOREIGN-0058",
+    "topicSerial": 58,
+    "topic": "Foreign Phrases",
+    "question": "What is the meaning of the phrase ‘sine die™?",
+    "options": [
+      "for a certain period",
+      "for an uncertain period (B)",
+      "for a short time",
+      "none of the above"
+    ]
+  },
+  {
+    "id": 9283,
+    "serial": "FOREIGN-0059",
+    "topicSerial": 59,
+    "topic": "Foreign Phrases",
+    "question": "Sine die means-",
+    "options": [
+      "immediately",
+      "on his death",
+      "closed for the day",
+      "adjourned indefinitely"
+    ]
+  },
+  {
+    "id": 9284,
+    "serial": "FOREIGN-0060",
+    "topicSerial": 60,
+    "topic": "Foreign Phrases",
+    "question": "The speaker abeyanced the meeting of the Jatio Sangsad for sine die. In this sentence ‘sine die Gir)’ means —",
+    "options": [
+      "specific period",
+      "definite period",
+      "for good",
+      "indefinite period"
+    ]
+  },
+  {
+    "id": 9285,
+    "serial": "FOREIGN-0061",
+    "topicSerial": 61,
+    "topic": "Foreign Phrases",
+    "question": "‘viz? means — ;",
+    "options": [
+      "namely",
+      "that is",
+      "for example",
+      "by way of"
+    ]
+  },
+  {
+    "id": 9286,
+    "serial": "FOREIGN-0062",
+    "topicSerial": 62,
+    "topic": "Foreign Phrases",
+    "question": "What is the meaning of the word ‘Viva voce ’?",
+    "options": [
+      "Sleeping",
+      "Reading",
+      "Orally",
+      "Runnings"
+    ]
+  },
+  {
+    "id": 9287,
+    "serial": "FOREIGN-0063",
+    "topicSerial": 63,
+    "topic": "Foreign Phrases",
+    "question": "What is the meaning of the word ‘vice versa’?",
+    "options": [
+      "For example",
+      "Face to face",
+      "Namely",
+      "The terms being exchanged Vice versa"
+    ]
+  },
+  {
+    "id": 9288,
+    "serial": "FOREIGN-0064",
+    "topicSerial": 64,
+    "topic": "Foreign Phrases",
+    "question": "The abbreviation ‘a.m.’ stands for —",
+    "options": [
+      "anti meridian",
+      "ante meridiem",
+      "ante meridium",
+      "anti meridium"
+    ]
+  },
+  {
+    "id": 9289,
+    "serial": "FOREIGN-0065",
+    "topicSerial": 65,
+    "topic": "Foreign Phrases",
+    "question": "initio’ means- _",
+    "options": [
+      "From the beginning",
+      "Alternating current",
+      "Towards the end",
+      "In the meantime"
+    ]
+  },
+  {
+    "id": 9290,
+    "serial": "FOREIGN-0066",
+    "topicSerial": 66,
+    "topic": "Foreign Phrases",
+    "question": "The phrase 'De Jure' means- X",
+    "options": [
+      "By law",
+      "Successful",
+      "Tilegal",
+      "Compromising"
+    ]
+  },
+  {
+    "id": 9291,
+    "serial": "FOREIGN-0067",
+    "topicSerial": 67,
+    "topic": "Foreign Phrases",
+    "question": "The word ‘de facto’ means-",
+    "options": [
+      "de jure",
+      "actual though not legally accepted",
+      "presumed",
+      "hypothetical"
+    ]
+  },
+  {
+    "id": 9292,
+    "serial": "FOREIGN-0068",
+    "topicSerial": 68,
+    "topic": "Foreign Phrases",
+    "question": "Ex-parte means:",
+    "options": [
+      "Expert",
+      "Efficient",
+      "Skill",
+      "Monopoly decision ‘"
+    ]
+  },
+  {
+    "id": 9293,
+    "serial": "FOREIGN-0069",
+    "topicSerial": 69,
+    "topic": "Foreign Phrases",
+    "question": "Which word is related to Mens rea?",
+    "options": [
+      "Dishonest mind",
+      "Guilty mind",
+      "Mens’ Smartness",
+      "None of these - . ~"
+    ]
+  }
+]

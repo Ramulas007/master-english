@@ -1,0 +1,977 @@
+[
+  {
+    "id": 2239,
+    "serial": "DERIV-0001",
+    "topicSerial": 1,
+    "topic": "Derivatives",
+    "question": "Write down the adjectival form of the word ‘cartoon’",
+    "options": [
+      "cartoonist",
+      "cartoonic",
+      "cartoonier",
+      "cartoon boy"
+    ]
+  },
+  {
+    "id": 2240,
+    "serial": "DERIV-0002",
+    "topicSerial": 2,
+    "topic": "Derivatives",
+    "question": "The adverb of 'increase' is —",
+    "options": [
+      "increasly",
+      "increasingly",
+      "increasement",
+      "incremently"
+    ]
+  },
+  {
+    "id": 2241,
+    "serial": "DERIV-0003",
+    "topicSerial": 3,
+    "topic": "Derivatives",
+    "question": "Which pair is different?",
+    "options": [
+      "sure, ensure",
+      "false, falsify",
+      "weak, weaker",
+      "able, enable"
+    ]
+  },
+  {
+    "id": 2242,
+    "serial": "DERIV-0004",
+    "topicSerial": 4,
+    "topic": "Derivatives",
+    "question": "Choose the odd pair:",
+    "options": [
+      "study: studious",
+      "prove: proof",
+      "live: life",
+      "examine: examination"
+    ]
+  },
+  {
+    "id": 2243,
+    "serial": "DERIV-0005",
+    "topicSerial": 5,
+    "topic": "Derivatives",
+    "question": "In English the original word is known as --- —_",
+    "options": [
+      "Suffix",
+      "Prefix",
+      "Root",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 2244,
+    "serial": "DERIV-0006",
+    "topicSerial": 6,
+    "topic": "Derivatives",
+    "question": "Sweetly is a — of sweet.",
+    "options": [
+      "derivative",
+      "adjective",
+      "both",
+      "none"
+    ]
+  },
+  {
+    "id": 2245,
+    "serial": "DERIV-0007",
+    "topicSerial": 7,
+    "topic": "Derivatives",
+    "question": "The correct derivative of ‘eat’ is -----",
+    "options": [
+      "eatable",
+      "eatible",
+      "edible",
+      "eatous"
+    ]
+  },
+  {
+    "id": 2246,
+    "serial": "DERIV-0008",
+    "topicSerial": 8,
+    "topic": "Derivatives",
+    "question": "The correct derivative of ‘imagine’ is-----",
+    "options": [
+      "inimagine",
+      "imaginatory",
+      "imagify",
+      "imaginary"
+    ]
+  },
+  {
+    "id": 2247,
+    "serial": "DERIV-0009",
+    "topicSerial": 9,
+    "topic": "Derivatives",
+    "question": "The correct derivative of ‘root’ is-----",
+    "options": [
+      "rooty",
+      "rootish",
+      "rudimentary",
+      "rootly"
+    ]
+  },
+  {
+    "id": 2248,
+    "serial": "DERIV-0010",
+    "topicSerial": 10,
+    "topic": "Derivatives",
+    "question": "The correct derivative of ‘strike’ is-",
+    "options": [
+      "striking",
+      "struck",
+      "stroke",
+      "strook"
+    ]
+  },
+  {
+    "id": 2249,
+    "serial": "DERIV-0011",
+    "topicSerial": 11,
+    "topic": "Derivatives",
+    "question": "The correct derivative of ‘thief’ is-",
+    "options": [
+      "thieve",
+      "thieves",
+      "thieft",
+      "thove"
+    ]
+  },
+  {
+    "id": 2250,
+    "serial": "DERIV-0012",
+    "topicSerial": 12,
+    "topic": "Derivatives",
+    "question": "What is the verb form of ‘bath’?",
+    "options": [
+      "bathe",
+      "baethe",
+      "bethe",
+      "none"
+    ]
+  },
+  {
+    "id": 2251,
+    "serial": "DERIV-0013",
+    "topicSerial": 13,
+    "topic": "Derivatives",
+    "question": "Change the word LITTLE into verb.",
+    "options": [
+      "belittle",
+      "enlittle",
+      "enlitten",
+      "littled"
+    ]
+  },
+  {
+    "id": 2252,
+    "serial": "DERIV-0014",
+    "topicSerial": 14,
+    "topic": "Derivatives",
+    "question": "What is the verb form of the word 'fresh'?",
+    "options": [
+      "freshen",
+      "en fresh",
+      "freshy",
+      "de fresh"
+    ]
+  },
+  {
+    "id": 2253,
+    "serial": "DERIV-0015",
+    "topicSerial": 15,
+    "topic": "Derivatives",
+    "question": "Verb of the word ‘new’ is-",
+    "options": [
+      "anew",
+      "newness",
+      "renew",
+      "newly"
+    ]
+  },
+  {
+    "id": 2254,
+    "serial": "DERIV-0016",
+    "topicSerial": 16,
+    "topic": "Derivatives",
+    "question": "‘Full’ শব্দটির Verb হচ্ছে –",
+    "options": [
+      "Filled",
+      "Fulfillment",
+      "Full",
+      "Fill"
+    ]
+  },
+  {
+    "id": 2255,
+    "serial": "DERIV-0017",
+    "topicSerial": 17,
+    "topic": "Derivatives",
+    "question": "Noun of the word ‘free’ is----",
+    "options": [
+      "freeness",
+      "freely",
+      "freedom",
+      "freedomness"
+    ]
+  },
+  {
+    "id": 2256,
+    "serial": "DERIV-0018",
+    "topicSerial": 18,
+    "topic": "Derivatives",
+    "question": "Noun form of ‘Young’ is -",
+    "options": [
+      "younger",
+      "youth",
+      "youngest",
+      "tender"
+    ]
+  },
+  {
+    "id": 2257,
+    "serial": "DERIV-0019",
+    "topicSerial": 19,
+    "topic": "Derivatives",
+    "question": "‘Truth’ শব্দটির Adjective form হবে-",
+    "options": [
+      "Truly",
+      "True",
+      "Truism",
+      "None of them"
+    ]
+  },
+  {
+    "id": 2258,
+    "serial": "DERIV-0020",
+    "topicSerial": 20,
+    "topic": "Derivatives",
+    "question": "What is the noun form of the word ‘Pious’?",
+    "options": [
+      "Piousness",
+      "Pousity",
+      "Piety",
+      "Pity"
+    ]
+  },
+  {
+    "id": 2259,
+    "serial": "DERIV-0021",
+    "topicSerial": 21,
+    "topic": "Derivatives",
+    "question": "The noun form of ‘grand’ is-",
+    "options": [
+      "grandness",
+      "grandsome",
+      "grandeur",
+      "grand"
+    ]
+  },
+  {
+    "id": 2260,
+    "serial": "DERIV-0022",
+    "topicSerial": 22,
+    "topic": "Derivatives",
+    "question": "The correct derivative of ‘book’ is-----",
+    "options": [
+      "book-worm",
+      "bookish",
+      "bookly",
+      "books"
+    ]
+  },
+  {
+    "id": 2261,
+    "serial": "DERIV-0023",
+    "topicSerial": 23,
+    "topic": "Derivatives",
+    "question": "Which one is not a derivative of “sense”?",
+    "options": [
+      "sensuous",
+      "sensitive",
+      "sensible",
+      "sensuasive"
+    ]
+  },
+  {
+    "id": 2262,
+    "serial": "DERIV-0024",
+    "topicSerial": 24,
+    "topic": "Derivatives",
+    "question": "What is the adjective of the ‘Tax’? [RU 06-07, 07-08, (E-odd roll) 12-13, BRUR 11-12]",
+    "options": [
+      "Taxable",
+      "Taxation",
+      "Taxability",
+      "Taxing"
+    ]
+  },
+  {
+    "id": 2263,
+    "serial": "DERIV-0025",
+    "topicSerial": 25,
+    "topic": "Derivatives",
+    "question": "What is the adjective 'child '? —",
+    "options": [
+      "Childhood",
+      "Childly",
+      "Childish",
+      "Children"
+    ]
+  },
+  {
+    "id": 2264,
+    "serial": "DERIV-0026",
+    "topicSerial": 26,
+    "topic": "Derivatives",
+    "question": "‘Might’ শব্দটির Adjective নিচের কোনটি?",
+    "options": [
+      "Mightous",
+      "Mighty",
+      "Mightful",
+      "Mightier"
+    ]
+  },
+  {
+    "id": 2265,
+    "serial": "DERIV-0027",
+    "topicSerial": 27,
+    "topic": "Derivatives",
+    "question": "The correct adjective form of ‘Adjective’ is —",
+    "options": [
+      "adjective",
+      "adjectival",
+      "adjectiving",
+      "adject"
+    ]
+  },
+  {
+    "id": 2266,
+    "serial": "DERIV-0028",
+    "topicSerial": 28,
+    "topic": "Derivatives",
+    "question": "Adjective of the word ‘Trouble’ is --—",
+    "options": [
+      "Troublefull",
+      "Troublesome",
+      "Troubling",
+      "None of them"
+    ]
+  },
+  {
+    "id": 2267,
+    "serial": "DERIV-0029",
+    "topicSerial": 29,
+    "topic": "Derivatives",
+    "question": "‘Passion’ শব্দটির Adjective হচ্ছে _.",
+    "options": [
+      "Passionful",
+      "Pastoral",
+      "Emanation",
+      "Passionate"
+    ]
+  },
+  {
+    "id": 2268,
+    "serial": "DERIV-0030",
+    "topicSerial": 30,
+    "topic": "Derivatives",
+    "question": "The adjective form of the word ‘study’ is-",
+    "options": [
+      "study",
+      "studily",
+      "stupidity",
+      "studious"
+    ]
+  },
+  {
+    "id": 2269,
+    "serial": "DERIV-0031",
+    "topicSerial": 31,
+    "topic": "Derivatives",
+    "question": "The noun form of ‘approve’ is –",
+    "options": [
+      "approveness",
+      "approof",
+      "approval",
+      "aproval"
+    ]
+  },
+  {
+    "id": 2270,
+    "serial": "DERIV-0032",
+    "topicSerial": 32,
+    "topic": "Derivatives",
+    "question": "The adjective of the word ‘accident'?",
+    "options": [
+      "accidentally",
+      "mishap",
+      "accidental",
+      "disaster"
+    ]
+  },
+  {
+    "id": 2271,
+    "serial": "DERIV-0033",
+    "topicSerial": 33,
+    "topic": "Derivatives",
+    "question": "The correct spelling of the noun of ‘maintain’ is —",
+    "options": [
+      "maintainance",
+      "maintenance",
+      "maintinance",
+      "maintenece"
+    ]
+  },
+  {
+    "id": 2272,
+    "serial": "DERIV-0034",
+    "topicSerial": 34,
+    "topic": "Derivatives",
+    "question": "Noun form of ‘guilty ’ is-",
+    "options": [
+      "guilt",
+      "guiltness",
+      "guilting",
+      "guiltys"
+    ]
+  },
+  {
+    "id": 2273,
+    "serial": "DERIV-0035",
+    "topicSerial": 35,
+    "topic": "Derivatives",
+    "question": "Find out the verb form of ‘invasion’ from the following.",
+    "options": [
+      "invisible",
+      "invite",
+      "invade",
+      "invincible"
+    ]
+  },
+  {
+    "id": 2274,
+    "serial": "DERIV-0036",
+    "topicSerial": 36,
+    "topic": "Derivatives",
+    "question": "The verb form of ‘Politics’ is- _",
+    "options": [
+      "Political",
+      "Politically",
+      "Politicise",
+      "Policy"
+    ]
+  },
+  {
+    "id": 2275,
+    "serial": "DERIV-0037",
+    "topicSerial": 37,
+    "topic": "Derivatives",
+    "question": "Which of the following is a verb? _",
+    "options": [
+      "occupation",
+      "vary",
+      "hatred",
+      "instutions"
+    ]
+  },
+  {
+    "id": 2276,
+    "serial": "DERIV-0038",
+    "topicSerial": 38,
+    "topic": "Derivatives",
+    "question": "The word ‘popularize’ is- _",
+    "options": [
+      "adjective",
+      "verb",
+      "noun",
+      "adverb"
+    ]
+  },
+  {
+    "id": 2277,
+    "serial": "DERIV-0039",
+    "topicSerial": 39,
+    "topic": "Derivatives",
+    "question": "Which one is a noun?",
+    "options": [
+      "acceptable",
+      "accepted",
+      "acceptance",
+      "acception"
+    ]
+  },
+  {
+    "id": 2278,
+    "serial": "DERIV-0040",
+    "topicSerial": 40,
+    "topic": "Derivatives",
+    "question": "The word ‘obediently’ is a/an:",
+    "options": [
+      "adverb",
+      "adjective",
+      "verb",
+      "noun"
+    ]
+  },
+  {
+    "id": 2279,
+    "serial": "DERIV-0042",
+    "topicSerial": 42,
+    "topic": "Derivatives",
+    "question": "The word ‘everything’ is-",
+    "options": [
+      "an adjective",
+      "an adverb",
+      "a pronoun",
+      "a noun"
+    ]
+  },
+  {
+    "id": 2280,
+    "serial": "DERIV-0043",
+    "topicSerial": 43,
+    "topic": "Derivatives",
+    "question": "The word American is-",
+    "options": [
+      "pronoun",
+      "adjective",
+      "noun",
+      "both noun and adjective"
+    ]
+  },
+  {
+    "id": 2281,
+    "serial": "DERIV-0044",
+    "topicSerial": 44,
+    "topic": "Derivatives",
+    "question": "The adjective form of ‘sympathy’ is-",
+    "options": [
+      "sympathetically",
+      "sympathetic",
+      "sympathize",
+      "sympathy"
+    ]
+  },
+  {
+    "id": 2282,
+    "serial": "DERIV-0045",
+    "topicSerial": 45,
+    "topic": "Derivatives",
+    "question": "Which is in the noun of the word ‘believe’?",
+    "options": [
+      "Belief",
+      "Believable",
+      "Believing",
+      "Believably"
+    ]
+  },
+  {
+    "id": 2283,
+    "serial": "DERIV-0046",
+    "topicSerial": 46,
+    "topic": "Derivatives",
+    "question": "The verb form of ‘memory’ is-",
+    "options": [
+      "memorize",
+      "memorable",
+      "memorably",
+      "memorily"
+    ]
+  },
+  {
+    "id": 2284,
+    "serial": "DERIV-0047",
+    "topicSerial": 47,
+    "topic": "Derivatives",
+    "question": "What is the verb form of ‘cool’?",
+    "options": [
+      "cold",
+      "chill",
+      "fridge",
+      "freeze"
+    ]
+  },
+  {
+    "id": 2285,
+    "serial": "DERIV-0048",
+    "topicSerial": 48,
+    "topic": "Derivatives",
+    "question": "The word mar is-",
+    "options": [
+      "an adjective",
+      "a noun",
+      "a verb",
+      "an adverb"
+    ]
+  },
+  {
+    "id": 2286,
+    "serial": "DERIV-0049",
+    "topicSerial": 49,
+    "topic": "Derivatives",
+    "question": "The noun form of the adjective ‘coward’ is- What is the noun form of the word ‘coward’?",
+    "options": [
+      "cowardice",
+      "cowardness",
+      "cowardly",
+      "cowardy"
+    ]
+  },
+  {
+    "id": 2287,
+    "serial": "DERIV-0050",
+    "topicSerial": 50,
+    "topic": "Derivatives",
+    "question": "What is the verb form of ‘father’? The verb form of ‘father’ is-",
+    "options": [
+      "fathern",
+      "father",
+      "fathering",
+      "fatherity"
+    ]
+  },
+  {
+    "id": 2288,
+    "serial": "DERIV-0051",
+    "topicSerial": 51,
+    "topic": "Derivatives",
+    "question": "The verb of ‘strength’ is:",
+    "options": [
+      "strengthen",
+      "strong",
+      "stronger",
+      "strengthening"
+    ]
+  },
+  {
+    "id": 2289,
+    "serial": "DERIV-0052",
+    "topicSerial": 52,
+    "topic": "Derivatives",
+    "question": "The noun form of the word ‘Fortunate’ is -",
+    "options": [
+      "Fortunately",
+      "Fortunate",
+      "Fortune",
+      "Fortunating"
+    ]
+  },
+  {
+    "id": 2290,
+    "serial": "DERIV-0053",
+    "topicSerial": 53,
+    "topic": "Derivatives",
+    "question": "The verb-form of ‘Politics’ is-",
+    "options": [
+      "Political",
+      "Politically",
+      "Politicize",
+      "Policy"
+    ]
+  },
+  {
+    "id": 2291,
+    "serial": "DERIV-0054",
+    "topicSerial": 54,
+    "topic": "Derivatives",
+    "question": "The verb form of the noun ‘Humanity’ is-",
+    "options": [
+      "Human",
+      "Humane",
+      "Humanitarian",
+      "Humanize"
+    ]
+  },
+  {
+    "id": 2292,
+    "serial": "DERIV-0055",
+    "topicSerial": 55,
+    "topic": "Derivatives",
+    "question": "The noun form of ‘universal’ is:",
+    "options": [
+      "universalty",
+      "university",
+      "universiality",
+      "universality"
+    ]
+  },
+  {
+    "id": 2293,
+    "serial": "DERIV-0056",
+    "topicSerial": 56,
+    "topic": "Derivatives",
+    "question": "Verb form of the word ‘woman’",
+    "options": [
+      "womanly",
+      "womanish",
+      "womanify",
+      "womanize"
+    ]
+  },
+  {
+    "id": 2294,
+    "serial": "DERIV-0057",
+    "topicSerial": 57,
+    "topic": "Derivatives",
+    "question": "Which one is a verb?",
+    "options": [
+      "Presumption",
+      "Presumptive",
+      "Presumtuous",
+      "Presume"
+    ]
+  },
+  {
+    "id": 2295,
+    "serial": "DERIV-0058",
+    "topicSerial": 58,
+    "topic": "Derivatives",
+    "question": "The word “fragrant” is a/an-",
+    "options": [
+      "Noun",
+      "Verb",
+      "Adverb",
+      "Adjective"
+    ]
+  },
+  {
+    "id": 2296,
+    "serial": "DERIV-0059",
+    "topicSerial": 59,
+    "topic": "Derivatives",
+    "question": "Identify the part of speech of ‘seldom’. [RU (E) 18-19)]",
+    "options": [
+      "an adjective",
+      "a pronoun",
+      "an adverb",
+      "a noun"
+    ]
+  },
+  {
+    "id": 2297,
+    "serial": "DERIV-0060",
+    "topicSerial": 60,
+    "topic": "Derivatives",
+    "question": "The word 'apparent' is a/an-",
+    "options": [
+      "noun",
+      "adjective",
+      "adverb",
+      "verb"
+    ]
+  },
+  {
+    "id": 2298,
+    "serial": "DERIV-0061",
+    "topicSerial": 61,
+    "topic": "Derivatives",
+    "question": "What kind of parts of speech ‘timid’ is?",
+    "options": [
+      "an adverb",
+      "a noun",
+      "a verb",
+      "an adjective"
+    ]
+  },
+  {
+    "id": 2299,
+    "serial": "DERIV-0062",
+    "topicSerial": 62,
+    "topic": "Derivatives",
+    "question": "What is the adjective form of ‘literacy’?",
+    "options": [
+      "literate",
+      "literal",
+      "literary",
+      "educated"
+    ]
+  },
+  {
+    "id": 2300,
+    "serial": "DERIV-0064",
+    "topicSerial": 64,
+    "topic": "Derivatives",
+    "question": "What is the adjective form of ‘money’?",
+    "options": [
+      "moneytary",
+      "monetary",
+      "economical",
+      "financial"
+    ]
+  },
+  {
+    "id": 2301,
+    "serial": "DERIV-0065",
+    "topicSerial": 65,
+    "topic": "Derivatives",
+    "question": "What is the verb of the ‘error’?",
+    "options": [
+      "errand",
+      "errant",
+      "err",
+      "erratic"
+    ]
+  },
+  {
+    "id": 2302,
+    "serial": "DERIV-0066",
+    "topicSerial": 66,
+    "topic": "Derivatives",
+    "question": "The verb form of the ‘large’ is -",
+    "options": [
+      "enlarge",
+      "larger",
+      "larges",
+      "largel"
+    ]
+  },
+  {
+    "id": 2303,
+    "serial": "DERIV-0067",
+    "topicSerial": 67,
+    "topic": "Derivatives",
+    "question": "Choose the verb form of the word ‘democracy’ from the following options:",
+    "options": [
+      "Democratic",
+      "Democratize",
+      "Democracify",
+      "Democrat"
+    ]
+  },
+  {
+    "id": 2304,
+    "serial": "DERIV-0068",
+    "topicSerial": 68,
+    "topic": "Derivatives",
+    "question": "Choose the pair that expresses a relationship similar to that in the original pair; attractive: attraction",
+    "options": [
+      "typical: typo",
+      "wide: wideth",
+      "long: length",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 2305,
+    "serial": "DERIV-0069",
+    "topicSerial": 69,
+    "topic": "Derivatives",
+    "question": "What is the adjective of ‘Magistrate’?",
+    "options": [
+      "Magistry",
+      "Magisterial",
+      "Magistracy",
+      "Magistery"
+    ]
+  },
+  {
+    "id": 2306,
+    "serial": "DERIV-0070",
+    "topicSerial": 70,
+    "topic": "Derivatives",
+    "question": "What is the noun the word ‘satisfy’?",
+    "options": [
+      "satisfactorily",
+      "satisfactory",
+      "satisfaction",
+      "satisfied"
+    ]
+  },
+  {
+    "id": 2307,
+    "serial": "DERIV-0071",
+    "topicSerial": 71,
+    "topic": "Derivatives",
+    "question": "The verb form of ‘Population’ is-",
+    "options": [
+      "Popular",
+      "Popularity",
+      "Populate",
+      "Popularize"
+    ]
+  },
+  {
+    "id": 2308,
+    "serial": "DERIV-0072",
+    "topicSerial": 72,
+    "topic": "Derivatives",
+    "question": "What is the verb of ‘light’?",
+    "options": [
+      "light",
+      "enlight",
+      "enlighten",
+      "lightened"
+    ]
+  },
+  {
+    "id": 2309,
+    "serial": "DERIV-0073",
+    "topicSerial": 73,
+    "topic": "Derivatives",
+    "question": "The noun form of the word ‘disperse’ is -",
+    "options": [
+      "dispery",
+      "dispersion",
+      "dispersal",
+      "dispertion"
+    ]
+  },
+  {
+    "id": 2310,
+    "serial": "DERIV-0074",
+    "topicSerial": 74,
+    "topic": "Derivatives",
+    "question": "What is adjective form of the verb 'use'?",
+    "options": [
+      "usefully",
+      "usability",
+      "usably",
+      "usable"
+    ]
+  },
+  {
+    "id": 2311,
+    "serial": "DERIV-0075",
+    "topicSerial": 75,
+    "topic": "Derivatives",
+    "question": "The noun of the word ‘dismiss’ is -",
+    "options": [
+      "dismissness",
+      "dismissal",
+      "dismissing",
+      "dismissary"
+    ]
+  },
+  {
+    "id": 2312,
+    "serial": "DERIV-0076",
+    "topicSerial": 76,
+    "topic": "Derivatives",
+    "question": "Find out the verb form of the word ‘rich’.",
+    "options": [
+      "ricochet",
+      "richen",
+      "carich",
+      "enrich"
+    ]
+  },
+  {
+    "id": 2313,
+    "serial": "DERIV-0077",
+    "topicSerial": 77,
+    "topic": "Derivatives",
+    "question": "Adjective of the word ‘enemy ’ is –",
+    "options": [
+      "jealous",
+      "animosity",
+      "inimical",
+      "enmity"
+    ]
+  }
+]

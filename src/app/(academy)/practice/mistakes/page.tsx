@@ -6,19 +6,22 @@ import {
   RotateCcw,
   CheckCircle,
 } from 'lucide-react';
-import { getMistakeQuestions, getCalibratedMistakes } from '@/lib/store';
+import { getMistakeQuestions, getCalibratedMistakes, isDemoStudent } from '@/lib/store';
 import { Question, MistakeRecord } from '@/lib/types';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Progress } from '@/components/ui/progress';
 import { InteractiveQuestionCard } from '@/components/quiz/InteractiveQuestionCard';
+import { useHasHydrated } from '@/lib/use-hydrated';
 
 export default function MistakesPracticePage() {
+  const isHydrated = useHasHydrated();
   const [mistakesData, setMistakesData] = React.useState<Question[]>(getMistakeQuestions);
   const [calibratedMistakes, setCalibratedMistakes] = React.useState<Record<string, MistakeRecord>>(getCalibratedMistakes);
   const [isPracticing, setIsPracticing] = React.useState(false);
   const [currentIndex, setCurrentIndex] = React.useState(0);
+  const demoAccount = isDemoStudent();
 
   // Group mistakes by topic
   const groupedMistakes = React.useMemo(() => {
@@ -30,6 +33,10 @@ export default function MistakesPracticePage() {
     });
     return groups;
   }, [mistakesData]);
+
+  if (!isHydrated) {
+    return <div className="mx-auto max-w-3xl px-4 py-10 text-center text-sm text-muted-foreground">Loading your recovery list...</div>;
+  }
 
   const handleStartAll = () => {
     if (mistakesData.length === 0) return;
@@ -81,6 +88,7 @@ export default function MistakesPracticePage() {
         <Progress value={progress} indicatorColor="bg-rose-500" />
 
         <InteractiveQuestionCard
+          key={currentQ.id}
           question={currentQ}
           questionNumber={currentIndex + 1}
           totalQuestions={mistakesData.length}
@@ -104,6 +112,11 @@ export default function MistakesPracticePage() {
         <p className="text-sm text-muted-foreground">
           Master English does not simply let you retry questions until you guess right. Every mistake triggers a 4-stage pedagogical verification lifecycle.
         </p>
+        {demoAccount && (
+          <p className="mt-3 rounded-lg border border-amber-500/20 bg-amber-500/10 p-3 text-xs font-medium text-amber-800 dark:text-amber-300">
+            Demo account: the starting recovery list contains sample mistakes.
+          </p>
+        )}
       </div>
 
       {/* 4-Stage Lifecycle Visualizer Strip */}
@@ -138,9 +151,13 @@ export default function MistakesPracticePage() {
       {mistakesData.length === 0 ? (
         <Card className="p-8 text-center border-emerald-300 dark:border-emerald-800 bg-emerald-50/40 dark:bg-emerald-950/20">
           <CheckCircle className="h-10 w-10 text-emerald-600 dark:text-emerald-400 mx-auto mb-2" />
-          <h3 className="text-lg font-bold text-foreground">Zero Unresolved Mistakes!</h3>
+          <h3 className="text-lg font-bold text-foreground">
+            {demoAccount ? 'Zero Unresolved Mistakes' : 'No missed questions yet'}
+          </h3>
           <p className="text-xs sm:text-sm text-muted-foreground mt-1 max-w-md mx-auto">
-            You have successfully cleared all previously missed questions through spaced verification. Your memory stability is high!
+            {demoAccount
+              ? 'You have cleared the sample recovery items. New mistakes from practice will appear here.'
+              : 'Questions you miss during practice will appear here so you can review them.'}
           </p>
           <Button asChild className="mt-4 font-bold cursor-pointer" size="sm">
             <Link href="/practice">Practice More Questions</Link>

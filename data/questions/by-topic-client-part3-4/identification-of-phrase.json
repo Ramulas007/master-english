@@ -1,0 +1,548 @@
+[
+  {
+    "id": 6919,
+    "serial": "PHR-0001",
+    "topicSerial": 1,
+    "topic": "Identification of Phrase",
+    "question": "Agroup of words that does not make a complete sense and does not contain a finite verb is-",
+    "options": [
+      "sentence",
+      "phrase",
+      "idiom",
+      "clause"
+    ]
+  },
+  {
+    "id": 6920,
+    "serial": "PHR-0002",
+    "topicSerial": 2,
+    "topic": "Identification of Phrase",
+    "question": "What is phrase?",
+    "options": [
+      "A group of words to express certain idea",
+      "Nouns and verbs are combined together to express certain idea",
+      "Nouns and adjectives are combined together to express ideas",
+      "A group of related words used as single parts of speech"
+    ]
+  },
+  {
+    "id": 6921,
+    "serial": "PHR-0003",
+    "topicSerial": 3,
+    "topic": "Identification of Phrase",
+    "question": "‘One fine morning’ is-",
+    "options": [
+      "an idiom",
+      "a phrase",
+      "a clause",
+      "a sentence"
+    ]
+  },
+  {
+    "id": 6922,
+    "serial": "PHR-0004",
+    "topicSerial": 4,
+    "topic": "Identification of Phrase",
+    "question": "‘To win a prize is my ambition.' The underlined part of the sentence is a/an- To ride well requires practice,",
+    "options": [
+      "adjective phrase",
+      "noun phrase",
+      "adverb phrase",
+      "conjunctional phrase"
+    ]
+  },
+  {
+    "id": 6923,
+    "serial": "PHR-0005",
+    "topicSerial": 5,
+    "topic": "Identification of Phrase",
+    "question": "The boy wants to go home. Identify the phrase ‘to go home’",
+    "options": [
+      "noun phrase",
+      "adjective phrase FHA IAAT",
+      "adverb phrase",
+      "prepositional phrase to go home"
+    ]
+  },
+  {
+    "id": 6924,
+    "serial": "PHR-0006",
+    "topicSerial": 6,
+    "topic": "Identification of Phrase",
+    "question": "Qualifying in the admission test is not easy.",
+    "options": [
+      "main clause",
+      "noun clause",
+      "adjective clause adverbial clause eFC HOTA ST STR, clause",
+      "“fae phrase Ba"
+    ]
+  },
+  {
+    "id": 6925,
+    "serial": "PHR-0007",
+    "topicSerial": 7,
+    "topic": "Identification of Phrase",
+    "question": "Bipulisa man of letters. :",
+    "options": [
+      "Noun phrase",
+      "Verbal phrase man of letters",
+      "Adjective phrase",
+      "Infinitive phrase"
+    ]
+  },
+  {
+    "id": 6926,
+    "serial": "PHR-0008",
+    "topicSerial": 8,
+    "topic": "Identification of Phrase",
+    "question": "He is an eyesore to me. Bit PH) Atay eyesore xafb cet phrase?",
+    "options": [
+      "Prepositional phrase",
+      "Adjective phrase",
+      "Adverbial phrase",
+      "Noun phrase gets, eyesore I unpleasant thing (PH, race wafer ear"
+    ]
+  },
+  {
+    "id": 6927,
+    "serial": "PHR-0009",
+    "topicSerial": 9,
+    "topic": "Identification of Phrase",
+    "question": "A woman with a veil over her body approached the doctor.",
+    "options": [
+      "Verbal phrase",
+      "Adverbial phrase",
+      "Adjective phrase",
+      "Prepositional phrase"
+    ]
+  },
+  {
+    "id": 6928,
+    "serial": "PHR-0010",
+    "topicSerial": 10,
+    "topic": "Identification of Phrase",
+    "question": "A thing of beauty is a joy forever. The underlined sentence is- Hasan is a man of letters.",
+    "options": [
+      "Noun phrase",
+      "Verbal phrase",
+      "Prepositional phrase",
+      "Adjective phrase"
+    ]
+  },
+  {
+    "id": 6929,
+    "serial": "PHR-0011",
+    "topicSerial": 11,
+    "topic": "Identification of Phrase",
+    "question": "A man in great difficulties came to me for help. |",
+    "options": [
+      "Prepositional phrase",
+      "Adverb phrase",
+      "Noun phrase",
+      "Adjective phrase"
+    ]
+  },
+  {
+    "id": 6930,
+    "serial": "PHR-0012",
+    "topicSerial": 12,
+    "topic": "Identification of Phrase",
+    "question": "There is no hard and fast rule in film making. The underlined part is —",
+    "options": [
+      "prepositional phrase",
+      "adjective phrase",
+      "adverbial phrase",
+      "noun phrase"
+    ]
+  },
+  {
+    "id": 6931,
+    "serial": "PHR-0013",
+    "topicSerial": 13,
+    "topic": "Identification of Phrase",
+    "question": "‘The people in the room stood up to greet him,",
+    "options": [
+      "a prepositional clause",
+      "an adjective phrase",
+      "an adjective clause",
+      "an adverbial phrase"
+    ]
+  },
+  {
+    "id": 6932,
+    "serial": "PHR-0014",
+    "topicSerial": 14,
+    "topic": "Identification of Phrase",
+    "question": "The scientist doing the research in the laboratory is my teacher. The underlined Part is F",
+    "options": [
+      "noun phrase",
+      "an adjective phrase",
+      "a conjunctional phrase",
+      "an adverbial phrase"
+    ]
+  },
+  {
+    "id": 6933,
+    "serial": "PHR-0015",
+    "topicSerial": 15,
+    "topic": "Identification of Phrase",
+    "question": "ca - ‘He ran with great speed.' The underlined part of the sentence is a- ef",
+    "options": [
+      "noun phrase",
+      "adverb phrase",
+      "adjective phrase",
+      "participle phrase"
+    ]
+  },
+  {
+    "id": 6934,
+    "serial": "PHR-0016",
+    "topicSerial": 16,
+    "topic": "Identification of Phrase",
+    "question": "i F He worked with all sincerity. The underlined phrase is",
+    "options": [
+      "A noun phrase",
+      "An adjective phrase steaett",
+      "An infinitive phrase",
+      "An adverbial phrase"
+    ]
+  },
+  {
+    "id": 6935,
+    "serial": "PHR-0017",
+    "topicSerial": 17,
+    "topic": "Identification of Phrase",
+    "question": "Find out the underlined phrase/clause of the sentence. I worked on without any protest. They worked on without any noise,",
+    "options": [
+      "Adjective phrase",
+      "Adverbial phrase",
+      "Conjunctional phrase",
+      "Interjectional phrase"
+    ]
+  },
+  {
+    "id": 6936,
+    "serial": "PHR-0018",
+    "topicSerial": 18,
+    "topic": "Identification of Phrase",
+    "question": "He is in the room. (waa SITE) (B, Law)",
+    "options": [
+      "prepositional clause",
+      "adverbial adjunct",
+      "adjective complement",
+      "object complement"
+    ]
+  },
+  {
+    "id": 6937,
+    "serial": "PHR-0019",
+    "topicSerial": 19,
+    "topic": "Identification of Phrase",
+    "question": "‘Please try to think out of the box.’ the underlined part is- ;",
+    "options": [
+      "Prepositional phrase",
+      "Adjective phrase",
+      "Verb phrase",
+      "Conjunctional phrase"
+    ]
+  },
+  {
+    "id": 6938,
+    "serial": "PHR-0020",
+    "topicSerial": 20,
+    "topic": "Identification of Phrase",
+    "question": "The girl in green is my cousin. Functionally, the underlined phrase is a/an-",
+    "options": [
+      "noun phrase",
+      "adjective phrase",
+      "adverbial phrase",
+      "prepositional phrase"
+    ]
+  },
+  {
+    "id": 6939,
+    "serial": "PHR-0021",
+    "topicSerial": 21,
+    "topic": "Identification of Phrase",
+    "question": "We were waiting for the bus. The underlined part is —",
+    "options": [
+      "a noun phrase",
+      "an infinitive phrase",
+      "a prepositional phrase",
+      "a verb phrase"
+    ]
+  },
+  {
+    "id": 6940,
+    "serial": "PHR-0022",
+    "topicSerial": 22,
+    "topic": "Identification of Phrase",
+    "question": "He is a man of friendly nature. The underlined phrase is——",
+    "options": [
+      "noun phrase",
+      "adjective phrase",
+      "adverbial phrase",
+      "prepositional phrase"
+    ]
+  },
+  {
+    "id": 6941,
+    "serial": "PHR-0023",
+    "topicSerial": 23,
+    "topic": "Identification of Phrase",
+    "question": "Fahim as well as his friends has decided to visit London. Here, ‘as wellas’ isa.",
+    "options": [
+      "Conjunctional phrase",
+      "verb phrase",
+      "gerund phrase",
+      "adverb phrase"
+    ]
+  },
+  {
+    "id": 6942,
+    "serial": "PHR-0024",
+    "topicSerial": 24,
+    "topic": "Identification of Phrase",
+    "question": "Identify the underlined phrase: I drank water as much as I could.",
+    "options": [
+      "Interjectional phrase",
+      "Adverbial phrase",
+      "Prepositional phrase",
+      "Conjunctional phrase"
+    ]
+  },
+  {
+    "id": 6943,
+    "serial": "PHR-0025",
+    "topicSerial": 25,
+    "topic": "Identification of Phrase",
+    "question": "Identify the underlined phrase: What a pity! The man is dead.",
+    "options": [
+      "Interjectional phrase",
+      "Adverbial phrase",
+      "Prepositional phrase",
+      "Conjunctional phrase"
+    ]
+  },
+  {
+    "id": 6944,
+    "serial": "PHR-0026",
+    "topicSerial": 26,
+    "topic": "Identification of Phrase",
+    "question": "What type of phrase is the following highlighted words? = dear me! What shall I do?",
+    "options": [
+      "Adverbial phrase",
+      "Interjectional phrase",
+      "Prepositional phrase",
+      "Exclamatory phrase"
+    ]
+  },
+  {
+    "id": 6945,
+    "serial": "PHR-0027",
+    "topicSerial": 27,
+    "topic": "Identification of Phrase",
+    "question": "Loudly knocking at the door, he demanded admission. .",
+    "options": [
+      "Noun phrase",
+      "Adjective phrase",
+      "Adverb phrase",
+      "Participle phrase"
+    ]
+  },
+  {
+    "id": 6946,
+    "serial": "PHR-0028",
+    "topicSerial": 28,
+    "topic": "Identification of Phrase",
+    "question": "While hiking through the woods yesterday, we saw a tiger. While sharing her views she remained cautious not to hurt anybody’s feelings. |",
+    "options": [
+      "Prepositional phrase",
+      "Adverbial phrase",
+      "Participle phrase",
+      "Noun phrase"
+    ]
+  },
+  {
+    "id": 6947,
+    "serial": "PHR-0029",
+    "topicSerial": 29,
+    "topic": "Identification of Phrase",
+    "question": "We must buy the tickets next week.",
+    "options": [
+      "object",
+      "noun",
+      "adverbial",
+      "complement"
+    ]
+  },
+  {
+    "id": 6948,
+    "serial": "PHR-0030",
+    "topicSerial": 30,
+    "topic": "Identification of Phrase",
+    "question": "He waited in front of the house. The underlined words make a/an: —",
+    "options": [
+      "preposition",
+      "adverbial",
+      "adjective",
+      "conjunction"
+    ]
+  },
+  {
+    "id": 6949,
+    "serial": "PHR-0031",
+    "topicSerial": 31,
+    "topic": "Identification of Phrase",
+    "question": "They arrived home safe and sound. Identify the underlined phrase: — They reached home safe and sound. This is a/an: They love each other heart and soul. Here it is a/an:",
+    "options": [
+      "noun phrase",
+      "adjective phrase",
+      "complex phrase",
+      "adverbial phrase"
+    ]
+  },
+  {
+    "id": 6950,
+    "serial": "PHR-0032",
+    "topicSerial": 32,
+    "topic": "Identification of Phrase",
+    "question": "Dipta went to Australia to receive higher education. /Lhave seen a fair number of parents eager to support their children’s efforts.",
+    "options": [
+      "Noun phrase",
+      "Adverbial phrase",
+      "adjective phrase",
+      "Prepositional phrase"
+    ]
+  },
+  {
+    "id": 6951,
+    "serial": "PHR-0033",
+    "topicSerial": 33,
+    "topic": "Identification of Phrase",
+    "question": "The train is moving fast enough. The underlined phrase is:",
+    "options": [
+      "adjective phrase",
+      "verb phrase",
+      "adverbial phrase",
+      "prepositional phrase ~"
+    ]
+  },
+  {
+    "id": 6952,
+    "serial": "PHR-0034",
+    "topicSerial": 34,
+    "topic": "Identification of Phrase",
+    "question": "Lastaniat racelved the amount.",
+    "options": [
+      "adjectival phrase",
+      "relative phrase me",
+      "adverbial phrase",
+      "subordinating phrase"
+    ]
+  },
+  {
+    "id": 6953,
+    "serial": "PHR-0035",
+    "topicSerial": 35,
+    "topic": "Identification of Phrase",
+    "question": "They rested at sunset. Here “at sunset” is a/an",
+    "options": [
+      "Adjective clause",
+      "Noun clause",
+      "Adverb clause",
+      "Adverb phrase"
+    ]
+  },
+  {
+    "id": 6954,
+    "serial": "PHR-0036",
+    "topicSerial": 36,
+    "topic": "Identification of Phrase",
+    "question": "Our class begins in January. Name the underlined phrase.",
+    "options": [
+      "noun phrase",
+      "prepositional phrase",
+      "adverbial phrase",
+      "verbal phrase"
+    ]
+  },
+  {
+    "id": 6955,
+    "serial": "PHR-0037",
+    "topicSerial": 37,
+    "topic": "Identification of Phrase",
+    "question": "What is true about a phrase?",
+    "options": [
+      "it expresses a Single idea",
+      "it forms a complete sentence",
+      "It is incompatible with a clause",
+      "it is synonymous with a clause"
+    ]
+  },
+  {
+    "id": 6956,
+    "serial": "PHR-0038",
+    "topicSerial": 38,
+    "topic": "Identification of Phrase",
+    "question": "Which one of the following underlined phrase is an example of a noun phrase?",
+    "options": [
+      "Asraful was the man of the match",
+      "The girl in yellow is my sister",
+      "The teacher is in the class",
+      "What is lotted cannot be blotted Pas Waestve"
+    ]
+  },
+  {
+    "id": 6957,
+    "serial": "PHR-0039",
+    "topicSerial": 39,
+    "topic": "Identification of Phrase",
+    "question": "aN The beggar in front of the gate looked very hungry. y Functionally, the underlined phrase is a/an: ‘|",
+    "options": [
+      "adverbial phrase",
+      "adjective phrase",
+      "noun phrase",
+      "Prepositional phrase"
+    ]
+  },
+  {
+    "id": 6958,
+    "serial": "PHR-0040",
+    "topicSerial": 40,
+    "topic": "Identification of Phrase",
+    "question": "i‘ The book borrowed from the library is lost, The underlined part is-",
+    "options": [
+      "Noun phrase",
+      "Adverb phrase",
+      "Adjective phrase",
+      "Verb phrase"
+    ]
+  },
+  {
+    "id": 6959,
+    "serial": "PHR-0041",
+    "topicSerial": 41,
+    "topic": "Identification of Phrase",
+    "question": "They hired a huge beautiful home. The underlined words are She has a face with smile.",
+    "options": [
+      "Adjective phrase",
+      "Adverb phrase",
+      "Prepositional phrase",
+      "Noun phrase"
+    ]
+  },
+  {
+    "id": 6960,
+    "serial": "PHR-0042",
+    "topicSerial": 42,
+    "topic": "Identification of Phrase",
+    "question": "Toread newspaper is a good habit, Here 'to read",
+    "options": [
+      "Adjective phrase",
+      "Adverbial phrase",
+      "Noun phrase",
+      "Conjunctional phrase"
+    ]
+  }
+]

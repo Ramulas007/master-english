@@ -1,0 +1,483 @@
+[
+  {
+    "id": 6730,
+    "serial": "SUBJ-0001",
+    "topicSerial": 1,
+    "topic": "Present Subjunctive",
+    "question": "It is necessary that he — the meeting.",
+    "options": [
+      "joins",
+      "should join",
+      "join",
+      "must join"
+    ]
+  },
+  {
+    "id": 6731,
+    "serial": "SUBJ-0002",
+    "topicSerial": 2,
+    "topic": "Present Subjunctive",
+    "question": "It is essential that the patient — medicine regularly.",
+    "options": [
+      "takes",
+      "take",
+      "should take",
+      "took"
+    ]
+  },
+  {
+    "id": 6732,
+    "serial": "SUBJ-0003",
+    "topicSerial": 3,
+    "topic": "Present Subjunctive",
+    "question": "Is it important that James — read the letter before I send it?",
+    "options": [
+      "can",
+      "may",
+      "should",
+      "will"
+    ]
+  },
+  {
+    "id": 6733,
+    "serial": "SUBJ-0004",
+    "topicSerial": 4,
+    "topic": "Present Subjunctive",
+    "question": "I suggest that he — there. I suggest that he — to the doctor.",
+    "options": [
+      "went",
+      "go",
+      "goes",
+      "gone"
+    ]
+  },
+  {
+    "id": 6734,
+    "serial": "SUBJ-0005",
+    "topicSerial": 5,
+    "topic": "Present Subjunctive",
+    "question": "The government requires — before the end of the financial year.",
+    "options": [
+      "that these forms be submitted",
+      "that these forms should be submitted",
+      "for these forms to be submitted",
+      "these forms submission"
+    ]
+  },
+  {
+    "id": 6735,
+    "serial": "SUBJ-0006",
+    "topicSerial": 6,
+    "topic": "Present Subjunctive",
+    "question": "NBR requires — before the end of the financial year.",
+    "options": [
+      "that e-TIN forms be submitted",
+      "that e-TIN forms should be submitted",
+      "for e-TIN forms to be submitted",
+      "e-TIN form submission"
+    ]
+  },
+  {
+    "id": 6736,
+    "serial": "SUBJ-0007",
+    "topicSerial": 7,
+    "topic": "Present Subjunctive",
+    "question": "The manager recommended that ——.,",
+    "options": [
+      "the employee should be given two days’ leave",
+      "the employee should give two days’ leave",
+      "the employee be given two day’s leave",
+      "the employee be given two days’ leave"
+    ]
+  },
+  {
+    "id": 6737,
+    "serial": "SUBJ-0008",
+    "topicSerial": 8,
+    "topic": "Present Subjunctive",
+    "question": "The office requires that we — our work timely.",
+    "options": [
+      "have completed",
+      "completed",
+      "complete",
+      "should complete"
+    ]
+  },
+  {
+    "id": 6738,
+    "serial": "SUBJ-0009",
+    "topicSerial": 9,
+    "topic": "Present Subjunctive",
+    "question": "I moved that the meeting —.",
+    "options": [
+      "should be postponed",
+      "was postponed",
+      "be postponed",
+      "must be postponed"
+    ]
+  },
+  {
+    "id": 6739,
+    "serial": "SUBJ-0010",
+    "topicSerial": 10,
+    "topic": "Present Subjunctive",
+    "question": "The doctor suggested that the patient — weight.",
+    "options": [
+      "should lose",
+      "would lose",
+      "loses",
+      "lose"
+    ]
+  },
+  {
+    "id": 6740,
+    "serial": "SUBJ-0011",
+    "topicSerial": 11,
+    "topic": "Present Subjunctive",
+    "question": "It was recommended that she — for a short leave of absence.",
+    "options": [
+      "applies",
+      "apply",
+      "applied",
+      "had applied"
+    ]
+  },
+  {
+    "id": 6741,
+    "serial": "SUBJ-0012",
+    "topicSerial": 12,
+    "topic": "Present Subjunctive",
+    "question": "I suggest that he — as soon as possible.",
+    "options": [
+      "go to the doctor",
+      "goes to the doctor",
+      "went to the doctor",
+      "none of the above"
+    ]
+  },
+  {
+    "id": 6742,
+    "serial": "SUBJ-0013",
+    "topicSerial": 13,
+    "topic": "Present Subjunctive",
+    "question": "The chairman requested that —. চেয়ারম্যান অনুধ করলেন যে সদস্যটি সমস্যাটি খুব মনোযোগের সাথে পর্যবেক্ষণ করুক",
+    "options": [
+      "the members study the problem more carefully",
+      "the problem was more carefulness studied",
+      "with more carefulness the problem could be studied",
+      "the members studied more carefully the problem"
+    ]
+  },
+  {
+    "id": 6743,
+    "serial": "SUBJ-0014",
+    "topicSerial": 14,
+    "topic": "Present Subjunctive",
+    "question": "The judge insisted that the jury — a verdict immediately.",
+    "options": [
+      "returns",
+      "return",
+      "returned",
+      "will return"
+    ]
+  },
+  {
+    "id": 6744,
+    "serial": "SUBJ-0015",
+    "topicSerial": 15,
+    "topic": "Present Subjunctive",
+    "question": "A teacher always prefers that her every single student —",
+    "options": [
+      "speaks the truth",
+      "will speak the truth",
+      "speak the truth",
+      "shall speak the truth"
+    ]
+  },
+  {
+    "id": 6745,
+    "serial": "SUBJ-0016",
+    "topicSerial": 16,
+    "topic": "Present Subjunctive",
+    "question": "She insisted that I (go) with her.",
+    "options": [
+      "should go",
+      "go",
+      "going",
+      "went"
+    ]
+  },
+  {
+    "id": 6746,
+    "serial": "SUBJ-0017",
+    "topicSerial": 17,
+    "topic": "Present Subjunctive",
+    "question": "Which of the following sentences is correct?",
+    "options": [
+      "I insist that she come alone",
+      "I insist that she comes alone",
+      "I insist that she came alone",
+      "I insist that she may come alone"
+    ]
+  },
+  {
+    "id": 6747,
+    "serial": "SUBJ-0018",
+    "topicSerial": 18,
+    "topic": "Present Subjunctive",
+    "question": "The university requires that all its students — a course on films.",
+    "options": [
+      "took",
+      "take",
+      "have to take",
+      "should take"
+    ]
+  },
+  {
+    "id": 6748,
+    "serial": "SUBJ-0019",
+    "topicSerial": 19,
+    "topic": "Present Subjunctive",
+    "question": "I suggested that he — take legal advice.",
+    "options": [
+      "will",
+      "must",
+      "should",
+      "can"
+    ]
+  },
+  {
+    "id": 6749,
+    "serial": "SUBJ-0020",
+    "topicSerial": 20,
+    "topic": "Present Subjunctive",
+    "question": "We urge that the naughty boy — now.",
+    "options": [
+      "leave",
+      "leaves",
+      "is leaving",
+      "is to leave"
+    ]
+  },
+  {
+    "id": 6750,
+    "serial": "SUBJ-0021",
+    "topicSerial": 21,
+    "topic": "Present Subjunctive",
+    "question": "After the assassination attempt, President Regan’s doctor suggested that he — a short rest at Camp David.",
+    "options": [
+      "will take",
+      "would take",
+      "take",
+      "took"
+    ]
+  },
+  {
+    "id": 6751,
+    "serial": "SUBJ-0022",
+    "topicSerial": 22,
+    "topic": "Present Subjunctive",
+    "question": "My doctor suggested ----- some exercise. -",
+    "options": [
+      "that I get",
+      "that I got",
+      "me to get",
+      "that we should get"
+    ]
+  },
+  {
+    "id": 6752,
+    "serial": "SUBJ-0023",
+    "topicSerial": 23,
+    "topic": "Present Subjunctive",
+    "question": "We proposed that he _ a vacation.",
+    "options": [
+      "take",
+      "takes",
+      "took",
+      "is taking"
+    ]
+  },
+  {
+    "id": 6753,
+    "serial": "SUBJ-0024",
+    "topicSerial": 24,
+    "topic": "Present Subjunctive",
+    "question": "The students went to the principal and requested that the examination— postponed.",
+    "options": [
+      "be",
+      "are",
+      "were",
+      "should be"
+    ]
+  },
+  {
+    "id": 6754,
+    "serial": "SUBJ-0025",
+    "topicSerial": 25,
+    "topic": "Present Subjunctive",
+    "question": "The personal consultant recommended that managers — apart from other staff during lunch. _",
+    "options": [
+      "not to sit",
+      "are not sitting",
+      "not sit",
+      "not sitting"
+    ]
+  },
+  {
+    "id": 6755,
+    "serial": "SUBJ-0026",
+    "topicSerial": 26,
+    "topic": "Present Subjunctive",
+    "question": "The doctor suggested that she not _",
+    "options": [
+      "smokes",
+      "to smoke",
+      "smoking",
+      "smoke"
+    ]
+  },
+  {
+    "id": 6756,
+    "serial": "SUBJ-0027",
+    "topicSerial": 27,
+    "topic": "Present Subjunctive",
+    "question": "The doctor suggested that his patient —.",
+    "options": [
+      "stop smoking",
+      "stops smoking",
+      "stopping smoking",
+      "stopped smoking"
+    ]
+  },
+  {
+    "id": 6757,
+    "serial": "SUBJ-0028",
+    "topicSerial": 28,
+    "topic": "Present Subjunctive",
+    "question": "I suggest that she _ the Head of the Department.",
+    "options": [
+      "meet",
+      "meets",
+      "meeting",
+      "met"
+    ]
+  },
+  {
+    "id": 6758,
+    "serial": "SUBJ-0029",
+    "topicSerial": 29,
+    "topic": "Present Subjunctive",
+    "question": "I request that the work —.",
+    "options": [
+      "is done",
+      "be done",
+      "is doing",
+      "should do"
+    ]
+  },
+  {
+    "id": 6759,
+    "serial": "SUBJ-0030",
+    "topicSerial": 30,
+    "topic": "Present Subjunctive",
+    "question": "It is imperative that you — there in person.",
+    "options": [
+      "be",
+      "will be",
+      "are",
+      "by holding"
+    ]
+  },
+  {
+    "id": 6760,
+    "serial": "SUBJ-0031",
+    "topicSerial": 31,
+    "topic": "Present Subjunctive",
+    "question": "The doctor insisted that his patient ———.",
+    "options": [
+      "that he not work too hard for three months",
+      "take it easy for three months",
+      "taking it easy inside for three months",
+      "taking it easy for three months"
+    ]
+  },
+  {
+    "id": 6761,
+    "serial": "SUBJ-0032",
+    "topicSerial": 32,
+    "topic": "Present Subjunctive",
+    "question": "The teacher suggested that her students — experiences with ESP.",
+    "options": [
+      "write a composition on their",
+      "to write composition about",
+      "wrote some composition of his or her",
+      "had written any composition for his"
+    ]
+  },
+  {
+    "id": 6762,
+    "serial": "SUBJ-0033",
+    "topicSerial": 33,
+    "topic": "Present Subjunctive",
+    "question": "Identify the correct sentence.",
+    "options": [
+      "It is imperative that you are on time",
+      "It is imperative that you are timely",
+      "It is imperative that you be on time",
+      "It is imperative that you are in time"
+    ]
+  },
+  {
+    "id": 6763,
+    "serial": "SUBJ-0034",
+    "topicSerial": 34,
+    "topic": "Present Subjunctive",
+    "question": "Doreen was so furious that she stopped playing the piano because her teacher insisted that she — her scales.",
+    "options": [
+      "to practice",
+      "practice",
+      "practicing",
+      "practiced"
+    ]
+  },
+  {
+    "id": 6764,
+    "serial": "SUBJ-0035",
+    "topicSerial": 35,
+    "topic": "Present Subjunctive",
+    "question": "He suggests to Jane’s aunt that the girl — away to school.",
+    "options": [
+      "be sending",
+      "be sent",
+      "should be sending",
+      "should be sent"
+    ]
+  },
+  {
+    "id": 6765,
+    "serial": "SUBJ-0036",
+    "topicSerial": 36,
+    "topic": "Present Subjunctive",
+    "question": "It is important that the Dean’s office — your admission. It is important that the admission office — your registration.",
+    "options": [
+      "will confirm",
+      "confirm",
+      "confirms",
+      "must confirm"
+    ]
+  },
+  {
+    "id": 6766,
+    "serial": "SUBJ-0037",
+    "topicSerial": 37,
+    "topic": "Present Subjunctive",
+    "question": "Choose the correct complete sentence. It is important —",
+    "options": [
+      "to test the research result in Bangladeshi context",
+      "testing the research result in Bangladeshi context",
+      "that the research result be tested in Bangladeshi context",
+      "Both a & C"
+    ]
+  }
+]

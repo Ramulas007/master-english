@@ -1,7 +1,6 @@
 import * as React from 'react';
 import Link from 'next/link';
 import {
-  Sparkles,
   ArrowRight,
   ShieldCheck,
   BrainCircuit,
@@ -25,11 +24,6 @@ export default function MarketingHomePage() {
         <div className="absolute -left-24 top-8 h-64 w-64 rounded-full bg-indigo-500/10 blur-3xl" aria-hidden="true" />
         <div className="absolute -right-24 bottom-0 h-72 w-72 rounded-full bg-violet-500/10 blur-3xl" aria-hidden="true" />
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-primary/20 bg-primary/5 text-primary text-xs font-bold tracking-wide">
-            <Sparkles className="h-3.5 w-3.5" />
-            <span>Pedagogy Grounded in the Heritage of Master English</span>
-          </div>
-
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-foreground leading-[1.1] relative">
             Master English with <br className="hidden sm:inline" />
             <span className="bg-gradient-to-r from-indigo-500 via-primary to-violet-500 bg-clip-text text-transparent">Adaptive Exam Precision</span>

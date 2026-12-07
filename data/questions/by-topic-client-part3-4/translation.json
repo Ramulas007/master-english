@@ -1,0 +1,4539 @@
+[
+  {
+    "id": 9950,
+    "serial": "TRANS-0001",
+    "topicSerial": 1,
+    "topic": "Translation",
+    "question": "“SPT RMT Z- Translate into English-",
+    "options": [
+      "I’m full",
+      "I have no appetite",
+      "I have no hunger",
+      "I’m not hungry"
+    ]
+  },
+  {
+    "id": 9951,
+    "serial": "TRANS-0002",
+    "topicSerial": 2,
+    "topic": "Translation",
+    "question": "<> The translation of the sentence SOT ASAT HA fet’ Ae",
+    "options": [
+      "Tam to go",
+      "I was to go",
+      "Ihave to go",
+      "I was supposed to go. eco i"
+    ]
+  },
+  {
+    "id": 9952,
+    "serial": "TRANS-0003",
+    "topicSerial": 3,
+    "topic": "Translation",
+    "question": "afer ffecr whe-Choose the correct translation.",
+    "options": [
+      "Put on the lamp",
+      "Put out the lamp",
+      "Put off the lamp",
+      "Put up the lamp"
+    ]
+  },
+  {
+    "id": 9953,
+    "serial": "TRANS-0004",
+    "topicSerial": 4,
+    "topic": "Translation",
+    "question": "Translate into English : f¥ cacy Ateca??",
+    "options": [
+      "Would this news get by him?",
+      "Will he have got this news?",
+      "Will he got this news?",
+      "Would this news got by him?"
+    ]
+  },
+  {
+    "id": 9954,
+    "serial": "TRANS-0005",
+    "topicSerial": 5,
+    "topic": "Translation",
+    "question": "The correct translation of SCs",
+    "options": [
+      "He is weak in mathematics",
+      "He is bad in mathematics",
+      "He is backward in mathematics",
+      "He is raw in mathematics"
+    ]
+  },
+  {
+    "id": 9955,
+    "serial": "TRANS-0006",
+    "topicSerial": 6,
+    "topic": "Translation",
+    "question": "Translate into English: Ty",
+    "options": [
+      "Look! The water is deep here",
+      "Notice! The water is deep there",
+      "The water is deep there",
+      "Remember! The water is deep there"
+    ]
+  },
+  {
+    "id": 9956,
+    "serial": "TRANS-0007",
+    "topicSerial": 7,
+    "topic": "Translation",
+    "question": "TRIS aes HRTEM | HSS Aecaler TANT CHANG?",
+    "options": [
+      "Mankind are at a stake now",
+      "Mankind are at dangers now",
+      "Mankind is at stake now",
+      "Man are at stake now"
+    ]
+  },
+  {
+    "id": 9957,
+    "serial": "TRANS-0008",
+    "topicSerial": 8,
+    "topic": "Translation",
+    "question": "A EIT ay’ Bealecw fos arth aise? e!",
+    "options": [
+      "He is senior than me in age",
+      "He is senior by me in respect of age",
+      "He is senior to me in respect of age",
+      "He is senior of mine in respect of age"
+    ]
+  },
+  {
+    "id": 9958,
+    "serial": "TRANS-0009",
+    "topicSerial": 9,
+    "topic": "Translation",
+    "question": "“gPR re Fitcet SeTRY?",
+    "options": [
+      "Whom are you speaking?",
+      "Whom are you speaking with?",
+      "Whom are you speaking to? — @j With whom are you speaking?",
+      "J saw him on the way all for a sudden"
+    ]
+  },
+  {
+    "id": 9959,
+    "serial": "TRANS-0010",
+    "topicSerial": 10,
+    "topic": "Translation",
+    "question": "SAT SMT HAC VTA | at",
+    "options": [
+      "An idle man is always happy",
+      "The idle man is always happy",
+      "Idle man is never happy",
+      "An idle man is never happy"
+    ]
+  },
+  {
+    "id": 9960,
+    "serial": "TRANS-0011",
+    "topicSerial": 11,
+    "topic": "Translation",
+    "question": "RAE BATS BATS STA is",
+    "options": [
+      "The boy came to me crying",
+      "The boy came near me crying. (",
+      "The boy came to me in crying",
+      "The boy came to me by crying"
+    ]
+  },
+  {
+    "id": 9961,
+    "serial": "TRANS-0012",
+    "topicSerial": 12,
+    "topic": "Translation",
+    "question": "abil CUE Tits | ;",
+    "options": [
+      "Pen through the word",
+      "Cut the word \"",
+      "Cut through the word",
+      "Cut out the word H"
+    ]
+  },
+  {
+    "id": 9962,
+    "serial": "TRANS-0013",
+    "topicSerial": 13,
+    "topic": "Translation",
+    "question": "a PT CTO I i",
+    "options": [
+      "We shall discuss to the matter",
+      "We shall discuss about the matter. I t",
+      "We shall discuss on the matter",
+      "We shall discuss the matter"
+    ]
+  },
+  {
+    "id": 9963,
+    "serial": "TRANS-0014",
+    "topicSerial": 14,
+    "topic": "Translation",
+    "question": "wat Sree Bre SAA |",
+    "options": [
+      "I did not laugh at him",
+      "I did not laugh with him. aT",
+      "I did not laugh in him",
+      "I did not laugh upon him. - k i"
+    ]
+  },
+  {
+    "id": 9964,
+    "serial": "TRANS-0015",
+    "topicSerial": 15,
+    "topic": "Translation",
+    "question": "wher AICS CAAT -Its English translation is",
+    "options": [
+      "I saw her danced",
+      "I saw her to dance. : i",
+      "I saw her to dancing",
+      "I saw her dance. ; iL"
+    ]
+  },
+  {
+    "id": 9965,
+    "serial": "TRANS-0016",
+    "topicSerial": 16,
+    "topic": "Translation",
+    "question": "The correct translation of the sentence ‘gat Wifice afer Saat A is -",
+    "options": [
+      "They refused to come",
+      "They denied to come Be i i",
+      "They did not agreed to come",
+      "They were not willful to come i"
+    ]
+  },
+  {
+    "id": 9966,
+    "serial": "TRANS-0017",
+    "topicSerial": 17,
+    "topic": "Translation",
+    "question": "orf otter -aat Bera i",
+    "options": [
+      "I do not drink tea",
+      "I do not take tea",
+      "I do not have tea",
+      "I do not like tea"
+    ]
+  },
+  {
+    "id": 9967,
+    "serial": "TRANS-0018",
+    "topicSerial": 18,
+    "topic": "Translation",
+    "question": "feo wea Tyee! The English translation of this sentence is- fees recat |",
+    "options": [
+      "The price of essential goods is rising leaps and bounds",
+      "The price of essential goods is rising by leaps and bounds",
+      "The price of essential goods is rising by lips and bounds. «",
+      "The price of essential goods is rising lips and bounds. . ts"
+    ]
+  },
+  {
+    "id": 9968,
+    "serial": "TRANS-0019",
+    "topicSerial": 19,
+    "topic": "Translation",
+    "question": "Choose the best translation: fort Secattea are TGF | t",
+    "options": [
+      "He is an erudite professor of English. +",
+      "He is a professor with outstanding knowledge in English",
+      "He is at home in English",
+      "He is a professor of English with vast understanding"
+    ]
+  },
+  {
+    "id": 9969,
+    "serial": "TRANS-0020",
+    "topicSerial": 20,
+    "topic": "Translation",
+    "question": "Choose the English Translation of- f Seca Faqatens Preacel?",
+    "options": [
+      "Have you gone to Cox’s Bazar?",
+      "Have you ever gone Cox’s Bazar?",
+      "Have you ever been to Cox’s Bazar?",
+      "Did you ever go to Cox’s Bazar? ~"
+    ]
+  },
+  {
+    "id": 9970,
+    "serial": "TRANS-0021",
+    "topicSerial": 21,
+    "topic": "Translation",
+    "question": "Translate into English: “café ave Spice Het BEA |”",
+    "options": [
+      "The girl laughingly entered the room",
+      "The girl laughing entered the room",
+      "The girl laughed entered the room",
+      "The girl entered the room laughing"
+    ]
+  },
+  {
+    "id": 9971,
+    "serial": "TRANS-0022",
+    "topicSerial": 22,
+    "topic": "Translation",
+    "question": "i Translate into English: “ceofre Dstat Face |” =,",
+    "options": [
+      "The water is simmering in the kettle",
+      "The water is boiling in the kettle",
+      "The water is rising high in the kettle",
+      "The kettle is over flowing"
+    ]
+  },
+  {
+    "id": 9972,
+    "serial": "TRANS-0023",
+    "topicSerial": 23,
+    "topic": "Translation",
+    "question": "“/\\ Translate into English : eacat gateiot Ficacer? Sad",
+    "options": [
+      "Have you ever gone to Kuakata?",
+      "Have you gone to Kuakata ever?",
+      "Have you ever been to Kuakata?",
+      "Did you ever go to Kuakata?"
+    ]
+  },
+  {
+    "id": 9973,
+    "serial": "TRANS-0024",
+    "topicSerial": 24,
+    "topic": "Translation",
+    "question": "‘The flower is about to bloom’-translate it into Bengali. .",
+    "options": [
+      "Bae aca coteT",
+      "Bib Bi eras aie BoA AT",
+      "Fae aarg",
+      "Fath offer corer"
+    ]
+  },
+  {
+    "id": 9974,
+    "serial": "TRANS-0025",
+    "topicSerial": 25,
+    "topic": "Translation",
+    "question": "The meaning of ‘It is a cock and bull story’ is- é",
+    "options": [
+      "abt aera ster",
+      "abt aot wrretey ster",
+      "abt aait Hey TIT",
+      "abt watt cuast @ aICET"
+    ]
+  },
+  {
+    "id": 9975,
+    "serial": "TRANS-0026",
+    "topicSerial": 26,
+    "topic": "Translation",
+    "question": "FitwtT BOTS AT | |",
+    "options": [
+      "He does not know swim",
+      "He does not know to swimming",
+      "He does not know how to swim",
+      "He don’t know swimming"
+    ]
+  },
+  {
+    "id": 9976,
+    "serial": "TRANS-0027",
+    "topicSerial": 27,
+    "topic": "Translation",
+    "question": "SAS ay REM, BIR AT?",
+    "options": [
+      "He was trustful, was he?",
+      "He was an honest man, wasn’t he?",
+      "He was an honest man, did not he",
+      "He was really an honest man?"
+    ]
+  },
+  {
+    "id": 9977,
+    "serial": "TRANS-0028",
+    "topicSerial": 28,
+    "topic": "Translation",
+    "question": "Poh BATS APTS HIATT BCE |",
+    "options": [
+      "The baby came to me to laughing",
+      "The baby came to me laughing",
+      "The baby came to me in laughing",
+      "The baby came to me by laughing"
+    ]
+  },
+  {
+    "id": 9978,
+    "serial": "TRANS-0029",
+    "topicSerial": 29,
+    "topic": "Translation",
+    "question": "aart st HSA AT |",
+    "options": [
+      "One should not concentrate on rumour",
+      "We should not hear rumour",
+      "One should not give ear to rumour",
+      "We should not give our car to rumour"
+    ]
+  },
+  {
+    "id": 9979,
+    "serial": "TRANS-0030",
+    "topicSerial": 30,
+    "topic": "Translation",
+    "question": "Aicw Sritew aetiey VT |",
+    "options": [
+      "He has come here exhausted",
+      "He had come here running",
+      "He came here hurriedly",
+      "He came here panting"
+    ]
+  },
+  {
+    "id": 9980,
+    "serial": "TRANS-0031",
+    "topicSerial": 31,
+    "topic": "Translation",
+    "question": "fog sata OCT Ort Fer COTA AHS | |",
+    "options": [
+      "Think before you do anything",
+      "Look before you leap",
+      "Look before you do",
+      "Think before you leap"
+    ]
+  },
+  {
+    "id": 9981,
+    "serial": "TRANS-0032",
+    "topicSerial": 32,
+    "topic": "Translation",
+    "question": "corrat f aeicr ets? |",
+    "options": [
+      "Do you lives here?",
+      "Does you live here?",
+      "Do you live here?",
+      "Do you live here"
+    ]
+  },
+  {
+    "id": 9982,
+    "serial": "TRANS-0033",
+    "topicSerial": 33,
+    "topic": "Translation",
+    "question": "The correct translation of Cat Ty TAR BUT is-",
+    "options": [
+      "He has no friends here at all",
+      "He has few friends here",
+      "He has a few friends here",
+      "He has little number of friends here"
+    ]
+  },
+  {
+    "id": 9983,
+    "serial": "TRANS-0034",
+    "topicSerial": 34,
+    "topic": "Translation",
+    "question": "The English translation of attr a qafeay” is",
+    "options": [
+      "Was it rained here yesterday?",
+      "What was rained here yesterday?",
+      "Did it rain here yesterday?",
+      "Did here rain yesterday?"
+    ]
+  },
+  {
+    "id": 9984,
+    "serial": "TRANS-0035",
+    "topicSerial": 35,
+    "topic": "Translation",
+    "question": "The correct translation of steat cies aca |” is",
+    "options": [
+      "He can eat well",
+      "He has a good appetite",
+      "He is fond of eating",
+      "Eating is his pleasure"
+    ]
+  },
+  {
+    "id": 9985,
+    "serial": "TRANS-0036",
+    "topicSerial": 36,
+    "topic": "Translation",
+    "question": "The English translation of ‘cotta atata cit St?",
+    "options": [
+      "What job is your father with?",
+      "Who is your father?",
+      "What is your father doing?",
+      "What does your father do?"
+    ]
+  },
+  {
+    "id": 9986,
+    "serial": "TRANS-0037",
+    "topicSerial": 37,
+    "topic": "Translation",
+    "question": "The Bangla translation of ‘I have come on time.’ is :",
+    "options": [
+      "SIRT ore Routt GIES aca",
+      "wif aT Veat MAT aE",
+      "SiR rer acre",
+      "Sif aise ara ATARI"
+    ]
+  },
+  {
+    "id": 9987,
+    "serial": "TRANS-0038",
+    "topicSerial": 38,
+    "topic": "Translation",
+    "question": "SRNR AT COT atiaenta at Patani Seater AIA",
+    "options": [
+      "We laughed and did nothing",
+      "We could but not laugh",
+      "We could not but laugh",
+      "We could not laugh but do"
+    ]
+  },
+  {
+    "id": 9988,
+    "serial": "TRANS-0039",
+    "topicSerial": 39,
+    "topic": "Translation",
+    "question": "i The correct translation of ‘ei esattay ort |? e ;",
+    "options": [
+      "He found himself at witts' end",
+      "He found himself at his wits' end",
+      "He found himself at wit's end",
+      "He found himself at witt's end"
+    ]
+  },
+  {
+    "id": 9989,
+    "serial": "TRANS-0040",
+    "topicSerial": 40,
+    "topic": "Translation",
+    "question": "‘ Translate into English:",
+    "options": [
+      "He has no political axe to grind",
+      "He has no political will to move on. \"",
+      "He has no political idol to folllow",
+      "He has no strong political stand to speak up"
+    ]
+  },
+  {
+    "id": 9990,
+    "serial": "TRANS-0041",
+    "topicSerial": 41,
+    "topic": "Translation",
+    "question": ": Choose the best translation of ‘apt earre GBs At I? is- __",
+    "options": [
+      "The rain fell in torrents",
+      "It was drizzling with gusty wind",
+      "It was raining cats and dogs",
+      "The rain came down in torrent"
+    ]
+  },
+  {
+    "id": 9991,
+    "serial": "TRANS-0042",
+    "topicSerial": 42,
+    "topic": "Translation",
+    "question": "Ib Store Ute’ Ads translationn",
+    "options": [
+      "Live and lettolive",
+      "Live and let live",
+      "Live and give to live",
+      "Live and give live"
+    ]
+  },
+  {
+    "id": 9992,
+    "serial": "TRANS-0043",
+    "topicSerial": 43,
+    "topic": "Translation",
+    "question": "Choose the correct translation in English- ‘aay ary atabIe caw’ =",
+    "options": [
+      "Rahim ate almost the whole fish",
+      "Rahim almost ate the whole fish",
+      "Almost Rahim ate whole fish",
+      "Rahim ate the whole fish almost"
+    ]
+  },
+  {
+    "id": 9993,
+    "serial": "TRANS-0044",
+    "topicSerial": 44,
+    "topic": "Translation",
+    "question": "viet ery Regte? \\",
+    "options": [
+      "What is Dhaka famous for?",
+      "Why Dhaka is famous?",
+      "What Dhaka is famous for?",
+      "What for Dhaka is famous?"
+    ]
+  },
+  {
+    "id": 9994,
+    "serial": "TRANS-0045",
+    "topicSerial": 45,
+    "topic": "Translation",
+    "question": "Pen through the GAIT :",
+    "options": [
+      "area Bora CRN",
+      "ISH aataa TTT OPANS",
+      "“IRAE cate Hite",
+      "Tani WE CPT"
+    ]
+  },
+  {
+    "id": 9995,
+    "serial": "TRANS-0046",
+    "topicSerial": 46,
+    "topic": "Translation",
+    "question": "Pata Set CATE fine At-Aealer WaT HAAG?",
+    "options": [
+      "Never give up trying",
+      "Never stop trying",
+      "Never say die",
+      "Never give up hope"
+    ]
+  },
+  {
+    "id": 9996,
+    "serial": "TRANS-0047",
+    "topicSerial": 47,
+    "topic": "Translation",
+    "question": "Toerr is human.",
+    "options": [
+      "ArT aT",
+      "wATetfe afofeenerart",
+      "TRS BIAS Gat",
+      "AGATA"
+    ]
+  },
+  {
+    "id": 9997,
+    "serial": "TRANS-0048",
+    "topicSerial": 48,
+    "topic": "Translation",
+    "question": "The English Translation of the sentence ‘“tetete fers arttttert orat Ba’ will be-",
+    "options": [
+      "The convict will be hung tomorrow",
+      "The convict will be hanged tomorrow",
+      "The convict will be hunged tomorrow",
+      "The convict will be hang tomorrow"
+    ]
+  },
+  {
+    "id": 9998,
+    "serial": "TRANS-0049",
+    "topicSerial": 49,
+    "topic": "Translation",
+    "question": "The English Translation of the sentence ‘late Alcs Aloe Lat AGT?",
+    "options": [
+      "The thief was caught by red-handed",
+      "The thief was caught red-handed",
+      "The thief was caught with red-handed",
+      "The thief was caught in red-handed"
+    ]
+  },
+  {
+    "id": 9999,
+    "serial": "TRANS-0050",
+    "topicSerial": 50,
+    "topic": "Translation",
+    "question": "The English Translation of the sentence stats fret ater Ateo will be- -",
+    "options": [
+      "He helps me thick and thin",
+      "He helps me in thick and thin",
+      "He helps me through thick and thin",
+      "He helps me with thick and thin"
+    ]
+  },
+  {
+    "id": 10000,
+    "serial": "TRANS-0051",
+    "topicSerial": 51,
+    "topic": "Translation",
+    "question": "wlan ain afta TS UAT eect!",
+    "options": [
+      "If I would have the wings of a bird!",
+      "Had I the wings of bird!",
+      "J wish that I would have the wings ofabird!",
+      "IfIcould fly likeabird!"
+    ]
+  },
+  {
+    "id": 10001,
+    "serial": "TRANS-0052",
+    "topicSerial": 52,
+    "topic": "Translation",
+    "question": "‘Slr comtt St?",
+    "options": [
+      "What is his position?",
+      "What is his capacity?",
+      "What does he does?",
+      "What is he?"
+    ]
+  },
+  {
+    "id": 10002,
+    "serial": "TRANS-0053",
+    "topicSerial": 53,
+    "topic": "Translation",
+    "question": "| Ceit CICA!",
+    "options": [
+      "Call doctor",
+      "Call for doctor",
+      "Call in a doctor",
+      "Call in doctor"
+    ]
+  },
+  {
+    "id": 10003,
+    "serial": "TRANS-0054",
+    "topicSerial": 54,
+    "topic": "Translation",
+    "question": "ahr atest aot’",
+    "options": [
+      "Thinking, if I could be aking!",
+      "I wish I was a king!",
+      "I wish I were a king!",
+      "I wished I were a king!"
+    ]
+  },
+  {
+    "id": 10004,
+    "serial": "TRANS-0055",
+    "topicSerial": 55,
+    "topic": "Translation",
+    "question": "seit wns shtcr creat staziba miss Scaler water Aes cata?",
+    "options": [
+      "I must do the work",
+      "I will have done the work surely",
+      "The work must be done",
+      "I must have the work done"
+    ]
+  },
+  {
+    "id": 10005,
+    "serial": "TRANS-0056",
+    "topicSerial": 56,
+    "topic": "Translation",
+    "question": "| ‘Everybody cried up her beauty’ qiifea zatee qatqan- i",
+    "options": [
+      "ACCT wis Fer",
+      "cues Ura Giracia Sat aie Saw",
+      "Sia at Fice eirorce fer FAIS",
+      "cracls Te OF eicercra Tes CTCL"
+    ]
+  },
+  {
+    "id": 10006,
+    "serial": "TRANS-0057",
+    "topicSerial": 57,
+    "topic": "Translation",
+    "question": "| i The singer has a very sonorous voice. @aviea \"fea qaqa :",
+    "options": [
+      "Isat Gare orbs wera",
+      "sitacea BCaAT",
+      "UCR tere ster te HEB",
+      "asi SIT ART"
+    ]
+  },
+  {
+    "id": 10007,
+    "serial": "TRANS-0058",
+    "topicSerial": 58,
+    "topic": "Translation",
+    "question": "The appropriate translation of the sentence PFs Sioa Gal eat aT TACT is:",
+    "options": [
+      "Our teacher expelled us for being late",
+      "Our teacher detained us for being late",
+      "Our teacher punished us for being late",
+      "Our teacher told us off for being late"
+    ]
+  },
+  {
+    "id": 10008,
+    "serial": "TRANS-0059",
+    "topicSerial": 59,
+    "topic": "Translation",
+    "question": "The English translation of atta Fata Gifs Fat is:",
+    "options": [
+      "He was unhappy at my words",
+      "He rebuked me for my speech",
+      "He objected me for my speech",
+      "He objected to what I said"
+    ]
+  },
+  {
+    "id": 10009,
+    "serial": "TRANS-0060",
+    "topicSerial": 60,
+    "topic": "Translation",
+    "question": "The English Translation of gate Wea FAR?”",
+    "options": [
+      "For whom you are waiting here?",
+      "Who are you awaiting here for?",
+      "Who are you awaiting here?",
+      "Who are waiting for you here?"
+    ]
+  },
+  {
+    "id": 10010,
+    "serial": "TRANS-0061",
+    "topicSerial": 61,
+    "topic": "Translation",
+    "question": "The Bangla Translation of “You owe me takas.” is:",
+    "options": [
+      "SIRT COMMIT PNR Go Bret a",
+      "Bit arata co Brat Ais",
+      "SIICe co Bet ata Frcatact",
+      "wht arta Co Brat coca"
+    ]
+  },
+  {
+    "id": 10011,
+    "serial": "TRANS-0062",
+    "topicSerial": 62,
+    "topic": "Translation",
+    "question": "“GaP ETS DAR’ a Beater",
+    "options": [
+      "The train is running within time",
+      "The train is running by time",
+      "The train is running on time",
+      "The train is running in time"
+    ]
+  },
+  {
+    "id": 10012,
+    "serial": "TRANS-0063",
+    "topicSerial": 63,
+    "topic": "Translation",
+    "question": "“tpt otgoS Teta? ost Secaler",
+    "options": [
+      "Reading of thie story is pleasant",
+      "The story is pleasant for reading",
+      "The story is pleasant to read",
+      "The story is pleasant to be read"
+    ]
+  },
+  {
+    "id": 10013,
+    "serial": "TRANS-0064",
+    "topicSerial": 64,
+    "topic": "Translation",
+    "question": "Translate it ‘afer Go HET",
+    "options": [
+      "Save something for bad days",
+      "Save something for rainy days",
+      "Save something against rainy days",
+      "Save money for bad days"
+    ]
+  },
+  {
+    "id": 10014,
+    "serial": "TRANS-0065",
+    "topicSerial": 65,
+    "topic": "Translation",
+    "question": "acd sans seria fesatecs Piers",
+    "options": [
+      "Have you ever go to Rajshahi University?",
+      "Have you ever been to Rajshahi University?",
+      "Have you ever goes to Rajshahi University?",
+      "Have you ever gone to Rajshahi University?"
+    ]
+  },
+  {
+    "id": 10015,
+    "serial": "TRANS-0066",
+    "topicSerial": 66,
+    "topic": "Translation",
+    "question": "sahet aft gfScahionpre ate | ;",
+    "options": [
+      "Admission test is a competitive exam",
+      "Admission test is a competition exam",
+      "Admission test is a competitory exam",
+      "Admission test is competitive exam"
+    ]
+  },
+  {
+    "id": 10016,
+    "serial": "TRANS-0067",
+    "topicSerial": 67,
+    "topic": "Translation",
+    "question": "se “They are over the moon now.” i The above sentence means- j",
+    "options": [
+      "OAT aay Bron The wet CHAT",
+      "Sat AT",
+      "Oat aay Stem TITS STR",
+      "rat Sim Face scare ACE"
+    ]
+  },
+  {
+    "id": 10017,
+    "serial": "TRANS-0068",
+    "topicSerial": 68,
+    "topic": "Translation",
+    "question": "ay “The man has kicked the bucket.” The sentence means-",
+    "options": [
+      "Tete ast cote",
+      "crate arafeoe ane cacare",
+      "rete afte care Freee",
+      "cre tba ater cre If"
+    ]
+  },
+  {
+    "id": 10018,
+    "serial": "TRANS-0069",
+    "topicSerial": 69,
+    "topic": "Translation",
+    "question": "Choose the correct translation of “cotta tet atte AT |” if",
+    "options": [
+      "The shirt of your body is very nice",
+      "The shirt wearing you is very nice",
+      "The shirt on you is very nice",
+      "Your body’s shirt is very nice"
+    ]
+  },
+  {
+    "id": 10019,
+    "serial": "TRANS-0070",
+    "topicSerial": 70,
+    "topic": "Translation",
+    "question": "The translate of the sentence ‘ COT THES HCH Fy |? :",
+    "options": [
+      "Short your speech",
+      "Cut your speech",
+      "Cut short your speech",
+      "Do your speech brief"
+    ]
+  },
+  {
+    "id": 10020,
+    "serial": "TRANS-0071",
+    "topicSerial": 71,
+    "topic": "Translation",
+    "question": "I Translate the sentence into English : ‘weit cta-sat ele |?",
+    "options": [
+      "Let the work done",
+      "Let the work be done",
+      "Let the work to be done",
+      "Let the work be doing"
+    ]
+  },
+  {
+    "id": 10021,
+    "serial": "TRANS-0072",
+    "topicSerial": 72,
+    "topic": "Translation",
+    "question": ": Translate into English:",
+    "options": [
+      "The water is simmering the kettle",
+      "The water is boiling the kettle",
+      "The water is rising high the kettle",
+      "The kettle is over flowing"
+    ]
+  },
+  {
+    "id": 10022,
+    "serial": "TRANS-0073",
+    "topicSerial": 73,
+    "topic": "Translation",
+    "question": "WET Fae CiScr Ts | The best translation is -",
+    "options": [
+      "If possible, try to visit",
+      "If you can you may come",
+      "If possible, please drop by",
+      "If you try you might drop"
+    ]
+  },
+  {
+    "id": 10023,
+    "serial": "TRANS-0074",
+    "topicSerial": 74,
+    "topic": "Translation",
+    "question": "‘He was out in reckoning’-atayfoa wrqe Fara",
+    "options": [
+      "cnt Set RCH",
+      "ora cotter wat wate",
+      "ora force ca",
+      "set rat ae"
+    ]
+  },
+  {
+    "id": 10024,
+    "serial": "TRANS-0075",
+    "topicSerial": 75,
+    "topic": "Translation",
+    "question": "The right translation of wre aaifite is:",
+    "options": [
+      "His book has recently been published",
+      "His book was recently published",
+      "His book has recently published",
+      "His book was recently being published"
+    ]
+  },
+  {
+    "id": 10025,
+    "serial": "TRANS-0076",
+    "topicSerial": 76,
+    "topic": "Translation",
+    "question": "Her eyes loomed large.",
+    "options": [
+      "Os ORT AS",
+      "OF cacet OTeTcen",
+      "AG TY WHAT",
+      "ore core of ete"
+    ]
+  },
+  {
+    "id": 10026,
+    "serial": "TRANS-0077",
+    "topicSerial": 77,
+    "topic": "Translation",
+    "question": "SRECT CART TCT |",
+    "options": [
+      "The body of the blind gives light",
+      "The blind holds the light",
+      "Give light to the body of the blind",
+      "Give light to the blind"
+    ]
+  },
+  {
+    "id": 10027,
+    "serial": "TRANS-0078",
+    "topicSerial": 78,
+    "topic": "Translation",
+    "question": "Biro oft ate |",
+    "options": [
+      "If you come, I go",
+      "If you will come, I will go",
+      "If you come, I will go",
+      "If you came, I would go"
+    ]
+  },
+  {
+    "id": 10028,
+    "serial": "TRANS-0079",
+    "topicSerial": 79,
+    "topic": "Translation",
+    "question": "after sac GPT apt SACS ANAT |",
+    "options": [
+      "If you work hard, you would pass",
+      "If you worked hard, you should pass",
+      "If you worked hard, you could have passed",
+      "If you had worked hard, you could have passed"
+    ]
+  },
+  {
+    "id": 10029,
+    "serial": "TRANS-0080",
+    "topicSerial": 80,
+    "topic": "Translation",
+    "question": "TET AICS AigTS ETE Ree che” Aecatey-",
+    "options": [
+      "He used to reading at late night",
+      "He got used to reading at late night",
+      "He got to reading at late night",
+      "He used to read at late night"
+    ]
+  },
+  {
+    "id": 10030,
+    "serial": "TRANS-0081",
+    "topicSerial": 81,
+    "topic": "Translation",
+    "question": "nd What is the correct translation of ‘@refta a *iteat’? curetoa oan HSE Rear AIT CHA?",
+    "options": [
+      "The man’s ear is light",
+      "The man cannot maintain secrecy",
+      "The man cannot conceal anything",
+      "The man is credulous"
+    ]
+  },
+  {
+    "id": 10031,
+    "serial": "TRANS-0082",
+    "topicSerial": 82,
+    "topic": "Translation",
+    "question": "“Te Hee wbais creat Mepis RAY ARatoa TAIT i",
+    "options": [
+      "I have been ongoing for the whole last week. on the go",
+      "I have going for last week",
+      "I have been gone over the last week",
+      "I have been on the go for last week"
+    ]
+  },
+  {
+    "id": 10032,
+    "serial": "TRANS-0083",
+    "topicSerial": 83,
+    "topic": "Translation",
+    "question": "State corata wert seq | Foor coat ide?",
+    "options": [
+      "May Allah bless you",
+      "May Allah do you good ’",
+      "May Allah save you",
+      "Might Allah bless you"
+    ]
+  },
+  {
+    "id": 10033,
+    "serial": "TRANS-0084",
+    "topicSerial": 84,
+    "topic": "Translation",
+    "question": "“Sar eee Ret Age a”",
+    "options": [
+      "yellow and blue makes green colour",
+      "yellow and blue are green colour",
+      "yellow and blue equal green colour",
+      "yellow and blue green colour"
+    ]
+  },
+  {
+    "id": 10034,
+    "serial": "TRANS-0085",
+    "topicSerial": 85,
+    "topic": "Translation",
+    "question": "an What is the best translation of ‘or OUT STRAT ACT Cte? ? we,",
+    "options": [
+      "He was exceedingly happy",
+      "He was excited with joy",
+      "His joy knew no bounds",
+      "He was beside himself with joy war"
+    ]
+  },
+  {
+    "id": 10035,
+    "serial": "TRANS-0086",
+    "topicSerial": 86,
+    "topic": "Translation",
+    "question": "The correct translation of vice Fett BRAN is, “i",
+    "options": [
+      "How much intelligent do you think he is?",
+      "How intelligent do you think he is?",
+      "How do you think he is intelligent?",
+      "Do you think how intelligent he is?"
+    ]
+  },
+  {
+    "id": 10036,
+    "serial": "TRANS-0087",
+    "topicSerial": 87,
+    "topic": "Translation",
+    "question": "Choose the appropriate translation of arte at Bier few ataeT SIT BOP",
+    "options": [
+      "It would have been better if you could give it to me earlier",
+      "It could have been better if you could give it earlier",
+      "It should have been better if you gave it to me earlier",
+      "Giving it to me earlier should have been better"
+    ]
+  },
+  {
+    "id": 10037,
+    "serial": "TRANS-0088",
+    "topicSerial": 88,
+    "topic": "Translation",
+    "question": "The most correct translation of ‘Sia Gey tat TTY’ is",
+    "options": [
+      "Make place for him",
+      "Manage place for him",
+      "Make room for him",
+      "Make accommodation for him"
+    ]
+  },
+  {
+    "id": 10038,
+    "serial": "TRANS-0089",
+    "topicSerial": 89,
+    "topic": "Translation",
+    "question": "ASR AG ACER | ;",
+    "options": [
+      "He had come home yesterday",
+      "He has come home last day",
+      "He came home yesterday",
+      "He had been come home yesterday"
+    ]
+  },
+  {
+    "id": 10039,
+    "serial": "TRANS-0090",
+    "topicSerial": 90,
+    "topic": "Translation",
+    "question": "‘Brat Ft A, WAR’ The correct translation is:",
+    "options": [
+      "Meena told that she has been ill",
+      "Meena said that she is ill",
+      "Meena said that she was ill",
+      "Meena told that she is ill"
+    ]
+  },
+  {
+    "id": 10040,
+    "serial": "TRANS-0091",
+    "topicSerial": 91,
+    "topic": "Translation",
+    "question": "‘He is yet to take in the situation’ Sxafe aterfoa warse TATA CATA?",
+    "options": [
+      "aeons RFR CHCA",
+      "oats RRS ae ATCA",
+      "Tarte ASRRfS Gat Tare aca",
+      "or came aIBICS ACA"
+    ]
+  },
+  {
+    "id": 10041,
+    "serial": "TRANS-0092",
+    "topicSerial": 92,
+    "topic": "Translation",
+    "question": "AaeT ae withFeT- Translate \"EKU MBSTU",
+    "options": [
+      "The rain came down with torrents",
+      "The rain came down in torrents",
+      "The rain come down of torrents",
+      "The rain come down intorrents"
+    ]
+  },
+  {
+    "id": 10042,
+    "serial": "TRANS-0093",
+    "topicSerial": 93,
+    "topic": "Translation",
+    "question": "create rata CoC | (Translate into English) |",
+    "options": [
+      "The girl prefers to read than to write",
+      "The girl like to read than writing",
+      "The girl likes reading than write",
+      "The girl prefers reading to writing"
+    ]
+  },
+  {
+    "id": 10043,
+    "serial": "TRANS-0094",
+    "topicSerial": 94,
+    "topic": "Translation",
+    "question": "Translate: ttaecat fier fret oat So |",
+    "options": [
+      "The trees are growing taller by the day",
+      "The trees are growing taller day by day",
+      "The trees are growing tall by the day",
+      "The trees are growing tallest by the day"
+    ]
+  },
+  {
+    "id": 10044,
+    "serial": "TRANS-0095",
+    "topicSerial": 95,
+    "topic": "Translation",
+    "question": "‘Steer wit eter fiber Ale / ataaiba Tide Seater CaTAIB?",
+    "options": [
+      "Let him have his due money",
+      "Let him have what he owes",
+      "Let him have what he wants to get",
+      "Let him have his due"
+    ]
+  },
+  {
+    "id": 10045,
+    "serial": "TRANS-0096",
+    "topicSerial": 96,
+    "topic": "Translation",
+    "question": "The correct translation of the sentence ‘ omit AS Fat CSS is-",
+    "options": [
+      "You should did this work",
+      "You should have done this work",
+      "You should do this work",
+      "You should done this work"
+    ]
+  },
+  {
+    "id": 10046,
+    "serial": "TRANS-0097",
+    "topicSerial": 97,
+    "topic": "Translation",
+    "question": "The correct translation of ‘ata # wait Gafge fez?",
+    "options": [
+      "Who else were present there?",
+      "Whom else were present there?",
+      "Who have been present there?",
+      "Who were present there?"
+    ]
+  },
+  {
+    "id": 10047,
+    "serial": "TRANS-0098",
+    "topicSerial": 98,
+    "topic": "Translation",
+    "question": "What is the English translation of the proverb: ‘caigit",
+    "options": [
+      "Deaf has no enemy",
+      "Closed mouth catches no fly",
+      "Clear moon, frost soon",
+      "Barking dogs seldom bite"
+    ]
+  },
+  {
+    "id": 10048,
+    "serial": "TRANS-0099",
+    "topicSerial": 99,
+    "topic": "Translation",
+    "question": "“ore aan He CHC ReHR Hale A RAAT",
+    "options": [
+      "She did not at all feel like going to school feel like (doing sth)",
+      "She was not willing to go to school",
+      "She did not want to go to avoid school at all",
+      "She was not eager to go to school ~"
+    ]
+  },
+  {
+    "id": 10049,
+    "serial": "TRANS-0100",
+    "topicSerial": 100,
+    "topic": "Translation",
+    "question": "Bitaraereioe i SS",
+    "options": [
+      "Have you shaved your hair off yesterday? !",
+      "Did you shave your hair off yesterday?",
+      "Did you have shaved your hair off yesterday?",
+      "Have you cut your hair yesterday?"
+    ]
+  },
+  {
+    "id": 10050,
+    "serial": "TRANS-0101",
+    "topicSerial": 101,
+    "topic": "Translation",
+    "question": "Gate otet ata | it",
+    "options": [
+      "The train is going to Dhaka",
+      "The train is bound for Dhaka",
+      "The train is leaving to Dhaka",
+      "The train will go to Dhaka"
+    ]
+  },
+  {
+    "id": 10051,
+    "serial": "TRANS-0102",
+    "topicSerial": 102,
+    "topic": "Translation",
+    "question": "crabtree) - ae e ~",
+    "options": [
+      "He is my brother",
+      "He is my step brother",
+      "He is my elder brother",
+      "He is my own brother"
+    ]
+  },
+  {
+    "id": 10052,
+    "serial": "TRANS-0103",
+    "topicSerial": 103,
+    "topic": "Translation",
+    "question": "Gler gear aT |",
+    "options": [
+      "The life is not bed of roses",
+      "A life is not bed of roses",
+      "Life is not bed of roses",
+      "Life is not a bed of roses"
+    ]
+  },
+  {
+    "id": 10053,
+    "serial": "TRANS-0104",
+    "topicSerial": 104,
+    "topic": "Translation",
+    "question": "wairtat Pr set AT |",
+    "options": [
+      "The wises do not talk much",
+      "The wise does not talk much",
+      "The wise do not talk much",
+      "The wise men does not talk much"
+    ]
+  },
+  {
+    "id": 10054,
+    "serial": "TRANS-0105",
+    "topicSerial": 105,
+    "topic": "Translation",
+    "question": "Pet tmcw since wate sce aT |",
+    "options": [
+      "The child comes to me run",
+      "The child came to me running. \\",
+      "The child came to me crying",
+      "The child came to me to cry"
+    ]
+  },
+  {
+    "id": 10055,
+    "serial": "TRANS-0106",
+    "topicSerial": 106,
+    "topic": "Translation",
+    "question": "on ott Bae?",
+    "options": [
+      "The time is over",
+      "Time is over yaa, Time is up",
+      "Time is end",
+      "The time end"
+    ]
+  },
+  {
+    "id": 10056,
+    "serial": "TRANS-0107",
+    "topicSerial": 107,
+    "topic": "Translation",
+    "question": "‘sateen Hatter afer Teale?",
+    "options": [
+      "This war is liberation war",
+      "This is the war of liberation",
+      "This is the war of independence",
+      "Struggle this time is the struggle for liberation"
+    ]
+  },
+  {
+    "id": 10057,
+    "serial": "TRANS-0108",
+    "topicSerial": 108,
+    "topic": "Translation",
+    "question": "The translation of the sentence ‘cotta is-",
+    "options": [
+      "Check the beast in you",
+      "Catch the animal in you",
+      "Suppress the beats",
+      "Beat beastiality"
+    ]
+  },
+  {
+    "id": 10058,
+    "serial": "TRANS-0109",
+    "topicSerial": 109,
+    "topic": "Translation",
+    "question": "Greck meets a Greek.",
+    "options": [
+      "STAN AT CTCET AN",
+      "Deca DATA | !",
+      "Ae cree Davart ore tre",
+      "Oya caters wer crt ANT"
+    ]
+  },
+  {
+    "id": 10059,
+    "serial": "TRANS-0110",
+    "topicSerial": 110,
+    "topic": "Translation",
+    "question": "Translate into English:",
+    "options": [
+      "He is foolish and talkative",
+      "He is not only foolish but also talkative",
+      "He is clever and talkative",
+      "He is not only foolish but also rebuke"
+    ]
+  },
+  {
+    "id": 10060,
+    "serial": "TRANS-0111",
+    "topicSerial": 111,
+    "topic": "Translation",
+    "question": "Correct translation of ‘git f eacq ort fieR?? :",
+    "options": [
+      "Have you been to abroad?",
+      "Have you ever been to abroad?",
+      "You have been to abroad?",
+      "You have to abroad?"
+    ]
+  },
+  {
+    "id": 10061,
+    "serial": "TRANS-0112",
+    "topicSerial": 112,
+    "topic": "Translation",
+    "question": "ByCw ates At, tes FeTU (@) ararcast Hoe (ag GIA)-s¢, :",
+    "options": [
+      "Fishes cannot fly, what can?",
+      "Fishes cannot fly, is it?",
+      "Fishes cannot fly? do it?",
+      "Fishes cannot fly,canthey?"
+    ]
+  },
+  {
+    "id": 10062,
+    "serial": "TRANS-0113",
+    "topicSerial": 113,
+    "topic": "Translation",
+    "question": "BRT CAC ALIA? aT CATS GAA:",
+    "options": [
+      "Beware of dogs!",
+      "Beware from dogs! '",
+      "Aware of the dogs!",
+      "Beware the dogs! ‘ | ‘The boot on the other leg.’"
+    ]
+  },
+  {
+    "id": 10063,
+    "serial": "TRANS-0114",
+    "topicSerial": 114,
+    "topic": "Translation",
+    "question": "Sear een apr atte Secale er-",
+    "options": [
+      "Do not believe in listening",
+      "Do not believe in hearing",
+      "Do not believe in hearken",
+      "Do not believe in hearsay ~~"
+    ]
+  },
+  {
+    "id": 10064,
+    "serial": "TRANS-0115",
+    "topicSerial": 115,
+    "topic": "Translation",
+    "question": "“q Rerate arcat aM AAA”-The correct English Translation of this sentence is-",
+    "options": [
+      "This act will last for three",
+      "This law will be applied for at least three months",
+      "This law continues three months",
+      "This act will remain in force for three months more"
+    ]
+  },
+  {
+    "id": 10065,
+    "serial": "TRANS-0116",
+    "topicSerial": 116,
+    "topic": "Translation",
+    "question": "Or»,",
+    "options": [
+      "Listening to his comedy the boys rolled and laughed. es",
+      "Listening to his funny story, the boys rolling laughed. wet",
+      "Listening to his comic story, the boys were almost rolling with laughter",
+      "The boys heard the story and rolled and laughed"
+    ]
+  },
+  {
+    "id": 10066,
+    "serial": "TRANS-0117",
+    "topicSerial": 117,
+    "topic": "Translation",
+    "question": "fof ahr Cort aca OATS APT FAT |? ataaioa Hise Sealer cata?",
+    "options": [
+      "He pays obedience to achieve his goal",
+      "He dances attendance on you that he may achieve his own end",
+      "He dances attendance so that he can achieve his end",
+      "He dances attendance for you that he may reach his end"
+    ]
+  },
+  {
+    "id": 10067,
+    "serial": "TRANS-0118",
+    "topicSerial": 118,
+    "topic": "Translation",
+    "question": "“SUMCHT ACSA OTT GTA Ret |? aS atasioa Ade Scaler MAT cata?",
+    "options": [
+      "Our profit was greater than the loss",
+      "Our loss was greater than the profit",
+      "We lost more than we gained",
+      "We gained more than we lost"
+    ]
+  },
+  {
+    "id": 10068,
+    "serial": "TRANS-0119",
+    "topicSerial": 119,
+    "topic": "Translation",
+    "question": "“aaft cary sibcR?”",
+    "options": [
+      "How does the book cut readers?",
+      "Does the book cut well?",
+      "Is the book leaving the market?",
+      "How is the book selling?"
+    ]
+  },
+  {
+    "id": 10069,
+    "serial": "TRANS-0120",
+    "topicSerial": 120,
+    "topic": "Translation",
+    "question": "COIS AT (BBA)",
+    "options": [
+      "As you want so you get",
+      "As man wants so does he get",
+      "As men want so do they get",
+      "A man want so he gets"
+    ]
+  },
+  {
+    "id": 10070,
+    "serial": "TRANS-0121",
+    "topicSerial": 121,
+    "topic": "Translation",
+    "question": "The correct translation ‘“ifeq yrs Ay Haw Aes |? is— .",
+    "options": [
+      "Sakib can sing nicely",
+      "Sakib can sing well \\",
+      "Sakib can sing good",
+      "Sakib is good singer"
+    ]
+  },
+  {
+    "id": 10071,
+    "serial": "TRANS-0122",
+    "topicSerial": 122,
+    "topic": "Translation",
+    "question": "| |",
+    "options": [
+      "Pen through the sentence",
+      "Cut the sentence",
+      "Omit the sentence",
+      "Erase the sentence"
+    ]
+  },
+  {
+    "id": 10072,
+    "serial": "TRANS-0123",
+    "topicSerial": 123,
+    "topic": "Translation",
+    "question": "Scrat aifsce aifSce peat cree Seale aya: a",
+    "options": [
+      "The girl went away dancing",
+      "The girl went away dancing dancing",
+      "The girl dancing dancing going",
+      "The girl dancing going went OO"
+    ]
+  },
+  {
+    "id": 10073,
+    "serial": "TRANS-0124",
+    "topicSerial": 124,
+    "topic": "Translation",
+    "question": "TAR THOM SARS CA HSH caer IAT —-",
+    "options": [
+      "Asa lecturer Bangbondhu was second to none",
+      "As a speaker Bangbondhu was second to none",
+      "As an orator Bangbondhu was second to none",
+      "As a narrator Bangbondhu was second to none"
+    ]
+  },
+  {
+    "id": 10074,
+    "serial": "TRANS-0125",
+    "topicSerial": 125,
+    "topic": "Translation",
+    "question": "The correct translation of “TAT Ul, A comics Yrs Ca AN’-",
+    "options": [
+      "Dream doesn’t let you sleep",
+      "It’s dream which doesn’t let you sleep",
+      "When you dream, you cannot sleep",
+      "Dream is that what doesn’t let you sleep"
+    ]
+  },
+  {
+    "id": 10075,
+    "serial": "TRANS-0126",
+    "topicSerial": 126,
+    "topic": "Translation",
+    "question": "‘None has yet been held in the case’-Naua Ae Taya GAB? ~=—-",
+    "options": [
+      "SRF CAT ISTH AT",
+      "HSCs GACH AAA ST HAT A (B)",
+      "MUTE AACA ACH Sat UT",
+      "SOT ST aT ASS AAT ATT ST TE FI"
+    ]
+  },
+  {
+    "id": 10076,
+    "serial": "TRANS-0127",
+    "topicSerial": 127,
+    "topic": "Translation",
+    "question": "Choose the correct translation of the following sentence- Sis wear fener Fafoarest re”",
+    "options": [
+      "Mir Musharraf Hussain was a miscellaneous writer",
+      "Mir Musharraf Hussain was a versatile writer",
+      "Mir Musharraf Hussain wrote descritively",
+      "Mir Musharraf Hussain was a wonderful writer"
+    ]
+  },
+  {
+    "id": 10077,
+    "serial": "TRANS-0128",
+    "topicSerial": 128,
+    "topic": "Translation",
+    "question": "‘crt orice wilt Fea cofacr Cte?",
+    "options": [
+      "Ten years have passed before eye ae",
+      "Ten years have been passed in twinkling of eye",
+      "cS been Sit",
+      "Ten years have been past on the eve of eye an eye"
+    ]
+  },
+  {
+    "id": 10078,
+    "serial": "TRANS-0129",
+    "topicSerial": 129,
+    "topic": "Translation",
+    "question": "The English translation of ‘fof wiFt aaa Aiba is SPT ARs",
+    "options": [
+      "He lived to be eighty",
+      "He was eighty years old",
+      "He was living eighty years",
+      "He lived for eighty years"
+    ]
+  },
+  {
+    "id": 10079,
+    "serial": "TRANS-0130",
+    "topicSerial": 130,
+    "topic": "Translation",
+    "question": "ateta sea AibrohR AARAia",
+    "options": [
+      "I am travelling the way of the world for thousand years",
+      "I have been travelling the way of the world for years",
+      "I have been travelling the way of the world for thousand years",
+      "I travell the world for thousand years"
+    ]
+  },
+  {
+    "id": 10080,
+    "serial": "TRANS-0131",
+    "topicSerial": 131,
+    "topic": "Translation",
+    "question": "The correct translation of “Atta at FAcx’ is",
+    "options": [
+      "My head is circling",
+      "I fell nowhere",
+      "I feel giddy",
+      "My head is giving pains"
+    ]
+  },
+  {
+    "id": 10081,
+    "serial": "TRANS-0132",
+    "topicSerial": 132,
+    "topic": "Translation",
+    "question": "Choose the correct English Translation- Cte Stee |",
+    "options": [
+      "The cow lives on grass",
+      "The cow eats grass",
+      "The cow eat grass",
+      "The cow lives eating grass"
+    ]
+  },
+  {
+    "id": 10082,
+    "serial": "TRANS-0133",
+    "topicSerial": 133,
+    "topic": "Translation",
+    "question": "“wre WItR?’ Select the right translation of the sentence-",
+    "options": [
+      "How is he today?",
+      "What he is like today?",
+      "How he is today?",
+      "What is he like today? F ‘"
+    ]
+  },
+  {
+    "id": 10083,
+    "serial": "TRANS-0134",
+    "topicSerial": 134,
+    "topic": "Translation",
+    "question": "The correct translation of SIT AGS Ses TAS is -",
+    "options": [
+      "He was dismissed reasonably",
+      "He was dismissed without any rhyme and reason fi",
+      "He was dismissed unreasonably",
+      "Without reason he sacked"
+    ]
+  },
+  {
+    "id": 10084,
+    "serial": "TRANS-0135",
+    "topicSerial": 135,
+    "topic": "Translation",
+    "question": "The correct translation of ‘OF Gry CHET Tet?",
+    "options": [
+      "Dhaka is which country’s capital",
+      "Which country is Dhaka capital of? (the capital",
+      "Is Dhaka which country’s capital",
+      "Which country Dhaka is capital of?"
+    ]
+  },
+  {
+    "id": 10085,
+    "serial": "TRANS-0136",
+    "topicSerial": 136,
+    "topic": "Translation",
+    "question": "The correct translation of HBT ccs afd is-",
+    "options": [
+      "It is raining from morning",
+      "It has been raining from morning",
+      "It has been drizzling since morning",
+      "It is drizzling since morning"
+    ]
+  },
+  {
+    "id": 10086,
+    "serial": "TRANS-0137",
+    "topicSerial": 137,
+    "topic": "Translation",
+    "question": "Correct translation of ‘CTO AAA To is-",
+    "options": [
+      "He is a man of my mind",
+      "He is a man after my heart",
+      "He is a man like my mind",
+      "He is a man to my mind"
+    ]
+  },
+  {
+    "id": 10087,
+    "serial": "TRANS-0138",
+    "topicSerial": 138,
+    "topic": "Translation",
+    "question": "Sere wes forse sactt'- wiSs Reale",
+    "options": [
+      "The authority took him to task",
+      "The authority criticised him",
+      "The authority took him to book",
+      "The authority gave reins to him"
+    ]
+  },
+  {
+    "id": 10088,
+    "serial": "TRANS-0139",
+    "topicSerial": 139,
+    "topic": "Translation",
+    "question": "‘He is out for your blood’ qeatta set aya carat?",
+    "options": [
+      "COMA ST ery",
+      "OMe TET er CaRCRTR",
+      "OENe TEEN aS FoR",
+      "CONT AS"
+    ]
+  },
+  {
+    "id": 10089,
+    "serial": "TRANS-0140",
+    "topicSerial": 140,
+    "topic": "Translation",
+    "question": "The correct translation of ‘I am sick of him’ is - :",
+    "options": [
+      "St aaet",
+      "Or aniice cats freace (C) os",
+      "OKs OTA OR ATCT",
+      "OF OEE VHT"
+    ]
+  },
+  {
+    "id": 10090,
+    "serial": "TRANS-0141",
+    "topicSerial": 141,
+    "topic": "Translation",
+    "question": "I cannot spare an instant. qfoa ASS set Wya:— I cannot spare a moment. Appropriate translation is - ded",
+    "options": [
+      "Bit ae aes sare one AT",
+      "srs yess ate",
+      "ora ferare E",
+      "orate ere fet oR aT"
+    ]
+  },
+  {
+    "id": 10091,
+    "serial": "TRANS-0142",
+    "topicSerial": 142,
+    "topic": "Translation",
+    "question": "‘or Ratt Ste ANI’ translate into English |",
+    "options": [
+      "He started weeping silently",
+      "He has started weeping silently",
+      "He is weeping silently",
+      "He had started weeping silently"
+    ]
+  },
+  {
+    "id": 10092,
+    "serial": "TRANS-0143",
+    "topicSerial": 143,
+    "topic": "Translation",
+    "question": "The correct translation of ‘or Raw alow aT? is -",
+    "options": [
+      "He is wicked from the backbone",
+      "He is wicked from bone to bone",
+      "He is wicked to the backbone",
+      "He is wicked through his bones"
+    ]
+  },
+  {
+    "id": 10093,
+    "serial": "TRANS-0144",
+    "topicSerial": 144,
+    "topic": "Translation",
+    "question": "ROG WE \\",
+    "options": [
+      "He is rogue (Gi) in bones",
+      "He is a rogue to the backbone",
+      "He is a rogue through bones",
+      "He is a rogue from bone to bone"
+    ]
+  },
+  {
+    "id": 10094,
+    "serial": "TRANS-0145",
+    "topicSerial": 145,
+    "topic": "Translation",
+    "question": "He is very hard up now. @tafoa qeatae qatar:",
+    "options": [
+      "OF {aS AS IT",
+      "orcs Saher AIC",
+      "Oia fort STs BATE AT",
+      "OF frafoate eary"
+    ]
+  },
+  {
+    "id": 10095,
+    "serial": "TRANS-0146",
+    "topicSerial": 146,
+    "topic": "Translation",
+    "question": "The best translation of the sentence “Sift “I, it qae Sab CTE is",
+    "options": [
+      "Not I but you finished the job",
+      "I would rather you finished the job",
+      "I would rather you finish the job",
+      "You finished the job, not I"
+    ]
+  },
+  {
+    "id": 10096,
+    "serial": "TRANS-0147",
+    "topicSerial": 147,
+    "topic": "Translation",
+    "question": "What is the correct translation of the sentence SPice bic SIF’",
+    "options": [
+      "He can laugh if he wants to laugh",
+      "He will laugh unless he can wish to laugh",
+      "Let him laugh if he wishes to laugh",
+      "Let it be so if he wants to laugh"
+    ]
+  },
+  {
+    "id": 10097,
+    "serial": "TRANS-0148",
+    "topicSerial": 148,
+    "topic": "Translation",
+    "question": "aca aheats WaT CiIcAbis “a ats | The best translation of the sentence is --",
+    "options": [
+      "You should wear a sweater when you go out",
+      "You wear a sweater when you go out",
+      "You had better wear a sweater when you go out",
+      "You should worn a sweater when you go out"
+    ]
+  },
+  {
+    "id": 10098,
+    "serial": "TRANS-0149",
+    "topicSerial": 149,
+    "topic": "Translation",
+    "question": "Traslate the following ‘cattoa Boa Oat Faas",
+    "options": [
+      "On the total all of them are happy",
+      "After all of them are happy",
+      "On the whole all of them are happy",
+      "On all hands, all of them are happy ~"
+    ]
+  },
+  {
+    "id": 10099,
+    "serial": "TRANS-0150",
+    "topicSerial": 150,
+    "topic": "Translation",
+    "question": "Choose the right translation, ‘corta =a Bot ster Fat HET LOT AY?",
+    "options": [
+      "This work could not be possible without your help",
+      "This work would not have been possible without your help",
+      "This work was not possible without your help",
+      "This work had not been possible without your help"
+    ]
+  },
+  {
+    "id": 10100,
+    "serial": "TRANS-0151",
+    "topicSerial": 151,
+    "topic": "Translation",
+    "question": "Translate in English ‘cit Cit Pea Sport Face’",
+    "options": [
+      "The wind is blowing",
+      "The wind is making sound",
+      "It is windy",
+      "The wind is howling"
+    ]
+  },
+  {
+    "id": 10101,
+    "serial": "TRANS-0152",
+    "topicSerial": 152,
+    "topic": "Translation",
+    "question": "“He stood drinks all round?",
+    "options": [
+      "OF Dias atte atafacat",
+      "CHAM AAT ATSC stand",
+      "Dratteet outa amr water",
+      "a cotatea"
+    ]
+  },
+  {
+    "id": 10102,
+    "serial": "TRANS-0153",
+    "topicSerial": 153,
+    "topic": "Translation",
+    "question": "The correct translation of EAT SATAN TE?",
+    "options": [
+      "Sweet are the uses of adversity",
+      "Sweet is the uses of adversity",
+      "Sweet uses of adversity",
+      "Sweet do not use the adversity"
+    ]
+  },
+  {
+    "id": 10103,
+    "serial": "TRANS-0154",
+    "topicSerial": 154,
+    "topic": "Translation",
+    "question": "The right translation of ‘ware oF aferota sce Lat ——",
+    "options": [
+      "At last he surrendered the police",
+      "At last he was caught by the police",
+      "At last he gave hold to the police",
+      "At last he surrendered to the police"
+    ]
+  },
+  {
+    "id": 10104,
+    "serial": "TRANS-0155",
+    "topicSerial": 155,
+    "topic": "Translation",
+    "question": "The right translation of ‘“qteette Ate? ---",
+    "options": [
+      "Give a bath to the baby",
+      "Bathing the baby",
+      "Give the baby a bathe",
+      "Let the baby take a bath"
+    ]
+  },
+  {
+    "id": 10105,
+    "serial": "TRANS-0156",
+    "topicSerial": 156,
+    "topic": "Translation",
+    "question": "‘at Best te’ ag Braet",
+    "options": [
+      "This sum is strong",
+      "This mathematics is strong",
+      "This sum is stiff",
+      "This sum is hard"
+    ]
+  },
+  {
+    "id": 10106,
+    "serial": "TRANS-0157",
+    "topicSerial": 157,
+    "topic": "Translation",
+    "question": "He can make you do this.",
+    "options": [
+      "OF conta ery Sace sites",
+      "Or connce free ait estes inca",
+      "OF Cora aE eatew sted",
+      "COTNTCe ice ware atte"
+    ]
+  },
+  {
+    "id": 10107,
+    "serial": "TRANS-0158",
+    "topicSerial": 158,
+    "topic": "Translation",
+    "question": "He will make a good player. *fee atet Baa HATE?",
+    "options": [
+      "CTO CTT",
+      "oF ore catrans test are",
+      "TOIT CATATATS Ret",
+      "Or aeRO ceATATS"
+    ]
+  },
+  {
+    "id": 10108,
+    "serial": "TRANS-0159",
+    "topicSerial": 159,
+    "topic": "Translation",
+    "question": "caret ecg” Its most appropriate translation is",
+    "options": [
+      "The moths have damaged the book",
+      "The insects have destroyed the book",
+      "The insect have eaten into the book +",
+      "Moths have eaten into the book"
+    ]
+  },
+  {
+    "id": 10109,
+    "serial": "TRANS-0160",
+    "topicSerial": 160,
+    "topic": "Translation",
+    "question": "(HATE EN a CAL S-",
+    "options": [
+      "He is very cunning",
+      "He is very sloppy",
+      "He is very witty",
+      "He is very clever man"
+    ]
+  },
+  {
+    "id": 10110,
+    "serial": "TRANS-0161",
+    "topicSerial": 161,
+    "topic": "Translation",
+    "question": "What is the correct translation of AWS’ is.",
+    "options": [
+      "It is very late at night now",
+      "Now many nights",
+      "It is deep night now",
+      "Here it is very late night"
+    ]
+  },
+  {
+    "id": 10111,
+    "serial": "TRANS-0162",
+    "topicSerial": 162,
+    "topic": "Translation",
+    "question": "“The crowd made way for the leader”",
+    "options": [
+      "Sart TST Fal AIT",
+      "Stet TOI FRAT ACT",
+      "SAAT TOI Galette fret",
+      "GAIT COTS GAT ACT PAT"
+    ]
+  },
+  {
+    "id": 10112,
+    "serial": "TRANS-0163",
+    "topicSerial": 163,
+    "topic": "Translation",
+    "question": "Which one of the following is the best translation in Bangla of the sentence “They had hardly spoken all evening”?",
+    "options": [
+      "Stat at aDT Se",
+      "rat atba aan A TAT",
+      "Oat tet HraaTe etre cerca ATerfeT",
+      "rat tat HAT ATR ACT"
+    ]
+  },
+  {
+    "id": 10113,
+    "serial": "TRANS-0164",
+    "topicSerial": 164,
+    "topic": "Translation",
+    "question": "A FFT APCS AAT |",
+    "options": [
+      "He was only laughing",
+      "He did nothing but laugh",
+      "He did nothing but only laughing",
+      "He was doing nothing but laughing"
+    ]
+  },
+  {
+    "id": 10114,
+    "serial": "TRANS-0165",
+    "topicSerial": 165,
+    "topic": "Translation",
+    "question": "Bea AST HOTS BCA ?- Safes Aide CATE?",
+    "options": [
+      "Rakib knows swimming",
+      "Rakib knows how to swim (D)",
+      "Rakib is an expert swimmer",
+      "Rakib knows the art of swimming"
+    ]
+  },
+  {
+    "id": 10115,
+    "serial": "TRANS-0166",
+    "topicSerial": 166,
+    "topic": "Translation",
+    "question": "The correct translation of ‘ateit BIR |’",
+    "options": [
+      "Clouds gathering in the sky",
+      "Sky has gathering clouds",
+      "Clouds piled up in the sky",
+      "Clouds have gathered in the sky"
+    ]
+  },
+  {
+    "id": 10116,
+    "serial": "TRANS-0167",
+    "topicSerial": 167,
+    "topic": "Translation",
+    "question": "Bengali translation of the sentence “I have finished the work in no time”?",
+    "options": [
+      "SUSE AT TTA SHR",
+      "Sift staf wre ata ale",
+      "Sift ret rater Phat",
+      "Barca rafes aT"
+    ]
+  },
+  {
+    "id": 10117,
+    "serial": "TRANS-0168",
+    "topicSerial": 168,
+    "topic": "Translation",
+    "question": "‘He saw himself the next leader’",
+    "options": [
+      "or Ricerca corer Facies Tat",
+      "OF PRCT ATT COT ACM SIRT TIT",
+      "OF AAAS TOT SRT FT",
+      "OF AAAS HST ATH AT"
+    ]
+  },
+  {
+    "id": 10118,
+    "serial": "TRANS-0169",
+    "topicSerial": 169,
+    "topic": "Translation",
+    "question": "‘The patient will come round soon’ eer VATA TATA ---",
+    "options": [
+      "AE wigTETy eer",
+      "catenie Bez cay aT aca",
+      "UVES one fret asd",
+      "THERA STITT"
+    ]
+  },
+  {
+    "id": 10119,
+    "serial": "TRANS-0170",
+    "topicSerial": 170,
+    "topic": "Translation",
+    "question": "‘Did he leave the country for good?",
+    "options": [
+      "OFF orl BIOTA?",
+      "or ACER Ort BIBT?",
+      "Or Pawes ort ETT?",
+      "OF OTA BAT BIBT? r >"
+    ]
+  },
+  {
+    "id": 10120,
+    "serial": "TRANS-0171",
+    "topicSerial": 171,
+    "topic": "Translation",
+    "question": "wift aft cotta arity Qoty- translation GAP? —",
+    "options": [
+      "If | were in your shoes",
+      "If I were in your",
+      "If I was in your place",
+      "If I was in your situation"
+    ]
+  },
+  {
+    "id": 10121,
+    "serial": "TRANS-0172",
+    "topicSerial": 172,
+    "topic": "Translation",
+    "question": "aN GRTTHTH _ ae",
+    "options": [
+      "Brothers part",
+      "Brothers will part",
+      "Brothers will be part",
+      "Brothers have parted"
+    ]
+  },
+  {
+    "id": 10122,
+    "serial": "TRANS-0173",
+    "topicSerial": 173,
+    "topic": "Translation",
+    "question": "Translate of ‘eran ay crtoT”",
+    "options": [
+      "He is a blockhead",
+      "He is blockheaded blockhead",
+      "He is course headed",
+      "His negligence is thick"
+    ]
+  },
+  {
+    "id": 10123,
+    "serial": "TRANS-0174",
+    "topicSerial": 174,
+    "topic": "Translation",
+    "question": "Which is the best translation {ae ATHTR |",
+    "options": [
+      "This year cold has fallen",
+      "It is very cold this year",
+      "Itisa very cold this year",
+      "This year will be cold"
+    ]
+  },
+  {
+    "id": 10124,
+    "serial": "TRANS-0175",
+    "topicSerial": 175,
+    "topic": "Translation",
+    "question": "Translate “Q@ia OAT CS |” I",
+    "options": [
+      "Death has out of time",
+      "Death has no follow time",
+      "Death is out of schedule",
+      "Death follows no time table"
+    ]
+  },
+  {
+    "id": 10125,
+    "serial": "TRANS-0176",
+    "topicSerial": 176,
+    "topic": "Translation",
+    "question": "gra AAO Secale At? ;",
+    "options": [
+      "Death has no time",
+      "Death follows no time",
+      "Death knows no time",
+      "Death chooses no time"
+    ]
+  },
+  {
+    "id": 10126,
+    "serial": "TRANS-0177",
+    "topicSerial": 177,
+    "topic": "Translation",
+    "question": "i Comma aca",
+    "options": [
+      "The saree on you is very beautiful",
+      "You wearing saree is very beautiful",
+      "The saree with you is very beautiful",
+      "The saree in you is very beautiful"
+    ]
+  },
+  {
+    "id": 10127,
+    "serial": "TRANS-0178",
+    "topicSerial": 178,
+    "topic": "Translation",
+    "question": "lat att Boe aTeahe iatet HrcA |. ‘",
+    "options": [
+      "They sat HSC examination this year",
+      "They gave HSC examination this year",
+      "They took HSC examination this year",
+      "None ofthese"
+    ]
+  },
+  {
+    "id": 10128,
+    "serial": "TRANS-0179",
+    "topicSerial": 179,
+    "topic": "Translation",
+    "question": "Wie SIS Aly Ale Sealer cal?",
+    "options": [
+      "Today is very cold, is it true?",
+      "Today is very cold, is n’t it?",
+      "It’s very cold today, is n’t it?",
+      "It’s very cold, isn’t today?"
+    ]
+  },
+  {
+    "id": 10129,
+    "serial": "TRANS-0180",
+    "topicSerial": 180,
+    "topic": "Translation",
+    "question": "‘I asked him to move in the",
+    "options": [
+      "ST Ore arts a Fee ARR",
+      "AIR ORs Ores gag Fine",
+      "wit ore Bratt aoe caTS ae",
+      "STAT ICs AAT CAR FAT cree"
+    ]
+  },
+  {
+    "id": 10130,
+    "serial": "TRANS-0181",
+    "topicSerial": 181,
+    "topic": "Translation",
+    "question": "“HAST ICRA AST aca AT” Which of the following is the correct translation?",
+    "options": [
+      "A tree shed it’s leaves in autumn",
+      "A tree sheds its leaves in autumn",
+      "A tree shed its leaves in autumn",
+      "A tree shedding its leaves in autumn '"
+    ]
+  },
+  {
+    "id": 10131,
+    "serial": "TRANS-0182",
+    "topicSerial": 182,
+    "topic": "Translation",
+    "question": "He hates to part with his money OF TAR TAA -",
+    "options": [
+      "oF Bret aCe Fea",
+      "Brat ataee BIT AT",
+      "OF Diet RPT Sta Face OAT AT",
+      "UIA Brat Aap ALS OTT AT"
+    ]
+  },
+  {
+    "id": 10132,
+    "serial": "TRANS-0183",
+    "topicSerial": 183,
+    "topic": "Translation",
+    "question": "The boy is set on becoming a teacher AfSe WaT CHAE?",
+    "options": [
+      "Cari Pifirs ace bre",
+      "camtt Fre ore",
+      "arate Pres ara ware",
+      "eats Pree ace qaaihien"
+    ]
+  },
+  {
+    "id": 10133,
+    "serial": "TRANS-0184",
+    "topicSerial": 184,
+    "topic": "Translation",
+    "question": "He has broken with his friend tsioa",
+    "options": [
+      "ota aCe Fate reay",
+      "Clots tas Fear wcaR",
+      "UIs TALS BTA BAR",
+      "OF Ula Tas ACH AIT FATA"
+    ]
+  },
+  {
+    "id": 10134,
+    "serial": "TRANS-0185",
+    "topicSerial": 185,
+    "topic": "Translation",
+    "question": "He called me names",
+    "options": [
+      "OF TCE A MCS GIST",
+      "i Sata AIT a",
+      "Tce ste exer",
+      "OTT eter Fat"
+    ]
+  },
+  {
+    "id": 10135,
+    "serial": "TRANS-0186",
+    "topicSerial": 186,
+    "topic": "Translation",
+    "question": "The fire is out-aterioa aioe WAIT g",
+    "options": [
+      "STer afer arcere",
+      "BION Fos cry",
+      "Stor atT",
+      "eae TOT"
+    ]
+  },
+  {
+    "id": 10136,
+    "serial": "TRANS-0187",
+    "topicSerial": 187,
+    "topic": "Translation",
+    "question": "The trial was held in camera @tqatt",
+    "options": [
+      "FRbrcant ster eke aT Reale",
+      "ROAR AT onset afore eather",
+      "ree fotsard foie eral",
+      "ier faorrarf waldo eafet"
+    ]
+  },
+  {
+    "id": 10137,
+    "serial": "TRANS-0188",
+    "topicSerial": 188,
+    "topic": "Translation",
+    "question": "What is the best translation of the sentence-GT St Gf&art Fst",
+    "options": [
+      "He is not as tall like his brother",
+      "He is not tall",
+      "is not taller than his brother",
+      "He is not as tall as his brother"
+    ]
+  },
+  {
+    "id": 10138,
+    "serial": "TRANS-0189",
+    "topicSerial": 189,
+    "topic": "Translation",
+    "question": "‘The closest translation of:",
+    "options": [
+      "don't remember his words",
+      "My memory has lost his words",
+      "U have forgotten him",
+      "I can’t remember him"
+    ]
+  },
+  {
+    "id": 10139,
+    "serial": "TRANS-0190",
+    "topicSerial": 190,
+    "topic": "Translation",
+    "question": "ORT tee BET =PPHE GB\"-Which one is correct? =",
+    "options": [
+      "Lam not in good terms with him",
+      "I am not on good terms with him",
+      "Lam not in good relationship with him",
+      "There exists no good relationship"
+    ]
+  },
+  {
+    "id": 10140,
+    "serial": "TRANS-0191",
+    "topicSerial": 191,
+    "topic": "Translation",
+    "question": "AT FATS VT HEH eats CRAFT” —",
+    "options": [
+      "He shows me to do the sum",
+      "He showed me to do the sum",
+      "He showed me how to do the sum",
+      "He showed me do the sum"
+    ]
+  },
+  {
+    "id": 10141,
+    "serial": "TRANS-0192",
+    "topicSerial": 192,
+    "topic": "Translation",
+    "question": "What is the correct translation of, ate} icq btst | |",
+    "options": [
+      "The clouds are covering the village",
+      "The village is covered by the clouds",
+      "The village is surrounded by the clouds",
+      "The clouds have encircled the sky"
+    ]
+  },
+  {
+    "id": 10142,
+    "serial": "TRANS-0193",
+    "topicSerial": 193,
+    "topic": "Translation",
+    "question": "Wit wice wets ft cats {EFT | |",
+    "options": [
+      "I had knows him for a long time",
+      "I knew him for a long time",
+      "I have known him for a long time",
+      "I know him for a long time"
+    ]
+  },
+  {
+    "id": 10143,
+    "serial": "TRANS-0194",
+    "topicSerial": 194,
+    "topic": "Translation",
+    "question": "wit ice yaaa ats",
+    "options": [
+      "I have been knowing her for two years",
+      "T have known her for two years",
+      "I have know her for two years",
+      "I am knowing her for two years"
+    ]
+  },
+  {
+    "id": 10144,
+    "serial": "TRANS-0195",
+    "topicSerial": 195,
+    "topic": "Translation",
+    "question": "Choose the English translation of “Ghetpency cad ACT wit Bacwe cotcafeaty”",
+    "options": [
+      "Fortunately I could get into the next bus",
+      "Fortunately I managed the next bus",
+      "Luckily I entered the next bus",
+      "Luckily I rode the next bus"
+    ]
+  },
+  {
+    "id": 10145,
+    "serial": "TRANS-0196",
+    "topicSerial": 196,
+    "topic": "Translation",
+    "question": "The correct translation of—“CT StS At cle CHET PT A”? -",
+    "options": [
+      "He drank water instead of eating rice",
+      "He drank water without rice",
+      "He drank water without having rice",
+      "He drank water with rice ae"
+    ]
+  },
+  {
+    "id": 10146,
+    "serial": "TRANS-0197",
+    "topicSerial": 197,
+    "topic": "Translation",
+    "question": "Simcoe t—~—<S~sti‘—~*~=‘=‘“‘<‘<=<=;~;é‘;*™*™~™*;:C:CC A) it",
+    "options": [
+      "He is burning with anger",
+      "He is shouting in rage",
+      "He is bursting into anger",
+      "He is boiling with rage"
+    ]
+  },
+  {
+    "id": 10147,
+    "serial": "TRANS-0198",
+    "topicSerial": 198,
+    "topic": "Translation",
+    "question": "‘The leader gave a telling speech’",
+    "options": [
+      "Tor BTA aera Freer",
+      "ovat srataraet seat freer | telling",
+      "GTot ara TEST HTT",
+      "cror arters Teer fact"
+    ]
+  },
+  {
+    "id": 10148,
+    "serial": "TRANS-0199",
+    "topicSerial": 199,
+    "topic": "Translation",
+    "question": "What is the correct translation of, ‘wife Sta’?",
+    "options": [
+      "The river is very profound",
+      "The river is too deep",
+      "The river is full profound",
+      "The river is very deep"
+    ]
+  },
+  {
+    "id": 10149,
+    "serial": "TRANS-0200",
+    "topicSerial": 200,
+    "topic": "Translation",
+    "question": "a Choose the correct translation of BeAIaAeT |",
+    "options": [
+      "He is very passionate",
+      "He is very conscientious",
+      "He is very proud",
+      "He is very emotional"
+    ]
+  },
+  {
+    "id": 10150,
+    "serial": "TRANS-0201",
+    "topicSerial": 201,
+    "topic": "Translation",
+    "question": "water afat Fibahifoa ser | Becafeew- = ‘",
+    "options": [
+      "Birds twitter at dawn",
+      "Birds shout at dawn",
+      "Birds cry at dawn",
+      "Birds howl at dawn"
+    ]
+  },
+  {
+    "id": 10151,
+    "serial": "TRANS-0202",
+    "topicSerial": 202,
+    "topic": "Translation",
+    "question": "Choose the best translation of the sentence ‘SPt SNF GACT store i e a",
+    "options": [
+      "You send him here",
+      "You had better send him here. ‘",
+      "You should send him here",
+      "You rather send him here"
+    ]
+  },
+  {
+    "id": 10152,
+    "serial": "TRANS-0203",
+    "topicSerial": 203,
+    "topic": "Translation",
+    "question": "a! Choose the best translation of the sentence, ‘They are at dagger’s drawn.’",
+    "options": [
+      "wrat eat cast Prater",
+      "wrat Gaye afar wiry feet",
+      "wrat cara Frat fer",
+      "ora “tar fer"
+    ]
+  },
+  {
+    "id": 10153,
+    "serial": "TRANS-0204",
+    "topicSerial": 204,
+    "topic": "Translation",
+    "question": "Man is the measure of all things. Bfefta wiatg- ;",
+    "options": [
+      "ayes fst war TEMA cote WIT",
+      "Aas Geis wrata Gores aS !",
+      "ae err aac fst aS tier",
+      "BCAA Pees aw HST Pada waTS"
+    ]
+  },
+  {
+    "id": 10154,
+    "serial": "TRANS-0205",
+    "topicSerial": 205,
+    "topic": "Translation",
+    "question": "The correct translation of ‘arta aft aft aria’",
+    "options": [
+      "I feel nausea",
+      "I am about to vomit",
+      "I fancy I will vomit",
+      "I feel vomiting"
+    ]
+  },
+  {
+    "id": 10155,
+    "serial": "TRANS-0206",
+    "topicSerial": 206,
+    "topic": "Translation",
+    "question": "The translation of ‘wat cetcas RRP?",
+    "options": [
+      "When has it been raining?",
+      "Since when has it been raining?",
+      "How ong has it been raining?",
+      "From when has it been raining?"
+    ]
+  },
+  {
+    "id": 10156,
+    "serial": "TRANS-0207",
+    "topicSerial": 207,
+    "topic": "Translation",
+    "question": "‘The thief was caught red handed?",
+    "options": [
+      "BTaTB RIS STEM AACA Rae",
+      "crate goonies eat rapfeT",
+      "HIRT APTS RICH CoTaAB seat oper",
+      "eat tpt coal ITS MOTT Cra RCHPRET"
+    ]
+  },
+  {
+    "id": 10157,
+    "serial": "TRANS-0208",
+    "topicSerial": 208,
+    "topic": "Translation",
+    "question": "Dre =A at Rea ARIA Corte?",
+    "options": [
+      "Five taka is enough",
+      "Five taka is sufficient",
+      "Five taka will do",
+      "Five taka will meet the demand"
+    ]
+  },
+  {
+    "id": 10158,
+    "serial": "TRANS-0209",
+    "topicSerial": 209,
+    "topic": "Translation",
+    "question": "Ota RIOR CST IPT HAR Tesiba aT TAMAS wea?",
+    "options": [
+      "He is not a set hand in writing",
+      "He does not write well",
+      "His hand writing is bad",
+      "His hand writing is raw"
+    ]
+  },
+  {
+    "id": 10159,
+    "serial": "TRANS-0210",
+    "topicSerial": 210,
+    "topic": "Translation",
+    "question": "<a RTA RHI RCH - AHN OF RAE SHAT CHP? i",
+    "options": [
+      "This news appeared in the newspaper",
+      "This news were appeared in the newspaper",
+      "This news was appeared in the newspaper.",
+      "Sacaa acaby"
+    ]
+  },
+  {
+    "id": 10160,
+    "serial": "TRANS-0211",
+    "topicSerial": 211,
+    "topic": "Translation",
+    "question": "areas GAP aba fat- art translation f",
+    "options": [
+      "The train had left before the bell",
+      "The train left before the bell had rung",
+      "The train left before the bell has rung",
+      "The train has left before the bell has rung"
+    ]
+  },
+  {
+    "id": 10161,
+    "serial": "TRANS-0212",
+    "topicSerial": 212,
+    "topic": "Translation",
+    "question": "Translate- cece VAR |",
+    "options": [
+      "It has been raining little since morning",
+      "It have been drizzling since morning",
+      "It has been drizzling since morning",
+      "It has been raining little bit since morning"
+    ]
+  },
+  {
+    "id": 10162,
+    "serial": "TRANS-0213",
+    "topicSerial": 213,
+    "topic": "Translation",
+    "question": ", Bit st cat? Which one of the following an acceptable translation? — a",
+    "options": [
+      "What is your father?",
+      "Who is your father? id",
+      "Whose son you are?",
+      "Who are your father?"
+    ]
+  },
+  {
+    "id": 10163,
+    "serial": "TRANS-0214",
+    "topicSerial": 214,
+    "topic": "Translation",
+    "question": "Which is the best translation of “DIRS area BAR CA?",
+    "options": [
+      "The Titanic sank",
+      "Down into water went the Titanic",
+      "The Titanic was drowned",
+      "The Titanic went down into water"
+    ]
+  },
+  {
+    "id": 10164,
+    "serial": "TRANS-0215",
+    "topicSerial": 215,
+    "topic": "Translation",
+    "question": "SCIT tat FAR |",
+    "options": [
+      "He was died of cholera",
+      "He died of cholera",
+      "He died from cholera",
+      "He died for cholera"
+    ]
+  },
+  {
+    "id": 10165,
+    "serial": "TRANS-0216",
+    "topicSerial": 216,
+    "topic": "Translation",
+    "question": "‘Students are filled with high ideal’ ade",
+    "options": [
+      "eat See anc",
+      "wast Seo aad ae",
+      "Rear rT",
+      "azar ares er"
+    ]
+  },
+  {
+    "id": 10166,
+    "serial": "TRANS-0217",
+    "topicSerial": 217,
+    "topic": "Translation",
+    "question": "He has gone to dogs. ABs Tara CAB?",
+    "options": [
+      "SSAA FIR CMR",
+      "Ae AST",
+      "SEH Pree Comey",
+      "ones ore"
+    ]
+  },
+  {
+    "id": 10167,
+    "serial": "TRANS-0218",
+    "topicSerial": 218,
+    "topic": "Translation",
+    "question": "What is the correct translation of the following sentence?",
+    "options": [
+      "You are coming late",
+      "You come lately",
+      "You are very late",
+      "You are always late"
+    ]
+  },
+  {
+    "id": 10168,
+    "serial": "TRANS-0219",
+    "topicSerial": 219,
+    "topic": "Translation",
+    "question": "Which of the following is the correct translation of the sentence? ‘i @ Bin",
+    "options": [
+      "Do you know who he is?",
+      "Do you know who is he?",
+      "Do you know him?",
+      "Do you know who him is?"
+    ]
+  },
+  {
+    "id": 10169,
+    "serial": "TRANS-0220",
+    "topicSerial": 220,
+    "topic": "Translation",
+    "question": "FETA!",
+    "options": [
+      "Montu is two brothers",
+      "Montu has two brothers",
+      "Montu are two brothers",
+      "Montu has a brother"
+    ]
+  },
+  {
+    "id": 10170,
+    "serial": "TRANS-0221",
+    "topicSerial": 221,
+    "topic": "Translation",
+    "question": "ale TEA IAT A CRG i",
+    "options": [
+      "The room very small for us",
+      "The room is small us",
+      "The room is too small for us",
+      "The room is much small for us"
+    ]
+  },
+  {
+    "id": 10171,
+    "serial": "TRANS-0222",
+    "topicSerial": 222,
+    "topic": "Translation",
+    "question": "MOTT AMI Aaa aide Beale",
+    "options": [
+      "Tam not in need of wealth",
+      "I do not hanker after wealth",
+      "I do not unlimited wealth",
+      "I am not interested about wealth"
+    ]
+  },
+  {
+    "id": 10172,
+    "serial": "TRANS-0223",
+    "topicSerial": 223,
+    "topic": "Translation",
+    "question": "He has put on much weight Hide Mat CHIE?",
+    "options": [
+      "Ger Cot caTETR",
+      "or cree ora aeATE \"i",
+      "Or OAs Gla frcaeR",
+      "aert caf"
+    ]
+  },
+  {
+    "id": 10173,
+    "serial": "TRANS-0224",
+    "topicSerial": 224,
+    "topic": "Translation",
+    "question": "Cait crte-a Sealer cetate?",
+    "options": [
+      "He is a stupid man",
+      "He is a poor man",
+      "He is a mean fellow",
+      "He is a little man"
+    ]
+  },
+  {
+    "id": 10174,
+    "serial": "TRANS-0225",
+    "topicSerial": 225,
+    "topic": "Translation",
+    "question": "WaqaR Por tetas Secaler carafe?",
+    "options": [
+      "Supplies are out of order",
+      "Supplies were low",
+      "Supplies ran low",
+      "Supplies are low"
+    ]
+  },
+  {
+    "id": 10175,
+    "serial": "TRANS-0226",
+    "topicSerial": 226,
+    "topic": "Translation",
+    "question": "TRE ace Secale TAI---",
+    "options": [
+      "The train is about to start",
+      "The train is almost started (C)",
+      "The train is nearly to start",
+      "The train is at the point of start"
+    ]
+  },
+  {
+    "id": 10176,
+    "serial": "TRANS-0227",
+    "topicSerial": 227,
+    "topic": "Translation",
+    "question": "cite aaa eet |",
+    "options": [
+      "The man is to die",
+      "The man is about to die",
+      "The man is died",
+      "The man has died"
+    ]
+  },
+  {
+    "id": 10177,
+    "serial": "TRANS-0228",
+    "topicSerial": 228,
+    "topic": "Translation",
+    "question": "Lam no stranger to this place- taba qettrt aaryata-",
+    "options": [
+      "SFT Brrr HE",
+      "aarrort ofBIA",
+      "ita cnr Rewer eae",
+      "BIRT Grr ARABS"
+    ]
+  },
+  {
+    "id": 10178,
+    "serial": "TRANS-0229",
+    "topicSerial": 229,
+    "topic": "Translation",
+    "question": "Saft COMNtCe SheRTCAT |",
+    "options": [
+      "I shall cat you",
+      "I shall feed you feed-aneatett",
+      "I shall be eating you",
+      "I shall give you a party"
+    ]
+  },
+  {
+    "id": 10179,
+    "serial": "TRANS-0230",
+    "topicSerial": 230,
+    "topic": "Translation",
+    "question": "Translate into English :",
+    "options": [
+      "He gave me a lot of advice",
+      "He gave me many advice",
+      "He gave me many advices",
+      "He gave me too much advice"
+    ]
+  },
+  {
+    "id": 10180,
+    "serial": "TRANS-0231",
+    "topicSerial": 231,
+    "topic": "Translation",
+    "question": "‘or tlt utr Fay <A Correct translation is-",
+    "options": [
+      "He was absorbed in thought",
+      "He went deep to the mind",
+      "He was lost to thought",
+      "He was lost in thought"
+    ]
+  },
+  {
+    "id": 10181,
+    "serial": "TRANS-0232",
+    "topicSerial": 232,
+    "topic": "Translation",
+    "question": "or fet acer ft AT |",
+    "options": [
+      "He lives from hand to mouth",
+      "He lives by hand to mouth",
+      "He lives day by day",
+      "He eats day by day"
+    ]
+  },
+  {
+    "id": 10182,
+    "serial": "TRANS-0233",
+    "topicSerial": 233,
+    "topic": "Translation",
+    "question": "He lives from hand to mouth.",
+    "options": [
+      "caterer Gora at",
+      "arm",
+      "Row caters wea, yet",
+      "Fer ate"
+    ]
+  },
+  {
+    "id": 10183,
+    "serial": "TRANS-0234",
+    "topicSerial": 234,
+    "topic": "Translation",
+    "question": "Water has no colour of its own \"OF Seater wan corte?",
+    "options": [
+      "afr CHAT ae",
+      "afta Frere cotcat a",
+      "it ae",
+      "ofa te ts Frees"
+    ]
+  },
+  {
+    "id": 10184,
+    "serial": "TRANS-0235",
+    "topicSerial": 235,
+    "topic": "Translation",
+    "question": "‘WIR ait wis BirIN.",
+    "options": [
+      "Had I known his name before!",
+      "If has known his name before",
+      "Have I known his name before",
+      "If I have known his name before r x i Se"
+    ]
+  },
+  {
+    "id": 10185,
+    "serial": "TRANS-0236",
+    "topicSerial": 236,
+    "topic": "Translation",
+    "question": "fT Translate into English- ‘or *iteta frre at Bea?",
+    "options": [
+      "He swam through the river",
+      "He swam across the river fla",
+      "He crossed river by swimming",
+      "He passed the river through swimming"
+    ]
+  },
+  {
+    "id": 10186,
+    "serial": "TRANS-0237",
+    "topicSerial": 237,
+    "topic": "Translation",
+    "question": "Have patience in danger.",
+    "options": [
+      "fam at OIE AT",
+      "Farrer Cer rat A",
+      "cra are eae frome",
+      "CHAR ara"
+    ]
+  },
+  {
+    "id": 10187,
+    "serial": "TRANS-0238",
+    "topicSerial": 238,
+    "topic": "Translation",
+    "question": "a Translate the sentence: ‘atatafe a Aer Bafa” * \\",
+    "options": [
+      "The food seem to be rotten",
+      "The food seems rotting",
+      "The food seemed to be stale",
+      "The food seemed staled"
+    ]
+  },
+  {
+    "id": 10188,
+    "serial": "TRANS-0239",
+    "topicSerial": 239,
+    "topic": "Translation",
+    "question": "It is raining cats and dogs. {",
+    "options": [
+      "Weeretet RAR",
+      "ges for a we <I x",
+      "tage amg shure",
+      "ease fur feere"
+    ]
+  },
+  {
+    "id": 10189,
+    "serial": "TRANS-0240",
+    "topicSerial": 240,
+    "topic": "Translation",
+    "question": "He killed himself. -",
+    "options": [
+      "OF SGOT Feaheet",
+      "arcs Sort erate",
+      "OOS Bart eal | eee CO ae Scce line",
+      "ae"
+    ]
+  },
+  {
+    "id": 10190,
+    "serial": "TRANS-0241",
+    "topicSerial": 241,
+    "topic": "Translation",
+    "question": "A PRT @BA",
+    "options": [
+      "Don t live beyond your means",
+      "Don’t spend more than you earn",
+      "Don’t spend much than you earn",
+      "Your expense should not exceed you income"
+    ]
+  },
+  {
+    "id": 10191,
+    "serial": "TRANS-0242",
+    "topicSerial": 242,
+    "topic": "Translation",
+    "question": "CAT AIT THT APT PACS CAT | Beale ; ~ . TAT ANT CHIANG?",
+    "options": [
+      "No man can live alone",
+      "None can live alone, _attafirar reatit Pree",
+      "No one can live alone",
+      "Nobody can live alone"
+    ]
+  },
+  {
+    "id": 10192,
+    "serial": "TRANS-0243",
+    "topicSerial": 243,
+    "topic": "Translation",
+    "question": "May he prosper in life.",
+    "options": [
+      "SICA AE",
+      "OF Gacy weer BTA |",
+      "CSAC CHAS TPS",
+      "tia Safe cae"
+    ]
+  },
+  {
+    "id": 10193,
+    "serial": "TRANS-0244",
+    "topicSerial": 244,
+    "topic": "Translation",
+    "question": "rer GTAITAR",
+    "options": [
+      "He is looking happy",
+      "He has looked happy",
+      "He looked happy",
+      "He looks happy"
+    ]
+  },
+  {
+    "id": 10194,
+    "serial": "TRANS-0245",
+    "topicSerial": 245,
+    "topic": "Translation",
+    "question": "COE HIS CHAITER— ;",
+    "options": [
+      "You are looking tired",
+      "You are tired looking",
+      "Your are tired to look",
+      "You look tired"
+    ]
+  },
+  {
+    "id": 10195,
+    "serial": "TRANS-0246",
+    "topicSerial": 246,
+    "topic": "Translation",
+    "question": "The examination is knocking at the door.",
+    "options": [
+      "AAT HAST STATS FATE",
+      "arat afgaca/aae Feo aST | (D) i",
+      "Aare HAE PCR",
+      "ART AT FACT CATR"
+    ]
+  },
+  {
+    "id": 10196,
+    "serial": "TRANS-0247",
+    "topicSerial": 247,
+    "topic": "Translation",
+    "question": "CHICA ICE IT HSS Slats CAA?",
+    "options": [
+      "He cannot do anything",
+      "He cannot do any work",
+      "He is good for nothing",
+      "He is not good for any thing"
+    ]
+  },
+  {
+    "id": 10197,
+    "serial": "TRANS-0248",
+    "topicSerial": 248,
+    "topic": "Translation",
+    "question": "CIS WIC TAT ACT? HSH ANT CHAI? a",
+    "options": [
+      "People call him fool",
+      "People call him foolish",
+      "People call him a fool",
+      "People call him for fool. ‘"
+    ]
+  },
+  {
+    "id": 10198,
+    "serial": "TRANS-0249",
+    "topicSerial": 249,
+    "topic": "Translation",
+    "question": "UTMICe let aereT-et HSS Secale CHAT?",
+    "options": [
+      "He called me a fool",
+      "He said me a fool",
+      "He told me a fool",
+      "He called me as a fool"
+    ]
+  },
+  {
+    "id": 10199,
+    "serial": "TRANS-0250",
+    "topicSerial": 250,
+    "topic": "Translation",
+    "question": "TOR GI A CATIA HSS ATA CHAO? i",
+    "options": [
+      "He saw a dream",
+      "He viewed a dream é",
+      "He looked a dream",
+      "He dreamt a dream"
+    ]
+  },
+  {
+    "id": 10200,
+    "serial": "TRANS-0251",
+    "topicSerial": 251,
+    "topic": "Translation",
+    "question": "TORT Sey CHICA HOH TATA CHT?",
+    "options": [
+      "He is a deaf",
+      "He has shortage of hearing",
+      "He is hard of hearing",
+      "He can hear very little"
+    ]
+  },
+  {
+    "id": 10201,
+    "serial": "TRANS-0252",
+    "topicSerial": 252,
+    "topic": "Translation",
+    "question": "Ulsia VOT Hide Aecaler AMT caryio?",
+    "options": [
+      "If I was a doctor",
+      "If I want to become a doctor",
+      "If] were a doctor",
+      "I like to qualify as doctor"
+    ]
+  },
+  {
+    "id": 10202,
+    "serial": "TRANS-0253",
+    "topicSerial": 253,
+    "topic": "Translation",
+    "question": "He began to work hard lest he should SAM CAAT? r",
+    "options": [
+      "Before wer afer AT",
+      "OF echta ae ear at Be A ST | ay",
+      "CRF FOL RT A SCH HLTA “AT SAP TAT a\"",
+      "ICR PSH A GAT aha Ca HAT"
+    ]
+  },
+  {
+    "id": 10203,
+    "serial": "TRANS-0254",
+    "topicSerial": 254,
+    "topic": "Translation",
+    "question": "What is the correct English",
+    "options": [
+      "He ran lest he should be late",
+      "To began to run in fear that he will be late",
+      "He ran not to be late",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 10204,
+    "serial": "TRANS-0255",
+    "topicSerial": 255,
+    "topic": "Translation",
+    "question": "wift aaft ste crafe, Translation is-",
+    "options": [
+      "I am seeing a crow",
+      "I see a crow",
+      "I am seen a crow",
+      "I can see a crow"
+    ]
+  },
+  {
+    "id": 10205,
+    "serial": "TRANS-0256",
+    "topicSerial": 256,
+    "topic": "Translation",
+    "question": "Which one is the correct English translation of — ‘orata wht catia Bars BTAICe Tell me where you will -",
+    "options": [
+      "put up in Dhaka",
+      "get up in Dhaka i /",
+      "take shelter in Dhaka",
+      "take seat in Dhaka"
+    ]
+  },
+  {
+    "id": 10206,
+    "serial": "TRANS-0257",
+    "topicSerial": 257,
+    "topic": "Translation",
+    "question": "al fort wer sia ate |",
+    "options": [
+      "He is a man of short word",
+      "He is a man of no word",
+      "He is a man of few words",
+      "He is a man of few word"
+    ]
+  },
+  {
+    "id": 10207,
+    "serial": "TRANS-0258",
+    "topicSerial": 258,
+    "topic": "Translation",
+    "question": "Translated into English the sentence “allt Faia Aye” would stand best as-",
+    "options": [
+      "Jamal speak little",
+      "Jamal does not say many things",
+      "Jamal is a man of few words",
+      "Jamal uses very few words when he speaks"
+    ]
+  },
+  {
+    "id": 10208,
+    "serial": "TRANS-0259",
+    "topicSerial": 259,
+    "topic": "Translation",
+    "question": ". The workers have called off their strike.",
+    "options": [
+      "aficeat fas retest aca Free",
+      "aficrat fat corere call off",
+      "aificeat afecb weg",
+      "aificerat fas iter sary"
+    ]
+  },
+  {
+    "id": 10209,
+    "serial": "TRANS-0260",
+    "topicSerial": 260,
+    "topic": "Translation",
+    "question": "'The baby is always smiling.' Byaty Bet- The baby is always full of smiling.",
+    "options": [
+      "Pref er SPE",
+      "Pref rrr BCT",
+      "Frets aPice wat",
+      "Prefta ara ay ere BIR See"
+    ]
+  },
+  {
+    "id": 10210,
+    "serial": "TRANS-0261",
+    "topicSerial": 261,
+    "topic": "Translation",
+    "question": "Choose the correet translation of the following sonlence- Ca GUS TETAS!",
+    "options": [
+      "The boy is like his futher",
+      "‘Phe hoy enme his fathe “ha a Lo",
+      "The boy resembles his father",
+      "The boy resembles as his father"
+    ]
+  },
+  {
+    "id": 10211,
+    "serial": "TRANS-0262",
+    "topicSerial": 262,
+    "topic": "Translation",
+    "question": "cacatt CATE ATT Te . a",
+    "options": [
+      "The e ris like her mother",
+      "The girl looks as her mother",
+      "The girl takes after her mother",
+      "The girls looks after her mother"
+    ]
+  },
+  {
+    "id": 10212,
+    "serial": "TRANS-0263",
+    "topicSerial": 263,
+    "topic": "Translation",
+    "question": "The translation of “arate CRIES WHT Ata is-",
+    "options": [
+      "The girl looks after her mother",
+      "The girl takes in her mother",
+      "The girl takes after her mother",
+      "The girl scems to be her mother"
+    ]
+  },
+  {
+    "id": 10213,
+    "serial": "TRANS-0264",
+    "topicSerial": 264,
+    "topic": "Translation",
+    "question": "Which one is the correct translation of “Gia BIT Ft CHB’ |",
+    "options": [
+      "He has no sorrows",
+      "Sorrows has no limit",
+      "His sorrows know no bounds",
+      "There is no limit for sorrow"
+    ]
+  },
+  {
+    "id": 10214,
+    "serial": "TRANS-0265",
+    "topicSerial": 265,
+    "topic": "Translation",
+    "question": "The translation of UCT Cighie fee? is -",
+    "options": [
+      "He was in joy",
+      "He was beside himself with joy",
+      "He was joyous",
+      "He was happy"
+    ]
+  },
+  {
+    "id": 10215,
+    "serial": "TRANS-0266",
+    "topicSerial": 266,
+    "topic": "Translation",
+    "question": "wit aft Sts We AtTwTT",
+    "options": [
+      "I wish I were him!",
+      "I wish I were he!",
+      "I wish I was him!",
+      "I wish to be him!"
+    ]
+  },
+  {
+    "id": 10216,
+    "serial": "TRANS-0267",
+    "topicSerial": 267,
+    "topic": "Translation",
+    "question": "The translation of ‘Ward “IF” is- |",
+    "options": [
+      "Either of two may go",
+      "One go the two may go",
+      "One of two may go",
+      "Either of the two may go"
+    ]
+  },
+  {
+    "id": 10217,
+    "serial": "TRANS-0268",
+    "topicSerial": 268,
+    "topic": "Translation",
+    "question": "Choose the correct translation of ‘“tafoce arg",
+    "options": [
+      "Flowers have caught in the tree",
+      "The tree is in flower",
+      "The tree is in flowers",
+      "There are flowers in the tree"
+    ]
+  },
+  {
+    "id": 10218,
+    "serial": "TRANS-0269",
+    "topicSerial": 269,
+    "topic": "Translation",
+    "question": "The correct translation of the sentence, “Where do you come from?” is -",
+    "options": [
+      "WAR corel cece CIPI?",
+      "corre ale coer",
+      "Coma GAT re?",
+      "SAT corr crete aren?"
+    ]
+  },
+  {
+    "id": 10219,
+    "serial": "TRANS-0270",
+    "topicSerial": 270,
+    "topic": "Translation",
+    "question": "Which one is the correct translation of the sentence? “corita ort cee?” =",
+    "options": [
+      "Where is your house?",
+      "Where is your home?",
+      "Where do you come from?",
+      "Where have you come from?"
+    ]
+  },
+  {
+    "id": 10220,
+    "serial": "TRANS-0271",
+    "topicSerial": 271,
+    "topic": "Translation",
+    "question": "il BPrta ae caret?",
+    "options": [
+      "Where is your house?",
+      "Where are you come from? \"i",
+      "Where do you come from?",
+      "Where are you coming from?"
+    ]
+  },
+  {
+    "id": 10221,
+    "serial": "TRANS-0272",
+    "topicSerial": 272,
+    "topic": "Translation",
+    "question": "| Ort aS ater -araaba aise ora",
+    "options": [
+      "His house is in Rajshahi",
+      "He comes from Rajshahi",
+      "He lives in Rajshahi",
+      "He has a home in Rajshahi"
+    ]
+  },
+  {
+    "id": 10222,
+    "serial": "TRANS-0273",
+    "topicSerial": 273,
+    "topic": "Translation",
+    "question": "SANS Ietie seiba Seale -",
+    "options": [
+      "His house is in Jessore",
+      "He lives in Jessore",
+      "He hails from Jessore",
+      "His home is in Jessore"
+    ]
+  },
+  {
+    "id": 10223,
+    "serial": "TRANS-0274",
+    "topicSerial": 274,
+    "topic": "Translation",
+    "question": "| I wonder where he may be now.",
+    "options": [
+      "Tay HAT OTR I wre",
+      "SRT ware OF ATR",
+      "Sih at oF cory BNE",
+      "Sif SPT OF CHAT SITE"
+    ]
+  },
+  {
+    "id": 10224,
+    "serial": "TRANS-0275",
+    "topicSerial": 275,
+    "topic": "Translation",
+    "question": "wale Diet CAAT AT |",
+    "options": [
+      "This house is to let",
+      "The house is for sale",
+      "This house will be sold",
+      "Rent this house"
+    ]
+  },
+  {
+    "id": 10225,
+    "serial": "TRANS-0276",
+    "topicSerial": 276,
+    "topic": "Translation",
+    "question": "reine Letitia arearh Fresno, Fiera",
+    "options": [
+      "The rain has set in",
+      "The rains have set in",
+      "The rains have set on",
+      "The rain has set out"
+    ]
+  },
+  {
+    "id": 10226,
+    "serial": "TRANS-0277",
+    "topicSerial": 277,
+    "topic": "Translation",
+    "question": "AM AT |",
+    "options": [
+      "He said that he will go",
+      "He said that he would went",
+      "He said that he will went",
+      "He said that he would go"
+    ]
+  },
+  {
+    "id": 10227,
+    "serial": "TRANS-0278",
+    "topicSerial": 278,
+    "topic": "Translation",
+    "question": "ae ST FATA |",
+    "options": [
+      "I would rather die than beg",
+      "I would rather to die than to beg",
+      "I would die than beg",
+      "I would die rather beg"
+    ]
+  },
+  {
+    "id": 10228,
+    "serial": "TRANS-0279",
+    "topicSerial": 279,
+    "topic": "Translation",
+    "question": "i Cer |",
+    "options": [
+      "He went away laugh",
+      "He went away laughing and laughing",
+      "He went away to laugh",
+      "He went away laughing"
+    ]
+  },
+  {
+    "id": 10229,
+    "serial": "TRANS-0280",
+    "topicSerial": 280,
+    "topic": "Translation",
+    "question": "Translate into English:",
+    "options": [
+      "I could not help do it",
+      "I could not help doing it",
+      "I could not help to do it",
+      "I could not but did it"
+    ]
+  },
+  {
+    "id": 10230,
+    "serial": "TRANS-0281",
+    "topicSerial": 281,
+    "topic": "Translation",
+    "question": "He has killed himself.",
+    "options": [
+      "OF COMICH ROT FACE",
+      "Dice Rott Feary",
+      "oF stat Pca",
+      "STSRET Far"
+    ]
+  },
+  {
+    "id": 10231,
+    "serial": "TRANS-0282",
+    "topicSerial": 282,
+    "topic": "Translation",
+    "question": "cite test ATR?",
+    "options": [
+      "Did he come yesterday?",
+      "Did he came yesterday?",
+      "Had he come yesterday?",
+      "Has he come yesterday?"
+    ]
+  },
+  {
+    "id": 10232,
+    "serial": "TRANS-0283",
+    "topicSerial": 283,
+    "topic": "Translation",
+    "question": "Waters COC PT AT | pare satire AeA Pres-ob, Pires aie AUG a Tats etacR SCAT",
+    "options": [
+      "Death is better than insult",
+      "Death is preferable to dishonour",
+      "Dishonour is preferable to death",
+      "Death is acceptable than dishonour"
+    ]
+  },
+  {
+    "id": 10233,
+    "serial": "TRANS-0284",
+    "topicSerial": 284,
+    "topic": "Translation",
+    "question": "weary wer TET a | ;",
+    "options": [
+      "I prefer death from dishonour",
+      "I liked death more than dishonour",
+      "I prefer death more than insult",
+      "I prefer death to dishonour"
+    ]
+  },
+  {
+    "id": 10234,
+    "serial": "TRANS-0285",
+    "topicSerial": 285,
+    "topic": "Translation",
+    "question": "| Were the birds chirping? |",
+    "options": [
+      "afer fee oir wafer?",
+      "vuftar sit aca? \"",
+      "afar fefbatitba safer?",
+      "aitferen fefoatiioas Face?"
+    ]
+  },
+  {
+    "id": 10235,
+    "serial": "TRANS-0286",
+    "topicSerial": 286,
+    "topic": "Translation",
+    "question": "He used to come here every week.",
+    "options": [
+      "for emere FeNR aAICT SIT",
+      "PERT arere ASTR GATT SPATS",
+      "fort arere mere eater acter",
+      "fort cere AeICy AAT ATT ATA"
+    ]
+  },
+  {
+    "id": 10236,
+    "serial": "TRANS-0287",
+    "topicSerial": 287,
+    "topic": "Translation",
+    "question": "He starts for London tonight.",
+    "options": [
+      "OTS Ace ASA",
+      "OTe AICS OF FTA",
+      "OF MNT AICS ASA AAT FCA",
+      "OF SIS ACS ASA SATA BCA"
+    ]
+  },
+  {
+    "id": 10237,
+    "serial": "TRANS-0288",
+    "topicSerial": 288,
+    "topic": "Translation",
+    "question": "Bat aafo wad Bat |",
+    "options": [
+      "This is a unique opportunity",
+      "This is a nice opportunity",
+      "This is an unique opportunity",
+      "This is real opportunity"
+    ]
+  },
+  {
+    "id": 10238,
+    "serial": "TRANS-0289",
+    "topicSerial": 289,
+    "topic": "Translation",
+    "question": "stern fics fica Baie ears | :",
+    "options": [
+      "Bangladesh is prospering day by day. oN",
+      "Bangladesh is developing day by day. ss",
+      "May Bangladesh succeed day by day",
+      "May Bangladesh prosper day by day"
+    ]
+  },
+  {
+    "id": 10239,
+    "serial": "TRANS-0290",
+    "topicSerial": 290,
+    "topic": "Translation",
+    "question": "fern Saat TST SIT AT |",
+    "options": [
+      "Sorrow does not come alone",
+      "Misfortune never comes alone",
+      "Misfortune does not come alone",
+      "Misfortune do not come alone"
+    ]
+  },
+  {
+    "id": 10240,
+    "serial": "TRANS-0291",
+    "topicSerial": 291,
+    "topic": "Translation",
+    "question": "aor sacra",
+    "options": [
+      "What kind of flower this is?",
+      "This is what kind of flower?",
+      "What kind of flower that is?",
+      "What kind of flower is it?"
+    ]
+  },
+  {
+    "id": 10241,
+    "serial": "TRANS-0292",
+    "topicSerial": 292,
+    "topic": "Translation",
+    "question": "The elephant is the largest quadruped animal in the world.",
+    "options": [
+      "a ofeata aco ges GTS A",
+      "RAS Raa AACA BTS",
+      "afe fata wacoce axe sae ant",
+      "ale afeata AacocH FRs ATA"
+    ]
+  },
+  {
+    "id": 10242,
+    "serial": "TRANS-0293",
+    "topicSerial": 293,
+    "topic": "Translation",
+    "question": "‘He is at home in mathematics’ qen SHAM CHB?",
+    "options": [
+      "oF sifS enc",
+      "cratece afte sare ay",
+      "Ut siftice wet BIER",
+      "afgcs afte wpa"
+    ]
+  },
+  {
+    "id": 10243,
+    "serial": "TRANS-0294",
+    "topicSerial": 294,
+    "topic": "Translation",
+    "question": "WaT VaIBIoT SIE war aT GATT ————~aiw ei Prre-ve,",
+    "options": [
+      "The Germans attacked French",
+      "The German attacked the French",
+      "Germans attacked French",
+      "The Germans attacked the French"
+    ]
+  },
+  {
+    "id": 10244,
+    "serial": "TRANS-0295",
+    "topicSerial": 295,
+    "topic": "Translation",
+    "question": "COTTE SET COT |",
+    "options": [
+      "The cup is hot as fire",
+      "The cup is hot like fire",
+      "The cup is as hot as fire",
+      "The cup is so hot as fire"
+    ]
+  },
+  {
+    "id": 10245,
+    "serial": "TRANS-0296",
+    "topicSerial": 296,
+    "topic": "Translation",
+    "question": "The correct translation of the sentence is:",
+    "options": [
+      "Eve-teasing is a social crime",
+      "Eve-teasing is a social fever",
+      "Eve-teasing is a social unrest",
+      "Eve-teasing is a social problem"
+    ]
+  },
+  {
+    "id": 10246,
+    "serial": "TRANS-0297",
+    "topicSerial": 297,
+    "topic": "Translation",
+    "question": "BET AAAS SHOT Seca ITAA",
+    "options": [
+      "What class do you read in?",
+      "What class are you reading in?",
+      "What class are you in?",
+      "What class are you on?"
+    ]
+  },
+  {
+    "id": 10247,
+    "serial": "TRANS-0298",
+    "topicSerial": 298,
+    "topic": "Translation",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Ihave alittle friends in Bangladesh",
+      "I have little friends in Bangladesh",
+      "I have few friends in Bangladesh",
+      "I have a few friends in Bangladesh"
+    ]
+  },
+  {
+    "id": 10248,
+    "serial": "TRANS-0299",
+    "topicSerial": 299,
+    "topic": "Translation",
+    "question": "Sat TRI APH HCA Fit CAPAC CTT”",
+    "options": [
+      "The arrow went past the target",
+      "The arrow flew quickly avoiding the target",
+      "The arrow went pass the target",
+      "none"
+    ]
+  },
+  {
+    "id": 10249,
+    "serial": "TRANS-0300",
+    "topicSerial": 300,
+    "topic": "Translation",
+    "question": "I told the story briefly.",
+    "options": [
+      "Tai wife fatfroetca",
+      "ate ont secret <r",
+      "ate nfs sent eet",
+      "Tet ons erst TTT"
+    ]
+  },
+  {
+    "id": 10250,
+    "serial": "TRANS-0301",
+    "topicSerial": 301,
+    "topic": "Translation",
+    "question": "Cleopatra was a paragon of beauty.",
+    "options": [
+      "Brace woraet att far",
+      "focotat spat fee",
+      "fect saat are fecers",
+      "feaceiat acaa Hise Goran feces"
+    ]
+  },
+  {
+    "id": 10251,
+    "serial": "TRANS-0302",
+    "topicSerial": 302,
+    "topic": "Translation",
+    "question": "The appropriate English translation of, “If Taoe ait fret’ is- = J She took risk to jump into the river,",
+    "options": [
+      "She jumped into the river despite the risks",
+      "To jump into the river she took risks",
+      "To hump into the river is to take risk",
+      "To risk is to jump into the river"
+    ]
+  },
+  {
+    "id": 10252,
+    "serial": "TRANS-0303",
+    "topicSerial": 303,
+    "topic": "Translation",
+    "question": "pfit fir tet What THB steer” at ASHE CHEE?",
+    "options": [
+      "How did you come across his purse?",
+      "How did you come to his purse? if",
+      "How did you come round his pursc?",
+      "How did you come by his purse?"
+    ]
+  },
+  {
+    "id": 10253,
+    "serial": "TRANS-0304",
+    "topicSerial": 304,
+    "topic": "Translation",
+    "question": "What is the English translation of Pre arte Yee?",
+    "options": [
+      "He laughed and entered the room",
+      "He entered the room laughing",
+      "He entered into the room and laughing",
+      "Entering the room he laughed"
+    ]
+  },
+  {
+    "id": 10254,
+    "serial": "TRANS-0305",
+    "topicSerial": 305,
+    "topic": "Translation",
+    "question": "Aiett HBICTs Bry METCRT |",
+    "options": [
+      "This lady was born two children",
+      "This lady has borne two children",
+      "This lady has born two children",
+      "Two children have born this lady. Bear — bore borne"
+    ]
+  },
+  {
+    "id": 10255,
+    "serial": "TRANS-0306",
+    "topicSerial": 306,
+    "topic": "Translation",
+    "question": "Choose the most accurate translation of: ‘OS Gata Fy Ae’",
+    "options": [
+      "Today my mind is bad",
+      "Today I am feeling seek MBSTU (D)",
+      "Today I don’t feel well in my mind",
+      "Today I feel depressed"
+    ]
+  },
+  {
+    "id": 10256,
+    "serial": "TRANS-0307",
+    "topicSerial": 307,
+    "topic": "Translation",
+    "question": "“OTA FIC ATRTS RCA Ha ACT TAM",
+    "options": [
+      "I look forward to meet you",
+      "I look forward to meeting you",
+      "I look forward and I will meet you",
+      "I hope we will meet"
+    ]
+  },
+  {
+    "id": 10257,
+    "serial": "TRANS-0308",
+    "topicSerial": 308,
+    "topic": "Translation",
+    "question": "eit Atoxte Brats AIS’ HSS IAI CHAI?",
+    "options": [
+      "This is a five hundred rupee note",
+      "This is a five hundred rupees note",
+      "This is a five hundred taka note",
+      "None of these. —_ on"
+    ]
+  },
+  {
+    "id": 10258,
+    "serial": "TRANS-0309",
+    "topicSerial": 309,
+    "topic": "Translation",
+    "question": "GUPTA ‘iri- Pick up the appropriate translati k",
+    "options": [
+      "Smoking is an injurious ; P Sprite anslation. of ' a . practice",
+      "Smokers are dangerous habit... ‘",
+      "Smoking is a dangerous habit. ay a",
+      "Smoking is a furious habit"
+    ]
+  },
+  {
+    "id": 10259,
+    "serial": "TRANS-0310",
+    "topicSerial": 310,
+    "topic": "Translation",
+    "question": "I cannot stand rich dishes.",
+    "options": [
+      "ria",
+      "wifi ater ates etc",
+      "errors rata ae aT | ati",
+      "exons arated STATA SHS CAE"
+    ]
+  },
+  {
+    "id": 10260,
+    "serial": "TRANS-0311",
+    "topicSerial": 311,
+    "topic": "Translation",
+    "question": "ART COTTA OCH SIT | i",
+    "options": [
+      "My pen is better than you",
+      "My pen is better from yours",
+      "My pen is better than yours",
+      "My penis better than your’s"
+    ]
+  },
+  {
+    "id": 10261,
+    "serial": "TRANS-0312",
+    "topicSerial": 312,
+    "topic": "Translation",
+    "question": "CTS RRS RCT | | F",
+    "options": [
+      "The man Killed yesterday",
+      "The man was killed yesterday. . {",
+      "The man has been killed yesterday",
+      "The man had been killed yesterday"
+    ]
+  },
+  {
+    "id": 10262,
+    "serial": "TRANS-0313",
+    "topicSerial": 313,
+    "topic": "Translation",
+    "question": "Tate Fer afc Pea | i",
+    "options": [
+      "Javed ahead the time paid the bill",
+      "Javed pays the bill before the time",
+      "Javed paid bills before its time",
+      "Javed pays the bill ahead of time"
+    ]
+  },
+  {
+    "id": 10263,
+    "serial": "TRANS-0314",
+    "topicSerial": 314,
+    "topic": "Translation",
+    "question": "‘SHORT CATE SE MCR | ©. i",
+    "options": [
+      "Winter causes hardship among people",
+      "People are suffering from cold",
+      "Public are suffering from winter",
+      "Peoples are suffering from winter"
+    ]
+  },
+  {
+    "id": 10264,
+    "serial": "TRANS-0315",
+    "topicSerial": 315,
+    "topic": "Translation",
+    "question": "BAR eter ATIC HTT ATT ATT ReTTRT CHATS? .",
+    "options": [
+      "You are killing about me today",
+      "You are to about killing me.today",
+      "You were about to kill me today",
+      "You are about to kill me today"
+    ]
+  },
+  {
+    "id": 10265,
+    "serial": "TRANS-0316",
+    "topicSerial": 316,
+    "topic": "Translation",
+    "question": "“Stas it Faw AT FAT’ Correct translation is- “i",
+    "options": [
+      "He made me work for him",
+      "He made me to work forhim",
+      "He has made to work for him",
+      "He had made me to work for him"
+    ]
+  },
+  {
+    "id": 10266,
+    "serial": "TRANS-0317",
+    "topicSerial": 317,
+    "topic": "Translation",
+    "question": "The correct translation of “ceria arth Bion RNS 3532",
+    "options": [
+      "You should leave the place",
+      "You had better leave the place. -»",
+      "You should have left the place",
+      "You leave the place"
+    ]
+  },
+  {
+    "id": 10267,
+    "serial": "TRANS-0318",
+    "topicSerial": 318,
+    "topic": "Translation",
+    "question": "The correct translation of “qao-tit able?” is- i,",
+    "options": [
+      "When was the accident occurred?",
+      "When did the accident occur?",
+      "What time has the accident occurred?",
+      "When the accident occurred?"
+    ]
+  },
+  {
+    "id": 10268,
+    "serial": "TRANS-0319",
+    "topicSerial": 319,
+    "topic": "Translation",
+    "question": "at azaiy wit fate ateaioa aise Secaier at AER -",
+    "options": [
+      "This book I am looking for",
+      "This is the book I am looking for",
+      "The book which I am looking for is this",
+      "I am looking for this book"
+    ]
+  },
+  {
+    "id": 10269,
+    "serial": "TRANS-0320",
+    "topicSerial": 320,
+    "topic": "Translation",
+    "question": "aeat ora Raat roars SrA | e .",
+    "options": [
+      "We denied his invitation",
+      "We declined his invitation",
+      "We disapproved his invitation",
+      "We disallowed his invitation"
+    ]
+  },
+  {
+    "id": 10270,
+    "serial": "TRANS-0321",
+    "topicSerial": 321,
+    "topic": "Translation",
+    "question": "OTN UNC ARR AER eR GeO?",
+    "options": [
+      "He said that he will never come here",
+      "He said that he would never come here",
+      "He told that he will never come here",
+      "He was said that he would never come here"
+    ]
+  },
+  {
+    "id": 10271,
+    "serial": "TRANS-0322",
+    "topicSerial": 322,
+    "topic": "Translation",
+    "question": "The correct translation of the sentence ‘aft f% yer Det Teer’ is-",
+    "options": [
+      "The train reached Dhaka to time",
+      "The train reached at Dhaka at time",
+      "The tain reached at Dhaka to time",
+      "The train had reached Dhaka in time"
+    ]
+  },
+  {
+    "id": 10272,
+    "serial": "TRANS-0323",
+    "topicSerial": 323,
+    "topic": "Translation",
+    "question": "Dog's meat—aa we fy",
+    "options": [
+      "Saas",
+      "Feast",
+      "Sasa",
+      "wets are"
+    ]
+  },
+  {
+    "id": 10273,
+    "serial": "TRANS-0324",
+    "topicSerial": 324,
+    "topic": "Translation",
+    "question": "The best translation of the sentence, “HPHie TATISIed AAT AACR \\? |",
+    "options": [
+      "The problem is solved as per direction. r al",
+      "The problem is finished properly. . i",
+      "The problem has been solved ina befitting manner",
+      "The problem is solved in a proper way"
+    ]
+  },
+  {
+    "id": 10274,
+    "serial": "TRANS-0325",
+    "topicSerial": 325,
+    "topic": "Translation",
+    "question": "The correct translation of CET IAA APE SAAT |” — |",
+    "options": [
+      "Shumon is thinking for a long time after hearing the word. '",
+      "Shumon throught about the words after a while. : iI",
+      "Shumon thought for a long time after the words were spoken. ‘ i",
+      "Shumon thought for a long time after hearing the words.. \\"
+    ]
+  },
+  {
+    "id": 10275,
+    "serial": "TRANS-0326",
+    "topicSerial": 326,
+    "topic": "Translation",
+    "question": "Which is the correct translation of BBB WIE CHATS GOT AT |” | ‘",
+    "options": [
+      "Don not be oblivious of putting the letter to the mail box",
+      "Mail the letter does not forget",
+      "Remember not to forget the letter",
+      "Do not forget to mail the letter"
+    ]
+  },
+  {
+    "id": 10276,
+    "serial": "TRANS-0327",
+    "topicSerial": 327,
+    "topic": "Translation",
+    "question": "Choose the correct translation of the Bengali sentence, TTT HA CATH AT, MICAS AT CHAT?",
+    "options": [
+      "Where is man coming from, from where is he going?",
+      "Where did man come from, where will he be go to",
+      "Where is man’s past, where.is his future?",
+      "Where was-man found, where will he enter? : ."
+    ]
+  },
+  {
+    "id": 10277,
+    "serial": "TRANS-0328",
+    "topicSerial": 328,
+    "topic": "Translation",
+    "question": "The hard work is tellin m will have come. — ~— upon my health —",
+    "options": [
+      "a aoa rer Fae aE AT",
+      "aoe Rete ATA «in q Re OTE ees I aca GAT TAS",
+      "Iga eS wag",
+      "a aes ora aICga efeeA!"
+    ]
+  },
+  {
+    "id": 10278,
+    "serial": "TRANS-0329",
+    "topicSerial": 329,
+    "topic": "Translation",
+    "question": "COMI RITE ATT Reale (B)",
+    "options": [
+      "How many fingers do you have on each hand?",
+      "How many fingers do you have in each hand?",
+      "How many fingers do you have at each hand?",
+      "How many fingers do you have to each hand?"
+    ]
+  },
+  {
+    "id": 10279,
+    "serial": "TRANS-0330",
+    "topicSerial": 330,
+    "topic": "Translation",
+    "question": "HTT RAG TEE CRETR’",
+    "options": [
+      "The boy seems to do his assignment",
+      "The boy seems to be done his assignment",
+      "The boy seems to be doing his assignment",
+      "The boy seems to have done his assignment"
+    ]
+  },
+  {
+    "id": 10280,
+    "serial": "TRANS-0331",
+    "topicSerial": 331,
+    "topic": "Translation",
+    "question": "SORT CaMATBCs PICTOU CAT TY?",
+    "options": [
+      "The orphan boy is seen every now and then",
+      "The orphan boy is seen in season and out of season",
+      "The orphan boy is seen frequently",
+      "The orphan boy is seen once in a blue moon"
+    ]
+  },
+  {
+    "id": 10281,
+    "serial": "TRANS-0332",
+    "topicSerial": 332,
+    "topic": "Translation",
+    "question": "“ear ets Soe TTA a RIT ONLI",
+    "options": [
+      "You will find such a country nowhere",
+      "Now here you will find such a country",
+      "Nowhere will you find such a country",
+      "You will find a country like this nowhere"
+    ]
+  },
+  {
+    "id": 10282,
+    "serial": "TRANS-0333",
+    "topicSerial": 333,
+    "topic": "Translation",
+    "question": "Which one is the appropriate translation?",
+    "options": [
+      "The Museum of Dhaka is a good thing to see",
+      "The Museum of Dhaka is nice for seeing \"",
+      "The Museum of Dhaka is beautiful to see",
+      "The Museum of Dhaka is worth seeing"
+    ]
+  },
+  {
+    "id": 10283,
+    "serial": "TRANS-0334",
+    "topicSerial": 334,
+    "topic": "Translation",
+    "question": "What is the correct translation of: “SUA Jara BCR Tat TASTS era Hts BIT HAT |”",
+    "options": [
+      "There are many housewives who work almost all day",
+      "Many housewives work at home almost all day",
+      "Many housewives works almost all day at home",
+      "Housewives work at home all day almost"
+    ]
+  },
+  {
+    "id": 10284,
+    "serial": "TRANS-0335",
+    "topicSerial": 335,
+    "topic": "Translation",
+    "question": "The Vice-Chancellor of University took the chair in the meeting.",
+    "options": [
+      "frafaenracas Boron wer coated PT",
+      "Frafemtercra Sorord WATT ASH TAT FCAT",
+      "feafenracas Sorort sera cata Fat",
+      "Reafroricna Gator Aer AerAfey FATT!"
+    ]
+  },
+  {
+    "id": 10285,
+    "serial": "TRANS-0336",
+    "topicSerial": 336,
+    "topic": "Translation",
+    "question": "Sera Yea a-CTD fde GAIA?",
+    "options": [
+      "Good face wins all",
+      "Good looking face is liked by every body",
+      "To win everything, beautiful face is essential",
+      "None of them"
+    ]
+  },
+  {
+    "id": 10286,
+    "serial": "TRANS-0337",
+    "topicSerial": 337,
+    "topic": "Translation",
+    "question": "What is the correct translation:",
+    "options": [
+      "The agricultural education is inevitable for food securit",
+      "Agricultural education is essential for food scurity. *",
+      "Education of agriculture is essential for food scurity",
+      "The agriculture education is unavoidable for food security"
+    ]
+  },
+  {
+    "id": 10287,
+    "serial": "TRANS-0338",
+    "topicSerial": 338,
+    "topic": "Translation",
+    "question": "Identify the correct translation:",
+    "options": [
+      "Real flowers hardly could have smelt better",
+      "Real flowers could hardly have smelt better",
+      "Real flowers could have smelt better hardly",
+      "Real flowers could smelt better hardly"
+    ]
+  },
+  {
+    "id": 10288,
+    "serial": "TRANS-0339",
+    "topicSerial": 339,
+    "topic": "Translation",
+    "question": "ort S Pal CAT IT |",
+    "options": [
+      "She speaks Spanish and French",
+      "She speaks not only Spanish but French as well",
+      "She speaks Spanish. She also speaks French",
+      "a andc"
+    ]
+  },
+  {
+    "id": 10289,
+    "serial": "TRANS-0340",
+    "topicSerial": 340,
+    "topic": "Translation",
+    "question": "AAAS, SARS ae PASI IIE ATT ~ ERU",
+    "options": [
+      "He died unloved, unknown and without money",
+      "He died unloved, unknown and penniless",
+      "He died unloved, unknown and without any money",
+      "b and"
+    ]
+  },
+  {
+    "id": 10290,
+    "serial": "TRANS-0341",
+    "topicSerial": 341,
+    "topic": "Translation",
+    "question": "AAT COMA AAP MCT OUT PAC. a HSH RACAL AT IAI?",
+    "options": [
+      "Rana has been waiting for you for a long time",
+      "Rana has been waiting for your for a long time",
+      "Rana will be waiting for tour a long time",
+      "Rana is waiting for you"
+    ]
+  },
+  {
+    "id": 10291,
+    "serial": "TRANS-0342",
+    "topicSerial": 342,
+    "topic": "Translation",
+    "question": "wie crtetoce wis aT Forces eal?",
+    "options": [
+      "Did you ask the man what his name is?",
+      "Did you ask the man what his name was?",
+      "Did you ask the man what was his name?",
+      "Did you ask the man what is his name?"
+    ]
+  },
+  {
+    "id": 10292,
+    "serial": "TRANS-0343",
+    "topicSerial": 343,
+    "topic": "Translation",
+    "question": "‘wie Gait WET Say Clee Correct",
+    "options": [
+      "He takes medicine on alternate days",
+      "He has to take medicine on alternate days",
+      "He has to take medicine on week days",
+      "BothA&B"
+    ]
+  },
+  {
+    "id": 10293,
+    "serial": "TRANS-0344",
+    "topicSerial": 344,
+    "topic": "Translation",
+    "question": "Ve wiatora acsteyE ator Ate ION stem ore | ISH Recall --——",
+    "options": [
+      "Book introduce to the best society",
+      "Books introduce to the best society. she",
+      "The books introduce to the best society",
+      "Books introduce us to the best society"
+    ]
+  },
+  {
+    "id": 10294,
+    "serial": "TRANS-0345",
+    "topicSerial": 345,
+    "topic": "Translation",
+    "question": "= “ei aw Aes citg?- Appropriate translation is—- a",
+    "options": [
+      "It is you who are at the root of all mischiefs. is",
+      "You are at the root of all mischiefs",
+      "It is you who is at the root of all mischiefs",
+      "It is you who are at the root of all mischief"
+    ]
+  },
+  {
+    "id": 10295,
+    "serial": "TRANS-0346",
+    "topicSerial": 346,
+    "topic": "Translation",
+    "question": "FOES A FATS Correct translation is-—",
+    "options": [
+      "It is all the same whether such a boy live or die. live or diess",
+      "It is all the same whether such a boy lives or die. fee bad English",
+      "It is all the same whether such boy lives or dies",
+      "It is all the same whether such a boy live or dies"
+    ]
+  },
+  {
+    "id": 10296,
+    "serial": "TRANS-0347",
+    "topicSerial": 347,
+    "topic": "Translation",
+    "question": "‘I took him to be a man of taste’",
+    "options": [
+      "SRR Stew ewer wef ITS TCT wea man of taste",
+      "SUR Steer ere arena are Races abet cae take for/to be",
+      "Sift acm aT, FORT cate ae ATE",
+      "Sit Stew amet epfsarT TET Fears"
+    ]
+  },
+  {
+    "id": 10297,
+    "serial": "TRANS-0348",
+    "topicSerial": 348,
+    "topic": "Translation",
+    "question": "‘He got out a few words’ ataiba aise aatqatr",
+    "options": [
+      "Fear er",
+      "OF at wer BET tet",
+      "att ere",
+      "FST ace SeHaT Fat AAT"
+    ]
+  },
+  {
+    "id": 10298,
+    "serial": "TRANS-0349",
+    "topicSerial": 349,
+    "topic": "Translation",
+    "question": "RelA ace ste",
+    "options": [
+      "The world is hungry",
+      "The world is prosaic in the state of hunger",
+      "The world is rolling in the state of hunger",
+      "The world has a hunger appearance"
+    ]
+  }
+]

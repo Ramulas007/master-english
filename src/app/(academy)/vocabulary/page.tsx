@@ -10,9 +10,11 @@ import { Badge } from '@/components/ui/badge';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
-import { getSavedWordIds } from '@/lib/store';
+import { getSavedWordIds, isDemoStudent } from '@/lib/store';
+import { useHasHydrated } from '@/lib/use-hydrated';
 
 function VocabularyContent() {
+  const isHydrated = useHasHydrated();
   const searchParams = useSearchParams();
   const initialSearch = searchParams.get('search') || '';
 
@@ -22,7 +24,8 @@ function VocabularyContent() {
   const [flashcardIndex, setFlashcardIndex] = React.useState(0);
   const [isFlipped, setIsFlipped] = React.useState(false);
 
-  const [savedIds] = React.useState<string[]>(getSavedWordIds);
+  const [savedIds, setSavedIds] = React.useState<string[]>(getSavedWordIds);
+  const demoAccount = isDemoStudent();
 
   const filteredWords = React.useMemo(() => {
     let result = [...VOCABULARY];
@@ -52,6 +55,10 @@ function VocabularyContent() {
 
   const currentFlashcard = filteredWords[flashcardIndex] || filteredWords[0];
 
+  if (!isHydrated) {
+    return <div className="mx-auto max-w-4xl px-4 py-10 text-center text-sm text-muted-foreground">Loading your vocabulary list...</div>;
+  }
+
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
       {/* Header */}
@@ -62,11 +69,16 @@ function VocabularyContent() {
         <p className="text-sm text-muted-foreground mt-1">
           High-frequency competitive exam words with English definitions, বাংলা অর্থ, and antonym pairings.
         </p>
+        {demoAccount && (
+          <p className="mt-3 rounded-lg border border-amber-500/20 bg-amber-500/10 p-3 text-xs font-medium text-amber-800 dark:text-amber-300">
+            Demo account: the starting saved-word list is sample data. Changes are saved locally for this account.
+          </p>
+        )}
       </div>
 
       {/* Mode Switches: All Words, Flashcards, Saved */}
-      <div className="flex items-center justify-between gap-2 border-b border-border pb-3">
-        <div className="flex gap-2">
+      <div className="flex flex-col gap-3 border-b border-border pb-3 sm:flex-row sm:items-center sm:justify-between">
+      <div className="flex flex-wrap gap-2">
           {[
             { id: 'all', label: 'All Words' },
             { id: 'flashcards', label: 'Flashcards Mode' },
@@ -79,6 +91,7 @@ function VocabularyContent() {
                 setIsFlipped(false);
                 setFlashcardIndex(0);
               }}
+              aria-pressed={activeTab === tab.id}
               className={cn(
                 'px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-colors cursor-pointer select-none',
                 activeTab === tab.id
@@ -92,11 +105,12 @@ function VocabularyContent() {
         </div>
 
         {/* Difficulty Filter */}
-        <div className="hidden sm:flex items-center gap-1.5">
+        <div role="group" aria-label="Filter by difficulty" className="flex flex-wrap items-center gap-1.5">
           {(['all', 'easy', 'medium', 'hard'] as const).map((diff) => (
             <button
               key={diff}
               onClick={() => setSelectedDifficulty(diff)}
+              aria-pressed={selectedDifficulty === diff}
               className={cn(
                 'px-2.5 py-1 rounded-md text-xs font-bold capitalize transition-colors cursor-pointer',
                 selectedDifficulty === diff
@@ -130,9 +144,12 @@ function VocabularyContent() {
             <span>Tap card to flip</span>
           </div>
 
-          <div
+          <button
+            type="button"
             onClick={() => setIsFlipped(!isFlipped)}
-            className="min-h-[260px] rounded-2xl border-2 border-primary/40 bg-gradient-to-b from-card to-secondary/30 p-8 flex flex-col items-center justify-center text-center cursor-pointer select-none shadow-sm hover:border-primary transition-all"
+            aria-pressed={isFlipped}
+            aria-label={isFlipped ? `Hide definition for ${currentFlashcard.word}` : `Reveal definition for ${currentFlashcard.word}`}
+            className="w-full min-h-65 rounded-2xl border-2 border-primary/40 bg-linear-to-b from-card to-secondary/30 p-8 flex flex-col items-center justify-center text-center cursor-pointer select-none shadow-sm hover:border-primary transition-all"
           >
             {!isFlipped ? (
               <div className="space-y-2">
@@ -160,7 +177,7 @@ function VocabularyContent() {
                 </div>
               </div>
             )}
-          </div>
+          </button>
 
           {/* Flashcard Next/Prev Controls */}
           <div className="flex items-center justify-between pt-2">
@@ -214,6 +231,11 @@ function VocabularyContent() {
                   key={item.id}
                   item={item}
                   isSavedInitial={savedIds.includes(item.id)}
+                  onSavedChange={(wordId, saved) => {
+                    setSavedIds((current) => saved
+                      ? [...new Set([...current, wordId])]
+                      : current.filter((id) => id !== wordId));
+                  }}
                 />
               ))}
             </div>
