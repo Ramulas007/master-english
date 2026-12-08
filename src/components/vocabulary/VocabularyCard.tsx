@@ -3,9 +3,8 @@
 import * as React from 'react';
 import { Bookmark, BookmarkCheck } from 'lucide-react';
 import { VocabularyItem } from '@/lib/types';
-import { Badge } from '@/components/ui/badge';
-import { Card } from '@/components/ui/card';
 import { toggleSaveWord } from '@/lib/store';
+import { cn } from '@/lib/utils';
 
 interface VocabularyCardProps {
   item: VocabularyItem;
@@ -13,7 +12,11 @@ interface VocabularyCardProps {
   onSavedChange?: (wordId: string, isSaved: boolean) => void;
 }
 
-export function VocabularyCard({ item, isSavedInitial = false, onSavedChange }: VocabularyCardProps) {
+export function VocabularyCard({
+  item,
+  isSavedInitial = false,
+  onSavedChange,
+}: VocabularyCardProps) {
   const [isSaved, setIsSaved] = React.useState(isSavedInitial);
 
   const handleToggleSave = (e: React.MouseEvent) => {
@@ -23,82 +26,87 @@ export function VocabularyCard({ item, isSavedInitial = false, onSavedChange }: 
     onSavedChange?.(item.id, saved);
   };
 
+  const diffStyle =
+    item.difficulty === 'easy'
+      ? 'bg-[#BBF451] text-[#181818]'
+      : item.difficulty === 'medium'
+      ? 'bg-[#F5F5F5] text-[#181818]'
+      : 'bg-[#181818] text-white';
+
   return (
-    <Card className="rounded-2xl border border-border p-5 sm:p-6 shadow-xs bg-card interactive-lift">
-      {/* Header with Part of speech, IPA and Bookmark */}
-      <div className="flex items-center justify-between pb-3 mb-3 border-b border-border/70">
-        <div className="flex items-center gap-2">
-          <Badge variant="outline" className="text-[11px] font-mono capitalize">
+    <div className="rounded-[20px] bg-white p-6 flex flex-col justify-between gap-5">
+      {/* Header Row */}
+      <div className="flex items-center justify-between gap-3">
+        <div className="flex items-center gap-2 flex-wrap">
+          <span className="px-2.5 py-1 rounded-full bg-[#F5F5F5] text-[#181818] text-[11px] font-mono capitalize">
             {item.partOfSpeech}
-          </Badge>
-          <span className="text-xs font-mono text-muted-foreground">{item.ipa}</span>
+          </span>
+          <span className="text-[12px] font-mono text-[#8E8E8E]">{item.ipa}</span>
         </div>
 
         <div className="flex items-center gap-2">
-          <Badge
-            variant={
-              item.difficulty === 'easy'
-                ? 'success'
-                : item.difficulty === 'medium'
-                ? 'warning'
-                : 'destructive'
-            }
-            className="text-[10px] capitalize"
-          >
+          <span className={cn('px-2.5 py-1 rounded-full text-[11px] font-semibold capitalize', diffStyle)}>
             {item.difficulty}
-          </Badge>
+          </span>
 
           <button
             type="button"
             onClick={handleToggleSave}
-            className="h-10 w-10 flex items-center justify-center rounded-lg text-muted-foreground hover:text-foreground hover:bg-secondary transition-colors cursor-pointer"
+            className={cn(
+              'h-9 w-9 rounded-[11px] flex items-center justify-center transition-colors cursor-pointer',
+              isSaved
+                ? 'bg-[#181818] text-[#BBF451]'
+                : 'bg-[#F5F5F5] text-[#8E8E8E] hover:text-[#181818]'
+            )}
             aria-label={isSaved ? `Remove ${item.word} from saved words` : `Save ${item.word}`}
             title={isSaved ? 'Remove from Saved Words' : 'Save Word'}
           >
-            {isSaved ? (
-              <BookmarkCheck className="h-4 w-4 text-primary fill-primary" />
-            ) : (
-              <Bookmark className="h-4 w-4" />
-            )}
+            {isSaved ? <BookmarkCheck className="h-4 w-4" /> : <Bookmark className="h-4 w-4" />}
           </button>
         </div>
       </div>
 
-      {/* Main Word */}
-      <div className="mb-4">
-        <h3 className="text-xl sm:text-2xl font-black tracking-tight text-foreground">
+      {/* Word & Meanings */}
+      <div className="space-y-1.5">
+        <h3 className="text-[24px] font-semibold tracking-[-0.025em] text-[#181818] leading-tight">
           {item.word}
         </h3>
-        <p className="text-sm font-semibold text-primary mt-1 font-serif">
+        <p className="text-[15px] font-semibold text-[#007AFF]">
           বাংলা: {item.meaningBn}
         </p>
-        <p className="text-xs sm:text-sm text-muted-foreground mt-0.5">
+        <p className="text-[14px] text-[#8E8E8E] leading-relaxed">
           {item.meaningEn}
         </p>
       </div>
 
-      {/* Synonyms & Antonyms Grid (Section 18) */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 p-3 rounded-xl bg-secondary/50 border border-border/60 text-xs mb-4">
-        <div>
-          <span className="font-bold text-emerald-700 dark:text-emerald-400 block mb-1">
-            Synonyms:
+      {/* Synonyms & Antonyms */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 rounded-[14px] bg-[#F5F5F5] p-4">
+        <div className="space-y-1.5">
+          <span className="font-mono text-[10px] uppercase tracking-wider text-[#8E8E8E] block">
+            Synonyms
           </span>
-          <div className="flex flex-wrap gap-1">
+          <div className="flex flex-wrap gap-1.5">
             {item.synonyms.map((syn) => (
-              <span key={syn} className="px-2 py-0.5 rounded-md bg-card border border-border/70 text-foreground font-medium">
+              <span
+                key={syn}
+                className="px-2.5 py-1 rounded-[8px] bg-white text-[12px] font-medium text-[#181818]"
+              >
                 {syn}
               </span>
             ))}
           </div>
         </div>
 
-        <div>
-          <span className="font-bold text-rose-700 dark:text-rose-400 block mb-1">
-            Antonyms:
+        <div className="space-y-1.5">
+          <span className="font-mono text-[10px] uppercase tracking-wider text-[#8E8E8E] block">
+            Antonyms
           </span>
-          <div className="flex flex-wrap gap-1">
+          <div className="flex flex-wrap gap-1.5">
             {item.antonyms.map((ant) => (
-              <span key={ant} className="px-2 py-0.5 rounded-md bg-card border border-border/70 text-foreground font-medium">
+              <span
+                key={ant}
+                className="px-2.5 py-1 rounded-[8px] bg-white text-[12px] font-medium text-[#8E8E8E]"
+              >
                 {ant}
               </span>
             ))}
@@ -107,14 +115,16 @@ export function VocabularyCard({ item, isSavedInitial = false, onSavedChange }: 
       </div>
 
       {/* Example Sentence */}
-      <div className="text-xs sm:text-sm text-foreground/90 space-y-1 bg-accent/20 p-3 rounded-xl border border-border/50">
-        <p className="italic font-medium">&ldquo;{item.exampleSentence}&rdquo;</p>
+      <div className="rounded-[14px] bg-[#F5F5F5] p-4 space-y-1">
+        <p className="text-[14px] font-medium text-[#181818] leading-relaxed">
+          &ldquo;{item.exampleSentence}&rdquo;
+        </p>
         {item.exampleSentenceBn && (
-          <p className="text-xs text-muted-foreground font-serif">
+          <p className="text-[13px] text-[#8E8E8E]">
             {item.exampleSentenceBn}
           </p>
         )}
       </div>
-    </Card>
+    </div>
   );
 }

@@ -2,28 +2,22 @@
 
 import * as React from 'react';
 import Link from 'next/link';
-import {
-  RotateCcw,
-  CheckCircle,
-} from 'lucide-react';
+import { RotateCcw, CheckCircle, ArrowRight } from 'lucide-react';
 import { getMistakeQuestions, getCalibratedMistakes, isDemoStudent } from '@/lib/store';
 import { Question, MistakeRecord } from '@/lib/types';
-import { Button } from '@/components/ui/button';
-import { Card } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
-import { Progress } from '@/components/ui/progress';
 import { InteractiveQuestionCard } from '@/components/quiz/InteractiveQuestionCard';
 import { useHasHydrated } from '@/lib/use-hydrated';
 
 export default function MistakesPracticePage() {
   const isHydrated = useHasHydrated();
   const [mistakesData, setMistakesData] = React.useState<Question[]>(getMistakeQuestions);
-  const [calibratedMistakes, setCalibratedMistakes] = React.useState<Record<string, MistakeRecord>>(getCalibratedMistakes);
+  const [calibratedMistakes, setCalibratedMistakes] = React.useState<Record<string, MistakeRecord>>(
+    getCalibratedMistakes
+  );
   const [isPracticing, setIsPracticing] = React.useState(false);
   const [currentIndex, setCurrentIndex] = React.useState(0);
   const demoAccount = isDemoStudent();
 
-  // Group mistakes by topic
   const groupedMistakes = React.useMemo(() => {
     const groups: Record<string, Question[]> = {};
     mistakesData.forEach((q) => {
@@ -35,7 +29,11 @@ export default function MistakesPracticePage() {
   }, [mistakesData]);
 
   if (!isHydrated) {
-    return <div className="mx-auto max-w-3xl px-4 py-10 text-center text-sm text-muted-foreground">Loading your recovery list...</div>;
+    return (
+      <div className="max-w-[1160px] mx-auto px-6 py-12 text-center text-[14px] text-[#8E8E8E]">
+        Loading your recovery list...
+      </div>
+    );
   }
 
   const handleStartAll = () => {
@@ -59,33 +57,37 @@ export default function MistakesPracticePage() {
     const progress = Math.round(((currentIndex + 1) / mistakesData.length) * 100);
 
     return (
-      <div className="max-w-2xl mx-auto px-4 py-6 sm:py-8 space-y-6">
-        <div className="flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <span className="p-1.5 rounded-lg bg-rose-500/10 text-rose-600">
+      <div className="w-full px-4 sm:px-6 py-5 sm:py-6 space-y-5">
+        <div className="rounded-[20px] bg-white p-5 flex items-center justify-between gap-4">
+          <div className="flex items-center gap-3">
+            <span className="h-10 w-10 rounded-[12px] bg-[#181818] text-[#BBF451] flex items-center justify-center">
               <RotateCcw className="h-4 w-4" />
             </span>
             <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-rose-600">
+              <span className="font-mono text-[11px] uppercase tracking-wider text-[#8E8E8E]">
                 4-Stage Error Recovery
               </span>
-              <h2 className="text-sm font-bold text-foreground">
+              <h2 className="text-[17px] font-semibold text-[#181818]">
                 Question {currentIndex + 1} of {mistakesData.length}
               </h2>
             </div>
           </div>
 
-          <Button
-            variant="ghost"
-            size="sm"
+          <button
+            type="button"
             onClick={() => setIsPracticing(false)}
-            className="text-xs text-muted-foreground hover:text-foreground cursor-pointer"
+            className="px-4 py-2 rounded-[12px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[13px] font-semibold text-[#181818] cursor-pointer"
           >
             End Review
-          </Button>
+          </button>
         </div>
 
-        <Progress value={progress} indicatorColor="bg-rose-500" />
+        <div className="h-2 w-full rounded-full bg-white overflow-hidden">
+          <div
+            className="h-full rounded-full bg-[#181818] transition-all duration-300"
+            style={{ width: `${progress}%` }}
+          />
+        </div>
 
         <InteractiveQuestionCard
           key={currentQ.id}
@@ -100,201 +102,203 @@ export default function MistakesPracticePage() {
   }
 
   return (
-    <div className="max-w-3xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
-      {/* Header with 4-Stage Recovery Philosophy */}
-      <div>
-        <div className="flex items-center gap-2.5 text-rose-600 dark:text-rose-400 mb-1">
-          <RotateCcw className="h-6 w-6" />
-          <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-foreground">
-            Adaptive Mistake Recovery Engine
+    <div className="w-full px-4 sm:px-6 py-5 sm:py-6 space-y-5">
+      {/* Header */}
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div className="space-y-1">
+          <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-tight">
+            <span className="text-[#181818]">Mistake </span>
+            <span className="text-[#8E8E8E]">Recovery Engine</span>
           </h1>
-        </div>
-        <p className="text-sm text-muted-foreground">
-          Master English does not simply let you retry questions until you guess right. Every mistake triggers a 4-stage pedagogical verification lifecycle.
-        </p>
-        {demoAccount && (
-          <p className="mt-3 rounded-lg border border-amber-500/20 bg-amber-500/10 p-3 text-xs font-medium text-amber-800 dark:text-amber-300">
-            Demo account: the starting recovery list contains sample mistakes.
+          <p className="text-[14px] text-[#8E8E8E]">
+            Every missed question enters a 4-stage pedagogical verification lifecycle until genuine mastery.
           </p>
+        </div>
+
+        {mistakesData.length > 0 && (
+          <button
+            type="button"
+            onClick={handleStartAll}
+            className="inline-flex items-center gap-2 h-[44px] px-5 rounded-[14px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-[14px] font-semibold transition-colors cursor-pointer w-fit"
+          >
+            <RotateCcw className="h-4 w-4" />
+            <span>Practice All ({mistakesData.length})</span>
+          </button>
         )}
       </div>
 
-      {/* 4-Stage Lifecycle Visualizer Strip */}
-      <Card className="p-4 sm:p-5 bg-card border-border">
-        <span className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground block mb-3">
-          The 4-Stage Recovery Protocol
-        </span>
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-center">
-          <div className="p-2.5 rounded-xl bg-rose-500/10 border border-rose-500/20 text-rose-700 dark:text-rose-400">
-            <span className="text-[10px] font-black uppercase tracking-wider block">Stage 1</span>
-            <p className="text-xs font-bold mt-0.5">Misconception</p>
-            <p className="text-[10px] text-muted-foreground mt-0.5">Trap Identified</p>
-          </div>
-          <div className="p-2.5 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-700 dark:text-amber-400">
-            <span className="text-[10px] font-black uppercase tracking-wider block">Stage 2</span>
-            <p className="text-xs font-bold mt-0.5">Pedagogy</p>
-            <p className="text-[10px] text-muted-foreground mt-0.5">3-Tier Rule Walk</p>
-          </div>
-          <div className="p-2.5 rounded-xl bg-blue-500/10 border border-blue-500/20 text-blue-700 dark:text-blue-400">
-            <span className="text-[10px] font-black uppercase tracking-wider block">Stage 3</span>
-            <p className="text-xs font-bold mt-0.5">Isomorphic</p>
-            <p className="text-[10px] text-muted-foreground mt-0.5">Variation Check</p>
-          </div>
-          <div className="p-2.5 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-700 dark:text-emerald-400">
-            <span className="text-[10px] font-black uppercase tracking-wider block">Stage 4</span>
-            <p className="text-xs font-bold mt-0.5">Spaced Gate</p>
-            <p className="text-[10px] text-muted-foreground mt-0.5">Retention Verified</p>
-          </div>
+      {demoAccount && (
+        <div className="rounded-[14px] bg-white px-4 py-3 text-[13px] text-[#8E8E8E] flex items-center gap-2">
+          <span className="px-2 py-0.5 rounded-full bg-[#BBF451] text-[#181818] text-[11px] font-semibold shrink-0">
+            Demo
+          </span>
+          <span>The starting recovery ledger contains sample mistakes.</span>
         </div>
-      </Card>
+      )}
+
+      {/* 4-Stage Recovery Protocol (Talkee 4-Color Strip) */}
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        <div className="rounded-[16px] bg-white p-5 space-y-1">
+          <span className="font-mono text-[11px] text-[#8E8E8E]">STAGE 01</span>
+          <p className="text-[17px] font-semibold text-[#181818]">Misconception</p>
+          <p className="text-[13px] text-[#8E8E8E]">Distractor trap identified</p>
+        </div>
+        <div className="rounded-[16px] bg-[#BBF451] p-5 space-y-1 text-[#181818]">
+          <span className="font-mono text-[11px] text-[#181818]/70">STAGE 02</span>
+          <p className="text-[17px] font-semibold">Pedagogy</p>
+          <p className="text-[13px] text-[#181818]/80">3-tier bilingual rule walk</p>
+        </div>
+        <div className="rounded-[16px] bg-[#007AFF] p-5 space-y-1 text-white">
+          <span className="font-mono text-[11px] text-white/75">STAGE 03</span>
+          <p className="text-[17px] font-semibold">Isomorphic</p>
+          <p className="text-[13px] text-white/85">Fresh variation re-test</p>
+        </div>
+        <div className="rounded-[16px] bg-[#181818] p-5 space-y-1 text-white">
+          <span className="font-mono text-[11px] text-[#BBF451]">STAGE 04</span>
+          <p className="text-[17px] font-semibold">Spaced Gate</p>
+          <p className="text-[13px] text-white/75">Long-term retention verified</p>
+        </div>
+      </div>
 
       {mistakesData.length === 0 ? (
-        <Card className="p-8 text-center border-emerald-300 dark:border-emerald-800 bg-emerald-50/40 dark:bg-emerald-950/20">
-          <CheckCircle className="h-10 w-10 text-emerald-600 dark:text-emerald-400 mx-auto mb-2" />
-          <h3 className="text-lg font-bold text-foreground">
+        <div className="rounded-[24px] bg-white p-10 text-center space-y-3">
+          <div className="h-12 w-12 rounded-[14px] bg-[#BBF451] text-[#181818] flex items-center justify-center mx-auto">
+            <CheckCircle className="h-6 w-6" />
+          </div>
+          <h3 className="text-[20px] font-semibold text-[#181818]">
             {demoAccount ? 'Zero Unresolved Mistakes' : 'No missed questions yet'}
           </h3>
-          <p className="text-xs sm:text-sm text-muted-foreground mt-1 max-w-md mx-auto">
+          <p className="text-[14px] text-[#8E8E8E] max-w-md mx-auto">
             {demoAccount
               ? 'You have cleared the sample recovery items. New mistakes from practice will appear here.'
               : 'Questions you miss during practice will appear here so you can review them.'}
           </p>
-          <Button asChild className="mt-4 font-bold cursor-pointer" size="sm">
-            <Link href="/practice">Practice More Questions</Link>
-          </Button>
-        </Card>
+          <div className="pt-2">
+            <Link
+              href="/practice"
+              className="inline-flex items-center gap-2 h-[44px] px-6 rounded-[14px] bg-[#181818] text-white text-[14px] font-semibold"
+            >
+              <span>Practice More Questions</span>
+              <ArrowRight className="h-4 w-4 text-[#BBF451]" />
+            </Link>
+          </div>
+        </div>
       ) : (
-        <Card className="p-5 sm:p-7 space-y-6 bg-card border-border">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-border">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                Active Recovery Ledger
-              </p>
-              <h3 className="text-xl font-black text-foreground mt-0.5">
-                {mistakesData.length} items undergoing remediation
-              </h3>
+        <div className="grid grid-cols-1 xl:grid-cols-12 gap-4 items-start">
+          {/* Left: Recovery Pipeline */}
+          <div className="xl:col-span-8 rounded-[20px] bg-white p-6 space-y-4">
+            <div className="flex items-center justify-between">
+              <div>
+                <span className="font-mono text-[11px] uppercase tracking-wider text-[#8E8E8E]">
+                  Active Recovery Ledger
+                </span>
+                <h3 className="text-[18px] font-semibold text-[#181818]">
+                  {mistakesData.length} items undergoing remediation
+                </h3>
+              </div>
             </div>
 
-            <Button
-              onClick={handleStartAll}
-              size="lg"
-              className="font-bold gap-2 bg-rose-600 hover:bg-rose-700 cursor-pointer shadow-xs"
-            >
-              <RotateCcw className="h-4 w-4" />
-              <span>Practice All Mistakes</span>
-            </Button>
-          </div>
+            <div className="space-y-3">
+              {mistakesData.map((q) => {
+                const meta = calibratedMistakes[q.id];
+                const errorType = meta?.errorType || 'conceptual';
+                const stage = meta?.stage || 'stage1_triggered';
 
-          {/* Individual Mistakes with Taxonomy and Stages */}
-          <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-              Questions in Recovery Pipeline
-            </h4>
-
-            {mistakesData.map((q) => {
-              const meta = calibratedMistakes[q.id];
-              const errorType = meta?.errorType || 'conceptual';
-              const stage = meta?.stage || 'stage1_triggered';
-
-              return (
-                <div
-                  key={q.id}
-                  className="p-4 rounded-xl border border-border bg-secondary/20 hover:border-border/80 transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-3"
-                >
-                  <div className="space-y-1.5 flex-1">
-                    <div className="flex items-center gap-2 flex-wrap">
-                      <Badge
-                        variant={
-                          errorType === 'conceptual'
-                            ? 'destructive'
-                            : errorType === 'vocabulary'
-                            ? 'warning'
-                            : 'secondary'
-                        }
-                        className="text-[10px] font-bold uppercase"
-                      >
-                        {errorType === 'conceptual' ? '⚡ Misconception' : errorType}
-                      </Badge>
-
-                      <Badge variant="outline" className="text-[10px] font-mono capitalize">
-                        {stage.replace('_', ' ')}
-                      </Badge>
-
-                      {meta && meta.count > 1 && (
-                        <span className="text-[10px] font-bold text-rose-600 bg-rose-50 dark:bg-rose-950/40 px-1.5 py-0.5 rounded">
-                          Failed {meta.count}x
+                return (
+                  <div
+                    key={q.id}
+                    className="rounded-[16px] bg-[#F5F5F5] p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+                  >
+                    <div className="space-y-1.5 flex-1 min-w-0">
+                      <div className="flex items-center gap-2 flex-wrap">
+                        <span
+                          className={`px-2.5 py-0.5 rounded-full text-[11px] font-semibold uppercase ${
+                            errorType === 'conceptual'
+                              ? 'bg-rose-100 text-rose-700'
+                              : errorType === 'vocabulary'
+                              ? 'bg-[#BBF451] text-[#181818]'
+                              : 'bg-white text-[#181818]'
+                          }`}
+                        >
+                          {errorType === 'conceptual' ? 'Misconception' : errorType}
                         </span>
-                      )}
+                        <span className="px-2.5 py-0.5 rounded-full bg-white text-[11px] font-mono text-[#8E8E8E] capitalize">
+                          {stage.replace('_', ' ')}
+                        </span>
+                        {meta && meta.count > 1 && (
+                          <span className="text-[11px] font-semibold text-rose-600">
+                            Failed {meta.count}×
+                          </span>
+                        )}
+                      </div>
+
+                      <p className="text-[15px] font-semibold text-[#181818] line-clamp-2">
+                        {q.stem}
+                      </p>
+                      <p className="text-[12px] text-[#8E8E8E]">
+                        Topic: <span className="capitalize text-[#181818] font-medium">{q.topicId.replace('-', ' ')}</span>
+                        {q.provenanceDetails && ` · ${q.provenanceDetails.exam}`}
+                      </p>
                     </div>
 
-                    <p className="text-sm font-semibold text-foreground line-clamp-1">
-                      {q.stem}
-                    </p>
-
-                    <p className="text-xs text-muted-foreground">
-                      Topic: <span className="capitalize font-medium">{q.topicId.replace('-', ' ')}</span>
-                      {q.provenanceDetails && ` • ${q.provenanceDetails.exam}`}
-                    </p>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setMistakesData([q]);
+                        setCurrentIndex(0);
+                        setIsPracticing(true);
+                      }}
+                      className="h-[40px] px-4 rounded-[12px] bg-[#181818] hover:bg-[#007AFF] text-white text-[13px] font-semibold transition-colors shrink-0 cursor-pointer self-start sm:self-center"
+                    >
+                      Remediate
+                    </button>
                   </div>
-
-                  <Button
-                    size="sm"
-                    variant="outline"
-                    onClick={() => {
-                      setMistakesData([q]);
-                      setCurrentIndex(0);
-                      setIsPracticing(true);
-                    }}
-                    className="font-bold text-xs shrink-0 cursor-pointer"
-                  >
-                    Remediate
-                  </Button>
-                </div>
-              );
-            })}
+                );
+              })}
+            </div>
           </div>
 
-          {/* Breakdown by Topic */}
-          <div className="space-y-3 pt-2 border-t border-border">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-              Remediation Volume by Topic
-            </h4>
+          {/* Right: Breakdown by Topic */}
+          <div className="xl:col-span-4 rounded-[20px] bg-white p-6 space-y-4">
+            <h3 className="text-[17px] font-semibold text-[#181818]">By Topic</h3>
 
-            {Object.entries(groupedMistakes).map(([topicId, questions]) => {
-              const percentage = Math.round((questions.length / mistakesData.length) * 100);
-
-              return (
-                <div
-                  key={topicId}
-                  className="p-3.5 rounded-xl border border-border bg-secondary/30 flex items-center justify-between"
-                >
-                  <div className="space-y-1.5 flex-1 pr-4">
-                    <div className="flex justify-between text-xs font-bold">
-                      <span className="capitalize text-foreground">{topicId.replace('-', ' ')}</span>
-                      <span className="text-rose-600">{questions.length} questions</span>
+            <div className="space-y-3">
+              {Object.entries(groupedMistakes).map(([topicId, questions]) => {
+                const percentage = Math.round((questions.length / mistakesData.length) * 100);
+                return (
+                  <div key={topicId} className="rounded-[14px] bg-[#F5F5F5] p-4 space-y-2.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[14px] font-semibold text-[#181818] capitalize">
+                        {topicId.replace('-', ' ')}
+                      </span>
+                      <span className="text-[12px] font-semibold text-rose-600">
+                        {questions.length} Qs
+                      </span>
                     </div>
-                    <Progress value={percentage} indicatorColor="bg-rose-500" />
+                    <div className="h-1.5 w-full rounded-full bg-[#E0E0E0] overflow-hidden">
+                      <div
+                        className="h-full rounded-full bg-rose-500"
+                        style={{ width: `${percentage}%` }}
+                      />
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setMistakesData(questions);
+                        setCurrentIndex(0);
+                        setIsPracticing(true);
+                      }}
+                      className="w-full h-[36px] rounded-[10px] bg-white hover:bg-[#181818] hover:text-white text-[#181818] text-[12px] font-semibold transition-colors cursor-pointer"
+                    >
+                      Practice Topic
+                    </button>
                   </div>
-
-                  <Button
-                    size="sm"
-                    variant="ghost"
-                    onClick={() => {
-                      setMistakesData(questions);
-                      setCurrentIndex(0);
-                      setIsPracticing(true);
-                    }}
-                    className="font-bold text-xs text-primary cursor-pointer"
-                  >
-                    Practice Topic
-                  </Button>
-                </div>
-              );
-            })}
+                );
+              })}
+            </div>
           </div>
-        </Card>
+        </div>
       )}
     </div>
   );
 }
-

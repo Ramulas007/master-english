@@ -1,378 +1,848 @@
 import * as React from 'react';
 import Link from 'next/link';
 import {
-  ArrowRight,
+  BookOpen,
+  Briefcase,
+  GraduationCap,
+  Landmark,
   ShieldCheck,
   BrainCircuit,
   RotateCcw,
   Target,
-  CheckCircle2,
+  Check,
   Zap,
   Layers,
   BarChart3,
+  Star,
+  Crown,
+  Sparkles,
+  ArrowRight,
+  Clock,
+  AlertTriangle,
 } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { Card } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
 import { EXAM_CATALOG } from '@/lib/exam-catalog';
+
+const EXAM_ICONS = [
+  GraduationCap,
+  BookOpen,
+  Landmark,
+  Briefcase,
+  Target,
+  ShieldCheck,
+  Layers,
+];
+
+const COMPARISON_ROWS = [
+  {
+    capability: 'Error Feedback',
+    traditional: 'Answer letter (A/B/C/D) or brief 1-line note',
+    academy: 'Full distractor diagnostic explaining why each trap is tempting',
+  },
+  {
+    capability: 'Mistake Treatment',
+    traditional: 'None; student must remember to re-read books',
+    academy: '5-state recovery quarantine with isomorphic re-testing',
+  },
+  {
+    capability: 'Curriculum Sequence',
+    traditional: 'Linear chapter lists without dependency checks',
+    academy: 'Dynamic prerequisite graph preventing unearned gaps',
+  },
+  {
+    capability: 'Negative Marking Prep',
+    traditional: 'Ignored or manually calculated with a pen',
+    academy: 'Strict automated deduction calibrated to actual exam policy',
+  },
+  {
+    capability: 'Vocabulary System',
+    traditional: 'Unfiltered alphabetical lists (A-Z) to memorize',
+    academy: 'High-yield contextual clusters with spaced retrieval flashcards',
+  },
+];
 
 export default function MarketingHomePage() {
   return (
-    <div className="flex flex-col">
-      {/* 1. HERO SECTION */}
-      <section className="relative overflow-hidden pt-16 pb-20 sm:pt-24 sm:pb-28 border-b border-border/60 bg-radial-[at_top_center] from-indigo-500/15 via-background to-background">
-        <div className="absolute -left-24 top-8 h-64 w-64 rounded-full bg-indigo-500/10 blur-3xl" aria-hidden="true" />
-        <div className="absolute -right-24 bottom-0 h-72 w-72 rounded-full bg-violet-500/10 blur-3xl" aria-hidden="true" />
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
-          <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-foreground leading-[1.1] relative">
-            Master English with <br className="hidden sm:inline" />
-            <span className="bg-gradient-to-r from-indigo-500 via-primary to-violet-500 bg-clip-text text-transparent">Adaptive Exam Precision</span>
+    <div className="flex flex-col bg-white text-[#181818]">
+      {/* 1. HERO SECTION (Exact Talkee Centered Layout + Ambient Lime Glow + Frosted App Preview) */}
+      <section className="relative overflow-hidden bg-white pt-16 sm:pt-20 pb-0 px-6">
+        <div className="max-w-[1000px] mx-auto text-center">
+          {/* Two-Tone Display H1 */}
+          <h1 className="text-[44px] sm:text-[64px] lg:text-[80px] font-normal leading-[1.02] tracking-[-0.03em]">
+            <span className="block text-[#181818]">Master English</span>
+            <span className="block text-[#8E8E8E]">with exam precision</span>
           </h1>
 
-          <p className="text-base sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Move beyond static PDF question banks. Master English Academy combines a prerequisite concept graph, 5-state mistake recovery, and realistic negative-marked mocks for Dhaka University, BCS, and Bank exams.
+          {/* Subtitle */}
+          <p className="mt-6 text-[18px] sm:text-[22px] leading-[1.4] tracking-[-0.01em] text-[#181818]/80 max-w-[660px] mx-auto font-normal">
+            Prerequisite concept graphs, 5-state mistake recovery, and negative-marked mocks for Dhaka University, BCS, and Bank exams.
           </p>
 
-          <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3.5">
-            <Button size="lg" asChild className="w-full sm:w-auto font-bold h-13 px-8 text-base shadow-lg bg-primary hover:bg-primary/90 gap-2">
-              <Link href="/signup">
-                <span>Start Learning Free</span>
-                <ArrowRight className="h-5 w-5" />
-              </Link>
-            </Button>
-
-            <Button size="lg" variant="outline" asChild className="w-full sm:w-auto font-bold h-13 px-6 text-base button-gradient-hover">
-              <Link href="/pricing">View Plans & Syllabus</Link>
-            </Button>
+          {/* 2-Button CTA Row */}
+          <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+            <Link
+              href="/signup"
+              className="inline-flex items-center justify-center h-[56px] px-8 rounded-[16px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-[16px] font-semibold tracking-[-0.01em] transition-colors w-full sm:w-auto"
+            >
+              Start Learning Free
+            </Link>
+            <Link
+              href="/pricing"
+              className="inline-flex items-center justify-center h-[56px] px-8 rounded-[16px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[#181818] text-[16px] font-semibold tracking-[-0.01em] transition-colors w-full sm:w-auto"
+            >
+              View Plans &amp; Syllabus
+            </Link>
           </div>
 
-          {/* Value Badges */}
-          <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-8 pt-8 text-xs sm:text-sm font-semibold text-muted-foreground border-t border-border/60 max-w-3xl mx-auto">
-            <div className="flex items-center gap-2">
-              <ShieldCheck className="h-4 w-4 text-primary" />
-              <span>Exact Negative Marking</span>
+          {/* Talkee Social Proof Stars + Overlapping Lime-Ringed Exam Badges */}
+          <div className="mt-10 flex flex-col items-center gap-3">
+            <div className="flex items-center gap-1" aria-label="5 out of 5">
+              {[...Array(5)].map((_, i) => (
+                <Star
+                  key={i}
+                  className="h-5 w-5 fill-[#BBF451] text-[#BBF451]"
+                />
+              ))}
             </div>
-            <div className="flex items-center gap-2">
-              <BrainCircuit className="h-4 w-4 text-primary" />
-              <span>Concept Prerequisite Graph</span>
+            <p className="text-[14px] text-[#8E8E8E] leading-[1.4] max-w-[280px]">
+              Calibrated for Bangladesh&apos;s toughest competitive exams — and counting
+            </p>
+            <div className="flex items-center justify-center pt-1">
+              {[
+                { name: 'University of Dhaka (DU)', src: '/logos/du.png' },
+                { name: 'BCS (Government of Bangladesh)', src: '/logos/bcs.png' },
+                { name: 'Bangladesh Bank', src: '/logos/bank.png' },
+                { name: 'University of Chittagong (CU)', src: '/logos/cu.png' },
+                { name: 'University of Rajshahi (RU)', src: '/logos/ru.png' },
+              ].map((inst, idx) => (
+                <div
+                  key={inst.name}
+                  title={inst.name}
+                  className={`h-13 w-13 rounded-full border-2 border-[#BBF451] bg-white p-1.5 shadow-xs flex items-center justify-center overflow-hidden ${
+                    idx > 0 ? '-ml-2.5' : ''
+                  }`}
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={inst.src}
+                    alt={inst.name}
+                    className="h-full w-full object-contain select-none"
+                  />
+                </div>
+              ))}
             </div>
-            <div className="flex items-center gap-2">
-              <RotateCcw className="h-4 w-4 text-primary" />
-              <span>5-State Mistake Recovery</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <Target className="h-4 w-4 text-primary" />
-              <span>Multi-dimensional Readiness</span>
+          </div>
+
+          {/* Ambient Lime Glow + Frosted-Bezel 2-Pane Platform Preview */}
+          <div className="relative mt-14">
+            {/* Ambient blurred lime glow */}
+            <div
+              className="pointer-events-none absolute -top-12 left-1/2 -translate-x-1/2 h-[320px] w-[85%] rounded-full bg-[#BBF451]/45 blur-[90px]"
+              aria-hidden="true"
+            />
+
+            <div className="relative rounded-t-[24px] border border-b-0 border-white bg-[#181818]/[0.07] p-3 pb-0 backdrop-blur-[10px]">
+              <div className="relative rounded-t-[16px] overflow-hidden bg-white shadow-sm">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/previews/dashboard.png"
+                  alt="Master English Adaptive Student Dashboard"
+                  className="w-full h-auto block select-none"
+                />
+                {/* Smooth bottom fade into white canvas */}
+                <div
+                  className="pointer-events-none absolute inset-x-0 bottom-0 h-28 sm:h-40 bg-gradient-to-t from-white via-white/80 to-transparent"
+                  aria-hidden="true"
+                />
+              </div>
+              <div
+                className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-white to-transparent"
+                aria-hidden="true"
+              />
             </div>
           </div>
         </div>
       </section>
 
-      {/* 2. TARGET EXAM HUBS */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-12">
-        <div className="text-center space-y-2">
-          <Badge variant="secondary" className="text-xs font-bold uppercase tracking-wider text-primary">
-            Curriculum Alignment
-          </Badge>
-          <h2 className="text-3xl sm:text-4xl font-black text-foreground">
-            Targeted for Competitive Bangladeshi Examinations
-          </h2>
-          <p className="text-sm sm:text-base text-muted-foreground max-w-xl mx-auto">
-            Each exam track features accurate question allocations, time constraints, and negative penalty formulas calibrated to recent actual exam patterns.
-          </p>
-        </div>
+      {/* 2. TARGET EXAM HUBS — EXACT TALKEE COURSES BENTO GRID */}
+      <section id="courses" className="bg-white pt-28 pb-20 px-6">
+        <div className="max-w-[1000px] mx-auto">
+          {/* Centered Header */}
+          <div className="text-center space-y-4">
+            <span className="inline-block px-3 py-1 rounded-full bg-[#BBF451] text-[#181818] text-[14px] font-normal">
+              Curriculum Alignment
+            </span>
+            <h2 className="text-[40px] sm:text-[52px] lg:text-[60px] font-semibold leading-[1.12] tracking-[-0.02em]">
+              <span className="block text-[#181818]">Choose the right</span>
+              <span className="block text-[#8E8E8E]">exam track for your goals</span>
+            </h2>
+            <p className="text-[18px] sm:text-[20px] text-[#8E8E8E] max-w-[600px] mx-auto leading-[1.4] tracking-[-0.01em]">
+              Each exam track features accurate question allocations, time constraints, and negative penalty formulas calibrated to recent actual exam patterns.
+            </p>
+          </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {EXAM_CATALOG.map((exam) => (
-            <Card key={exam.id} className="p-6 space-y-4 bg-card border-border flex flex-col justify-between interactive-lift hover:border-primary/50">
-              <div className="space-y-3">
-                <div className="flex items-center justify-between">
-                  <Badge variant={exam.category === 'admission' ? 'default' : 'secondary'} className="text-[10px] font-bold">
-                    {exam.category.toUpperCase()}
-                  </Badge>
-                  <span className="text-xs font-semibold text-muted-foreground">
-                    {exam.durationMinutes} mins
-                  </span>
+          {/* Compact 2x2 Talkee Bento Frame (4 Core Exam Tracks) */}
+          <div className="mt-12 rounded-[24px] bg-[#F5F5F5] p-2">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
+              {[
+                {
+                  id: 'du-kha',
+                  logo: '/logos/du.png',
+                  badge: 'ADMISSION',
+                  title: 'Dhaka University (KA & KHA)',
+                  desc: 'Grammar (Subject-Verb, Prepositions, Voice, Narration), Textual Vocabulary, and Reading Comprehension.',
+                  meta: '25 mins · 25 Qs · -0.25 penalty',
+                  cta: 'Prepare for DU',
+                },
+                {
+                  id: 'bcs-preli',
+                  logo: '/logos/bcs.png',
+                  badge: 'BCS',
+                  title: 'BCS Preliminary (47th / 48th)',
+                  desc: 'Parts of Speech, Idioms & Phrases, Clauses, Corrections, Synonyms, and English Literature Periods.',
+                  meta: '35 mins · 35 Qs · -0.5 penalty',
+                  cta: 'Prepare for BCS',
+                },
+                {
+                  id: 'bb-ad',
+                  logo: '/logos/bank.png',
+                  badge: 'BANK',
+                  title: 'Bangladesh Bank & Combined Bank',
+                  desc: 'Analogy, Sentence Completion, Double Blanks, High-Frequency GRE/SAT Vocabulary, and Inference.',
+                  meta: '20 mins · 25 Qs · -0.5 penalty',
+                  cta: 'Prepare for Bank',
+                },
+                {
+                  id: 'gst-cluster',
+                  logo: '/logos/ru.png',
+                  badge: 'GST · RU · CU',
+                  title: 'GST, Rajshahi & Chittagong Univ.',
+                  desc: 'Unified admission syllabus covering Contextual Vocabulary, Right Form of Verbs, Clauses & Correction.',
+                  meta: '25 mins · 25 Qs · -0.25 penalty',
+                  cta: 'Prepare for GST / RU / CU',
+                },
+              ].map((track) => (
+                <div
+                  key={track.id}
+                  className="rounded-[16px] bg-white p-6 flex flex-col justify-between gap-5 transition-colors hover:bg-[#FCFCFC]"
+                >
+                  <div className="space-y-3">
+                    <div className="flex items-center justify-between gap-3">
+                      <div className="flex items-center gap-3">
+                        <div className="h-10 w-10 rounded-[12px] bg-[#F5F5F5] p-1.5 flex items-center justify-center shrink-0">
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img src={track.logo} alt={track.title} className="h-full w-full object-contain" />
+                        </div>
+                        <h3 className="text-[20px] sm:text-[22px] font-semibold tracking-[-0.02em] text-[#181818] leading-snug">
+                          {track.title}
+                        </h3>
+                      </div>
+                      <span className="shrink-0 px-2.5 py-1 rounded-full bg-[#F5F5F5] text-[#181818] text-[11px] font-semibold">
+                        {track.badge}
+                      </span>
+                    </div>
+
+                    <p className="text-[15px] leading-[1.5] text-[#8E8E8E]">
+                      {track.desc}
+                    </p>
+
+                    <p className="font-mono text-[12px] text-[#8E8E8E]">
+                      {track.meta}
+                    </p>
+                  </div>
+
+                  <div>
+                    <Link
+                      href={`/signup?targetExam=${track.id}`}
+                      className="inline-flex items-center justify-center px-5 py-2.5 rounded-[14px] bg-[#F5F5F5] hover:bg-[#BBF451] text-[#181818] text-[14px] font-semibold transition-colors"
+                    >
+                      {track.cta}
+                    </Link>
+                  </div>
                 </div>
-                <h3 className="text-lg font-bold text-foreground leading-snug">
-                  {exam.name}
-                </h3>
-                <p className="text-xs text-muted-foreground leading-relaxed">
-                  {exam.syllabusDescription}
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 3. HOW IT WORKS — EXACT TALKEE 01-06 VERTICAL TIMELINE + 4 STAGGERED COLOR CARDS */}
+      <section id="how-it-works" className="bg-white py-20 px-6">
+        <div className="max-w-[1200px] mx-auto">
+          <div className="text-center space-y-4">
+            <span className="inline-block px-3 py-1 rounded-full bg-[#007AFF] text-white text-[14px] font-normal">
+              Simple process
+            </span>
+            <h2 className="text-[40px] sm:text-[52px] lg:text-[60px] font-semibold leading-[1.12] tracking-[-0.02em]">
+              <span className="text-[#181818]">How the engine </span>
+              <span className="text-[#8E8E8E]">works</span>
+            </h2>
+            <p className="text-[18px] sm:text-[20px] text-[#8E8E8E] max-w-[580px] mx-auto leading-[1.4] tracking-[-0.01em]">
+              Competitive English exams reward deep grammatical intuition and high-speed retrieval, not superficial memorization.
+            </p>
+          </div>
+
+          {/* Timeline Grid with 01-06 Vertical Guides */}
+          <div className="relative mt-16 pt-10 pb-6">
+            {/* Background 6-Column Monospace Guides */}
+            <div
+              className="pointer-events-none absolute inset-0 hidden md:grid grid-cols-6"
+              aria-hidden="true"
+            >
+              {['01', '02', '03', '04', '05', '06'].map((num) => (
+                <div
+                  key={num}
+                  className="border-l border-[#E0E0E0]/70 pl-3 pt-1 font-mono text-[13px] text-[#8E8E8E]"
+                >
+                  {num}
+                </div>
+              ))}
+            </div>
+
+            {/* 4 Staggered Horizontal Cards in Talkee's Exact 4 Colors */}
+            <div className="relative z-10 space-y-5">
+              {/* Step 1: Soft Gray */}
+              <div className="max-w-[560px] rounded-[16px] bg-[#F5F5F5] p-6 space-y-2.5">
+                <div className="flex items-center gap-2.5 text-[#181818]">
+                  <Layers className="h-5 w-5" />
+                  <h3 className="text-[22px] sm:text-[24px] font-semibold tracking-[-0.02em]">
+                    Map your prerequisite graph
+                  </h3>
+                </div>
+                <p className="text-[16px] leading-[1.5] text-[#181818]/80">
+                  Start with 40+ atomic grammar topics organized into strict dependency paths — zero fragmented, out-of-context rules.
                 </p>
+              </div>
 
-                <div className="pt-2 grid grid-cols-2 gap-2 text-[11px] font-semibold text-muted-foreground border-t border-border/60 pt-3">
-                  <div>
-                    <span className="text-foreground font-bold">{exam.totalQuestions}</span> Questions
-                  </div>
-                  <div>
-                    Penalty: <span className="text-rose-500 font-bold">-{exam.negativeMarking}</span>/err
-                  </div>
+              {/* Step 2: Vibrant Lime */}
+              <div className="max-w-[560px] md:ml-[16%] rounded-[16px] bg-[#BBF451] p-6 space-y-2.5">
+                <div className="flex items-center gap-2.5 text-[#181818]">
+                  <RotateCcw className="h-5 w-5" />
+                  <h3 className="text-[22px] sm:text-[24px] font-semibold tracking-[-0.02em]">
+                    Quarantine every mistake
+                  </h3>
+                </div>
+                <p className="text-[16px] leading-[1.5] text-[#181818]/85">
+                  Missed questions enter our 5-state Finite State Machine: Identified → Diagnostic → Isomorphic Re-test → Spaced Gate → Mastered.
+                </p>
+              </div>
+
+              {/* Step 3: Vibrant Blue */}
+              <div className="max-w-[560px] md:ml-[32%] rounded-[16px] bg-[#007AFF] text-white p-6 space-y-2.5">
+                <div className="flex items-center gap-2.5">
+                  <Zap className="h-5 w-5" />
+                  <h3 className="text-[22px] sm:text-[24px] font-semibold tracking-[-0.02em]">
+                    Decode bilingual syntax traps
+                  </h3>
+                </div>
+                <p className="text-[16px] leading-[1.5] text-white/90">
+                  Clear English rules paired with precise Bengali contextual clarifications targeting subjunctive mood, inversions, and idiom pairings.
+                </p>
+              </div>
+
+              {/* Step 4: Obsidian Dark */}
+              <div className="max-w-[560px] md:ml-auto rounded-[16px] bg-[#181818] text-white p-6 space-y-2.5">
+                <div className="flex items-center gap-2.5">
+                  <Sparkles className="h-5 w-5 text-[#BBF451]" />
+                  <h3 className="text-[22px] sm:text-[24px] font-semibold tracking-[-0.02em]">
+                    Calibrate exam readiness
+                  </h3>
+                </div>
+                <p className="text-[16px] leading-[1.5] text-white/80">
+                  Track Concept Mastery Depth, Memory Stability, Exam-Hall Pace, and Negative Marking Risk against real target cutoff percentiles.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 4. WHY MASTER ENGLISH STANDS OUT — EXACT TALKEE 2-COLUMN SPLIT FEATURE CARDS */}
+      <section id="features" className="bg-[#F5F5F5] py-24 px-6">
+        <div className="max-w-[1360px] mx-auto">
+          <div className="text-center space-y-4">
+            <span className="inline-block px-3 py-1 rounded-full bg-[#BBF451] text-[#181818] text-[14px] font-normal">
+              The Learning Engine
+            </span>
+            <h2 className="text-[40px] sm:text-[52px] lg:text-[60px] font-semibold leading-[1.12] tracking-[-0.02em]">
+              <span className="text-[#181818]">Why Master English </span>
+              <span className="text-[#8E8E8E]">stands out</span>
+            </h2>
+            <p className="text-[18px] sm:text-[20px] text-[#8E8E8E] max-w-[620px] mx-auto leading-[1.4] tracking-[-0.01em]">
+              Built on proven cognitive &amp; psychometric principles tailored specifically for Bangladeshi admission and job exams.
+            </p>
+          </div>
+
+          <div className="mt-16 space-y-8 lg:space-y-14 relative">
+            {/* Feature Row 1: Watermark 1 + Blue DAG Card */}
+            <div className="sticky top-[96px] z-10 grid grid-cols-1 lg:grid-cols-2 gap-4">
+              <div className="relative overflow-hidden rounded-[16px] bg-white p-10 sm:p-14 min-h-[380px] lg:min-h-[520px] flex flex-col items-center justify-center text-center">
+                <span
+                  className="pointer-events-none select-none absolute text-[260px] sm:text-[320px] font-semibold text-[#F5F5F5] leading-none"
+                  aria-hidden="true"
+                >
+                  1
+                </span>
+                <div className="relative z-10 max-w-[440px] space-y-3">
+                  <h3 className="text-[28px] sm:text-[32px] font-semibold tracking-[-0.02em] leading-[1.2] text-[#181818]">
+                    Prerequisite Concept Graph (DAG)
+                  </h3>
+                  <p className="text-[17px] leading-[1.5] text-[#8E8E8E]">
+                    Subject-Verb Agreement cannot be mastered without understanding Prepositional Phrases and Gerund subjects first. Our curriculum organizes 40+ atomic topics into strict dependency paths.
+                  </p>
                 </div>
               </div>
 
-              <div className="pt-3">
-                <Button size="sm" variant="outline" asChild className="w-full font-bold button-gradient-hover">
-                  <Link href={`/signup?targetExam=${exam.id}`}>
-                    Prepare for {exam.shortName}
-                  </Link>
-                </Button>
+              <div className="rounded-[16px] bg-[#007AFF] p-8 sm:p-12 min-h-[400px] lg:min-h-[520px] flex items-center justify-center overflow-hidden">
+                {/* Graphic 1: Visual Concept Prerequisite DAG Graph */}
+                <div className="w-full max-w-[440px] flex flex-col items-center">
+                  <div className="grid grid-cols-2 gap-3 w-full">
+                    <div className="rounded-[16px] bg-white p-4 space-y-2 shadow-lg">
+                      <div className="flex items-center justify-between">
+                        <span className="font-mono text-[10px] text-[#8E8E8E]">NODE 01</span>
+                        <span className="h-5 w-5 rounded-full bg-[#BBF451] text-[#181818] flex items-center justify-center">
+                          <Check className="h-3 w-3 stroke-[2.5]" />
+                        </span>
+                      </div>
+                      <p className="text-[14px] font-semibold text-[#181818] leading-snug">
+                        Prepositional Phrases
+                      </p>
+                      <div className="h-1.5 w-full rounded-full bg-[#F5F5F5] overflow-hidden">
+                        <div className="h-full w-[88%] rounded-full bg-[#BBF451]" />
+                      </div>
+                    </div>
+
+                    <div className="rounded-[16px] bg-white p-4 space-y-2 shadow-lg">
+                      <div className="flex items-center justify-between">
+                        <span className="font-mono text-[10px] text-[#8E8E8E]">NODE 02</span>
+                        <span className="h-5 w-5 rounded-full bg-[#BBF451] text-[#181818] flex items-center justify-center">
+                          <Check className="h-3 w-3 stroke-[2.5]" />
+                        </span>
+                      </div>
+                      <p className="text-[14px] font-semibold text-[#181818] leading-snug">
+                        Gerund &amp; Clauses
+                      </p>
+                      <div className="h-1.5 w-full rounded-full bg-[#F5F5F5] overflow-hidden">
+                        <div className="h-full w-[82%] rounded-full bg-[#BBF451]" />
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Clean SVG Dependency Connectors */}
+                  <svg className="w-full h-12 text-white/75" viewBox="0 0 360 48" fill="none" aria-hidden="true">
+                    <path d="M90 0 C90 26, 180 18, 180 44" stroke="currentColor" strokeWidth="2" strokeDasharray="4 4" />
+                    <path d="M270 0 C270 26, 180 18, 180 44" stroke="currentColor" strokeWidth="2" strokeDasharray="4 4" />
+                    <circle cx="180" cy="43" r="4" fill="#BBF451" />
+                  </svg>
+
+                  <div className="w-full rounded-[18px] bg-[#181818] text-white p-5 space-y-3 shadow-xl">
+                    <div className="flex items-center justify-between">
+                      <span className="px-2.5 py-0.5 rounded-full bg-[#BBF451] text-[#181818] text-[11px] font-semibold">
+                        Unlocked Target
+                      </span>
+                      <span className="font-mono text-[12px] text-[#BBF451]">78% Mastery</span>
+                    </div>
+                    <div className="flex items-center justify-between gap-2">
+                      <div>
+                        <p className="text-[17px] font-semibold text-white">Subject-Verb Agreement</p>
+                        <p className="text-[12px] text-[#8E8E8E]">সাবজেক্ট-ভার্ব একর্ড ও চুক্তি</p>
+                      </div>
+                      <span className="h-9 w-9 rounded-[11px] bg-white/10 text-[#BBF451] flex items-center justify-center shrink-0">
+                        <ArrowRight className="h-4 w-4" />
+                      </span>
+                    </div>
+                  </div>
+                </div>
               </div>
-            </Card>
-          ))}
+            </div>
+
+            {/* Feature Row 2: Watermark 2 + Lime Floating Recovery & Mock Graphic */}
+            <div className="sticky top-[96px] z-20 grid grid-cols-1 lg:grid-cols-2 gap-4">
+              <div className="relative overflow-hidden rounded-[16px] bg-white p-10 sm:p-14 min-h-[380px] lg:min-h-[520px] flex flex-col items-center justify-center text-center">
+                <span
+                  className="pointer-events-none select-none absolute text-[260px] sm:text-[320px] font-semibold text-[#F5F5F5] leading-none"
+                  aria-hidden="true"
+                >
+                  2
+                </span>
+                <div className="relative z-10 max-w-[440px] space-y-3">
+                  <h3 className="text-[28px] sm:text-[32px] font-semibold tracking-[-0.02em] leading-[1.2] text-[#181818]">
+                    5-State Mistake Recovery &amp; Mocks
+                  </h3>
+                  <p className="text-[17px] leading-[1.5] text-[#8E8E8E]">
+                    Reading an explanation is never enough. Every missed question in timed negative-marked mocks is quarantined and verified with fresh isomorphic questions.
+                  </p>
+                </div>
+              </div>
+
+              <div className="rounded-[16px] bg-[#BBF451] p-8 sm:p-12 min-h-[400px] lg:min-h-[520px] flex items-center justify-center overflow-hidden">
+                {/* Graphic 2: Layered Talkee-Style Floating Cards */}
+                <div className="w-full max-w-[420px] space-y-3">
+                  {/* Top Card: Timed Negative-Marked Mock Mini-Widget */}
+                  <div className="rounded-[18px] bg-white p-5 space-y-3 shadow-lg">
+                    <div className="flex items-center justify-between">
+                      <span className="px-2.5 py-1 rounded-full bg-[#F5F5F5] text-[#181818] text-[11px] font-semibold">
+                        DU KHA · -0.25 Penalty
+                      </span>
+                      <span className="px-2.5 py-1 rounded-[8px] bg-[#181818] text-[#BBF451] font-mono text-[11px] font-semibold">
+                        14:32
+                      </span>
+                    </div>
+                    <p className="text-[14px] font-semibold text-[#181818] leading-snug">
+                      Neither of the boys ____ present at the seminar yesterday.
+                    </p>
+                    <div className="grid grid-cols-2 gap-2 text-[12px]">
+                      <div className="px-3 py-2 rounded-[10px] bg-[#F5F5F5] text-[#8E8E8E]">A. were</div>
+                      <div className="px-3 py-2 rounded-[10px] bg-[#181818] text-white font-semibold flex items-center justify-between">
+                        <span>B. was</span>
+                        <Check className="h-3.5 w-3.5 text-[#BBF451]" />
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Bottom Card: 5-State Quarantine Pipeline */}
+                  <div className="rounded-[18px] bg-[#181818] text-white p-5 space-y-3 shadow-xl ml-4">
+                    <div className="flex items-center justify-between">
+                      <span className="text-[13px] font-semibold text-white">5-State Mistake FSM</span>
+                      <span className="font-mono text-[11px] text-[#BBF451]">STAGE 3 / 5</span>
+                    </div>
+                    <div className="grid grid-cols-5 gap-1.5">
+                      {[
+                        { label: 'Found', state: 'done' },
+                        { label: 'Rule', state: 'done' },
+                        { label: 'Re-test', state: 'active' },
+                        { label: 'Gate', state: 'idle' },
+                        { label: 'Master', state: 'idle' },
+                      ].map((s) => (
+                        <div
+                          key={s.label}
+                          className={`rounded-[10px] py-2 text-center text-[10px] font-semibold ${
+                            s.state === 'done'
+                              ? 'bg-[#BBF451] text-[#181818]'
+                              : s.state === 'active'
+                              ? 'bg-[#007AFF] text-white'
+                              : 'bg-white/10 text-white/45'
+                          }`}
+                        >
+                          {s.label}
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Feature Row 3: Watermark 3 + Dark Floating Bilingual Card Graphic */}
+            <div className="sticky top-[96px] z-30 grid grid-cols-1 lg:grid-cols-2 gap-4">
+              <div className="relative overflow-hidden rounded-[16px] bg-white p-10 sm:p-14 min-h-[380px] lg:min-h-[520px] flex flex-col items-center justify-center text-center">
+                <span
+                  className="pointer-events-none select-none absolute text-[260px] sm:text-[320px] font-semibold text-[#F5F5F5] leading-none"
+                  aria-hidden="true"
+                >
+                  3
+                </span>
+                <div className="relative z-10 max-w-[440px] space-y-3">
+                  <h3 className="text-[28px] sm:text-[32px] font-semibold tracking-[-0.02em] leading-[1.2] text-[#181818]">
+                    Bilingual Diagnostics &amp; Vocabulary Hub
+                  </h3>
+                  <p className="text-[17px] leading-[1.5] text-[#8E8E8E]">
+                    Rules and high-frequency words are distilled in clear English alongside precise বাংলা অর্থ, synonyms, antonyms, and contextual exam examples.
+                  </p>
+                </div>
+              </div>
+
+              <div className="rounded-[16px] bg-[#181818] p-8 sm:p-12 min-h-[400px] lg:min-h-[520px] flex items-center justify-center overflow-hidden">
+                {/* Graphic 3: Sleek Floating Bilingual Vocabulary & Grammar Graphic */}
+                <div className="w-full max-w-[390px] rounded-[24px] bg-white p-6 space-y-4 shadow-2xl -rotate-1 hover:rotate-0 transition-transform duration-300">
+                  <div className="flex items-center justify-between">
+                    <span className="px-3 py-1 rounded-full bg-[#F5F5F5] font-mono text-[11px] text-[#8E8E8E]">
+                      Adjective · /ɪˈfem.ər.əl/
+                    </span>
+                    <span className="px-2.5 py-0.5 rounded-full bg-[#181818] text-[#BBF451] text-[11px] font-semibold">
+                      High-Yield
+                    </span>
+                  </div>
+
+                  <div className="space-y-1">
+                    <p className="text-[26px] font-semibold tracking-[-0.025em] text-[#181818]">
+                      EPHEMERAL
+                    </p>
+                    <p className="text-[15px] font-semibold text-[#007AFF]">
+                      বাংলা: ক্ষণস্থায়ী, স্বল্পজীবী, অনিত্য
+                    </p>
+                  </div>
+
+                  <div className="rounded-[14px] bg-[#F5F5F5] p-3.5 space-y-2">
+                    <span className="font-mono text-[10px] uppercase text-[#8E8E8E] block">
+                      Synonyms &amp; Antonyms
+                    </span>
+                    <div className="flex flex-wrap gap-1.5 text-[12px]">
+                      <span className="px-2.5 py-1 rounded-[8px] bg-white font-medium text-[#181818]">Transient</span>
+                      <span className="px-2.5 py-1 rounded-[8px] bg-white font-medium text-[#181818]">Fleeting</span>
+                      <span className="px-2.5 py-1 rounded-[8px] bg-[#BBF451] font-semibold text-[#181818]">≠ Permanent</span>
+                    </div>
+                  </div>
+
+                  <div className="rounded-[14px] bg-[#181818] text-white p-3.5 text-[12px] leading-relaxed">
+                    <span className="text-[#BBF451] font-semibold">Exam Tip: </span>
+                    DU KHA ও BCS-এ &ldquo;lasting for a very short time&rdquo; এর one-word substitution হিসেবে বারবার আসে।
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Feature Row 4: Watermark 4 + Blue Radial & 5-Pillar Readiness Graphic */}
+            <div className="sticky top-[96px] z-40 grid grid-cols-1 lg:grid-cols-2 gap-4">
+              <div className="relative overflow-hidden rounded-[16px] bg-white p-10 sm:p-14 min-h-[380px] lg:min-h-[520px] flex flex-col items-center justify-center text-center">
+                <span
+                  className="pointer-events-none select-none absolute text-[260px] sm:text-[320px] font-semibold text-[#F5F5F5] leading-none"
+                  aria-hidden="true"
+                >
+                  4
+                </span>
+                <div className="relative z-10 max-w-[440px] space-y-3">
+                  <h3 className="text-[28px] sm:text-[32px] font-semibold tracking-[-0.02em] leading-[1.2] text-[#181818]">
+                    Multi-dimensional Exam Readiness
+                  </h3>
+                  <p className="text-[17px] leading-[1.5] text-[#8E8E8E]">
+                    Track your readiness across 5 independent factors: Knowledge Depth, Memory Retention, Timed Speed, Accuracy, and Negative Marking Risk Control.
+                  </p>
+                </div>
+              </div>
+
+              <div className="rounded-[16px] bg-[#007AFF] p-8 sm:p-12 min-h-[400px] lg:min-h-[520px] flex items-center justify-center overflow-hidden">
+                {/* Graphic 4: Talkee-Style Floating Readiness Widgets + SVG Radial Ring + 5-Pillar Bars */}
+                <div className="w-full max-w-[420px] space-y-3">
+                  {/* Top Widget: Radial Readiness Gauge */}
+                  <div className="rounded-[18px] bg-white p-5 flex items-center justify-between gap-4 shadow-lg">
+                    <div className="space-y-1">
+                      <span className="inline-block px-2.5 py-0.5 rounded-full bg-[#BBF451] text-[#181818] text-[11px] font-semibold">
+                        DU KHA Unit
+                      </span>
+                      <p className="text-[17px] font-semibold text-[#181818]">Cutoff Readiness</p>
+                      <p className="text-[12px] text-[#8E8E8E]">5-factor psychometric index</p>
+                    </div>
+                    <div className="relative h-16 w-16 shrink-0 flex items-center justify-center">
+                      <svg className="h-16 w-16 -rotate-90" viewBox="0 0 64 64" aria-hidden="true">
+                        <circle cx="32" cy="32" r="26" fill="none" stroke="#F5F5F5" strokeWidth="6" />
+                        <circle
+                          cx="32"
+                          cy="32"
+                          r="26"
+                          fill="none"
+                          stroke="#181818"
+                          strokeWidth="6"
+                          strokeLinecap="round"
+                          strokeDasharray="163.36"
+                          strokeDashoffset="36"
+                        />
+                      </svg>
+                      <span className="absolute text-[15px] font-semibold text-[#181818]">78%</span>
+                    </div>
+                  </div>
+
+                  {/* Middle Widget: 5-Pillar Mini Bar Chart */}
+                  <div className="rounded-[18px] bg-white p-5 space-y-3 shadow-lg">
+                    <div className="flex items-center justify-between text-[12px]">
+                      <span className="font-semibold text-[#181818]">5-Pillar Vector</span>
+                      <span className="font-mono text-[#8E8E8E]">LIVE</span>
+                    </div>
+                    <div className="grid grid-cols-5 gap-2 items-end h-20 pt-2">
+                      {[
+                        { label: 'Know', h: '74%', color: 'bg-[#181818]' },
+                        { label: 'Mem', h: '68%', color: 'bg-[#181818]' },
+                        { label: 'Pace', h: '86%', color: 'bg-[#BBF451]' },
+                        { label: 'Acc', h: '78%', color: 'bg-[#007AFF]' },
+                        { label: 'Risk', h: '64%', color: 'bg-[#181818]' },
+                      ].map((bar) => (
+                        <div key={bar.label} className="flex flex-col items-center gap-1.5 h-full justify-end">
+                          <div className="w-full h-14 bg-[#F5F5F5] rounded-[8px] flex items-end overflow-hidden">
+                            <div className={`w-full rounded-[8px] ${bar.color}`} style={{ height: bar.h }} />
+                          </div>
+                          <span className="font-mono text-[10px] text-[#8E8E8E]">{bar.label}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Bottom Pill Widget */}
+                  <div className="grid grid-cols-2 gap-3">
+                    <div className="rounded-[14px] bg-[#181818] text-white px-4 py-3 flex items-center justify-between">
+                      <span className="text-[12px] text-[#8E8E8E]">Streak</span>
+                      <span className="text-[14px] font-semibold text-[#BBF451]">7 Days</span>
+                    </div>
+                    <div className="rounded-[14px] bg-[#BBF451] text-[#181818] px-4 py-3 flex items-center justify-between">
+                      <span className="text-[12px] text-[#181818]/75">XP</span>
+                      <span className="text-[14px] font-semibold">2,480 XP</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
-      {/* 3. FOUR-PILLAR LEARNING SCIENCE */}
-      <section className="py-20 bg-secondary/30 border-y border-border px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto space-y-16">
-          <div className="text-center space-y-3">
-            <Badge variant="secondary" className="text-xs font-bold uppercase tracking-wider text-primary">
-              The Learning Engine
-            </Badge>
-            <h2 className="text-3xl sm:text-4xl font-black text-foreground">
-              Built on Proven Cognitive & Psychometric Principles
+      {/* 5. DARK EDITORIAL COMPARISON BLOCK (Talkee Dark Rounded-3xl Showcase Style) */}
+      <section className="bg-[#F5F5F5] pb-20 px-6">
+        <div className="max-w-[1360px] mx-auto rounded-[24px] bg-[#181818] text-white p-8 sm:p-14 lg:p-16">
+          <div className="text-center space-y-4 max-w-[700px] mx-auto">
+            <span className="inline-block px-3 py-1 rounded-full bg-[#BBF451] text-[#181818] text-[14px] font-normal">
+              Clear Differentiation
+            </span>
+            <h2 className="text-[36px] sm:text-[48px] lg:text-[54px] font-semibold leading-[1.12] tracking-[-0.02em]">
+              <span className="text-white">Why students choose </span>
+              <span className="text-[#8E8E8E]">Master English</span>
             </h2>
-            <p className="text-sm sm:text-base text-muted-foreground max-w-2xl mx-auto">
-              Competitive English exams in Bangladesh reward deep grammatical intuition and high-speed retrieval, not superficial memorization.
+            <p className="text-[16px] sm:text-[18px] text-[#8E8E8E]">
+              A methodical comparison against traditional guidebooks and static PDF question banks.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <Card className="p-7 space-y-4 bg-card border-border interactive-lift">
-              <div className="h-12 w-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center font-bold">
-                <Layers className="h-6 w-6" />
-              </div>
-              <h3 className="text-xl font-bold text-foreground">
-                1. Prerequisite Concept Graph (DAG)
-              </h3>
-              <p className="text-sm text-muted-foreground leading-relaxed">
-                Subject-Verb Agreement cannot be mastered without understanding Prepositional Phrases and Gerund subjects first. Our curriculum organizes 40+ atomic topics into strict dependency paths, preventing premature exposure to advanced traps.
-              </p>
-              <div className="pt-2 flex items-center gap-2 text-xs font-semibold text-primary">
-                <CheckCircle2 className="h-4 w-4" />
-                <span>Zero fragmented, out-of-context grammar rules</span>
-              </div>
-            </Card>
-
-            <Card className="p-7 space-y-4 bg-card border-border interactive-lift">
-              <div className="h-12 w-12 rounded-xl bg-rose-500/10 text-rose-600 flex items-center justify-center font-bold">
-                <RotateCcw className="h-6 w-6" />
-              </div>
-              <h3 className="text-xl font-bold text-foreground">
-                2. 5-State Mistake Recovery FSM
-              </h3>
-              <p className="text-sm text-muted-foreground leading-relaxed">
-                When you miss a question, reading an explanation is not enough. Our engine quarantines every mistake through a formal Finite State Machine: Identified &rarr; Diagnostic Confirmed &rarr; Isomorphic Re-test &rarr; Spaced Gate &rarr; Mastered.
-              </p>
-              <div className="pt-2 flex items-center gap-2 text-xs font-semibold text-rose-600">
-                <CheckCircle2 className="h-4 w-4" />
-                <span>Verified by new isomorphic questions, not identical repeats</span>
-              </div>
-            </Card>
-
-            <Card className="p-7 space-y-4 bg-card border-border interactive-lift">
-              <div className="h-12 w-12 rounded-xl bg-amber-500/10 text-amber-600 flex items-center justify-center font-bold">
-                <Zap className="h-6 w-6" />
-              </div>
-              <h3 className="text-xl font-bold text-foreground">
-                3. Bilingual Diagnostics & Dual-Coding
-              </h3>
-              <p className="text-sm text-muted-foreground leading-relaxed">
-                Rules are distilled in clear English alongside precise Bengali contextual clarifications. Traps that catch Bengali speakers (such as subjunctive mood, conditional inversions, and idiom pairings) are systematically targeted.
-              </p>
-              <div className="pt-2 flex items-center gap-2 text-xs font-semibold text-amber-600">
-                <CheckCircle2 className="h-4 w-4" />
-                <span>Contextual Bengali explanations for subtle syntax contrasts</span>
-              </div>
-            </Card>
-
-            <Card className="p-7 space-y-4 bg-card border-border interactive-lift">
-              <div className="h-12 w-12 rounded-xl bg-emerald-500/10 text-emerald-600 flex items-center justify-center font-bold">
-                <BarChart3 className="h-6 w-6" />
-              </div>
-              <h3 className="text-xl font-bold text-foreground">
-                4. Multi-dimensional Exam Readiness
-              </h3>
-              <p className="text-sm text-muted-foreground leading-relaxed">
-                We calculate your probability of clearing your target exam cutoff based on 4 independent factors: Concept Mastery Depth, Memory Stability over time, Exam-Hall Pace, and Negative Marking Risk Calibration.
-              </p>
-              <div className="pt-2 flex items-center gap-2 text-xs font-semibold text-emerald-600">
-                <CheckCircle2 className="h-4 w-4" />
-                <span>Real-time benchmark against target cutoff percentiles</span>
-              </div>
-            </Card>
+          <div className="mt-12 overflow-x-auto rounded-[16px] border border-white/10">
+            <table className="w-full text-left text-[15px]">
+              <thead className="bg-white/5 text-[12px] font-mono uppercase tracking-wider text-[#8E8E8E] border-b border-white/10">
+                <tr>
+                  <th className="p-4 sm:p-5">Preparation Capability</th>
+                  <th className="p-4 sm:p-5">Standard Question Books</th>
+                  <th className="p-4 sm:p-5 text-[#BBF451]">Master English Academy</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-white/10">
+                {COMPARISON_ROWS.map((row) => (
+                  <tr key={row.capability} className="hover:bg-white/[0.03] transition-colors">
+                    <td className="p-4 sm:p-5 font-semibold text-white">
+                      {row.capability}
+                    </td>
+                    <td className="p-4 sm:p-5 text-[#8E8E8E]">
+                      {row.traditional}
+                    </td>
+                    <td className="p-4 sm:p-5 font-medium text-white bg-[#BBF451]/[0.07]">
+                      <span className="inline-flex items-start gap-2">
+                        <Check className="h-4 w-4 text-[#BBF451] shrink-0 mt-1" />
+                        <span>{row.academy}</span>
+                      </span>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
         </div>
       </section>
 
-      {/* 4. COMPARISON: TRADITIONAL VS MASTER ENGLISH */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto space-y-10">
-        <div className="text-center space-y-2">
-          <Badge variant="secondary" className="text-xs font-bold uppercase tracking-wider text-primary">
-            Clear Differentiation
-          </Badge>
-          <h2 className="text-3xl font-black text-foreground">
-            Why Students Choose Master English Academy
-          </h2>
-          <p className="text-sm text-muted-foreground">
-            A methodical comparison against traditional guidebooks and static question banks.
-          </p>
-        </div>
-
-        <div className="overflow-x-auto rounded-2xl border border-border bg-card">
-          <table className="w-full text-left text-sm">
-            <thead className="bg-muted/60 text-xs font-bold uppercase tracking-wider text-muted-foreground border-b border-border">
-              <tr>
-                <th className="p-4 sm:p-5">Preparation Capability</th>
-                <th className="p-4 sm:p-5 text-muted-foreground">Standard Question Books</th>
-                <th className="p-4 sm:p-5 text-primary font-black bg-primary/5">Master English Academy</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-border">
-              <tr>
-                <td className="p-4 sm:p-5 font-semibold text-foreground">Error Feedback</td>
-                <td className="p-4 sm:p-5 text-muted-foreground">Answer letter (A/B/C/D) or brief 1-line note</td>
-                <td className="p-4 sm:p-5 font-bold text-foreground bg-primary/5">Full distractor diagnostic explaining why each trap is tempting</td>
-              </tr>
-              <tr>
-                <td className="p-4 sm:p-5 font-semibold text-foreground">Mistake Treatment</td>
-                <td className="p-4 sm:p-5 text-muted-foreground">None; student must remember to re-read books</td>
-                <td className="p-4 sm:p-5 font-bold text-foreground bg-primary/5">5-state recovery quarantine with isomorphic re-testing</td>
-              </tr>
-              <tr>
-                <td className="p-4 sm:p-5 font-semibold text-foreground">Curriculum Sequence</td>
-                <td className="p-4 sm:p-5 text-muted-foreground">Linear chapter lists without dependency checks</td>
-                <td className="p-4 sm:p-5 font-bold text-foreground bg-primary/5">Dynamic prerequisite graph preventing unearned gaps</td>
-              </tr>
-              <tr>
-                <td className="p-4 sm:p-5 font-semibold text-foreground">Negative Marking Prep</td>
-                <td className="p-4 sm:p-5 text-muted-foreground">Ignored or manually calculated with a pen</td>
-                <td className="p-4 sm:p-5 font-bold text-foreground bg-primary/5">Strict automated deduction calibrated to actual exam policy</td>
-              </tr>
-              <tr>
-                <td className="p-4 sm:p-5 font-semibold text-foreground">Vocabulary System</td>
-                <td className="p-4 sm:p-5 text-muted-foreground">Unfiltered alphabetical lists (A-Z) to memorize</td>
-                <td className="p-4 sm:p-5 font-bold text-foreground bg-primary/5">High-yield contextual clusters with spaced retrieval flashcards</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      {/* 5. TRANSPARENT PRICING PREVIEW */}
-      <section className="py-20 bg-secondary/30 border-y border-border px-4 sm:px-6 lg:px-8">
-        <div className="max-w-4xl mx-auto text-center space-y-8">
-          <div className="space-y-2">
-            <Badge variant="secondary" className="text-xs font-bold uppercase tracking-wider text-primary">
+      {/* 6. TRANSPARENT PRICING PREVIEW — EXACT TALKEE 2-CARD WHITE + LIME PRICING */}
+      <section id="pricing" className="bg-[#F5F5F5] pb-28 px-6">
+        <div className="max-w-[1000px] mx-auto">
+          <div className="text-center space-y-4">
+            <span className="inline-block px-3 py-1 rounded-full bg-[#007AFF] text-white text-[14px] font-normal">
               Simple, Honest Access
-            </Badge>
-            <h2 className="text-3xl sm:text-4xl font-black text-foreground">
-              Transparent Learning Passes
+            </span>
+            <h2 className="text-[40px] sm:text-[52px] lg:text-[60px] font-semibold leading-[1.12] tracking-[-0.02em]">
+              <span className="text-[#181818]">Transparent </span>
+              <span className="text-[#8E8E8E]">learning passes</span>
             </h2>
-            <p className="text-sm text-muted-foreground max-w-lg mx-auto">
-              Start practicing free. Upgrade to Full Academy Access for complete question banks, unlimited mock exams, and personalized readiness analytics.
+            <p className="text-[18px] sm:text-[20px] text-[#8E8E8E] max-w-[560px] mx-auto leading-[1.4] tracking-[-0.01em]">
+              Start practicing free. Upgrade to Full Academy Access for complete question banks, unlimited mock exams, and readiness analytics.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 text-left">
-            <Card className="p-7 space-y-4 bg-card border-border">
-              <Badge variant="outline" className="text-xs font-bold">
-                Free Tier
-              </Badge>
-              <div className="text-3xl font-black text-foreground">
-                ৳0 <span className="text-xs font-normal text-muted-foreground">/ forever</span>
-              </div>
-              <p className="text-xs text-muted-foreground">
-                Essential diagnostic tools and fundamental grammar topics.
-              </p>
-              <ul className="space-y-2 text-xs text-muted-foreground">
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-primary shrink-0" />
-                  <span>Access to Foundational Concept Topics</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-primary shrink-0" />
-                  <span>10 Practice Questions per day</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-primary shrink-0" />
-                  <span>1 Full Mock Exam per track</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-primary shrink-0" />
-                  <span>Active Mistake Notebook (up to 15 items)</span>
-                </li>
-              </ul>
-              <div className="pt-4">
-                <Button variant="outline" asChild className="w-full font-bold">
-                  <Link href="/signup">Get Started Free</Link>
-                </Button>
-              </div>
-            </Card>
+          <div className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-4">
+            {/* Free Tier (Talkee Basic White Card + Blue CTA) */}
+            <div className="rounded-[16px] bg-white p-8 flex flex-col justify-between gap-8">
+              <div className="space-y-6">
+                <BookOpen className="h-7 w-7 text-[#181818] stroke-[1.75]" />
+                <div className="space-y-1.5">
+                  <h3 className="text-[36px] sm:text-[42px] font-semibold tracking-[-0.02em] leading-[1.1] text-[#181818]">
+                    Free Tier
+                  </h3>
+                  <p className="text-[16px] text-[#181818]/80">
+                    Essential diagnostic tools and fundamental grammar topics.
+                  </p>
+                </div>
 
-            <Card className="p-7 space-y-4 bg-card border-primary/40 shadow-sm relative overflow-hidden">
-              <div className="absolute top-3 right-3">
-                <Badge variant="default" className="text-[10px] font-bold bg-primary text-primary-foreground">
-                  Popular
-                </Badge>
-              </div>
-              <Badge variant="secondary" className="text-xs font-bold text-primary">
-                Academy Full Season Pass
-              </Badge>
-              <div className="text-3xl font-black text-foreground">
-                ৳1,490 <span className="text-xs font-normal text-muted-foreground">/ one-time season</span>
-              </div>
-              <p className="text-xs text-muted-foreground">
-                Complete unrestricted access until your target exam date.
-              </p>
-              <ul className="space-y-2 text-xs text-muted-foreground">
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-emerald-600 shrink-0" />
-                  <span className="font-medium text-foreground">All 40+ Concept Modules & Full Question Bank</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-emerald-600 shrink-0" />
-                  <span className="font-medium text-foreground">Unlimited Timed Mock Exams with Negative Marking</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-emerald-600 shrink-0" />
-                  <span className="font-medium text-foreground">Uncapped 5-State Mistake Recovery FSM</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-emerald-600 shrink-0" />
-                  <span className="font-medium text-foreground">Full Psychometric Readiness & Percentile Predictor</span>
-                </li>
-              </ul>
-              <div className="pt-4">
-                <Button asChild className="w-full font-bold bg-primary hover:bg-primary/90">
-                  <Link href="/pricing">View All Plans & Features</Link>
-                </Button>
-              </div>
-            </Card>
-          </div>
-        </div>
-      </section>
+                <div className="text-[28px] font-semibold tracking-[-0.02em] text-[#181818]">
+                  ৳0 <span className="text-[16px] font-normal text-[#8E8E8E]">/ forever</span>
+                </div>
 
-      {/* 6. FINAL ENROLLMENT CTA */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
-        <div className="rounded-3xl bg-primary text-primary-foreground p-8 sm:p-14 text-center space-y-6 shadow-xl relative overflow-hidden">
-          <div className="space-y-3">
-            <h2 className="text-3xl sm:text-5xl font-black tracking-tight leading-tight">
-              Begin Your Systematic Preparation
-            </h2>
-            <p className="text-primary-foreground/85 max-w-xl mx-auto text-sm sm:text-base leading-relaxed">
-              Create your student account, select your target admission or recruitment exam, and establish your diagnostic baseline in less than two minutes.
-            </p>
-          </div>
+                <div className="space-y-3 pt-2">
+                  <p className="text-[14px] font-medium text-[#181818]">Includes:</p>
+                  <ul className="space-y-2.5 text-[15px] text-[#181818]/85">
+                    <li className="flex items-center gap-2.5">
+                      <Check className="h-4 w-4 text-[#8E8E8E] shrink-0" />
+                      <span>Access to Foundational Concept Topics</span>
+                    </li>
+                    <li className="flex items-center gap-2.5">
+                      <Check className="h-4 w-4 text-[#8E8E8E] shrink-0" />
+                      <span>10 Practice Questions per day</span>
+                    </li>
+                    <li className="flex items-center gap-2.5">
+                      <Check className="h-4 w-4 text-[#8E8E8E] shrink-0" />
+                      <span>1 Full Mock Exam per track</span>
+                    </li>
+                    <li className="flex items-center gap-2.5">
+                      <Check className="h-4 w-4 text-[#8E8E8E] shrink-0" />
+                      <span>Active Mistake Notebook (up to 15 items)</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
 
-          <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Button size="lg" variant="secondary" asChild className="w-full sm:w-auto font-black text-foreground px-8 h-13 text-base shadow-sm">
-              <Link href="/signup">Create Free Account</Link>
-            </Button>
-            <Button size="lg" variant="outline" asChild className="w-full sm:w-auto font-bold border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 h-13 px-6 text-base">
-              <Link href="/about">Read Pedagogical Approach</Link>
-            </Button>
+              <Link
+                href="/signup"
+                className="inline-flex items-center justify-center h-[56px] w-full rounded-[16px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-[16px] font-semibold tracking-[-0.01em] transition-colors"
+              >
+                Get Started Free
+              </Link>
+            </div>
+
+            {/* Academy Full Season Pass (Talkee Pro Lime Card + Dark CTA) */}
+            <div className="rounded-[16px] bg-[#BBF451] p-8 flex flex-col justify-between gap-8">
+              <div className="space-y-6">
+                <Crown className="h-7 w-7 text-[#181818] stroke-[1.75]" />
+                <div className="space-y-1.5">
+                  <h3 className="text-[36px] sm:text-[42px] font-semibold tracking-[-0.02em] leading-[1.1] text-[#181818]">
+                    Full Season Pass
+                  </h3>
+                  <p className="text-[16px] text-[#181818]/85">
+                    Complete unrestricted access until your target exam date.
+                  </p>
+                </div>
+
+                <div className="text-[28px] font-semibold tracking-[-0.02em] text-[#181818]">
+                  ৳1,490 <span className="text-[16px] font-normal text-[#181818]/75">/ one-time season</span>
+                </div>
+
+                <div className="space-y-3 pt-2">
+                  <p className="text-[14px] font-medium text-[#181818]">Includes:</p>
+                  <ul className="space-y-2.5 text-[15px] text-[#181818]">
+                    <li className="flex items-center gap-2.5">
+                      <Check className="h-4 w-4 text-[#181818] shrink-0" />
+                      <span>All 40+ Concept Modules &amp; Full Question Bank</span>
+                    </li>
+                    <li className="flex items-center gap-2.5">
+                      <Check className="h-4 w-4 text-[#181818] shrink-0" />
+                      <span>Unlimited Timed Mock Exams with Negative Marking</span>
+                    </li>
+                    <li className="flex items-center gap-2.5">
+                      <Check className="h-4 w-4 text-[#181818] shrink-0" />
+                      <span>Uncapped 5-State Mistake Recovery FSM</span>
+                    </li>
+                    <li className="flex items-center gap-2.5">
+                      <Check className="h-4 w-4 text-[#181818] shrink-0" />
+                      <span>Full Psychometric Readiness &amp; Percentile Predictor</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <Link
+                href="/pricing"
+                className="inline-flex items-center justify-center h-[56px] w-full rounded-[16px] bg-[#181818] hover:bg-[#2A2A2A] text-white text-[16px] font-semibold tracking-[-0.01em] transition-colors"
+              >
+                View All Plans &amp; Features
+              </Link>
+            </div>
           </div>
         </div>
       </section>

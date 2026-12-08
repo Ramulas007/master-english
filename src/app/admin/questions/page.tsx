@@ -1,21 +1,18 @@
 'use client';
 
 import * as React from 'react';
-import { CheckCircle2, Save, ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
-import { Button } from '@/components/ui/button';
-import { Card } from '@/components/ui/card';
-import { Input } from '@/components/ui/input';
-import { Textarea } from '@/components/ui/textarea';
-import { Badge } from '@/components/ui/badge';
+import { Check, Save, ArrowLeft, Plus } from 'lucide-react';
 import { TOPICS } from '@/lib/mock-data';
 import { cn } from '@/lib/utils';
 
 export default function QuestionEditorPage() {
-
-  // Form states
-  const [stem, setStem] = React.useState('Neither of the players ___ selected for the national team.');
-  const [bengaliStem, setBengaliStem] = React.useState('খেলোয়াড়দের কাউকেই জাতীয় দলের জন্য নির্বাচন করা হয়নি।');
+  const [stem, setStem] = React.useState(
+    'Neither of the players ___ selected for the national team.'
+  );
+  const [bengaliStem, setBengaliStem] = React.useState(
+    'খেলোয়াড়দের কাউকেই জাতীয় দলের জন্য নির্বাচন করা হয়নি।'
+  );
   const [optionA, setOptionA] = React.useState('were');
   const [optionB, setOptionB] = React.useState('was');
   const [optionC, setOptionC] = React.useState('are');
@@ -57,69 +54,73 @@ export default function QuestionEditorPage() {
   };
 
   return (
-    <div className="max-w-4xl mx-auto space-y-6 pb-12">
-      {/* Top Header */}
-      <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <Button variant="ghost" size="sm" asChild className="gap-1 text-muted-foreground">
-            <Link href="/admin">
-              <ArrowLeft className="h-4 w-4" />
-              <span>Dashboard</span>
-            </Link>
-          </Button>
-          <span className="text-muted-foreground">•</span>
-          <h1 className="text-xl sm:text-2xl font-bold text-foreground">
-            Question Authoring CMS
+    <div className="w-full space-y-5">
+      {/* Header */}
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div className="space-y-1">
+          <Link
+            href="/admin"
+            className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-[#8E8E8E] hover:text-[#181818] transition-colors"
+          >
+            <ArrowLeft className="h-3.5 w-3.5" />
+            <span>Back to CMS Dashboard</span>
+          </Link>
+          <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-tight">
+            <span className="text-[#181818]">Question </span>
+            <span className="text-[#8E8E8E]">Authoring CMS</span>
           </h1>
         </div>
 
-        <Badge variant="outline" className="text-xs font-mono">
+        <span className="px-3 py-1 rounded-full bg-white text-[#181818] font-mono text-[11px] font-semibold w-fit">
           Internal Content Engine
-        </Badge>
+        </span>
       </div>
 
       {savedSuccess && (
-        <div className="p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-300 dark:border-emerald-800 text-emerald-900 dark:text-emerald-100 flex items-center gap-2 font-bold animate-in fade-in-50">
-          <CheckCircle2 className="h-5 w-5 text-emerald-600" />
-          <span>Question successfully validated, formatted, and staged for publishing!</span>
+        <div className="rounded-[14px] bg-[#BBF451] text-[#181818] px-5 py-3.5 flex items-center gap-2.5 text-[14px] font-semibold animate-in">
+          <span className="h-6 w-6 rounded-full bg-[#181818] text-[#BBF451] flex items-center justify-center shrink-0">
+            <Check className="h-3.5 w-3.5 stroke-[2.5]" />
+          </span>
+          <span>Question successfully validated, formatted, and staged for publishing.</span>
         </div>
       )}
 
-      {/* Main Question Editor Form (Section 25) */}
-      <form onSubmit={handlePublish} className="space-y-6">
-        <Card className="p-5 sm:p-7 space-y-5 bg-card border-border">
-          {/* Question Stem */}
-          <div className="space-y-2">
-            <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-              Question Stem (English) *
+      {/* 2-Column Bento Form */}
+      <form onSubmit={handlePublish} className="grid grid-cols-1 xl:grid-cols-12 gap-4 items-start">
+        {/* Left: Core Question & Options */}
+        <div className="xl:col-span-8 rounded-[20px] bg-white p-6 sm:p-7 space-y-5">
+          <div className="space-y-1.5">
+            <label className="block text-[13px] font-semibold text-[#181818]">
+              Question Stem (English)
             </label>
-            <Input
+            <input
               value={stem}
               onChange={(e) => setStem(e.target.value)}
               placeholder="e.g. Neither of the boys ___ present."
               required
-              className="font-medium text-base h-12"
+              className="w-full h-[48px] px-4 rounded-[12px] bg-[#F5F5F5] border border-transparent focus:border-[#007AFF] focus:bg-white text-[15px] font-medium text-[#181818] outline-none transition-colors"
             />
           </div>
 
-          {/* Bengali Translation */}
-          <div className="space-y-2">
-            <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
+          <div className="space-y-1.5">
+            <label className="block text-[13px] font-semibold text-[#181818]">
               বাংলা অনুবাদ (ঐচ্ছিক)
             </label>
-            <Input
+            <input
               value={bengaliStem}
               onChange={(e) => setBengaliStem(e.target.value)}
               placeholder="প্রশ্নটির বাংলা অনুবাদ"
-              className="font-serif"
+              className="w-full h-[46px] px-4 rounded-[12px] bg-[#F5F5F5] border border-transparent focus:border-[#007AFF] focus:bg-white text-[14px] text-[#181818] outline-none transition-colors"
             />
           </div>
 
-          {/* Options A, B, C, D */}
-          <div className="space-y-3 pt-2">
-            <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-              Multiple Choice Options (Select the correct radio button) *
-            </label>
+          <div className="space-y-2.5 pt-1">
+            <div className="flex items-center justify-between">
+              <label className="block text-[13px] font-semibold text-[#181818]">
+                Multiple Choice Options
+              </label>
+              <span className="text-[12px] text-[#8E8E8E]">Click letter to mark correct</span>
+            </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {[
@@ -127,86 +128,108 @@ export default function QuestionEditorPage() {
                 { label: 'B', value: optionB, setter: setOptionB },
                 { label: 'C', value: optionC, setter: setOptionC },
                 { label: 'D', value: optionD, setter: setOptionD },
-              ].map((opt) => (
-                <div
-                  key={opt.label}
-                  className={cn(
-                    'flex items-center gap-3 p-3 rounded-xl border transition-all',
-                    correctAnswer === opt.label
-                      ? 'border-emerald-500 bg-emerald-50/40 dark:bg-emerald-950/20'
-                      : 'border-border bg-secondary/30'
-                  )}
-                >
-                  <button
-                    type="button"
-                    onClick={() => setCorrectAnswer(opt.label as 'A' | 'B' | 'C' | 'D')}
+              ].map((opt) => {
+                const isCorrect = correctAnswer === opt.label;
+                return (
+                  <div
+                    key={opt.label}
                     className={cn(
-                      'h-7 w-7 rounded-full border flex items-center justify-center text-xs font-bold shrink-0 transition-colors cursor-pointer',
-                      correctAnswer === opt.label
-                        ? 'border-emerald-600 bg-emerald-600 text-white'
-                        : 'border-border text-muted-foreground bg-card'
+                      'flex items-center gap-2.5 p-2.5 rounded-[14px] transition-colors',
+                      isCorrect ? 'bg-[#BBF451]' : 'bg-[#F5F5F5]'
                     )}
                   >
-                    {opt.label}
-                  </button>
-                  <Input
-                    value={opt.value}
-                    onChange={(e) => opt.setter(e.target.value)}
-                    placeholder={`Option ${opt.label}`}
-                    required
-                    className="h-9 bg-card"
-                  />
-                </div>
+                    <button
+                      type="button"
+                      onClick={() => setCorrectAnswer(opt.label as 'A' | 'B' | 'C' | 'D')}
+                      className={cn(
+                        'h-9 w-9 rounded-[10px] flex items-center justify-center text-[13px] font-semibold shrink-0 transition-colors cursor-pointer',
+                        isCorrect
+                          ? 'bg-[#181818] text-[#BBF451]'
+                          : 'bg-white text-[#181818] hover:bg-[#181818] hover:text-white'
+                      )}
+                    >
+                      {opt.label}
+                    </button>
+                    <input
+                      value={opt.value}
+                      onChange={(e) => opt.setter(e.target.value)}
+                      placeholder={`Option ${opt.label}`}
+                      required
+                      className="w-full h-9 px-3 rounded-[10px] bg-white text-[14px] text-[#181818] outline-none"
+                    />
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="space-y-1.5 pt-1">
+            <label className="block text-[13px] font-semibold text-[#181818]">
+              Pedagogical Explanation &amp; Rule Reference
+            </label>
+            <textarea
+              value={explanation}
+              onChange={(e) => setExplanation(e.target.value)}
+              placeholder="Explain the underlying rule and why distractors are tempting."
+              rows={4}
+              required
+              className="w-full p-4 rounded-[12px] bg-[#F5F5F5] border border-transparent focus:border-[#007AFF] focus:bg-white text-[14px] text-[#181818] outline-none transition-colors resize-none"
+            />
+          </div>
+        </div>
+
+        {/* Right: Metadata, Tags & Publish */}
+        <div className="xl:col-span-4 rounded-[20px] bg-white p-6 space-y-5">
+          <div className="space-y-1.5">
+            <label className="block text-[13px] font-semibold text-[#181818]">
+              Topic Classification
+            </label>
+            <select
+              value={topicId}
+              onChange={(e) => setTopicId(e.target.value)}
+              className="w-full h-[46px] px-3.5 rounded-[12px] bg-[#F5F5F5] text-[14px] font-medium text-[#181818] outline-none"
+            >
+              {TOPICS.map((t) => (
+                <option key={t.id} value={t.id}>
+                  {t.title}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <div className="space-y-1.5">
+            <label className="block text-[13px] font-semibold text-[#181818]">
+              Difficulty Rating
+            </label>
+            <div className="grid grid-cols-3 gap-2">
+              {(['easy', 'medium', 'hard'] as const).map((level) => (
+                <button
+                  key={level}
+                  type="button"
+                  onClick={() => setDifficulty(level)}
+                  className={cn(
+                    'py-2.5 rounded-[10px] text-[13px] font-semibold capitalize transition-colors cursor-pointer',
+                    difficulty === level
+                      ? 'bg-[#181818] text-white'
+                      : 'bg-[#F5F5F5] text-[#181818] hover:bg-[#EAEAEA]'
+                  )}
+                >
+                  {level}
+                </button>
               ))}
             </div>
           </div>
 
-          {/* Metadata Grid: Topic, Difficulty, Exam Types */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-            <div className="space-y-2">
-              <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                Topic Classification
-              </label>
-              <select
-                value={topicId}
-                onChange={(e) => setTopicId(e.target.value)}
-                className="w-full h-11 rounded-xl border border-input bg-card px-3 text-sm font-medium text-foreground focus:outline-none focus:ring-2 focus:ring-ring"
-              >
-                {TOPICS.map((t) => (
-                  <option key={t.id} value={t.id}>
-                    {t.title}
-                  </option>
-                ))}
-              </select>
-            </div>
-
-            <div className="space-y-2">
-              <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                Difficulty Rating
-              </label>
-              <select
-                value={difficulty}
-                onChange={(e) => setDifficulty(e.target.value as 'easy' | 'medium' | 'hard')}
-                className="w-full h-11 rounded-xl border border-input bg-card px-3 text-sm font-medium text-foreground focus:outline-none focus:ring-2 focus:ring-ring capitalize"
-              >
-                <option value="easy">Easy</option>
-                <option value="medium">Medium</option>
-                <option value="hard">Hard</option>
-              </select>
-            </div>
-          </div>
-
-          {/* Applicable Exam Categories */}
-          <div className="space-y-2 pt-1">
-            <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-              Target Exam Categories (Multi-select)
+          <div className="space-y-2">
+            <label className="block text-[13px] font-semibold text-[#181818]">
+              Target Exam Categories
             </label>
             <div className="flex flex-wrap gap-2">
               {[
-                { id: 'admission', label: 'University Admission' },
-                { id: 'job', label: 'BCS Preliminary' },
-                { id: 'bank', label: 'Bank Recruitment' },
-                { id: 'govt', label: 'Govt. Service' },
+                { id: 'admission', label: 'Admission' },
+                { id: 'job', label: 'BCS Preli' },
+                { id: 'bank', label: 'Bank' },
+                { id: 'govt', label: 'Govt. Job' },
               ].map((exam) => {
                 const isSelected = examTypes.includes(exam.id);
                 return (
@@ -215,10 +238,10 @@ export default function QuestionEditorPage() {
                     type="button"
                     onClick={() => toggleExamType(exam.id)}
                     className={cn(
-                      'px-3.5 py-1.5 rounded-lg text-xs font-semibold border transition-colors cursor-pointer',
+                      'px-3 py-1.5 rounded-full text-[12px] font-semibold transition-colors cursor-pointer',
                       isSelected
-                        ? 'border-primary bg-primary text-primary-foreground'
-                        : 'border-border bg-card text-muted-foreground hover:bg-secondary'
+                        ? 'bg-[#BBF451] text-[#181818]'
+                        : 'bg-[#F5F5F5] text-[#8E8E8E] hover:text-[#181818]'
                     )}
                   >
                     {exam.label}
@@ -228,27 +251,12 @@ export default function QuestionEditorPage() {
             </div>
           </div>
 
-          {/* Explanation Textarea */}
-          <div className="space-y-2 pt-2">
-            <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-              Pedagogical Explanation & Rule Reference *
-            </label>
-            <Textarea
-              value={explanation}
-              onChange={(e) => setExplanation(e.target.value)}
-              placeholder="Why is this answer correct? Provide the underlying rule and context."
-              rows={3}
-              required
-            />
-          </div>
-
-          {/* Tag Manager */}
-          <div className="space-y-2 pt-1">
-            <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-              Tags (for Search & Recommendation)
+          <div className="space-y-2">
+            <label className="block text-[13px] font-semibold text-[#181818]">
+              Search Tags
             </label>
             <div className="flex gap-2">
-              <Input
+              <input
                 value={newTag}
                 onChange={(e) => setNewTag(e.target.value)}
                 onKeyDown={(e) => {
@@ -257,25 +265,30 @@ export default function QuestionEditorPage() {
                     handleAddTag();
                   }
                 }}
-                placeholder="Type tag and press Add"
-                className="h-9"
+                placeholder="Add tag..."
+                className="flex-1 h-[40px] px-3 rounded-[10px] bg-[#F5F5F5] text-[13px] text-[#181818] outline-none"
               />
-              <Button type="button" onClick={handleAddTag} size="sm" variant="secondary" className="h-9">
-                Add Tag
-              </Button>
+              <button
+                type="button"
+                onClick={handleAddTag}
+                className="h-[40px] w-[40px] rounded-[10px] bg-[#181818] text-[#BBF451] flex items-center justify-center shrink-0 cursor-pointer"
+                aria-label="Add tag"
+              >
+                <Plus className="h-4 w-4" />
+              </button>
             </div>
 
             <div className="flex flex-wrap gap-1.5 pt-1">
               {tags.map((tag) => (
                 <span
                   key={tag}
-                  className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md text-xs font-semibold bg-secondary text-secondary-foreground border border-border"
+                  className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#F5F5F5] text-[12px] font-medium text-[#181818]"
                 >
                   #{tag}
                   <button
                     type="button"
                     onClick={() => handleRemoveTag(tag)}
-                    className="text-muted-foreground hover:text-foreground cursor-pointer"
+                    className="text-[#8E8E8E] hover:text-rose-600 cursor-pointer"
                   >
                     ×
                   </button>
@@ -284,17 +297,23 @@ export default function QuestionEditorPage() {
             </div>
           </div>
 
-          {/* Submit Actions */}
-          <div className="flex items-center justify-end gap-3 pt-4 border-t border-border">
-            <Button type="button" variant="outline" className="font-bold">
-              Save Draft
-            </Button>
-            <Button type="submit" className="font-bold gap-1.5 bg-primary hover:bg-primary/90">
+          <div className="pt-4 border-t border-[#E0E0E0]/70 space-y-2.5">
+            <button
+              type="submit"
+              className="w-full h-[48px] rounded-[14px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-[14px] font-semibold inline-flex items-center justify-center gap-2 transition-colors cursor-pointer"
+            >
               <Save className="h-4 w-4" />
               <span>Publish Question</span>
-            </Button>
+            </button>
+            <button
+              type="button"
+              onClick={() => setSavedSuccess(true)}
+              className="w-full h-[42px] rounded-[12px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[#181818] text-[13px] font-semibold transition-colors cursor-pointer"
+            >
+              Save Draft
+            </button>
           </div>
-        </Card>
+        </div>
       </form>
     </div>
   );

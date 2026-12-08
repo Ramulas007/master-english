@@ -1,10 +1,11 @@
 'use client';
 
 import * as React from 'react';
-import { Clock, Flag, ChevronLeft, ChevronRight, AlertCircle } from 'lucide-react';
+import Link from 'next/link';
+import { Clock, Flag, ChevronLeft, ChevronRight, AlertCircle, ArrowLeft } from 'lucide-react';
 import { Exam, ExamAttempt } from '@/lib/types';
-import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription, DialogFooter } from '@/components/ui/dialog';
+import { BrandLogo } from '@/components/BrandLogo';
 import { cn } from '@/lib/utils';
 import { recordExamAttempt, recordQuestionMistake, addXP } from '@/lib/store';
 import { ExamResultSummary } from './ExamResultSummary';
@@ -105,7 +106,6 @@ export function ExamEngine({ exam }: ExamEngineProps) {
     );
   };
 
-  // Real-time timer
   React.useEffect(() => {
     if (isCompleted) return;
 
@@ -142,185 +142,192 @@ export function ExamEngine({ exam }: ExamEngineProps) {
   const isCurrentFlagged = flaggedIds.includes(currentQuestion.id);
 
   return (
-    <div className="min-h-screen bg-background flex flex-col">
-      {/* Sticky Exam Top Bar */}
-      <header className="sticky top-0 z-40 w-full border-b border-border bg-card/95 backdrop-blur-md px-4 py-3 shadow-xs">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
-          <div>
-            <h2 className="text-sm font-bold text-foreground line-clamp-1">{exam.title}</h2>
-            <p className="text-xs text-muted-foreground">
-              Question {currentIndex + 1} of {questions.length} • {answeredCount} Answered
-            </p>
+    <div className="min-h-screen bg-[#F5F5F5] text-[#181818] flex flex-col">
+      {/* Clean Sticky Exam Header */}
+      <header className="sticky top-0 z-40 w-full border-b border-[#E0E0E0]/70 bg-white/90 backdrop-blur-md px-4 sm:px-6 py-3.5">
+        <div className="w-full flex items-center justify-between gap-4">
+          <div className="flex items-center gap-4 min-w-0">
+            <Link
+              href="/exams"
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-[12px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[13px] font-semibold text-[#181818] transition-colors shrink-0"
+            >
+              <ArrowLeft className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">Exit</span>
+            </Link>
+            <div className="hidden md:block">
+              <BrandLogo variant="light" className="h-7" />
+            </div>
+            <div className="min-w-0">
+              <h2 className="text-[15px] font-semibold text-[#181818] truncate">
+                {exam.title}
+              </h2>
+              <p className="text-[12px] text-[#8E8E8E]">
+                Question {currentIndex + 1} of {questions.length} · {answeredCount} Answered · -{exam.negativeMarkPerWrong} penalty
+              </p>
+            </div>
           </div>
 
-          <div className="flex items-center gap-3">
-            {/* Real-time Timer (Section 15) */}
+          <div className="flex items-center gap-2.5 shrink-0">
             <div
               className={cn(
-                'flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs sm:text-sm font-bold font-mono',
+                'flex items-center gap-1.5 h-[40px] px-3.5 rounded-[12px] text-[13px] font-semibold font-mono',
                 secondsRemaining < 180
-                  ? 'border-rose-500 text-rose-600 bg-rose-50 dark:bg-rose-950/40 animate-pulse'
-                  : 'border-border bg-secondary text-foreground'
+                  ? 'bg-rose-100 text-rose-700 animate-pulse'
+                  : 'bg-[#181818] text-white'
               )}
             >
-              <Clock className="h-4 w-4" />
-              <span>{formatTimer(secondsRemaining)} remaining</span>
+              <Clock className={cn('h-4 w-4', secondsRemaining < 180 ? 'text-rose-600' : 'text-[#BBF451]')} />
+              <span>{formatTimer(secondsRemaining)}</span>
             </div>
 
-            <Button
-              variant="default"
-              size="sm"
+            <button
+              type="button"
               onClick={() => setSubmitDialogOpen(true)}
-              className="font-bold bg-primary hover:bg-primary/90"
+              className="h-[40px] px-5 rounded-[12px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-[13px] font-semibold transition-colors cursor-pointer"
             >
               Submit Exam
-            </Button>
+            </button>
           </div>
         </div>
       </header>
 
-      {/* Main Exam Area: Question View + Question Palette */}
-      <div className="max-w-6xl mx-auto w-full flex-1 p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+      {/* Full-Width 12-Column Exam Workspace */}
+      <div className="w-full flex-1 px-4 sm:px-6 py-6 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
         {/* Left: Active Question Card */}
-        <div className="lg:col-span-8 space-y-6">
-          <div className="rounded-2xl border border-border bg-card p-5 sm:p-7 shadow-xs">
-            <div className="flex items-center justify-between pb-4 mb-4 border-b border-border/70">
-              <span className="text-xs font-bold text-muted-foreground uppercase">
+        <div className="lg:col-span-8 space-y-4">
+          <div className="rounded-[20px] bg-white p-6 sm:p-8 space-y-6">
+            <div className="flex items-center justify-between pb-4 border-b border-[#E0E0E0]/70">
+              <span className="font-mono text-[12px] uppercase tracking-wider text-[#8E8E8E]">
                 Question {currentIndex + 1} / {questions.length}
               </span>
 
               <button
+                type="button"
                 onClick={() => toggleFlag(currentQuestion.id)}
                 className={cn(
-                  'flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold border transition-colors cursor-pointer',
+                  'inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-[10px] text-[12px] font-semibold transition-colors cursor-pointer',
                   isCurrentFlagged
-                    ? 'border-amber-500 bg-amber-500/10 text-amber-600'
-                    : 'border-border text-muted-foreground hover:bg-secondary'
+                    ? 'bg-[#BBF451] text-[#181818]'
+                    : 'bg-[#F5F5F5] text-[#8E8E8E] hover:text-[#181818]'
                 )}
               >
-                <Flag className={cn('h-3.5 w-3.5', isCurrentFlagged && 'fill-amber-500')} />
+                <Flag className="h-3.5 w-3.5" />
                 <span>{isCurrentFlagged ? 'Flagged' : 'Flag for Review'}</span>
               </button>
             </div>
 
-            {/* Question Stem */}
-            <h3 className="text-base sm:text-lg font-semibold text-foreground leading-relaxed mb-6">
+            <h3 className="text-[19px] sm:text-[22px] font-semibold text-[#181818] leading-relaxed tracking-[-0.01em]">
               {currentQuestion.stem}
             </h3>
 
-            {/* Multiple Choice Options */}
-            <div className="space-y-3">
+            <div className="space-y-2.5">
               {currentQuestion.options.map((option) => {
                 const isSelected = answers[currentQuestion.id] === option.id;
 
                 return (
-                  <div
+                  <button
+                    type="button"
                     key={option.id}
                     onClick={() => handleSelectOption(option.id)}
                     className={cn(
-                      'flex items-center gap-3.5 p-4 rounded-xl border transition-all cursor-pointer select-none',
+                      'w-full flex items-center gap-3.5 px-4 py-4 rounded-[14px] text-left transition-colors cursor-pointer select-none',
                       isSelected
-                        ? 'border-primary bg-primary/5 text-primary font-semibold ring-1 ring-primary'
-                        : 'border-border bg-card hover:bg-secondary/60 text-foreground'
+                        ? 'bg-[#181818] text-white font-semibold'
+                        : 'bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[#181818]'
                     )}
                   >
-                    <div
+                    <span
                       className={cn(
-                        'h-7 w-7 rounded-full border flex items-center justify-center text-xs font-bold shrink-0 transition-colors',
+                        'h-8 w-8 rounded-[10px] flex items-center justify-center text-[12px] font-semibold shrink-0',
                         isSelected
-                          ? 'border-primary bg-primary text-primary-foreground'
-                          : 'border-border text-muted-foreground'
+                          ? 'bg-[#BBF451] text-[#181818]'
+                          : 'bg-white text-[#181818]'
                       )}
                     >
                       {option.label}
-                    </div>
-                    <span className="text-sm sm:text-base leading-snug">{option.text}</span>
-                  </div>
+                    </span>
+                    <span className="text-[15px] leading-snug">{option.text}</span>
+                  </button>
                 );
               })}
             </div>
           </div>
 
-          {/* Navigation Buttons: Previous / Next */}
-          <div className="flex items-center justify-between pt-2">
-            <Button
-              variant="outline"
+          {/* Previous / Next Row */}
+          <div className="flex items-center justify-between gap-3">
+            <button
+              type="button"
               onClick={() => setCurrentIndex((prev) => Math.max(0, prev - 1))}
               disabled={currentIndex === 0}
-              className="gap-1.5 font-bold"
+              className="inline-flex items-center gap-2 h-[46px] px-5 rounded-[14px] bg-white hover:bg-[#EAEAEA] disabled:opacity-40 text-[#181818] text-[14px] font-semibold transition-colors cursor-pointer"
             >
               <ChevronLeft className="h-4 w-4" />
               <span>Previous</span>
-            </Button>
+            </button>
 
-            <Button
-              variant="default"
+            <button
+              type="button"
               onClick={() => setCurrentIndex((prev) => Math.min(questions.length - 1, prev + 1))}
               disabled={currentIndex === questions.length - 1}
-              className="gap-1.5 font-bold"
+              className="inline-flex items-center gap-2 h-[46px] px-6 rounded-[14px] bg-[#007AFF] hover:bg-[#0061D6] disabled:opacity-40 text-white text-[14px] font-semibold transition-colors cursor-pointer"
             >
-              <span>Next</span>
+              <span>Next Question</span>
               <ChevronRight className="h-4 w-4" />
-            </Button>
+            </button>
           </div>
         </div>
 
-        {/* Right: Question Palette Grid (Section 15) */}
+        {/* Right: Question Palette */}
         <div className="lg:col-span-4 space-y-4">
-          <div className="rounded-2xl border border-border bg-card p-5 shadow-xs">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-muted-foreground mb-3">
-              Question Palette
-            </h4>
+          <div className="rounded-[20px] bg-white p-6 space-y-5">
+            <div className="flex items-center justify-between">
+              <h4 className="text-[15px] font-semibold text-[#181818]">Question Palette</h4>
+              <span className="font-mono text-[12px] text-[#8E8E8E]">
+                {answeredCount}/{questions.length}
+              </span>
+            </div>
 
-            {/* Status Legend */}
-            <div className="grid grid-cols-2 gap-2 text-[11px] text-muted-foreground pb-4 mb-4 border-b border-border/70">
-              <div className="flex items-center gap-1.5">
-                <span className="h-3 w-3 rounded-full bg-primary" />
+            <div className="grid grid-cols-2 gap-2 text-[12px] text-[#8E8E8E] pb-4 border-b border-[#E0E0E0]/70">
+              <div className="flex items-center gap-2">
+                <span className="h-3 w-3 rounded-full bg-[#181818]" />
                 <span>Answered ({answeredCount})</span>
               </div>
-              <div className="flex items-center gap-1.5">
-                <span className="h-3 w-3 rounded-full bg-amber-500" />
+              <div className="flex items-center gap-2">
+                <span className="h-3 w-3 rounded-full bg-[#BBF451]" />
                 <span>Flagged ({flaggedIds.length})</span>
               </div>
-              <div className="flex items-center gap-1.5">
-                <span className="h-3 w-3 rounded-full border border-border bg-card" />
-                <span>Unvisited ({questions.length - answeredCount})</span>
+              <div className="flex items-center gap-2">
+                <span className="h-3 w-3 rounded-full bg-[#F5F5F5] border border-[#E0E0E0]" />
+                <span>Remaining ({questions.length - answeredCount})</span>
               </div>
-              <div className="flex items-center gap-1.5">
-                <span className="h-3 w-3 rounded-full ring-2 ring-primary bg-card" />
+              <div className="flex items-center gap-2">
+                <span className="h-3 w-3 rounded-full ring-2 ring-[#007AFF] bg-white" />
                 <span>Current</span>
               </div>
             </div>
 
-            {/* Question Grid Numbers (1..N) */}
             <div className="grid grid-cols-5 sm:grid-cols-6 gap-2">
               {questions.map((q, idx) => {
                 const isAnswered = Boolean(answers[q.id]);
                 const isFlagged = flaggedIds.includes(q.id);
                 const isCurrent = idx === currentIndex;
 
-                let btnStyle = 'border-border text-foreground hover:bg-secondary';
-                if (isAnswered) {
-                  btnStyle = 'bg-primary text-primary-foreground border-primary';
-                }
-                if (isFlagged) {
-                  btnStyle = 'bg-amber-500 text-white border-amber-500';
-                }
+                let btnStyle = 'bg-[#F5F5F5] text-[#181818] hover:bg-[#EAEAEA]';
+                if (isAnswered) btnStyle = 'bg-[#181818] text-white';
+                if (isFlagged) btnStyle = 'bg-[#BBF451] text-[#181818]';
 
                 return (
                   <button
+                    type="button"
                     key={q.id}
                     onClick={() => setCurrentIndex(idx)}
                     className={cn(
-                      'h-10 rounded-xl border text-xs font-bold transition-all flex items-center justify-center relative cursor-pointer',
+                      'h-10 rounded-[11px] text-[13px] font-semibold transition-all flex items-center justify-center cursor-pointer',
                       btnStyle,
-                      isCurrent && 'ring-2 ring-primary ring-offset-2'
+                      isCurrent && 'ring-2 ring-[#007AFF] ring-offset-2'
                     )}
                   >
                     {idx + 1}
-                    {isFlagged && (
-                      <span className="absolute -top-1 -right-1 h-2.5 w-2.5 rounded-full bg-amber-400 ring-2 ring-card" />
-                    )}
                   </button>
                 );
               })}
@@ -329,32 +336,40 @@ export function ExamEngine({ exam }: ExamEngineProps) {
         </div>
       </div>
 
-      {/* Confirmation Dialog Before Final Submit */}
+      {/* Confirmation Dialog */}
       <Dialog open={submitDialogOpen} onOpenChange={setSubmitDialogOpen}>
-        <DialogContent className="sm:max-w-md rounded-2xl">
+        <DialogContent className="sm:max-w-md rounded-[20px] bg-white border-0 p-6">
           <DialogHeader>
-            <DialogTitle className="flex items-center gap-2">
-              <AlertCircle className="h-5 w-5 text-primary" />
+            <DialogTitle className="flex items-center gap-2 text-[20px] font-semibold text-[#181818]">
+              <AlertCircle className="h-5 w-5 text-[#007AFF]" />
               <span>Finish and Submit Exam?</span>
             </DialogTitle>
-            <DialogDescription className="text-sm pt-2">
-              You have answered <strong>{answeredCount}</strong> of{' '}
-              <strong>{questions.length}</strong> questions.
+            <DialogDescription className="text-[14px] text-[#8E8E8E] pt-2">
+              You have answered <strong className="text-[#181818]">{answeredCount}</strong> of{' '}
+              <strong className="text-[#181818]">{questions.length}</strong> questions.
               {questions.length - answeredCount > 0 && (
-                <span className="block mt-1 text-rose-600 font-semibold">
-                  Warning: {questions.length - answeredCount} questions remain unanswered!
+                <span className="block mt-1.5 text-rose-600 font-semibold">
+                  {questions.length - answeredCount} questions remain unanswered.
                 </span>
               )}
             </DialogDescription>
           </DialogHeader>
 
-          <DialogFooter className="gap-2 sm:gap-0 mt-4">
-            <Button variant="outline" onClick={() => setSubmitDialogOpen(false)}>
+          <DialogFooter className="gap-2 mt-4">
+            <button
+              type="button"
+              onClick={() => setSubmitDialogOpen(false)}
+              className="h-[42px] px-4 rounded-[12px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[#181818] text-[13px] font-semibold cursor-pointer"
+            >
               Continue Answering
-            </Button>
-            <Button variant="default" onClick={handleSubmitExam} className="font-bold">
+            </button>
+            <button
+              type="button"
+              onClick={handleSubmitExam}
+              className="h-[42px] px-5 rounded-[12px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-[13px] font-semibold cursor-pointer"
+            >
               Confirm Submission
-            </Button>
+            </button>
           </DialogFooter>
         </DialogContent>
       </Dialog>

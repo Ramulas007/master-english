@@ -2,16 +2,7 @@
 
 import * as React from 'react';
 import Link from 'next/link';
-import {
-  Calendar,
-  Target,
-  Clock,
-  ArrowRight,
-  BookOpen,
-} from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { Card } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
+import { Calendar, Target, Clock, ArrowRight, BookOpen } from 'lucide-react';
 import { getStoredMastery, isDemoStudent } from '@/lib/store';
 import { getAuthenticatedUser } from '@/lib/auth';
 import { getExamConfig } from '@/lib/exam-catalog';
@@ -45,154 +36,192 @@ export default function StudyPlanPage() {
     .slice(0, 5);
 
   if (!isHydrated) {
-    return <div className="mx-auto max-w-5xl px-4 py-10 text-center text-sm text-muted-foreground">Loading your study plan...</div>;
+    return (
+      <div className="max-w-[1160px] mx-auto px-6 py-12 text-center text-[14px] text-[#8E8E8E]">
+        Loading your study plan...
+      </div>
+    );
   }
 
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6 sm:space-y-8">
-      {/* Header Banner */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-border">
-        <div>
-          <div className="flex items-center gap-2 mb-1.5">
-            <Badge variant="outline" className="text-[11px] font-bold uppercase tracking-wider text-primary border-primary/20 bg-primary/5">
-              Personalized Study Plan
-            </Badge>
-            <Badge variant="secondary" className="text-[11px] font-semibold text-muted-foreground">
-              {demoAccount ? 'Demo sample values' : 'Based on recorded practice'}
-            </Badge>
-          </div>
-          <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-foreground">
-            Your Study Plan
+    <div className="w-full px-4 sm:px-6 py-5 sm:py-6 space-y-5">
+      {/* Header */}
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div className="space-y-1">
+          <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-tight">
+            <span className="text-[#181818]">Your </span>
+            <span className="text-[#8E8E8E]">Study Plan</span>
           </h1>
-          <p className="text-sm text-muted-foreground mt-1">
-            {primaryExam
-              ? <>Focused on <strong className="text-foreground">{primaryExam.name}</strong> and your recorded practice.</>
-              : 'Choose a target exam in your profile to personalize your study plan.'}
+          <p className="text-[14px] text-[#8E8E8E]">
+            {primaryExam ? (
+              <>
+                Focused on <strong className="text-[#181818]">{primaryExam.name}</strong>{' '}
+                {demoAccount ? '(demo sample values).' : 'and your recorded practice.'}
+              </>
+            ) : (
+              'Choose a target exam in your profile to personalize your study plan.'
+            )}
           </p>
         </div>
 
-        <Button asChild className="font-bold gap-2 cursor-pointer shadow-xs self-start sm:self-auto">
-          <Link href={focusTopics[0] ? `/learn/${focusTopics[0].slug}` : '/learn'}>
-            <span>Start a suggested topic</span>
-            <ArrowRight className="h-4 w-4" />
-          </Link>
-        </Button>
+        <Link
+          href={focusTopics[0] ? `/learn/${focusTopics[0].slug}` : '/learn'}
+          className="inline-flex items-center gap-2 h-[44px] px-5 rounded-[14px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-[14px] font-semibold transition-colors w-fit"
+        >
+          <span>Start Suggested Topic</span>
+          <ArrowRight className="h-4 w-4" />
+        </Link>
       </div>
 
-      {/* Goal Summary Card */}
+      {/* 3-Column Summary Bento */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-        <Card className="p-5 bg-card border-border flex items-center gap-4 interactive-lift">
-          <div className="h-12 w-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
-            <Target className="h-6 w-6" />
+        <div className="rounded-[20px] bg-[#181818] text-white p-6 flex items-center gap-4">
+          <div className="h-12 w-12 rounded-[14px] bg-[#BBF451] text-[#181818] flex items-center justify-center shrink-0">
+            <Target className="h-5 w-5" />
           </div>
-          <div>
-            <span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground block">
-              Target Examination
+          <div className="min-w-0">
+            <span className="font-mono text-[11px] uppercase text-[#8E8E8E] block">
+              Target Exam
             </span>
-            <p className="text-base font-black text-foreground mt-0.5 leading-tight">{primaryExam?.shortName || 'Not set'}</p>
-            <p className="text-xs text-muted-foreground mt-0.5">{primaryExam?.organization || 'Set a goal in your profile'}</p>
+            <p className="text-[18px] font-semibold text-white truncate">
+              {primaryExam?.shortName || 'Not set'}
+            </p>
+            <p className="text-[12px] text-white/65 truncate">
+              {primaryExam?.organization || 'Set a goal in profile'}
+            </p>
           </div>
-        </Card>
+        </div>
 
-        <Card className="p-5 bg-card border-border flex items-center gap-4 interactive-lift">
-          <div className="h-12 w-12 rounded-2xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
-            <Clock className="h-6 w-6" />
+        <div className="rounded-[20px] bg-white p-6 flex items-center gap-4">
+          <div className="h-12 w-12 rounded-[14px] bg-[#F5F5F5] text-[#007AFF] flex items-center justify-center shrink-0">
+            <Clock className="h-5 w-5" />
           </div>
           <div>
-            <span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground block">
+            <span className="font-mono text-[11px] uppercase text-[#8E8E8E] block">
               Exam Date
             </span>
-            <p className="text-xl font-black text-foreground mt-0.5">{formattedTargetDate || 'Not set'}</p>
-            <p className="text-xs text-muted-foreground mt-0.5">{user?.targetExamDate ? 'Saved during onboarding' : 'Add a target date during onboarding'}</p>
+            <p className="text-[18px] font-semibold text-[#181818]">
+              {formattedTargetDate || 'Not set'}
+            </p>
+            <p className="text-[12px] text-[#8E8E8E]">
+              {user?.targetExamDate ? 'Saved during onboarding' : 'Add during onboarding'}
+            </p>
           </div>
-        </Card>
+        </div>
 
-        <Card className="p-5 bg-card border-border flex items-center gap-4 interactive-lift">
-          <div className="h-12 w-12 rounded-2xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
-            <BookOpen className="h-6 w-6" />
+        <div className="rounded-[20px] bg-[#BBF451] text-[#181818] p-6 flex items-center gap-4">
+          <div className="h-12 w-12 rounded-[14px] bg-[#181818] text-[#BBF451] flex items-center justify-center shrink-0">
+            <BookOpen className="h-5 w-5" />
           </div>
-          <div className="flex-1">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground block">
+          <div>
+            <span className="font-mono text-[11px] uppercase text-[#181818]/70 block">
               Topics Practiced
             </span>
-            <p className="text-xl font-black text-foreground mt-0.5">{practicedTopicCount}/{TOPICS.length}</p>
-            <p className="text-xs text-muted-foreground mt-1.5">Topics with recorded practice</p>
+            <p className="text-[22px] font-semibold text-[#181818] leading-tight">
+              {practicedTopicCount} / {TOPICS.length}
+            </p>
+            <p className="text-[12px] text-[#181818]/75">With recorded practice</p>
           </div>
-        </Card>
+        </div>
       </div>
 
-      {/* Daily Study Routine Recommendation */}
-      <Card className="p-5 sm:p-6 bg-card border-border space-y-4 interactive-lift">
-        <div className="flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <Calendar className="h-5 w-5 text-primary" />
-            <h2 className="text-base font-bold text-foreground">Your Daily Study Commitment</h2>
+      {/* Daily Routine Commitment */}
+      <div className="rounded-[20px] bg-white p-6 space-y-4">
+        <div className="flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2.5">
+            <span className="h-8 w-8 rounded-[10px] bg-[#F5F5F5] flex items-center justify-center text-[#007AFF]">
+              <Calendar className="h-4 w-4" />
+            </span>
+            <h2 className="text-[17px] font-semibold text-[#181818]">
+              Daily Study Commitment
+            </h2>
           </div>
-          <span className="text-xs font-semibold text-muted-foreground">
-            {dailyMinutes ? `${dailyMinutes} minutes per day` : 'No daily target saved'}
+          <span className="px-3 py-1 rounded-full bg-[#F5F5F5] text-[12px] font-semibold text-[#181818]">
+            {dailyMinutes ? `${dailyMinutes} mins / day` : 'Flexible pace'}
           </span>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <div className="p-3.5 rounded-xl border border-border bg-secondary/30 space-y-1.5">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <div className="rounded-[16px] bg-[#F5F5F5] p-5 space-y-2">
             <div className="flex items-center justify-between">
-              <span className="text-xs font-bold text-foreground">{dailyMinutes ? `${Math.max(1, Math.floor(dailyMinutes / 3))} mins · ` : ''}Lesson</span>
-              <Badge variant="secondary" className="text-[9px]">Syllabus</Badge>
+              <span className="text-[15px] font-semibold text-[#181818]">
+                {dailyMinutes ? `${Math.max(1, Math.floor(dailyMinutes / 3))}m · ` : ''}Lesson
+              </span>
+              <span className="px-2.5 py-0.5 rounded-full bg-white text-[11px] font-semibold text-[#181818]">
+                Syllabus
+              </span>
             </div>
-            <p className="text-xs text-muted-foreground">
-              Study one topic lesson, then use its practice set to check your understanding.
+            <p className="text-[13px] text-[#8E8E8E] leading-relaxed">
+              Study one atomic topic lesson, then use its mini-check to confirm understanding.
             </p>
           </div>
 
-          <div className="p-3.5 rounded-xl border border-border bg-secondary/30 space-y-1.5">
+          <div className="rounded-[16px] bg-[#F5F5F5] p-5 space-y-2">
             <div className="flex items-center justify-between">
-              <span className="text-xs font-bold text-foreground">{dailyMinutes ? `${Math.max(1, Math.floor(dailyMinutes / 3))} mins · ` : ''}Practice</span>
-              <Badge variant="secondary" className="text-[9px]">Transfer</Badge>
+              <span className="text-[15px] font-semibold text-[#181818]">
+                {dailyMinutes ? `${Math.max(1, Math.floor(dailyMinutes / 3))}m · ` : ''}Practice
+              </span>
+              <span className="px-2.5 py-0.5 rounded-full bg-[#007AFF] text-[11px] font-semibold text-white">
+                Transfer
+              </span>
             </div>
-            <p className="text-xs text-muted-foreground">
-              Complete a focused question set and review explanations for missed answers.
+            <p className="text-[13px] text-[#8E8E8E] leading-relaxed">
+              Complete a focused question set and read distractor diagnostics for missed answers.
             </p>
           </div>
 
-          <div className="p-3.5 rounded-xl border border-border bg-secondary/30 space-y-1.5">
+          <div className="rounded-[16px] bg-[#F5F5F5] p-5 space-y-2">
             <div className="flex items-center justify-between">
-              <span className="text-xs font-bold text-foreground">{dailyMinutes ? `${Math.max(1, dailyMinutes - 2 * Math.floor(dailyMinutes / 3))} mins · ` : ''}Review</span>
-              <Badge variant="secondary" className="text-[9px]">Retention</Badge>
+              <span className="text-[15px] font-semibold text-[#181818]">
+                {dailyMinutes ? `${Math.max(1, dailyMinutes - 2 * Math.floor(dailyMinutes / 3))}m · ` : ''}Review
+              </span>
+              <span className="px-2.5 py-0.5 rounded-full bg-[#BBF451] text-[11px] font-semibold text-[#181818]">
+                Retention
+              </span>
             </div>
-            <p className="text-xs text-muted-foreground">
-              Revisit saved vocabulary or resolve questions in your mistake list.
+            <p className="text-[13px] text-[#8E8E8E] leading-relaxed">
+              Revisit saved vocabulary flashcards or clear items in your mistake recovery list.
             </p>
           </div>
         </div>
-      </Card>
+      </div>
 
-      {/* 4-Phase Syllabus Roadmap */}
-      <div className="space-y-4">
-        <h2 className="text-lg font-bold text-foreground">Suggested Topics</h2>
+      {/* Suggested Topics Roadmap */}
+      <div className="rounded-[20px] bg-white p-6 space-y-4">
+        <h2 className="text-[18px] font-semibold text-[#181818]">Suggested Topics</h2>
 
         <div className="space-y-3">
-          {focusTopics.map((topic) => {
+          {focusTopics.map((topic, index) => {
             const score = mastery[topic.id];
             return (
-            <Card key={topic.id} className="border-border p-5 transition-all">
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <div className="space-y-1 flex-1">
+              <div
+                key={topic.id}
+                className="rounded-[16px] bg-[#F5F5F5] p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-[#EFEFEF] transition-colors"
+              >
+                <div className="space-y-1.5 flex-1">
                   <div className="flex items-center gap-2">
-                    <Badge variant="outline" className="text-[10px] font-bold uppercase">{topic.category}</Badge>
-                    <span className="text-xs font-semibold text-muted-foreground">
-                      {score === undefined ? 'Not practiced yet' : `Practice mastery: ${score}%`}
+                    <span className="font-mono text-[12px] text-[#8E8E8E]">0{index + 1}</span>
+                    <span className="px-2.5 py-0.5 rounded-full bg-white text-[11px] font-semibold uppercase text-[#181818]">
+                      {topic.category}
+                    </span>
+                    <span className="text-[12px] text-[#8E8E8E]">
+                      {score === undefined ? 'Not practiced yet' : `${score}% mastery`}
                     </span>
                   </div>
-                  <h3 className="text-base font-bold text-foreground">{topic.title}</h3>
-                  <p className="text-xs text-muted-foreground">{topic.description}</p>
+                  <h3 className="text-[16px] font-semibold text-[#181818]">{topic.title}</h3>
+                  <p className="text-[13px] text-[#8E8E8E]">{topic.description}</p>
                 </div>
 
-                <Button size="sm" asChild className="shrink-0 font-bold text-xs">
-                  <Link href={`/learn/${topic.slug}`}>Open lesson</Link>
-                </Button>
+                <Link
+                  href={`/learn/${topic.slug}`}
+                  className="inline-flex items-center justify-center gap-1.5 h-[40px] px-4 rounded-[12px] bg-[#181818] hover:bg-[#007AFF] text-white text-[13px] font-semibold transition-colors shrink-0 self-start sm:self-center"
+                >
+                  <span>Open Lesson</span>
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </Link>
               </div>
-            </Card>
-          );})}
+            );
+          })}
         </div>
       </div>
     </div>

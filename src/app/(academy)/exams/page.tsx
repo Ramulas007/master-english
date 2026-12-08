@@ -2,159 +2,188 @@
 
 import * as React from 'react';
 import Link from 'next/link';
-import { Clock, FileText, ArrowRight, ShieldAlert } from 'lucide-react';
+import { Clock, FileText, ArrowRight, ShieldAlert, Sparkles } from 'lucide-react';
 import { MOCK_EXAMS } from '@/lib/mock-data';
-import { Card } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
 
 export default function ExamsIndexPage() {
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-8">
-      {/* Header */}
-      <div>
-        <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-foreground">
-          Competitive Exam Center
-        </h1>
-        <p className="text-sm text-muted-foreground mt-1">
-          Prepare with competitive model tests and a separate topic-based MCQ bank. Model tests may use negative marking; MCQ-bank questions carry 1 mark per correct answer with no negative marking.
-        </p>
+    <div className="w-full px-4 sm:px-6 py-5 sm:py-6 space-y-6">
+      {/* Simple, Clean Top Header */}
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div className="space-y-1">
+          <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-tight">
+            <span className="text-[#181818]">Mock </span>
+            <span className="text-[#8E8E8E]">Exams</span>
+          </h1>
+          <p className="text-[14px] text-[#8E8E8E]">
+            Choose your exam track to start a timed simulation with real negative marking.
+          </p>
+        </div>
+
+        <Link
+          href="/exams/mcq"
+          className="inline-flex items-center gap-2 h-[42px] px-5 rounded-[14px] bg-[#181818] hover:bg-[#2A2A2A] text-white text-[13px] font-semibold transition-colors w-fit shrink-0"
+        >
+          <Sparkles className="h-3.5 w-3.5 text-[#BBF451]" />
+          <span>MCQ Bank (59 Topics)</span>
+          <ArrowRight className="h-3.5 w-3.5 text-[#BBF451]" />
+        </Link>
       </div>
 
-      <Card className="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-primary/30 bg-primary/5">
-        <div>
-          <Badge variant="default" className="text-[10px] mb-2 font-bold">
-            Master English MCQ Bank
-          </Badge>
-          <h2 className="text-lg font-bold text-foreground">Build a topic-based exam</h2>
-          <p className="text-sm text-muted-foreground mt-1">
-            Practice from 11,211 questions across 59 topics, delivered one question at a time.
-          </p>
-          <p className="text-xs font-semibold text-primary mt-2">
-            1 mark per correct answer · no negative marking
-          </p>
+      {/* 3-Column Exam Track Cards */}
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div className="rounded-[20px] bg-white p-6 flex flex-col justify-between gap-6">
+          <div className="space-y-3">
+            <span className="inline-block px-3 py-1 rounded-full bg-[#007AFF] text-white text-[11px] font-semibold">
+              University
+            </span>
+            <h2 className="text-[20px] font-semibold tracking-[-0.02em] text-[#181818]">
+              University Admission
+            </h2>
+            <p className="text-[14px] text-[#8E8E8E] leading-relaxed">
+              Dhaka University (Unit A/B/C), RU, CU, and GST entrance English syllabus.
+            </p>
+            <div className="flex gap-3 text-[12px] font-mono text-[#8E8E8E] pt-1">
+              <span>12 Topics</span>
+              <span>·</span>
+              <span>850+ Questions</span>
+            </div>
+          </div>
+          <Link
+            href="/exams/exam-admission-01"
+            className="inline-flex items-center justify-center h-[44px] w-full rounded-[14px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-[14px] font-semibold transition-colors"
+          >
+            Start Admission Prep
+          </Link>
         </div>
-        <Button asChild className="font-bold shrink-0">
-          <Link href="/exams/mcq">Browse topics</Link>
-        </Button>
-      </Card>
 
-      {/* Goal Selector Cards (Section 19) */}
-      <div>
-        <h2 className="text-xs font-bold uppercase tracking-wider text-muted-foreground mb-3">
-          Choose Your Goal
-        </h2>
-
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-          <Card className="p-5 flex flex-col justify-between hover:border-primary/50 transition-colors bg-card">
-            <div>
-              <Badge variant="default" className="text-[10px] mb-2 font-bold">
-                University
-              </Badge>
-              <h3 className="text-lg font-bold text-foreground">University Admission</h3>
-              <p className="text-xs text-muted-foreground mt-1">
-                Dhaka University (Unit A/B/C), RU, CU, and GST entrance English syllabus.
-              </p>
-              <div className="flex gap-3 text-xs text-muted-foreground font-semibold mt-3">
-                <span>12 Topics</span>
-                <span>•</span>
-                <span>850+ Questions</span>
-              </div>
+        <div className="rounded-[20px] bg-white p-6 flex flex-col justify-between gap-6">
+          <div className="space-y-3">
+            <span className="inline-block px-3 py-1 rounded-full bg-[#F5F5F5] text-[#181818] text-[11px] font-semibold">
+              Civil Service
+            </span>
+            <h2 className="text-[20px] font-semibold tracking-[-0.02em] text-[#181818]">
+              BCS &amp; Govt Jobs
+            </h2>
+            <p className="text-[14px] text-[#8E8E8E] leading-relaxed">
+              46th/47th BCS Preliminary &amp; non-cadre government competitive exams.
+            </p>
+            <div className="flex gap-3 text-[12px] font-mono text-[#8E8E8E] pt-1">
+              <span>18 Topics</span>
+              <span>·</span>
+              <span>1,240+ Questions</span>
             </div>
-            <Button asChild size="sm" className="mt-5 font-bold">
-              <Link href="/exams/exam-admission-01">Start Admission Prep</Link>
-            </Button>
-          </Card>
-
-          <Card className="p-5 flex flex-col justify-between hover:border-primary/50 transition-colors bg-card">
-            <div>
-              <Badge variant="secondary" className="text-[10px] mb-2 font-bold">
-                Civil Service
-              </Badge>
-              <h3 className="text-lg font-bold text-foreground">BCS & Govt Jobs</h3>
-              <p className="text-xs text-muted-foreground mt-1">
-                46th/47th BCS Preliminary & non-cadre government competitive exams.
-              </p>
-              <div className="flex gap-3 text-xs text-muted-foreground font-semibold mt-3">
-                <span>18 Topics</span>
-                <span>•</span>
-                <span>1,240+ Questions</span>
-              </div>
-            </div>
-            <Button asChild size="sm" variant="outline" className="mt-5 font-bold">
-              <Link href="/exams/exam-bcs-preli-01">Start BCS Prep</Link>
-            </Button>
-          </Card>
-
-          <Card className="p-5 flex flex-col justify-between hover:border-primary/50 transition-colors bg-card">
-            <div>
-              <Badge variant="warning" className="text-[10px] mb-2 font-bold">
-                Financial
-              </Badge>
-              <h3 className="text-lg font-bold text-foreground">Bank Recruitment</h3>
-              <p className="text-xs text-muted-foreground mt-1">
-                Bangladesh Bank AD and Combined 8 Banks Officer recruitment exams.
-              </p>
-              <div className="flex gap-3 text-xs text-muted-foreground font-semibold mt-3">
-                <span>15 Topics</span>
-                <span>•</span>
-                <span>980+ Questions</span>
-              </div>
-            </div>
-            <Button asChild size="sm" variant="outline" className="mt-5 font-bold">
-              <Link href="/exams/exam-bank-officer-01">Start Bank Prep</Link>
-            </Button>
-          </Card>
+          </div>
+          <Link
+            href="/exams/exam-bcs-preli-01"
+            className="inline-flex items-center justify-center h-[44px] w-full rounded-[14px] bg-[#F5F5F5] hover:bg-[#181818] hover:text-white text-[#181818] text-[14px] font-semibold transition-colors"
+          >
+            Start BCS Prep
+          </Link>
         </div>
+
+        <div className="rounded-[20px] bg-[#BBF451] p-6 flex flex-col justify-between gap-6 text-[#181818]">
+          <div className="space-y-3">
+            <span className="inline-block px-3 py-1 rounded-full bg-[#181818]/10 text-[#181818] text-[11px] font-semibold">
+              Financial
+            </span>
+            <h2 className="text-[20px] font-semibold tracking-[-0.02em] text-[#181818]">
+              Bank Recruitment
+            </h2>
+            <p className="text-[14px] text-[#181818]/80 leading-relaxed">
+              Bangladesh Bank AD and Combined 8 Banks Officer recruitment exams.
+            </p>
+            <div className="flex gap-3 text-[12px] font-mono text-[#181818]/75 pt-1">
+              <span>15 Topics</span>
+              <span>·</span>
+              <span>980+ Questions</span>
+            </div>
+          </div>
+          <Link
+            href="/exams/exam-bank-officer-01"
+            className="inline-flex items-center justify-center h-[44px] w-full rounded-[14px] bg-[#181818] hover:bg-[#2A2A2A] text-white text-[14px] font-semibold transition-colors"
+          >
+            Start Bank Prep
+          </Link>
+        </div>
+      </div>
+
+      {/* Compact Dark Custom MCQ Bank Strip */}
+      <div className="rounded-[20px] bg-[#181818] text-white p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div className="space-y-1.5">
+          <div className="flex items-center gap-2">
+            <span className="px-2.5 py-0.5 rounded-full bg-[#BBF451] text-[#181818] text-[11px] font-semibold">
+              11,211 Questions
+            </span>
+            <span className="text-[12px] text-[#8E8E8E]">No negative marking</span>
+          </div>
+          <h2 className="text-[20px] font-semibold tracking-[-0.02em]">
+            Build a custom topic-based MCQ exam
+          </h2>
+        </div>
+
+        <Link
+          href="/exams/mcq"
+          className="inline-flex items-center justify-center gap-2 h-[44px] px-6 rounded-[14px] bg-[#BBF451] hover:bg-[#A6DB46] text-[#181818] text-[14px] font-semibold transition-colors shrink-0 w-fit"
+        >
+          <span>Browse 59 Topics</span>
+          <ArrowRight className="h-4 w-4" />
+        </Link>
       </div>
 
       {/* Live Available Mock Tests */}
-      <div>
-        <h2 className="text-xs font-bold uppercase tracking-wider text-muted-foreground mb-3">
-          Available Full-Length Model Tests
-        </h2>
+      <div className="rounded-[20px] bg-white p-6 space-y-4">
+        <div className="space-y-0.5">
+          <h2 className="text-[18px] font-semibold text-[#181818]">
+            Full-Length Model Tests
+          </h2>
+          <p className="text-[13px] text-[#8E8E8E]">
+            Timed simulations with automated negative-mark scoring
+          </p>
+        </div>
 
         <div className="space-y-3">
           {MOCK_EXAMS.map((exam) => (
-            <Card
+            <div
               key={exam.id}
-              className="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-primary/50 transition-colors"
+              className="rounded-[16px] bg-[#F5F5F5] p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-[#EFEFEF] transition-colors"
             >
-              <div className="space-y-1 max-w-xl">
+              <div className="space-y-2 max-w-xl">
                 <div className="flex items-center gap-2">
-                  <Badge variant="outline" className="text-[10px] uppercase font-mono">
+                  <span className="px-2.5 py-0.5 rounded-full bg-white text-[#181818] text-[11px] font-mono uppercase">
                     {exam.category}
-                  </Badge>
-                  <span className="text-xs text-muted-foreground font-semibold">
+                  </span>
+                  <span className="text-[12px] text-[#8E8E8E] font-medium">
                     {exam.subcategory}
                   </span>
                 </div>
-                <h3 className="text-base sm:text-lg font-bold text-foreground">
+                <h3 className="text-[17px] font-semibold text-[#181818]">
                   {exam.title}
                 </h3>
-                <p className="text-xs text-muted-foreground">
+                <p className="text-[13px] text-[#8E8E8E] leading-relaxed">
                   {exam.description}
                 </p>
-                <div className="flex flex-wrap gap-4 text-xs font-semibold text-muted-foreground pt-1">
-                  <span className="flex items-center gap-1">
-                    <Clock className="h-3.5 w-3.5" /> {exam.durationMinutes} Minutes
+                <div className="flex flex-wrap gap-4 text-[12px] font-semibold text-[#181818]/80 pt-1">
+                  <span className="inline-flex items-center gap-1.5">
+                    <Clock className="h-3.5 w-3.5 text-[#8E8E8E]" /> {exam.durationMinutes} mins
                   </span>
-                  <span className="flex items-center gap-1">
-                    <FileText className="h-3.5 w-3.5" /> {exam.questionCount} Questions
+                  <span className="inline-flex items-center gap-1.5">
+                    <FileText className="h-3.5 w-3.5 text-[#8E8E8E]" /> {exam.questionCount} Questions
                   </span>
-                  <span className="flex items-center gap-1 text-rose-600">
-                    <ShieldAlert className="h-3.5 w-3.5" /> -{exam.negativeMarkPerWrong} for wrong
+                  <span className="inline-flex items-center gap-1.5 text-rose-600">
+                    <ShieldAlert className="h-3.5 w-3.5" /> -{exam.negativeMarkPerWrong} penalty
                   </span>
                 </div>
               </div>
 
-              <Button asChild size="lg" className="font-bold gap-2 self-start sm:self-center">
-                <Link href={`/exams/${exam.id}`}>
-                  <span>Take Test Now</span>
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-              </Button>
-            </Card>
+              <Link
+                href={`/exams/${exam.id}`}
+                className="inline-flex items-center justify-center gap-2 h-[44px] px-5 rounded-[14px] bg-[#181818] hover:bg-[#007AFF] text-white text-[14px] font-semibold transition-colors shrink-0 self-start sm:self-center"
+              >
+                <span>Take Test Now</span>
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
           ))}
         </div>
       </div>

@@ -1,26 +1,50 @@
 @import "tailwindcss";
 
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-sans), "Inter", "Hind Siliguri", "Noto Sans Bengali", system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-mono), "Fragment Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
 :root {
-  --background: #f5f7fb;
-  --foreground: #172033;
+  --background: #ffffff;
+  --foreground: #181818;
   --card: #ffffff;
-  --card-foreground: #172033;
+  --card-foreground: #181818;
   --popover: #ffffff;
-  --popover-foreground: #172033;
-  --primary: #4f46e5;
+  --popover-foreground: #181818;
+  --primary: #007aff;
   --primary-foreground: #ffffff;
-  --secondary: #eef2ff;
-  --secondary-foreground: #3730a3;
-  --muted: #f1f5f9;
-  --muted-foreground: #64748b;
-  --accent: #ecfeff;
-  --accent-foreground: #0e7490;
+  --secondary: #f5f5f5;
+  --secondary-foreground: #181818;
+  --muted: #f5f5f5;
+  --muted-foreground: #8e8e8e;
+  --accent: #bbf451;
+  --accent-foreground: #181818;
   --destructive: #e11d48;
   --destructive-foreground: #ffffff;
-  --border: #e4e8f0;
-  --input: #d9deea;
-  --ring: #6366f1;
-  --radius: 0.75rem;
+  --border: #e0e0e0;
+  --input: #e0e0e0;
+  --ring: #007aff;
+  --radius: 1rem;
   --correct: #10b981;
   --correct-foreground: #064e3b;
   --correct-subtle: #ecfdf5;
@@ -29,59 +53,30 @@
   --incorrect-subtle: #fff1f2;
   --warning: #f59e0b;
   --warning-subtle: #fffbeb;
-  --brand-indigo: #4f46e5;
-  --brand-violet: #7c3aed;
-  --brand-cyan: #0891b2;
-  --surface-tint: #f8faff;
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0d1220;
-    --foreground: #f8fafc;
-    --card: #151d2f;
-    --card-foreground: #f8fafc;
-    --popover: #151d2f;
-    --popover-foreground: #f8fafc;
-    --primary: #818cf8;
-    --primary-foreground: #ffffff;
-    --secondary: #202744;
-    --secondary-foreground: #c7d2fe;
-    --muted: #182238;
-    --muted-foreground: #a3adc2;
-    --accent: #123345;
-    --accent-foreground: #67e8f9;
-    --destructive: #f43f5e;
-    --destructive-foreground: #ffffff;
-    --border: #2a3550;
-    --input: #34415d;
-    --ring: #a5b4fc;
-    --correct-foreground: #a7f3d0;
-    --correct-subtle: #064e3b33;
-    --incorrect-foreground: #fecdd3;
-    --incorrect-subtle: #88133733;
-    --warning: #fbbf24;
-    --warning-subtle: #78350f33;
-    --brand-indigo: #818cf8;
-    --brand-violet: #a78bfa;
-    --brand-cyan: #22d3ee;
-    --surface-tint: #111a2c;
-  }
+  /* Talkee exact design tokens */
+  --talkee-dark: #181818;
+  --talkee-muted: #8e8e8e;
+  --talkee-border: #e0e0e0;
+  --talkee-white: #ffffff;
+  --talkee-surface: #f5f5f5;
+  --talkee-lime: #bbf451;
+  --talkee-lime-hover: #a6db46;
+  --talkee-blue: #007aff;
+  --talkee-blue-hover: #0061d6;
 }
 
 body {
-  background:
-    radial-gradient(circle at 8% -10%, color-mix(in srgb, var(--primary) 10%, transparent), transparent 28rem),
-    var(--background);
+  background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-geist-sans), "Hind Siliguri", "Noto Sans Bengali", system-ui, -apple-system, sans-serif;
+  font-family: var(--font-sans), "Inter", "Hind Siliguri", "Noto Sans Bengali", system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 ::selection {
-  background: color-mix(in srgb, var(--primary) 22%, transparent);
-  color: var(--foreground);
+  background: #bbf451;
+  color: #181818;
 }
 
 button,
@@ -93,46 +88,16 @@ select {
 }
 
 *:focus-visible {
-  outline: 3px solid color-mix(in srgb, var(--ring) 55%, transparent);
-  outline-offset: 3px;
+  outline: 2px solid #007aff;
+  outline-offset: 2px;
 }
 
 .interactive-lift {
-  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+  transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease;
 }
 
 .interactive-lift:hover {
   transform: translateY(-2px);
-  box-shadow: 0 14px 30px -18px color-mix(in srgb, var(--primary) 35%, transparent);
-}
-
-.button-gradient-hover {
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-  background-image: linear-gradient(
-    115deg,
-    transparent 0%,
-    transparent 34%,
-    color-mix(in srgb, var(--primary) 22%, transparent) 48%,
-    color-mix(in srgb, var(--brand-violet) 38%, transparent) 56%,
-    transparent 72%
-  );
-  background-color: var(--card);
-  background-size: 260% 100%;
-  background-position: 100% 0;
-  transition: background-position 500ms ease, border-color 220ms ease, color 220ms ease, box-shadow 220ms ease;
-}
-
-.button-gradient-hover:hover {
-  background-position: 0 0;
-  border-color: color-mix(in srgb, var(--primary) 65%, var(--border));
-  color: var(--primary);
-  box-shadow: 0 8px 20px -14px color-mix(in srgb, var(--primary) 70%, transparent);
-}
-
-.button-gradient-hover:active {
-  background-position: -40% 0;
 }
 
 .animate-in {
@@ -163,10 +128,6 @@ select {
   .interactive-lift:hover {
     transform: none;
   }
-
-  .button-gradient-hover {
-    transition: border-color 120ms ease, color 120ms ease;
-  }
 }
 
 ::-webkit-scrollbar {
@@ -179,10 +140,10 @@ select {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(148, 163, 184, 0.4);
+  background: rgba(24, 24, 24, 0.2);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(100, 116, 139, 0.7);
+  background: rgba(24, 24, 24, 0.4);
 }

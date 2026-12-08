@@ -3,11 +3,16 @@
 import * as React from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
-import { LogIn, Sparkles } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import { Card } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
+import {
+  ArrowLeft,
+  ArrowRight,
+  Eye,
+  EyeOff,
+  Sparkles,
+  AlertCircle,
+  Check,
+} from 'lucide-react';
+import { BrandLogo } from '@/components/BrandLogo';
 import { loginUser, loginDemoStudent, loginDemoAdmin } from '@/lib/auth';
 import { getSafeInternalPath } from '@/lib/navigation';
 
@@ -18,6 +23,7 @@ function LoginFormContent() {
 
   const [identifier, setIdentifier] = React.useState('');
   const [password, setPassword] = React.useState('');
+  const [showPassword, setShowPassword] = React.useState(false);
   const [error, setError] = React.useState<string | null>(null);
   const [loading, setLoading] = React.useState(false);
 
@@ -53,7 +59,11 @@ function LoginFormContent() {
       await loginDemoStudent();
       router.push(nextUrl);
     } catch (loginError) {
-      setError(loginError instanceof Error ? loginError.message : 'Failed to login demo student.');
+      setError(
+        loginError instanceof Error
+          ? loginError.message
+          : 'Failed to login demo student.'
+      );
       setLoading(false);
     }
   };
@@ -65,140 +75,232 @@ function LoginFormContent() {
       await loginDemoAdmin();
       router.push('/admin');
     } catch (loginError) {
-      setError(loginError instanceof Error ? loginError.message : 'Failed to login demo admin.');
+      setError(
+        loginError instanceof Error
+          ? loginError.message
+          : 'Failed to login demo admin.'
+      );
       setLoading(false);
     }
   };
 
   return (
-    <Card className="p-6 sm:p-8 bg-card border-border shadow-sm space-y-6">
-      <div className="space-y-1.5 text-center">
-        <h1 className="text-2xl font-black tracking-tight text-foreground">
-          Welcome to Academy
-        </h1>
-        <p className="text-xs text-muted-foreground">
-          Log in to continue your adaptive practice and mock tests
-        </p>
-      </div>
+    <div className="w-full max-w-[960px] rounded-[24px] bg-[#F5F5F5] p-2">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-2">
+        {/* Left Dark Editorial Panel + Quick Demo Access */}
+        <div className="lg:col-span-5 rounded-[16px] bg-[#181818] text-white p-7 sm:p-9 flex flex-col justify-between gap-8">
+          <div className="space-y-6">
+            <span className="inline-block px-3 py-1 rounded-full bg-[#BBF451] text-[#181818] text-[13px] font-semibold">
+              Welcome Back
+            </span>
 
-      {error && (
-        <div className="p-3 rounded-lg bg-destructive/10 border border-destructive/20 text-destructive text-xs font-semibold">
-          {error}
-        </div>
-      )}
+            <div className="space-y-3">
+              <h2 className="text-[32px] sm:text-[38px] font-semibold leading-[1.1] tracking-[-0.025em]">
+                <span className="block text-white">Continue your</span>
+                <span className="block text-[#8E8E8E]">exam readiness</span>
+              </h2>
+              <p className="text-[15px] text-white/75 leading-[1.55]">
+                Pick up right where you left off with your adaptive study plan, mistake recovery queue, and timed mocks.
+              </p>
+            </div>
 
-      {/* 1-Click Fast Demo Logins */}
-      <div className="p-3.5 rounded-xl bg-secondary/50 border border-border/80 space-y-2.5">
-        <div className="flex items-center justify-between text-[11px] font-bold text-muted-foreground">
-          <span className="flex items-center gap-1.5">
-            <Sparkles className="h-3.5 w-3.5 text-primary" />
-            Student demo access
-          </span>
-          <Badge variant="secondary" className="text-[9px] py-0 px-1 font-semibold">
-            Demo Mode
-          </Badge>
-        </div>
-        <div className={`grid gap-2 ${process.env.NODE_ENV === 'production' ? 'grid-cols-1' : 'grid-cols-2'}`}>
-          <Button
-            type="button"
-            variant="outline"
-            size="sm"
-            onClick={handleDemoStudentLogin}
-            disabled={loading}
-            className="text-xs font-bold justify-center hover:border-primary/50"
-          >
-            Demo Student
-          </Button>
-          {process.env.NODE_ENV !== 'production' && (
-            <Button
-              type="button"
-              variant="outline"
-              size="sm"
-              onClick={handleDemoAdminLogin}
-              disabled={loading}
-              className="text-xs font-bold justify-center hover:border-primary/50"
+            <ul className="space-y-3 pt-1 text-[14px] text-white/90">
+              <li className="flex items-start gap-3">
+                <span className="mt-0.5 h-5 w-5 rounded-full bg-[#BBF451] text-[#181818] flex items-center justify-center shrink-0">
+                  <Check className="h-3.5 w-3.5 stroke-[2.5]" />
+                </span>
+                <span>Synced progress across Concept Graph &amp; Mocks</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="mt-0.5 h-5 w-5 rounded-full bg-[#BBF451] text-[#181818] flex items-center justify-center shrink-0">
+                  <Check className="h-3.5 w-3.5 stroke-[2.5]" />
+                </span>
+                <span>Instant access to your 5-State Mistake Notebook</span>
+              </li>
+            </ul>
+          </div>
+
+          {/* 1-Click Fast Demo Access Card */}
+          <div className="rounded-[14px] bg-white/[0.07] p-4 space-y-3">
+            <div className="flex items-center justify-between text-[12px]">
+              <span className="inline-flex items-center gap-1.5 font-semibold text-white">
+                <Sparkles className="h-3.5 w-3.5 text-[#BBF451]" />
+                Instant Demo Access
+              </span>
+              <span className="px-2 py-0.5 rounded-full bg-white/10 text-[11px] text-[#BBF451] font-medium">
+                1-Click
+              </span>
+            </div>
+
+            <div
+              className={`grid gap-2 ${
+                process.env.NODE_ENV === 'production'
+                  ? 'grid-cols-1'
+                  : 'grid-cols-2'
+              }`}
             >
-              Demo Admin
-            </Button>
-          )}
-        </div>
-        <p className="text-[11px] text-muted-foreground">
-          Demo student credentials: student@masterenglish.com / password123
-        </p>
-      </div>
+              <button
+                type="button"
+                onClick={handleDemoStudentLogin}
+                disabled={loading}
+                className="h-[40px] rounded-[12px] bg-[#BBF451] hover:bg-[#A6DB46] disabled:opacity-60 text-[#181818] text-[13px] font-semibold transition-colors cursor-pointer"
+              >
+                Demo Student
+              </button>
+              {process.env.NODE_ENV !== 'production' && (
+                <button
+                  type="button"
+                  onClick={handleDemoAdminLogin}
+                  disabled={loading}
+                  className="h-[40px] rounded-[12px] bg-white/10 hover:bg-white/15 disabled:opacity-60 text-white text-[13px] font-semibold transition-colors cursor-pointer"
+                >
+                  Demo Admin
+                </button>
+              )}
+            </div>
 
-      <div className="relative flex items-center justify-center">
-        <div className="absolute inset-0 flex items-center">
-          <div className="w-full border-t border-border"></div>
-        </div>
-        <span className="relative px-3 bg-card text-[11px] font-semibold text-muted-foreground uppercase">
-          Or with credentials
-        </span>
-      </div>
-
-      <form onSubmit={handleSubmit} className="space-y-4">
-        <div className="space-y-1.5">
-          <label className="text-xs font-bold text-foreground">
-            Email or Mobile Number
-          </label>
-          <Input
-            type="text"
-            placeholder="student@masterenglish.com"
-            value={identifier}
-            onChange={(e) => setIdentifier(e.target.value)}
-            required
-            autoComplete="username"
-          />
+            <p className="text-[11px] font-mono text-white/55 leading-relaxed">
+              student@masterenglish.com / password123
+            </p>
+          </div>
         </div>
 
-        <div className="space-y-1.5">
-          <div className="flex items-center justify-between">
-            <label className="text-xs font-bold text-foreground">
-              Password
-            </label>
+        {/* Right Clean White Login Form Card */}
+        <div className="lg:col-span-7 rounded-[16px] bg-white p-7 sm:p-10 flex flex-col justify-between">
+          <div className="space-y-6">
+            {/* Inline Logo + Back Button right above heading */}
+            <div className="flex items-center justify-between gap-3">
+              <Link href="/" className="inline-flex items-center group transition-opacity hover:opacity-90">
+                <BrandLogo variant="light" className="h-8" />
+              </Link>
+
+              <Link
+                href="/"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-[12px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[13px] font-semibold text-[#181818] transition-colors"
+              >
+                <ArrowLeft className="h-3.5 w-3.5" />
+                <span>Back</span>
+              </Link>
+            </div>
+
+            <div className="space-y-1.5">
+              <h1 className="text-[28px] sm:text-[32px] font-semibold tracking-[-0.025em] text-[#181818] leading-tight">
+                Sign in to Academy
+              </h1>
+              <p className="text-[15px] text-[#8E8E8E]">
+                Enter your credentials to access your personalized dashboard.
+              </p>
+            </div>
+
+            {error && (
+              <div className="flex items-start gap-2.5 p-3.5 rounded-[12px] bg-rose-50 border border-rose-200 text-rose-700 text-[13px] font-medium">
+                <AlertCircle className="h-4 w-4 shrink-0 mt-0.5" />
+                <span>{error}</span>
+              </div>
+            )}
+
+            <form onSubmit={handleSubmit} className="space-y-4">
+              <div className="space-y-1.5">
+                <label
+                  htmlFor="login-identifier"
+                  className="block text-[13px] font-semibold text-[#181818]"
+                >
+                  Email or Mobile Number
+                </label>
+                <input
+                  id="login-identifier"
+                  type="text"
+                  placeholder="student@masterenglish.com"
+                  value={identifier}
+                  onChange={(e) => setIdentifier(e.target.value)}
+                  required
+                  autoComplete="username"
+                  className="w-full h-[48px] px-4 rounded-[12px] bg-[#F5F5F5] border border-transparent focus:border-[#007AFF] focus:bg-white text-[15px] text-[#181818] placeholder:text-[#8E8E8E] outline-none transition-colors"
+                />
+              </div>
+
+              <div className="space-y-1.5">
+                <div className="flex items-center justify-between">
+                  <label
+                    htmlFor="login-password"
+                    className="block text-[13px] font-semibold text-[#181818]"
+                  >
+                    Password
+                  </label>
+                  <Link
+                    href="/forgot-password"
+                    className="text-[12px] font-semibold text-[#007AFF] hover:underline"
+                  >
+                    Forgot Password?
+                  </Link>
+                </div>
+                <div className="relative">
+                  <input
+                    id="login-password"
+                    type={showPassword ? 'text' : 'password'}
+                    placeholder="Enter your password"
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                    required
+                    autoComplete="current-password"
+                    className="w-full h-[48px] pl-4 pr-11 rounded-[12px] bg-[#F5F5F5] border border-transparent focus:border-[#007AFF] focus:bg-white text-[15px] text-[#181818] placeholder:text-[#8E8E8E] outline-none transition-colors"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => setShowPassword((prev) => !prev)}
+                    aria-label={showPassword ? 'Hide password' : 'Show password'}
+                    className="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-[#8E8E8E] hover:text-[#181818] cursor-pointer"
+                  >
+                    {showPassword ? (
+                      <EyeOff className="h-4 w-4" />
+                    ) : (
+                      <Eye className="h-4 w-4" />
+                    )}
+                  </button>
+                </div>
+              </div>
+
+              <div className="pt-2">
+                <button
+                  type="submit"
+                  disabled={loading}
+                  className="w-full h-[54px] rounded-[16px] bg-[#007AFF] hover:bg-[#0061D6] disabled:opacity-60 text-white text-[16px] font-semibold tracking-[-0.01em] inline-flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                >
+                  <span>{loading ? 'Authenticating...' : 'Sign In'}</span>
+                  {!loading && <ArrowRight className="h-4 w-4" />}
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div className="mt-6 pt-5 border-t border-[#E0E0E0]/70 text-center text-[14px] text-[#8E8E8E]">
+            Don&apos;t have an account yet?{' '}
             <Link
-              href="/forgot-password"
-              className="text-[11px] font-semibold text-primary hover:underline"
+              href={
+                searchParams.get('next')
+                  ? `/signup?next=${encodeURIComponent(searchParams.get('next') || '')}`
+                  : '/signup'
+              }
+              className="font-semibold text-[#181818] hover:text-[#007AFF] transition-colors"
             >
-              Forgot Password?
+              Create Free Account
             </Link>
           </div>
-          <Input
-            type="password"
-            placeholder="••••••••"
-            value={password}
-            onChange={(e) => setPassword(e.target.value)}
-            required
-            autoComplete="current-password"
-          />
         </div>
-
-        <Button
-          type="submit"
-          disabled={loading}
-          className="w-full font-bold bg-primary hover:bg-primary/90 text-primary-foreground gap-1.5 shadow-xs"
-        >
-          <LogIn className="h-4 w-4" />
-          <span>{loading ? 'Authenticating...' : 'Sign In'}</span>
-        </Button>
-      </form>
-
-      <div className="pt-2 text-center text-xs text-muted-foreground border-t border-border/60">
-        Don&apos;t have an account yet?{' '}
-        <Link
-          href={searchParams.get('next') ? `/signup?next=${encodeURIComponent(searchParams.get('next') || '')}` : '/signup'}
-          className="font-bold text-primary hover:underline"
-        >
-          Create Free Account
-        </Link>
       </div>
-    </Card>
+    </div>
   );
 }
 
 export default function LoginPage() {
   return (
-    <React.Suspense fallback={<div className="p-8 text-center text-sm text-muted-foreground">Loading...</div>}>
+    <React.Suspense
+      fallback={
+        <div className="p-10 text-center text-[14px] text-[#8E8E8E]">
+          Loading sign in...
+        </div>
+      }
+    >
       <LoginFormContent />
     </React.Suspense>
   );

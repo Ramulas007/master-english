@@ -4,7 +4,6 @@ import * as React from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
-  GraduationCap,
   Flame,
   Zap,
   Search,
@@ -13,6 +12,7 @@ import {
   Sparkles,
   BookOpen,
 } from 'lucide-react';
+import { BrandLogo } from '@/components/BrandLogo';
 import { Badge } from '@/components/ui/badge';
 import { GoalIndicator } from './GoalIndicator';
 import { SearchModal } from './SearchModal';
@@ -52,7 +52,9 @@ export function AcademyHeader() {
     return (
       <header className="sticky top-0 z-30 w-full border-b border-border bg-card/90 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-          <Link href="/dashboard" className="text-base font-black tracking-tight text-foreground">Master English Academy</Link>
+          <Link href="/dashboard" className="flex items-center">
+            <BrandLogo variant="light" className="h-8" />
+          </Link>
           <span className="text-xs text-muted-foreground">Loading account...</span>
         </div>
       </header>
@@ -65,23 +67,8 @@ export function AcademyHeader() {
         <div className="max-w-7xl mx-auto flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
           {/* Brand Logo & Goal Indicator */}
           <div className="flex items-center gap-4 lg:gap-6">
-            <Link href="/dashboard" className="flex items-center gap-2.5 group">
-              <div className="h-10 w-10 rounded-xl bg-linear-to-br from-indigo-500 via-primary to-violet-600 flex items-center justify-center text-primary-foreground shadow-lg shadow-primary/20 group-hover:scale-105 transition-transform">
-                <GraduationCap className="h-6 w-6" />
-              </div>
-              <div className="flex flex-col">
-                <div className="flex items-center gap-1.5">
-                  <span className="text-base font-black tracking-tight text-foreground leading-none">
-                    Master English
-                  </span>
-                  <Badge variant="secondary" className="text-[9px] font-bold uppercase py-0 px-1 bg-primary/10 text-primary border-0">
-                    Academy
-                  </Badge>
-                </div>
-                <span className="text-[11px] font-medium text-muted-foreground tracking-wide mt-0.5">
-                  Student Learning Platform
-                </span>
-              </div>
+            <Link href="/dashboard" className="flex items-center group transition-opacity hover:opacity-90">
+              <BrandLogo variant="light" className="h-8 sm:h-9" />
             </Link>
 
             <GoalIndicator />

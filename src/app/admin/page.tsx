@@ -8,143 +8,188 @@ import {
   Award,
   Plus,
   CheckSquare,
+  ArrowRight,
+  Check,
 } from 'lucide-react';
-import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
+
+const INITIAL_PENDING = [
+  {
+    id: 'rev-01',
+    stem: 'One of the following sentences is correct:',
+    source: 'Master English Ch. 4 (OCR Raw)',
+    difficulty: 'Medium',
+    topic: 'Subject-Verb Agreement',
+    date: '2 hours ago',
+  },
+  {
+    id: 'rev-02',
+    stem: 'He has no control ___ his sons.',
+    source: '44th BCS Question Bank',
+    difficulty: 'Easy',
+    topic: 'Appropriate Prepositions',
+    date: '5 hours ago',
+  },
+  {
+    id: 'rev-03',
+    stem: 'The word "LUCID" is most similar in meaning to:',
+    source: 'Dhaka University Unit B 2023',
+    difficulty: 'Hard',
+    topic: 'Synonyms & Antonyms',
+    date: 'Yesterday',
+  },
+];
 
 export default function AdminDashboardPage() {
+  const [approvedIds, setApprovedIds] = React.useState<string[]>([]);
+
+  const handleQuickApprove = (id: string) => {
+    setApprovedIds((prev) => (prev.includes(id) ? prev : [...prev, id]));
+  };
+
   return (
-    <div className="max-w-5xl mx-auto space-y-6">
+    <div className="w-full space-y-5">
       {/* Header */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div>
-          <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-foreground">
-            Content Pipeline & CMS
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div className="space-y-1">
+          <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-tight">
+            <span className="text-[#181818]">Content </span>
+            <span className="text-[#8E8E8E]">Pipeline &amp; CMS</span>
           </h1>
-          <p className="text-xs sm:text-sm text-muted-foreground mt-0.5">
-            Internal content engine separating raw book material from published student items.
+          <p className="text-[14px] text-[#8E8E8E]">
+            Internal authoring engine separating raw OCR material from verified published student items.
           </p>
         </div>
 
-        <Button asChild className="font-bold gap-2 bg-primary">
-          <Link href="/admin/questions">
-            <Plus className="h-4 w-4" />
-            <span>Create New Question</span>
+        <div className="flex items-center gap-2.5">
+          <Link
+            href="/admin/review"
+            className="inline-flex items-center justify-center h-[42px] px-5 rounded-[14px] bg-white hover:bg-[#EAEAEA] text-[#181818] text-[13px] font-semibold transition-colors"
+          >
+            Review Queue
           </Link>
-        </Button>
+          <Link
+            href="/admin/questions"
+            className="inline-flex items-center justify-center gap-1.5 h-[42px] px-5 rounded-[14px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-[13px] font-semibold transition-colors"
+          >
+            <Plus className="h-4 w-4" />
+            <span>New Question</span>
+          </Link>
+        </div>
       </div>
 
-      {/* Metrics Row (Section 24) */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
-        <Card className="p-4 sm:p-5">
-          <div className="flex items-center gap-2 text-muted-foreground mb-1 text-xs font-bold uppercase">
-            <Users className="h-4 w-4 text-primary" />
-            <span>Active Students</span>
+      {/* 4-Card Talkee Bento Metrics Row */}
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="rounded-[20px] bg-[#181818] text-white p-6 space-y-2">
+          <div className="flex items-center justify-between">
+            <span className="font-mono text-[11px] uppercase text-[#8E8E8E]">Active Students</span>
+            <Users className="h-4 w-4 text-[#BBF451]" />
           </div>
-          <p className="text-2xl sm:text-3xl font-black text-foreground">24,821</p>
-          <span className="text-[11px] text-emerald-600 font-semibold">+1,240 this month</span>
-        </Card>
+          <p className="text-[32px] font-semibold tracking-[-0.03em] leading-tight">24,821</p>
+          <span className="inline-block text-[12px] font-medium text-[#BBF451]">+1,240 this month</span>
+        </div>
 
-        <Card className="p-4 sm:p-5">
-          <div className="flex items-center gap-2 text-muted-foreground mb-1 text-xs font-bold uppercase">
-            <HelpCircle className="h-4 w-4 text-emerald-600" />
-            <span>Question Bank</span>
+        <div className="rounded-[20px] bg-white p-6 space-y-2">
+          <div className="flex items-center justify-between">
+            <span className="font-mono text-[11px] uppercase text-[#8E8E8E]">Question Bank</span>
+            <HelpCircle className="h-4 w-4 text-[#007AFF]" />
           </div>
-          <p className="text-2xl sm:text-3xl font-black text-foreground">8,492</p>
-          <span className="text-[11px] text-muted-foreground">Across 28 topics</span>
-        </Card>
+          <p className="text-[32px] font-semibold tracking-[-0.03em] text-[#181818] leading-tight">11,211</p>
+          <span className="inline-block text-[12px] text-[#8E8E8E]">Across 59 topics</span>
+        </div>
 
-        <Card className="p-4 sm:p-5">
-          <div className="flex items-center gap-2 text-muted-foreground mb-1 text-xs font-bold uppercase">
-            <Award className="h-4 w-4 text-amber-500" />
-            <span>Mock Tests</span>
+        <div className="rounded-[20px] bg-[#007AFF] text-white p-6 space-y-2">
+          <div className="flex items-center justify-between">
+            <span className="font-mono text-[11px] uppercase text-white/75">Mock Tests</span>
+            <Award className="h-4 w-4 text-white" />
           </div>
-          <p className="text-2xl sm:text-3xl font-black text-foreground">127</p>
-          <span className="text-[11px] text-muted-foreground">Admission & BCS</span>
-        </Card>
+          <p className="text-[32px] font-semibold tracking-[-0.03em] leading-tight">127</p>
+          <span className="inline-block text-[12px] text-white/80">Admission, BCS &amp; Bank</span>
+        </div>
 
-        <Card className="p-4 sm:p-5 border-amber-300 dark:border-amber-800 bg-amber-50/20">
-          <div className="flex items-center gap-2 text-amber-700 dark:text-amber-400 mb-1 text-xs font-bold uppercase">
-            <CheckSquare className="h-4 w-4" />
-            <span>Review Queue</span>
+        <div className="rounded-[20px] bg-[#BBF451] text-[#181818] p-6 space-y-2">
+          <div className="flex items-center justify-between">
+            <span className="font-mono text-[11px] uppercase text-[#181818]/70">Review Queue</span>
+            <CheckSquare className="h-4 w-4 text-[#181818]" />
           </div>
-          <p className="text-2xl sm:text-3xl font-black text-amber-700 dark:text-amber-400">24</p>
-          <span className="text-[11px] text-amber-800 dark:text-amber-300 font-semibold">Awaiting human review</span>
-        </Card>
+          <p className="text-[32px] font-semibold tracking-[-0.03em] leading-tight">
+            {Math.max(0, 24 - approvedIds.length)}
+          </p>
+          <span className="inline-block text-[12px] font-medium text-[#181818]/75">
+            Awaiting verification
+          </span>
+        </div>
       </div>
 
-      {/* Content Review Queue (Section 24) */}
-      <Card id="review">
-        <CardHeader className="flex flex-row items-center justify-between pb-3">
+      {/* Pending Content Review Queue */}
+      <div id="review" className="rounded-[20px] bg-white p-6 space-y-4">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <CardTitle className="text-base font-bold flex items-center gap-2">
-              <CheckSquare className="h-4 w-4 text-amber-500" />
-              <span>Pending Content Review Queue</span>
-            </CardTitle>
-            <p className="text-xs text-muted-foreground mt-0.5">
-              OCR-extracted questions verified against syllabus before publishing to CDN.
+            <h2 className="text-[18px] font-semibold text-[#181818]">
+              Pending Content Review Queue
+            </h2>
+            <p className="text-[13px] text-[#8E8E8E]">
+              OCR-extracted questions verified against syllabus before publishing to students.
             </p>
           </div>
-          <Button variant="outline" size="sm" asChild className="text-xs font-bold">
-            <Link href="/admin/review">Open review workspace</Link>
-          </Button>
-        </CardHeader>
-        <CardContent className="space-y-3">
-          {[
-            {
-              id: 'rev-01',
-              stem: 'One of the following sentences is correct:',
-              source: 'Master English Ch. 4 (OCR Raw)',
-              difficulty: 'Medium',
-              topic: 'Subject-Verb Agreement',
-              date: '2 hours ago',
-            },
-            {
-              id: 'rev-02',
-              stem: 'He has no control ___ his sons.',
-              source: '44th BCS Question Bank',
-              difficulty: 'Easy',
-              topic: 'Appropriate Prepositions',
-              date: '5 hours ago',
-            },
-            {
-              id: 'rev-03',
-              stem: 'The word "LUCID" is most similar in meaning to:',
-              source: 'Dhaka University Unit B 2023',
-              difficulty: 'Hard',
-              topic: 'Synonyms & Antonyms',
-              date: 'Yesterday',
-            },
-          ].map((item) => (
-            <div
-              key={item.id}
-              className="p-3.5 rounded-xl border border-border bg-card flex flex-col sm:flex-row sm:items-center justify-between gap-3"
-            >
-              <div className="space-y-1">
-                <p className="text-sm font-semibold text-foreground">{item.stem}</p>
-                <div className="flex flex-wrap gap-2 text-xs text-muted-foreground">
-                  <Badge variant="outline" className="text-[10px]">
-                    {item.topic}
-                  </Badge>
-                  <span>{item.source}</span>
-                  <span>•</span>
-                  <span>{item.date}</span>
+          <Link
+            href="/admin/review"
+            className="inline-flex items-center gap-1.5 h-[40px] px-4 rounded-[12px] bg-[#F5F5F5] hover:bg-[#181818] hover:text-white text-[#181818] text-[13px] font-semibold transition-colors w-fit shrink-0"
+          >
+            <span>Open Review Workspace</span>
+            <ArrowRight className="h-3.5 w-3.5" />
+          </Link>
+        </div>
+
+        <div className="space-y-3">
+          {INITIAL_PENDING.map((item) => {
+            const isApproved = approvedIds.includes(item.id);
+            return (
+              <div
+                key={item.id}
+                className="rounded-[16px] bg-[#F5F5F5] p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+              >
+                <div className="space-y-1.5 min-w-0">
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <span className="px-2.5 py-0.5 rounded-full bg-white text-[#181818] text-[11px] font-semibold">
+                      {item.topic}
+                    </span>
+                    <span className="px-2.5 py-0.5 rounded-full bg-white text-[#8E8E8E] font-mono text-[11px]">
+                      {item.difficulty}
+                    </span>
+                    <span className="text-[12px] text-[#8E8E8E]">
+                      {item.source} · {item.date}
+                    </span>
+                  </div>
+                  <p className="text-[15px] font-semibold text-[#181818]">{item.stem}</p>
+                </div>
+
+                <div className="flex items-center gap-2 shrink-0 self-start sm:self-center">
+                  <Link
+                    href="/admin/questions"
+                    className="inline-flex items-center justify-center h-[38px] px-4 rounded-[10px] bg-white hover:bg-[#EAEAEA] text-[#181818] text-[12px] font-semibold transition-colors"
+                  >
+                    Edit
+                  </Link>
+                  {isApproved ? (
+                    <span className="inline-flex items-center gap-1 h-[38px] px-4 rounded-[10px] bg-[#BBF451] text-[#181818] text-[12px] font-semibold">
+                      <Check className="h-3.5 w-3.5 stroke-[2.5]" />
+                      Published
+                    </span>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={() => handleQuickApprove(item.id)}
+                      className="inline-flex items-center justify-center h-[38px] px-4 rounded-[10px] bg-[#181818] hover:bg-[#007AFF] text-white text-[12px] font-semibold transition-colors cursor-pointer"
+                    >
+                      Approve &amp; Publish
+                    </button>
+                  )}
                 </div>
               </div>
-
-              <div className="flex items-center gap-2 self-end sm:self-center">
-                <Button size="sm" variant="outline" className="text-xs h-8">
-                  Edit
-                </Button>
-                <Button size="sm" variant="default" className="text-xs h-8 bg-emerald-600 hover:bg-emerald-700">
-                  Approve & Publish
-                </Button>
-              </div>
-            </div>
-          ))}
-        </CardContent>
-      </Card>
+            );
+          })}
+        </div>
+      </div>
     </div>
   );
 }
