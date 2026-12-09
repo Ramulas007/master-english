@@ -428,10 +428,22 @@ export async function setMcqCurrentIndex(attemptId: string, userId: string, inde
 
 async function getAnswerKey(): Promise<Map<string, AnswerKey>> {
   if (answerKeyCache) return answerKeyCache;
-  const keyPath = process.env.MASTER_ENGLISH_ANSWER_KEY_PATH
-    ? path.resolve(process.env.MASTER_ENGLISH_ANSWER_KEY_PATH)
-    : path.join(process.cwd(), 'src', 'mcq-json', 'answer-key-server-full.json');
-  const entries = JSON.parse(await readFile(keyPath, 'utf8')) as AnswerKey[];
+  // On Vercel the server answer key lives in Blob (it must never be
+  // committed to the repo or shipped to the browser); locally it is read
+  // from a file via MASTER_ENGLISH_ANSWER_KEY_PATH or the default path.
+  const entries = usesBlobStore()
+    ? ((await readBlobJson<AnswerKey[]>('mcq/answer-key-server-full.json')) ??
+      (() => {
+        throw new Error('The server answer key has not been uploaded to Blob yet.');
+      })())
+    : JSON.parse(
+        await readFile(
+          process.env.MASTER_ENGLISH_ANSWER_KEY_PATH
+            ? path.resolve(process.env.MASTER_ENGLISH_ANSWER_KEY_PATH)
+            : path.join(process.cwd(), 'src', 'mcq-json', 'answer-key-server-full.json'),
+          'utf8',
+        ),
+      ) as AnswerKey[];
   if (!Array.isArray(entries) || entries.length !== 11211) {
     throw new Error('The server answer key must contain exactly 11,211 entries.');
   }
