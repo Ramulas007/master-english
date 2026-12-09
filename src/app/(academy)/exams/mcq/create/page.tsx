@@ -8,10 +8,10 @@ const ALLOWED_COUNTS: Array<number | 'all'> = [10, 20, 25, 50, 100, 'all'];
 export default async function McqCreatePage({
   searchParams,
 }: {
-  searchParams: Promise<{ topic?: string; preset?: string; count?: string }>;
+  searchParams: Promise<{ topic?: string; preset?: string; count?: string; autostart?: string }>;
 }) {
   const topics = await listMcqTopics();
-  const { topic, preset, count } = await searchParams;
+  const { topic, preset, count, autostart } = await searchParams;
   const initialCount =
     count === 'all' ? 'all' : count && ALLOWED_COUNTS.includes(Number(count)) ? Number(count) : undefined;
   return (
@@ -20,6 +20,7 @@ export default async function McqCreatePage({
       initialTopic={topic}
       preset={preset}
       initialCount={initialCount}
+      autoStart={autostart === '1'}
     />
   );
 }

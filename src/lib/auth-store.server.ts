@@ -3,7 +3,7 @@ import 'server-only';
 import { pbkdf2, randomBytes, randomUUID, timingSafeEqual } from 'node:crypto';
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { get as getBlob, put as putBlob } from '@vercel/blob';
+import { readBlobJson, usesBlobStore, writeBlobJson } from './blob-store.server';
 import type { PaymentTransaction, SubscriptionPlan, UserAccount } from './types';
 import { EXAM_CATALOG } from './exam-catalog';
 
@@ -32,17 +32,11 @@ const passwordIterations = 310_000;
 let writeQueue: Promise<void> = Promise.resolve();
 
 // Interim store: Vercel Blob (private object) when BLOB_STORE_ID is set,
-// local JSON file otherwise (local development only). Blob auth uses
-// Vercel OIDC on the server, so no token is stored in the repo or env.
-// This is replaced by Supabase next; concurrent writes from separate
-// serverless instances are last-write-wins, so signups racing each other
-// can lose one account. That is acceptable for the demo while Supabase
-// access is unblocked.
+// local JSON file otherwise (local development only). This is replaced by
+// Supabase next; concurrent writes from separate serverless instances are
+// last-write-wins, so signups racing each other can lose one account.
+// That is acceptable for the demo while Supabase access is unblocked.
 const blobPath = 'auth/users.json';
-
-function usesBlobStore(): boolean {
-  return Boolean(process.env.BLOB_STORE_ID);
-}
 
 function parseStoreJson(contents: string): AuthStore {
   const data = JSON.parse(contents) as Partial<AuthStore>;
@@ -53,18 +47,16 @@ function parseStoreJson(contents: string): AuthStore {
 }
 
 async function readBlobStore(): Promise<AuthStore> {
-  const result = await getBlob(blobPath, { access: 'private', useCache: false });
-  if (!result || result.statusCode !== 200 || !result.stream) return { users: [], transactions: [] };
-  const contents = await new Response(result.stream).text();
-  return parseStoreJson(contents);
+  const data = await readBlobJson<Partial<AuthStore>>(blobPath);
+  if (!data) return { users: [], transactions: [] };
+  if (!Array.isArray(data.users) || !Array.isArray(data.transactions)) {
+    throw new Error('The saved account store has an invalid format.');
+  }
+  return data as AuthStore;
 }
 
 async function writeBlobStore(store: AuthStore): Promise<void> {
-  await putBlob(blobPath, JSON.stringify(store), {
-    access: 'private',
-    addRandomSuffix: false,
-    allowOverwrite: true,
-  });
+  await writeBlobJson(blobPath, store);
 }
 
 function isNodeError(error: unknown, code: string): boolean {

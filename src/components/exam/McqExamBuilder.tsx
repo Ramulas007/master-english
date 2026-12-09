@@ -33,11 +33,13 @@ export function McqExamBuilder({
   initialTopic,
   preset,
   initialCount,
+  autoStart,
 }: {
   topics: TopicSummary[];
   initialTopic?: string;
   preset?: string;
   initialCount?: number | 'all';
+  autoStart?: boolean;
 }) {
   const router = useRouter();
   const presetConfig = preset ? PRESETS[preset] : undefined;
@@ -50,9 +52,13 @@ export function McqExamBuilder({
   const [durationMinutes, setDurationMinutes] = React.useState<number | null>(presetConfig?.durationMinutes ?? 30);
   const [questionOrder, setQuestionOrder] = React.useState<'shuffled' | 'topic'>('shuffled');
   const [shuffleOptions, setShuffleOptions] = React.useState(true);
-  const [mode, setMode] = React.useState<'exam' | 'learn'>('exam');
+  // Links from Learn (quick check / topic practice) auto-start in Learn
+  // mode with instant feedback, as the Learn page promises. The builder
+  // on its own still defaults to Exam mode.
+  const [mode, setMode] = React.useState<'exam' | 'learn'>(autoStart ? 'learn' : 'exam');
   const [error, setError] = React.useState('');
   const [isStarting, setIsStarting] = React.useState(false);
+  const autoStartAttempted = React.useRef(false);
 
   const availableCount = topics
     .filter((item) => selectedTopics.includes(item.topic))
@@ -76,8 +82,8 @@ export function McqExamBuilder({
     ])));
   }
 
-  async function startExam(event: React.FormEvent<HTMLFormElement>) {
-    event.preventDefault();
+  async function startExam(event?: React.FormEvent<HTMLFormElement>) {
+    event?.preventDefault();
     setError('');
     if (selectedTopics.length === 0) {
       setError('Choose at least one topic.');
@@ -106,6 +112,28 @@ export function McqExamBuilder({
       setError(startError instanceof Error ? startError.message : 'Unable to start the exam.');
       setIsStarting(false);
     }
+  }
+
+  // Auto-start links (from Learn) go straight to the first question.
+  // If starting fails, fall through to the builder with the error shown,
+  // so the student can still start manually instead of being stuck.
+  React.useEffect(() => {
+    if (autoStart && !autoStartAttempted.current && selectedTopics.length > 0) {
+      autoStartAttempted.current = true;
+      void startExam();
+    }
+    // Run once on mount for an auto-start link; manual changes afterwards
+    // use the form's own Start exam button.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  if (autoStart && isStarting && !error) {
+    return (
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center space-y-3">
+        <p className="text-lg font-bold text-foreground">Starting your {count === 'all' ? '' : `${count}-question `}check…</p>
+        <p className="text-sm text-muted-foreground">Picking questions from {selectedTopics.join(', ')}.</p>
+      </div>
+    );
   }
 
   return (

@@ -1,5 +1,6 @@
 import { randomUUID } from 'node:crypto';
 import { appendFile, mkdir, readFile, rename, writeFile } from 'node:fs/promises';
+import { readBlobJson, usesBlobStore, writeBlobJson } from './blob-store.server';
 import path from 'node:path';
 import { getMcqQuestionPools, type McqQuestion } from './mcq-data.server';
 import { getLessonTemplate } from './lessons';
@@ -80,6 +81,7 @@ interface StoredAttempt extends Omit<Attempt, 'optionOrderBySerial' | 'answers' 
 }
 
 const attemptsPath = path.join(process.cwd(), 'data', 'mcq-attempts', 'attempts.json');
+const attemptsBlobPath = 'mcq-attempts/attempts.json';
 const reportsDirectory = path.join(process.cwd(), 'data', 'mcq-reports');
 let answerKeyCache: Map<string, AnswerKey> | undefined;
 let attemptsLoadPromise: Promise<void> | undefined;
@@ -95,8 +97,11 @@ async function ensureAttemptsLoaded(): Promise<void> {
   if (!attemptsLoadPromise) {
     attemptsLoadPromise = (async () => {
       try {
-        const content = await readFile(attemptsPath, 'utf8');
-        const stored = JSON.parse(content) as StoredAttempt[];
+        // On Vercel the attempts live in Blob (the local file cannot be
+        // written there); locally they live in data/mcq-attempts/attempts.json.
+        const stored = usesBlobStore()
+          ? ((await readBlobJson<StoredAttempt[]>(attemptsBlobPath)) ?? [])
+          : (JSON.parse(await readFile(attemptsPath, 'utf8')) as StoredAttempt[]);
         if (!Array.isArray(stored)) throw new Error('The saved MCQ attempt store has an invalid format.');
         for (const attempt of stored) {
           if (
@@ -135,6 +140,10 @@ async function persistAttempts(): Promise<void> {
   }));
   const snapshot = JSON.stringify(stored);
   const write = attemptsWriteQueue.catch(() => undefined).then(async () => {
+    if (usesBlobStore()) {
+      await writeBlobJson(attemptsBlobPath, stored);
+      return;
+    }
     const directory = path.dirname(attemptsPath);
     await mkdir(directory, { recursive: true });
     const temporaryPath = `${attemptsPath}.${randomUUID()}.tmp`;
@@ -534,6 +543,9 @@ export async function logMcqExamEvent(attemptId: string, userId: string, eventTy
   if (!['focus', 'blur', 'visibility-hidden', 'visibility-visible'].includes(eventType)) {
     throw new McqExamError('Invalid focus event type.', 400);
   }
+  // Focus events are analytics only; on Vercel there is no writable file
+  // for them, so they are accepted and dropped until Supabase lands.
+  if (usesBlobStore()) return { ok: true };
   await mkdir(reportsDirectory, { recursive: true });
   await appendFile(
     path.join(reportsDirectory, 'focus-events.jsonl'),
@@ -558,6 +570,9 @@ export async function reportMcqQuestion(
   if (typeof note !== 'string' || !note.trim() || note.trim().length > 1000) {
     throw new McqExamError('Note must contain 1 to 1000 characters.', 400);
   }
+  // Wrong-question reports are accepted and dropped on Vercel until
+  // Supabase lands; there is no writable file for them there.
+  if (usesBlobStore()) return { ok: true };
   await mkdir(reportsDirectory, { recursive: true });
   await appendFile(
     path.join(reportsDirectory, 'wrong-question-reports.jsonl'),

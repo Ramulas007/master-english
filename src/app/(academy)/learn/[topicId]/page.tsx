@@ -121,7 +121,7 @@ export default function LessonPlayerPage() {
         </Button>
 
         <Button size="sm" variant="outline" asChild className="gap-1.5 font-bold">
-          <Link href={`/exams/mcq/create?topic=${encodeURIComponent(topic.title)}&count=10`}>
+          <Link href={`/exams/mcq/create?topic=${encodeURIComponent(topic.title)}&count=10&autostart=1`}>
             <Dumbbell className="h-3.5 w-3.5" />
             <span>Practice Topic</span>
           </Link>
@@ -237,7 +237,7 @@ export default function LessonPlayerPage() {
         </p>
         <div className="flex flex-wrap gap-2">
           <Button asChild className="gap-2 font-bold">
-            <Link href={`/exams/mcq/create?topic=${encodeURIComponent(topic.title)}&count=10`}>
+            <Link href={`/exams/mcq/create?topic=${encodeURIComponent(topic.title)}&count=10&autostart=1`}>
               <span>Start 10-question check</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
@@ -252,7 +252,7 @@ export default function LessonPlayerPage() {
         </Button>
 
         <Button asChild className="gap-2 font-bold">
-          <Link href={`/exams/mcq/create?topic=${encodeURIComponent(topic.title)}&count=10`}>
+          <Link href={`/exams/mcq/create?topic=${encodeURIComponent(topic.title)}&count=10&autostart=1`}>
             <span>Start Topic Practice</span>
             <ArrowRight className="h-4 w-4" />
           </Link>
