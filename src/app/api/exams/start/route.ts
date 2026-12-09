@@ -16,6 +16,9 @@ export async function POST(request: Request) {
       durationMinutes: body.durationMinutes === undefined ? 30 : body.durationMinutes as number | null,
       questionOrder: body.questionOrder === undefined ? 'shuffled' : body.questionOrder as 'shuffled' | 'topic',
       shuffleOptions: body.shuffleOptions === undefined ? true : body.shuffleOptions as boolean,
+      mode: body.mode === undefined ? 'exam' : body.mode as 'exam' | 'learn',
+      negativeMarking: body.negativeMarking === undefined ? 0 : body.negativeMarking as number,
+      serials: body.serials === undefined ? undefined : body.serials as string[],
     });
     return NextResponse.json(started, { headers: { 'Cache-Control': 'no-store' } });
   } catch (error) {

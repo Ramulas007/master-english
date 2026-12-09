@@ -2,12 +2,17 @@ import { randomUUID } from 'node:crypto';
 import { appendFile, mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { getMcqQuestionPools, type McqQuestion } from './mcq-data.server';
+import { getLessonTemplate } from './lessons';
 
 export type ExamEventType = 'focus' | 'blur' | 'visibility-hidden' | 'visibility-visible';
 
 export interface McqExamResult {
   attemptId: string;
   score: number;
+  /** Score after the track's negative marking (correct - wrong x penalty, floored at 0). */
+  negativeScore: number;
+  negativeMarking: number;
+  mode: 'exam' | 'learn';
   correct: number;
   wrong: number;
   unanswered: number;
@@ -20,6 +25,8 @@ export interface McqExamResult {
     durationMinutes: number | null;
     questionOrder: 'shuffled' | 'topic';
     shuffleOptions: boolean;
+    mode: 'exam' | 'learn';
+    negativeMarking: number;
   };
   perTopic: Record<string, { correct: number; total: number }>;
   results: Array<{
@@ -43,6 +50,8 @@ interface Attempt {
   markedSerials: Set<string>;
   currentIndex: number;
   durationMinutes: number | null;
+  mode: 'exam' | 'learn';
+  negativeMarking: number;
   settings: McqExamResult['settings'];
   startedAt: number;
   submitted: McqExamResult | null;
@@ -169,6 +178,12 @@ export async function startMcqAttempt(input: {
   durationMinutes: number | null;
   questionOrder: 'shuffled' | 'topic';
   shuffleOptions: boolean;
+  /** 'exam' hides answers until submit; 'learn' gives instant feedback per question. */
+  mode?: 'exam' | 'learn';
+  /** Negative marks per wrong answer (0, 0.25 for DU, 0.5 for BCS/Bank). */
+  negativeMarking?: number;
+  /** Optional serials for a mistake re-test: only these questions are used. */
+  serials?: string[];
 }): Promise<{ attemptId: string; total: number; durationMinutes: number | null; startedAt: string }> {
   await ensureAttemptsLoaded();
   if (!Array.isArray(input.topics) || input.topics.length === 0 || input.topics.some((topic) => typeof topic !== 'string')) {
@@ -192,14 +207,44 @@ export async function startMcqAttempt(input: {
   if (typeof input.shuffleOptions !== 'boolean') {
     throw new McqExamError('shuffleOptions must be a boolean.', 400);
   }
+  const mode = input.mode ?? 'exam';
+  if (!['exam', 'learn'].includes(mode)) {
+    throw new McqExamError('mode must be exam or learn.', 400);
+  }
+  const negativeMarking = input.negativeMarking ?? 0;
+  if (![0, 0.25, 0.5].includes(negativeMarking)) {
+    throw new McqExamError('negativeMarking must be 0, 0.25 or 0.5.', 400);
+  }
+  if (
+    input.serials !== undefined &&
+    (!Array.isArray(input.serials) ||
+      input.serials.length === 0 ||
+      input.serials.some((serial) => typeof serial !== 'string'))
+  ) {
+    throw new McqExamError('serials must be a non-empty array of question serials.', 400);
+  }
 
   const pools = await getMcqQuestionPools(input.topics);
   const candidates = input.topics.flatMap((topic) => pools.get(topic) || []);
   if (candidates.length === 0) throw new McqExamError('No questions are available for those topics.', 422);
 
-  const orderedCandidates = input.questionOrder === 'shuffled' ? shuffle(candidates) : candidates;
-  const requestedCount = input.count === 'all' ? candidates.length : input.count;
-  const selectedQuestions = orderedCandidates.slice(0, Math.min(requestedCount, candidates.length));
+  // Mistake re-test: use exactly the requested serials, in the given order.
+  // No repeats: a serial can only appear once in an attempt.
+  let selectedQuestions: McqQuestion[];
+  if (input.serials) {
+    const bySerial = new Map(candidates.map((question) => [question.serial, question]));
+    const uniqueSerials = [...new Set(input.serials)];
+    selectedQuestions = uniqueSerials
+      .map((serial) => bySerial.get(serial))
+      .filter((question): question is McqQuestion => !!question);
+    if (selectedQuestions.length === 0) {
+      throw new McqExamError('None of the requested questions are available for those topics.', 422);
+    }
+  } else {
+    const orderedCandidates = input.questionOrder === 'shuffled' ? shuffle(candidates) : candidates;
+    const requestedCount = input.count === 'all' ? candidates.length : input.count;
+    selectedQuestions = orderedCandidates.slice(0, Math.min(requestedCount, candidates.length));
+  }
   const optionOrderBySerial = new Map<string, number[]>();
   for (const question of selectedQuestions) {
     optionOrderBySerial.set(
@@ -219,12 +264,16 @@ export async function startMcqAttempt(input: {
     markedSerials: new Set(),
     currentIndex: 0,
     durationMinutes: input.durationMinutes,
+    mode,
+    negativeMarking,
     settings: {
       topics: [...input.topics],
       count: input.count,
       durationMinutes: input.durationMinutes,
       questionOrder: input.questionOrder,
       shuffleOptions: input.shuffleOptions,
+      mode,
+      negativeMarking,
     },
     startedAt,
     submitted: null,
@@ -310,6 +359,49 @@ export async function getMcqAttemptState(attemptId: string, userId: string) {
     currentIndex: attempt.currentIndex,
     answers,
     markedIndexes,
+    mode: attempt.mode ?? 'exam',
+    negativeMarking: attempt.negativeMarking ?? 0,
+  };
+}
+
+/**
+ * Learn mode only: check one answer immediately and explain it, without
+ * revealing anything in exam mode. The answer key is read server-side;
+ * the client only ever receives the result for the one question it asked
+ * about, after it has answered it.
+ */
+export async function checkMcqAnswer(
+  attemptId: string,
+  userId: string,
+  serial: string,
+  selectedIndex: number,
+): Promise<{ correct: boolean; correctIndex: number; answerText: string; rule: string }> {
+  await ensureAttemptsLoaded();
+  const attempt = getAttempt(attemptId, userId);
+  assertInProgress(attempt);
+  if ((attempt.mode ?? 'exam') !== 'learn') {
+    throw new McqExamError('Instant feedback is only available in Learn mode.', 403);
+  }
+  const question = attempt.questions.find((item) => item.serial === serial);
+  if (!question) throw new McqExamError('Question does not belong to this attempt.', 400);
+  if (!Number.isInteger(selectedIndex) || selectedIndex < 0 || selectedIndex > 3) {
+    throw new McqExamError('selectedIndex must be between 0 and 3.', 400);
+  }
+  const answerKey = await getAnswerKey();
+  const key = answerKey.get(serial);
+  if (!key) throw new Error(`A valid answer key entry is missing for ${serial}.`);
+  const optionOrder = attempt.optionOrderBySerial.get(serial);
+  if (!optionOrder) throw new Error(`Option order is missing for ${serial}.`);
+  const keyIndex = key.correctAnswer.charCodeAt(0) - 65;
+  const correctIndex = optionOrder.indexOf(keyIndex);
+  const lesson = getLessonTemplate(question.topic);
+  return {
+    correct: optionOrder[selectedIndex] === keyIndex,
+    correctIndex,
+    answerText: key.answerText,
+    rule: lesson
+      ? `${lesson.ruleEn} See the ${lesson.topic} lesson in Learn for the full rule, examples and traps.`
+      : `Review the ${question.topic} lesson in Learn.`,
   };
 }
 
@@ -395,9 +487,14 @@ async function scoreAttempt(attempt: Attempt): Promise<McqExamResult> {
     0,
     Math.floor((Date.now() - attempt.startedAt) / 1000),
   );
+  const negativeMarking = attempt.negativeMarking ?? 0;
+  const negativeScore = Math.max(0, Math.round((correct - wrong * negativeMarking) * 100) / 100);
   return {
     attemptId: attempt.id,
     score: correct,
+    negativeScore,
+    negativeMarking,
+    mode: attempt.mode ?? 'exam',
     correct,
     wrong,
     unanswered,

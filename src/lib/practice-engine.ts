@@ -1,0 +1,241 @@
+// Practice Engine: the daily loop that drives the Academy home.
+//
+// Diagnostic (10 questions / 10 minutes) -> weak-topic drill -> full mock
+// -> mistake re-test. One per-topic mastery score is shared across Learn,
+// Practice and Mock through the mastery record in store.ts. Challenge,
+// streak and vocabulary SRS state live in localStorage (per user, same
+// pattern as store.ts). Nothing here contains answer keys.
+
+import { getAuthenticatedUser } from './auth';
+import { LEARN_TOPICS, type LearnTopic } from './learn-groups';
+
+export type ExamMode = 'exam' | 'learn';
+
+export interface MockPreset {
+  id: string;
+  track: 'du' | 'bcs' | 'bank';
+  trackLabel: string;
+  count: 25 | 50 | 100;
+  durationMinutes: number;
+  negativeMarking: number;
+  topics: string[];
+}
+
+// Topic mixes follow the real exam weighting: DU leans on grammar and
+// prepositions, BCS adds literature, Bank leans on vocabulary and analogy.
+const DU_TOPICS = [
+  'Right Form of Verb',
+  'Appropriate Prepositions',
+  'Subject-Verb Agreement',
+  'Idioms & Phrases',
+  'Synonym',
+  'Translation',
+  'Voice',
+  'Narration/Speech',
+  'Preposition',
+  'Noun',
+  'Correct Spelling',
+  'Articles',
+];
+
+const BCS_TOPICS = [
+  'Literature, Literary terms, Titles, Authors & their works',
+  'Right Form of Verb',
+  'Appropriate Prepositions',
+  'Idioms & Phrases',
+  'Synonym',
+  'Antonym',
+  'Figures of Speech',
+  'Quotations',
+  'Correction',
+  'Conditional Sentence',
+  'Preposition',
+  'Proverbs',
+];
+
+const BANK_TOPICS = [
+  'Analogy',
+  'Synonym',
+  'Antonym',
+  'Substitution/Single Word',
+  'Right Form of Verb',
+  'Appropriate Prepositions',
+  'Idioms & Phrases',
+  'Group Verbs/Phrasal verbs/Verbal Idioms',
+  'Vocabulary',
+  'Correct Spelling',
+  'Sentence',
+  'Voice',
+];
+
+export const MOCK_PRESETS: MockPreset[] = (['du', 'bcs', 'bank'] as const).flatMap((track) => {
+  const base = track === 'du'
+    ? { trackLabel: 'DU Admission', topics: DU_TOPICS, negativeMarking: 0.25, durationMinutes: 25 }
+    : track === 'bcs'
+      ? { trackLabel: 'BCS Preliminary', topics: BCS_TOPICS, negativeMarking: 0.5, durationMinutes: 35 }
+      : { trackLabel: 'Bank Officer', topics: BANK_TOPICS, negativeMarking: 0.5, durationMinutes: 20 };
+  return ([25, 50, 100] as const).map((count) => ({
+    id: `${track}-${count}`,
+    track,
+    ...base,
+    count,
+  }));
+});
+
+export const DIAGNOSTIC_TOPICS = [
+  'Right Form of Verb',
+  'Appropriate Prepositions',
+  'Idioms & Phrases',
+  'Synonym',
+  'Subject-Verb Agreement',
+];
+
+export const DIAGNOSTIC_COUNT = 10;
+export const DIAGNOSTIC_MINUTES = 10;
+export const DAILY_CHALLENGE_COUNT = 10;
+
+export function getWeakestTopic(mastery: Record<string, number>): LearnTopic | null {
+  const entries = Object.entries(mastery);
+  if (entries.length === 0) {
+    return LEARN_TOPICS.find((item) => item.topic === 'Right Form of Verb') ?? LEARN_TOPICS[0];
+  }
+  const weakest = entries
+    .map(([key, score]) => ({ key, score }))
+    .sort((a, b) => a.score - b.score)[0];
+  // Mastery keys are legacy topic ids/slugs; match by slug where possible.
+  const bySlug = LEARN_TOPICS.find((item) => item.slug === weakest.key);
+  if (bySlug) return bySlug;
+  const legacyMap: Record<string, string> = {
+    'subject-verb-agreement': 'Subject-Verb Agreement',
+    prepositions: 'Appropriate Prepositions',
+    tense: 'Right Form of Verb',
+    'voice-change': 'Voice',
+    'synonyms-antonyms': 'Synonym',
+    'sentence-correction': 'Correction',
+  };
+  const mapped = legacyMap[weakest.key];
+  return LEARN_TOPICS.find((item) => item.topic === mapped) ?? LEARN_TOPICS[0];
+}
+
+export function getWeakestScore(mastery: Record<string, number>): number | null {
+  const values = Object.values(mastery);
+  return values.length ? Math.min(...values) : null;
+}
+
+// --- Daily challenge + streak (localStorage, per user) ----------------------
+
+const CHALLENGE_KEY = 'master-english-daily-challenge';
+const STREAK_KEY = 'master-english-challenge-streak';
+
+export interface ChallengeState {
+  lastDoneDate: string | null;
+  streakDays: number;
+  totalDone: number;
+}
+
+function userSuffix(): string {
+  const user = typeof window === 'undefined' ? null : getAuthenticatedUser();
+  return user?.id ? `:${user.id}` : '';
+}
+
+function readJson<T>(key: string, fallback: T): T {
+  if (typeof window === 'undefined') return fallback;
+  try {
+    const raw = window.localStorage.getItem(`${key}${userSuffix()}`);
+    return raw ? (JSON.parse(raw) as T) : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+function writeJson(key: string, value: unknown): void {
+  if (typeof window === 'undefined') return;
+  try {
+    window.localStorage.setItem(`${key}${userSuffix()}`, JSON.stringify(value));
+  } catch {
+    // Storage full or unavailable: the challenge simply is not persisted.
+  }
+}
+
+export function localDateKey(date: Date): string {
+  return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
+}
+
+export function getChallengeState(): ChallengeState {
+  return readJson<ChallengeState>(CHALLENGE_KEY, { lastDoneDate: null, streakDays: 0, totalDone: 0 });
+}
+
+export function isChallengeDoneToday(): boolean {
+  return getChallengeState().lastDoneDate === localDateKey(new Date());
+}
+
+export function recordChallengeDone(): ChallengeState {
+  const state = getChallengeState();
+  const today = localDateKey(new Date());
+  if (state.lastDoneDate === today) return state;
+  const yesterday = new Date();
+  yesterday.setDate(yesterday.getDate() - 1);
+  const next: ChallengeState = {
+    lastDoneDate: today,
+    streakDays: state.lastDoneDate === localDateKey(yesterday) ? state.streakDays + 1 : 1,
+    totalDone: state.totalDone + 1,
+  };
+  writeJson(CHALLENGE_KEY, next);
+  return next;
+}
+
+export function getChallengeStreak(): number {
+  return readJson<number>(STREAK_KEY, getChallengeState().streakDays);
+}
+
+// --- Vocabulary spaced repetition: 1 / 3 / 7 / 14-day ladder ---------------
+
+export const SRS_LADDER_DAYS = [1, 3, 7, 14];
+
+export interface VocabCardState {
+  word: string;
+  rung: number; // 0 = new, 1..4 = ladder rungs
+  dueDate: string; // YYYY-MM-DD
+  source: 'cluster' | 'mock-mistake';
+}
+
+const VOCAB_DECK_KEY = 'master-english-vocab-deck';
+
+export function getVocabDeck(): VocabCardState[] {
+  return readJson<VocabCardState[]>(VOCAB_DECK_KEY, []);
+}
+
+export function saveVocabCard(card: VocabCardState): void {
+  const deck = getVocabDeck();
+  if (deck.some((item) => item.word.toLowerCase() === card.word.toLowerCase())) return;
+  deck.push(card);
+  writeJson(VOCAB_DECK_KEY, deck);
+}
+
+/** Auto-save a word missed in a mock into the flashcard deck. */
+export function saveMissedWord(word: string): void {
+  if (!word.trim()) return;
+  const today = new Date();
+  saveVocabCard({ word: word.trim(), rung: 0, dueDate: localDateKey(today), source: 'mock-mistake' });
+}
+
+export function getDueVocabCards(): VocabCardState[] {
+  const today = localDateKey(new Date());
+  return getVocabDeck().filter((card) => card.dueDate <= today);
+}
+
+export function advanceVocabCard(word: string, remembered: boolean): void {
+  const deck = getVocabDeck();
+  const card = deck.find((item) => item.word.toLowerCase() === word.toLowerCase());
+  if (!card) return;
+  if (remembered) {
+    card.rung = Math.min(card.rung + 1, SRS_LADDER_DAYS.length);
+  } else {
+    card.rung = 0;
+  }
+  const due = new Date();
+  const days = card.rung === 0 ? 1 : SRS_LADDER_DAYS[Math.min(card.rung - 1, SRS_LADDER_DAYS.length - 1)];
+  due.setDate(due.getDate() + days);
+  card.dueDate = localDateKey(due);
+  writeJson(VOCAB_DECK_KEY, deck);
+}

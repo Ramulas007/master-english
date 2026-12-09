@@ -2,6 +2,7 @@
 
 import * as React from 'react';
 import { useRouter } from 'next/navigation';
+import { DIAGNOSTIC_TOPICS, DIAGNOSTIC_COUNT, DIAGNOSTIC_MINUTES, DAILY_CHALLENGE_COUNT } from '@/lib/practice-engine';
 
 interface TopicSummary {
   topic: string;
@@ -11,22 +12,45 @@ interface TopicSummary {
 const QUESTION_COUNTS: Array<number | 'all'> = [10, 20, 25, 50, 100, 'all'];
 const DURATIONS: Array<number | null> = [10, 20, 30, 60, null];
 
+/** Presets from the Practice Engine: diagnostic (10 Q / 10 min) and the daily challenge (10 mixed Q). */
+const PRESETS: Record<string, { topics: string[]; count: number; durationMinutes: number; label: string }> = {
+  diagnostic: {
+    topics: DIAGNOSTIC_TOPICS,
+    count: DIAGNOSTIC_COUNT,
+    durationMinutes: DIAGNOSTIC_MINUTES,
+    label: '10-minute diagnostic',
+  },
+  challenge: {
+    topics: DIAGNOSTIC_TOPICS,
+    count: DAILY_CHALLENGE_COUNT,
+    durationMinutes: DIAGNOSTIC_MINUTES,
+    label: "Today's 10-question challenge",
+  },
+};
+
 export function McqExamBuilder({
   topics,
   initialTopic,
+  preset,
+  initialCount,
 }: {
   topics: TopicSummary[];
   initialTopic?: string;
+  preset?: string;
+  initialCount?: number | 'all';
 }) {
   const router = useRouter();
-  const [selectedTopics, setSelectedTopics] = React.useState<string[]>(
-    initialTopic && topics.some((item) => item.topic === initialTopic) ? [initialTopic] : [],
-  );
+  const presetConfig = preset ? PRESETS[preset] : undefined;
+  const [selectedTopics, setSelectedTopics] = React.useState<string[]>(() => {
+    if (presetConfig) return presetConfig.topics.filter((topic) => topics.some((item) => item.topic === topic));
+    return initialTopic && topics.some((item) => item.topic === initialTopic) ? [initialTopic] : [];
+  });
   const [topicQuery, setTopicQuery] = React.useState('');
-  const [count, setCount] = React.useState<number | 'all'>(20);
-  const [durationMinutes, setDurationMinutes] = React.useState<number | null>(30);
+  const [count, setCount] = React.useState<number | 'all'>(presetConfig?.count ?? initialCount ?? 20);
+  const [durationMinutes, setDurationMinutes] = React.useState<number | null>(presetConfig?.durationMinutes ?? 30);
   const [questionOrder, setQuestionOrder] = React.useState<'shuffled' | 'topic'>('shuffled');
   const [shuffleOptions, setShuffleOptions] = React.useState(true);
+  const [mode, setMode] = React.useState<'exam' | 'learn'>('exam');
   const [error, setError] = React.useState('');
   const [isStarting, setIsStarting] = React.useState(false);
 
@@ -71,6 +95,8 @@ export function McqExamBuilder({
           durationMinutes,
           questionOrder,
           shuffleOptions,
+          mode,
+          negativeMarking: 0,
         }),
       });
       const payload = await response.json();
@@ -88,9 +114,34 @@ export function McqExamBuilder({
         <p className="text-sm font-semibold text-primary">Exam setup</p>
         <h1 className="text-3xl font-extrabold tracking-tight mt-1">Create an MCQ exam</h1>
         <p className="text-sm text-muted-foreground mt-2">
-          Select topics and settings. The exam will deliver one question at a time.
+          Select topics and settings. The exam shows 30 questions per page, with a Submit button below each page.
         </p>
+        {presetConfig && (
+          <p className="mt-2 inline-block rounded-full bg-[#BBF451] px-3 py-1 text-xs font-bold text-[#181818]">
+            {presetConfig.label} — {presetConfig.count} questions · {presetConfig.durationMinutes} minutes
+          </p>
+        )}
       </header>
+
+      <section className="rounded-2xl border border-border bg-card p-5 sm:p-6">
+        <h2 className="font-bold mb-2">Mode</h2>
+        <div className="grid gap-2 sm:grid-cols-2">
+          <label className={`flex cursor-pointer items-start gap-3 rounded-xl border p-4 ${mode === 'exam' ? 'border-primary bg-primary/5' : 'border-border'}`}>
+            <input type="radio" name="exam-mode" checked={mode === 'exam'} onChange={() => setMode('exam')} className="mt-1 accent-primary" />
+            <span>
+              <span className="block text-sm font-bold">Exam mode</span>
+              <span className="block text-xs text-muted-foreground">No answers until you submit. Timed, like the real exam.</span>
+            </span>
+          </label>
+          <label className={`flex cursor-pointer items-start gap-3 rounded-xl border p-4 ${mode === 'learn' ? 'border-primary bg-primary/5' : 'border-border'}`}>
+            <input type="radio" name="exam-mode" checked={mode === 'learn'} onChange={() => setMode('learn')} className="mt-1 accent-primary" />
+            <span>
+              <span className="block text-sm font-bold">Learn mode</span>
+              <span className="block text-xs text-muted-foreground">Instant feedback with the rule after each question.</span>
+            </span>
+          </label>
+        </div>
+      </section>
 
       <section className="rounded-2xl border border-border bg-card p-5 sm:p-6">
         <div className="flex items-center justify-between gap-3 mb-4">

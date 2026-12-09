@@ -4,6 +4,7 @@ import * as React from 'react';
 import Link from 'next/link';
 import { Clock, FileText, ArrowRight, ShieldAlert, Sparkles } from 'lucide-react';
 import { MOCK_EXAMS } from '@/lib/mock-data';
+import { MockPresets } from '@/components/exam/MockPresets';
 
 export default function ExamsIndexPage() {
   return (
@@ -107,6 +108,9 @@ export default function ExamsIndexPage() {
           </Link>
         </div>
       </div>
+
+      {/* One-tap mocks: DU / BCS / Bank x 25 / 50 / 100, 30 questions per page */}
+      <MockPresets />
 
       {/* Compact Dark Custom MCQ Bank Strip */}
       <div className="rounded-[20px] bg-[#181818] text-white p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">

@@ -27,6 +27,7 @@ import {
 import { getAuthenticatedUser } from '@/lib/auth';
 import { StudentProfile } from '@/lib/types';
 import { MOCK_EXAMS, TOPICS } from '@/lib/mock-data';
+import { PracticeEngineHome } from '@/components/practice/PracticeEngineHome';
 import { useHasHydrated } from '@/lib/use-hydrated';
 
 export default function DashboardPage() {
@@ -133,6 +134,9 @@ export default function DashboardPage() {
           </Link>
         </div>
       </div>
+
+      {/* Practice Engine: daily loop — diagnose, drill, mock, fix */}
+      <PracticeEngineHome mastery={mastery} mistakesCount={unresolvedMistakesCount} />
 
       {/* 1. HERO BENTO ROW: Dark Target Goal Card + Lime Readiness Score Card */}
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-4">

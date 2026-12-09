@@ -10,16 +10,63 @@ import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { InteractiveQuestionCard } from '@/components/quiz/InteractiveQuestionCard';
 import { getStoredMastery } from '@/lib/store';
+import { getLearnTopic } from '@/lib/learn-groups';
+import { getLessonTemplate } from '@/lib/lessons';
 
 export default function LessonPlayerPage() {
   const params = useParams();
   const topicId = params.topicId as string;
 
-  const topic = TOPICS.find((t) => t.slug === topicId || t.id === topicId);
-  const topicQuestions = topic ? QUESTIONS.filter((q) => q.topicId === topic.id) : [];
-  const authoredLesson = topic ? SAMPLE_LESSONS[topic.id] : undefined;
+  const legacyTopic = TOPICS.find((t) => t.slug === topicId || t.id === topicId);
+  const grouped = legacyTopic ? null : getLearnTopic(topicId);
+  // A grouped topic (one of the 59 bank topics) behaves like a legacy
+  // topic for this page, with its lesson from lessons.ts.
+  const topic = legacyTopic ?? (grouped ? {
+    id: grouped.topic.slug,
+    slug: grouped.topic.slug,
+    title: grouped.topic.topic,
+    bengaliTitle: grouped.topic.bengaliTitle,
+    category: 'grammar' as const,
+    description: grouped.topic.description,
+    totalQuestions: grouped.topic.count,
+    lessonsCount: 1,
+  } : undefined);
+  const topicQuestions = legacyTopic ? QUESTIONS.filter((q) => q.topicId === legacyTopic.id) : [];
+  const authoredLesson = legacyTopic ? SAMPLE_LESSONS[legacyTopic.id] : undefined;
+  const template = grouped ? getLessonTemplate(grouped.topic.topic) : undefined;
   const lesson: Lesson | undefined = topic
-    ? authoredLesson ?? {
+    ? authoredLesson ?? (template ? {
+      id: `lesson-${template.slug}`,
+      topicId: topic.id,
+      title: `${template.topic} — Full Lesson`,
+      bengaliTitle: topic.bengaliTitle,
+      sequence: 1,
+      estMinutes: 8,
+      sections: [
+        {
+          id: 'lesson-rule',
+          type: 'rule' as const,
+          title: 'Rule — নিয়ম',
+          content: template.ruleEn,
+          bengaliContent: template.ruleBn,
+          examples: template.examples.map((example) => ({ sentence: example.sentence, bengali: example.bengali })),
+        },
+        {
+          id: 'lesson-traps',
+          type: 'rule' as const,
+          title: 'Common traps — সাধারণ ভুল',
+          content: template.traps.join(' '),
+        },
+        ...(topicQuestions[0]
+          ? [{
+            id: 'topic-quick-check',
+            type: 'quick-check' as const,
+            title: 'Quick Check',
+            checkQuestion: topicQuestions[0],
+          }]
+          : []),
+      ],
+    } : {
       id: `topic-overview-${topic.id}`,
       topicId: topic.id,
       title: `${topic.title} Overview`,
@@ -42,7 +89,7 @@ export default function LessonPlayerPage() {
           }]
           : []),
       ],
-    }
+    })
     : undefined;
   const [mastery] = React.useState<Record<string, number>>(getStoredMastery);
 
@@ -74,7 +121,7 @@ export default function LessonPlayerPage() {
         </Button>
 
         <Button size="sm" variant="outline" asChild className="gap-1.5 font-bold">
-          <Link href={`/practice?topic=${topic.id}`}>
+          <Link href={`/exams/mcq/create?topic=${encodeURIComponent(topic.title)}&count=10`}>
             <Dumbbell className="h-3.5 w-3.5" />
             <span>Practice Topic</span>
           </Link>
@@ -93,9 +140,14 @@ export default function LessonPlayerPage() {
         {lesson.bengaliTitle && (
           <p className="text-sm text-primary font-serif">{lesson.bengaliTitle}</p>
         )}
-        {!authoredLesson && (
+        {!authoredLesson && template && !template.full && (
           <p role="status" className="rounded-lg border border-amber-500/20 bg-amber-500/10 p-3 text-xs font-medium text-amber-800 dark:text-amber-300">
-            A full lesson is being prepared. Start with this topic overview and quick check.
+            A full lesson for this topic is being prepared. Start with this overview and the 10-question quick check below.
+          </p>
+        )}
+        {grouped && (
+          <p className="rounded-lg border border-border bg-card p-3 text-xs font-medium text-muted-foreground">
+            {grouped.topic.count.toLocaleString()} questions in the bank for this topic · Subject: {grouped.subject.title}
           </p>
         )}
         <p className="pt-2 text-xs text-muted-foreground">
@@ -174,6 +226,25 @@ export default function LessonPlayerPage() {
         })}
       </div>
 
+      {/* 10-question quick check from the real bank */}
+      <Card className="p-5 sm:p-6 border-border space-y-3 bg-card">
+        <h3 className="text-sm font-bold uppercase tracking-wider text-foreground">
+          10-question quick check
+        </h3>
+        <p className="text-sm text-muted-foreground">
+          Ten questions from the {topic.totalQuestions.toLocaleString()}-question {topic.title} bank, in Learn mode with
+          instant feedback — or in Exam mode, timed.
+        </p>
+        <div className="flex flex-wrap gap-2">
+          <Button asChild className="gap-2 font-bold">
+            <Link href={`/exams/mcq/create?topic=${encodeURIComponent(topic.title)}&count=10`}>
+              <span>Start 10-question check</span>
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </Button>
+        </div>
+      </Card>
+
       {/* Completion CTA */}
       <div className="flex items-center justify-between pt-6 border-t border-border">
         <Button variant="outline" asChild>
@@ -181,7 +252,7 @@ export default function LessonPlayerPage() {
         </Button>
 
         <Button asChild className="gap-2 font-bold">
-          <Link href={`/practice?topic=${topic.id}`}>
+          <Link href={`/exams/mcq/create?topic=${encodeURIComponent(topic.title)}&count=10`}>
             <span>Start Topic Practice</span>
             <ArrowRight className="h-4 w-4" />
           </Link>

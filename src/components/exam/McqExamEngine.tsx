@@ -3,6 +3,8 @@
 import * as React from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
+import { saveMissedWord, recordChallengeDone } from '@/lib/practice-engine';
+import { slugifyTopic } from '@/lib/learn-groups';
 
 interface AttemptState {
   total: number;
@@ -11,6 +13,8 @@ interface AttemptState {
   currentIndex: number;
   answers: Record<number, number>;
   markedIndexes: number[];
+  mode: 'exam' | 'learn';
+  negativeMarking: number;
 }
 
 interface McqQuestionView {
@@ -25,6 +29,9 @@ interface McqQuestionView {
 interface ExamResult {
   attemptId: string;
   score: number;
+  negativeScore: number;
+  negativeMarking: number;
+  mode: 'exam' | 'learn';
   correct: number;
   wrong: number;
   unanswered: number;
@@ -37,6 +44,8 @@ interface ExamResult {
     durationMinutes: number | null;
     questionOrder: 'shuffled' | 'topic';
     shuffleOptions: boolean;
+    mode: 'exam' | 'learn';
+    negativeMarking: number;
   };
   perTopic: Record<string, { correct: number; total: number }>;
   results: Array<{
@@ -74,6 +83,50 @@ function McqExamResults({
   const [notes, setNotes] = React.useState<Record<string, string>>({});
   const [reportStatuses, setReportStatuses] = React.useState<Record<string, string>>({});
   const [retaking, setRetaking] = React.useState(false);
+  const [retesting, setRetesting] = React.useState(false);
+  const router = useRouter();
+  const missed = result.results.filter((item) => item.selectedIndex !== null && item.selectedIndex !== item.correctIndex);
+  const missedSerials = missed.map((item) => item.serial);
+  const vocabTopics = ['Synonym', 'Antonym', 'Substitution/Single Word', 'Vocabulary', 'Idioms & Phrases', 'Group Verbs/Phrasal verbs/Verbal Idioms'];
+
+  // Auto-save words missed in a mock into the vocabulary deck.
+  const savedForAttempt = React.useRef<string | null>(null);
+  React.useEffect(() => {
+    if (savedForAttempt.current === result.attemptId) return;
+    savedForAttempt.current = result.attemptId;
+    for (const item of missed) {
+      if (vocabTopics.includes(item.topic)) saveMissedWord(item.answerText);
+    }
+  }, [result.attemptId]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  async function retestMistakes() {
+    if (missedSerials.length === 0 || retesting) return;
+    setRetesting(true);
+    try {
+      const response = await fetch('/api/exams/start', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          topics: result.settings.topics,
+          count: missedSerials.length,
+          durationMinutes: null,
+          questionOrder: 'topic',
+          shuffleOptions: true,
+          mode: 'exam',
+          negativeMarking: result.negativeMarking,
+          serials: missedSerials,
+        }),
+      });
+      const started = await getPayload<{ attemptId: string }>(response);
+      router.push(`/exams/mcq/attempt/${started.attemptId}`);
+    } catch (error) {
+      setReportStatuses((current) => ({
+        ...current,
+        retake: error instanceof Error ? error.message : 'Could not start the mistake re-test.',
+      }));
+      setRetesting(false);
+    }
+  }
 
   async function reportQuestion(serial: string) {
     setReportStatuses((current) => ({ ...current, [serial]: 'Sending report…' }));
@@ -99,9 +152,18 @@ function McqExamResults({
         <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Exam submitted</p>
         <h1 className="mt-2 text-4xl font-extrabold">{result.score} / {result.total}</h1>
         <p className="mt-1 text-sm font-semibold text-primary">{result.percentage}%</p>
+        {result.negativeMarking > 0 && (
+          <p className="mt-1 text-sm font-semibold text-rose-600">
+            Score with negative marking (−{result.negativeMarking} per wrong): {result.negativeScore} / {result.total}
+          </p>
+        )}
         <p className="mt-2 text-xs text-muted-foreground">
           Correct {result.correct} · Wrong {result.wrong} · Unanswered {result.unanswered} ·
           {' '}Time {formatTime(result.timeTakenSeconds)}
+        </p>
+        <p className="mt-1 text-xs text-muted-foreground">
+          Time analysis: average {result.total ? Math.round(result.timeTakenSeconds / result.total) : 0}s per question
+          {result.timeTakenSeconds > 0 && result.total > 0 && ` · pace ${Math.round(result.timeTakenSeconds / result.total)}s/question`}
         </p>
       </header>
 
@@ -144,6 +206,25 @@ function McqExamResults({
               <p className="text-sm font-semibold">
                 Printed key: {item.answerText} ({String.fromCharCode(65 + item.correctIndex)})
               </p>
+              <div className="flex flex-wrap gap-2 pt-1">
+                <Link
+                  href={`/learn/${slugifyTopic(item.topic)}`}
+                  className="rounded-lg bg-secondary px-3 py-2 text-xs font-bold"
+                >
+                  Learn the {item.topic} rule
+                </Link>
+                <Link
+                  href={`/exams/mcq/create?topic=${encodeURIComponent(item.topic)}`}
+                  className="rounded-lg border border-border px-3 py-2 text-xs font-bold"
+                >
+                  Try a similar question
+                </Link>
+                {vocabTopics.includes(item.topic) && item.selectedIndex !== item.correctIndex && (
+                  <span className="rounded-lg bg-amber-100 px-3 py-2 text-xs font-semibold text-amber-800">
+                    &ldquo;{item.answerText}&rdquo; saved to your vocabulary deck
+                  </span>
+                )}
+              </div>
               <div className="space-y-2 border-t border-border pt-3">
                 <label className="block text-xs font-semibold" htmlFor={`report-${item.serial}`}>
                   Report a possible wrong question
@@ -208,6 +289,16 @@ function McqExamResults({
         <Link href="/exams/mcq/create" className="rounded-xl border border-border px-5 py-3 text-sm font-bold">
           New exam
         </Link>
+        {missedSerials.length > 0 && (
+          <button
+            type="button"
+            disabled={retesting}
+            onClick={() => void retestMistakes()}
+            className="rounded-xl bg-[#BBF451] px-5 py-3 text-sm font-bold text-[#181818] disabled:opacity-50"
+          >
+            {retesting ? 'Starting…' : `Re-test only my ${missedSerials.length} mistake${missedSerials.length === 1 ? '' : 's'}`}
+          </button>
+        )}
         {reportStatuses.retake && <p role="alert" className="w-full text-sm text-rose-600">{reportStatuses.retake}</p>}
       </div>
     </div>
@@ -260,11 +351,21 @@ export function McqExamResultsPage({ attemptId }: { attemptId: string }) {
   );
 }
 
+const PAGE_SIZE = 30;
+
+interface LearnFeedback {
+  correct: boolean;
+  correctIndex: number;
+  answerText: string;
+  rule: string;
+}
+
 export function McqExamEngine({ attemptId }: { attemptId: string }) {
   const router = useRouter();
   const [attemptState, setAttemptState] = React.useState<AttemptState | null>(null);
-  const [question, setQuestion] = React.useState<McqQuestionView | null>(null);
-  const [currentIndex, setCurrentIndex] = React.useState(0);
+  const [pageQuestions, setPageQuestions] = React.useState<McqQuestionView[]>([]);
+  const [pageIndex, setPageIndex] = React.useState(0);
+  const [pageLoading, setPageLoading] = React.useState(true);
   const [remainingSeconds, setRemainingSeconds] = React.useState<number | null>(null);
   const [elapsedSeconds, setElapsedSeconds] = React.useState(0);
   const [loading, setLoading] = React.useState(true);
@@ -275,12 +376,20 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
   const [paletteOpen, setPaletteOpen] = React.useState(false);
   const [error, setError] = React.useState('');
   const [eventWarning, setEventWarning] = React.useState('');
+  const [confidence, setConfidence] = React.useState<Record<number, 'sure' | 'guess'>>({});
+  const [answeredSeconds, setAnsweredSeconds] = React.useState<Record<number, number>>({});
+  const [feedback, setFeedback] = React.useState<Record<number, LearnFeedback>>({});
   const submissionLock = React.useRef(false);
+  const pageLoadedAt = React.useRef<number>(0);
+  const pendingScrollIndex = React.useRef<number | null>(null);
 
   const answers = attemptState?.answers || {};
   const markedIndexes = attemptState?.markedIndexes || [];
   const answeredCount = Object.keys(answers).length;
   const markedCount = markedIndexes.length;
+  const totalPages = attemptState ? Math.max(1, Math.ceil(attemptState.total / PAGE_SIZE)) : 1;
+  const pageStart = pageIndex * PAGE_SIZE;
+  const pageEnd = attemptState ? Math.min(attemptState.total, pageStart + PAGE_SIZE) : pageStart;
 
   const submitExam = React.useCallback(async () => {
     if (submissionLock.current) return;
@@ -290,6 +399,10 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
     try {
       const response = await fetch(`/api/exams/${attemptId}/submit`, { method: 'POST' });
       await getPayload<ExamResult>(response);
+      // A completed 10-question set counts as the daily challenge.
+      if (attemptState?.total === 10) {
+        recordChallengeDone();
+      }
       setSubmitDialogOpen(false);
       router.replace(`/exams/mcq/results/${attemptId}`);
     } catch (submitError) {
@@ -298,7 +411,7 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
     } finally {
       setSubmitting(false);
     }
-  }, [attemptId, router]);
+  }, [attemptId, router, attemptState]);
 
   React.useEffect(() => {
     let active = true;
@@ -309,7 +422,14 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
           const state = await getPayload<AttemptState>(stateResponse);
           if (!active) return;
           setAttemptState(state);
-          setCurrentIndex(state.currentIndex);
+          // Resume on the page containing the last-visited question.
+          setPageIndex(Math.floor(state.currentIndex / PAGE_SIZE));
+          try {
+            const saved = window.localStorage.getItem(`mcq-confidence:${attemptId}`);
+            if (saved) setConfidence(JSON.parse(saved) as Record<number, 'sure' | 'guess'>);
+          } catch {
+            // Confidence is a nicety; a bad stored value must not block the exam.
+          }
           setLoading(false);
           return;
         }
@@ -353,29 +473,47 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
     return () => window.clearInterval(interval);
   }, [attemptState, submitExam]);
 
+  // Load one page of 30 questions at a time. Answers are already saved
+  // server-side per question, so reloading a page never loses progress.
   React.useEffect(() => {
     if (!attemptState) return;
     let active = true;
-    async function loadQuestion() {
-      setLoading(true);
+    async function loadPage() {
+      setPageLoading(true);
       setError('');
+      pageLoadedAt.current = Date.now();
       try {
-        const response = await fetch(`/api/exams/${attemptId}/question?index=${currentIndex}`, {
-          cache: 'no-store',
-        });
-        const nextQuestion = await getPayload<McqQuestionView>(response);
-        if (active) setQuestion(nextQuestion);
+        const start = pageIndex * PAGE_SIZE;
+        const end = Math.min(attemptState!.total, start + PAGE_SIZE);
+        const indexes = Array.from({ length: end - start }, (_, i) => start + i);
+        const loaded = await Promise.all(
+          indexes.map(async (index) => {
+            const response = await fetch(`/api/exams/${attemptId}/question?index=${index}`, {
+              cache: 'no-store',
+            });
+            return getPayload<McqQuestionView>(response);
+          }),
+        );
+        if (active) setPageQuestions(loaded);
       } catch (loadError) {
-        if (active) setError(loadError instanceof Error ? loadError.message : 'Could not load this question.');
+        if (active) setError(loadError instanceof Error ? loadError.message : 'Could not load this page of questions.');
       } finally {
-        if (active) setLoading(false);
+        if (active) setPageLoading(false);
       }
     }
-    void loadQuestion();
+    void loadPage();
     return () => {
       active = false;
     };
-  }, [attemptId, attemptState, currentIndex]);
+  }, [attemptId, attemptState, pageIndex]);
+
+  // After a palette jump, scroll to the requested question on its page.
+  React.useEffect(() => {
+    if (pageLoading || pendingScrollIndex.current === null) return;
+    const target = document.getElementById(`mcq-question-${pendingScrollIndex.current}`);
+    pendingScrollIndex.current = null;
+    target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, [pageLoading, pageQuestions]);
 
   React.useEffect(() => {
     if (!attemptState) return;
@@ -406,8 +544,8 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
     };
   }, [attemptId, attemptState]);
 
-  async function selectOption(selectedIndex: number) {
-    if (!question || saving) return;
+  async function selectOption(question: McqQuestionView, selectedIndex: number) {
+    if (saving) return;
     setSaving(true);
     setError('');
     try {
@@ -419,9 +557,28 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
       await getPayload<{ ok: true }>(response);
       setAttemptState((current) =>
         current
-          ? { ...current, answers: { ...current.answers, [currentIndex]: selectedIndex } }
+          ? { ...current, answers: { ...current.answers, [question.index]: selectedIndex } }
           : current,
       );
+      // Time to first answer for this question, in seconds.
+      setAnsweredSeconds((current) => ({
+        ...current,
+        [question.index]: current[question.index] ?? Math.max(1, Math.round((Date.now() - pageLoadedAt.current) / 1000)),
+      }));
+      // Learn mode: instant feedback with the rule, right under the question.
+      if (attemptState?.mode === 'learn') {
+        try {
+          const checkResponse = await fetch(`/api/exams/${attemptId}/check`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ serial: question.serial, selectedIndex }),
+          });
+          const result = await getPayload<LearnFeedback>(checkResponse);
+          setFeedback((current) => ({ ...current, [question.index]: result }));
+        } catch (checkError) {
+          setError(checkError instanceof Error ? checkError.message : 'Could not check this answer.');
+        }
+      }
     } catch (answerError) {
       setError(answerError instanceof Error ? answerError.message : 'Could not save your answer.');
     } finally {
@@ -429,9 +586,23 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
     }
   }
 
+  function setQuestionConfidence(index: number, value: 'sure' | 'guess') {
+    setConfidence((current) => {
+      const next = { ...current, [index]: value };
+      try {
+        window.localStorage.setItem(`mcq-confidence:${attemptId}`, JSON.stringify(next));
+      } catch {
+        // Confidence is a nicety; storage failure must not block the exam.
+      }
+      return next;
+    });
+  }
+
   async function navigateTo(index: number) {
     if (!attemptState || index < 0 || index >= attemptState.total) return;
     setError('');
+    pendingScrollIndex.current = index;
+    setPageIndex(Math.floor(index / PAGE_SIZE));
     try {
       const response = await fetch(`/api/exams/${attemptId}/state`, {
         method: 'PATCH',
@@ -439,15 +610,15 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
         body: JSON.stringify({ currentIndex: index }),
       });
       await getPayload<{ ok: true }>(response);
-      setCurrentIndex(index);
     } catch (navigationError) {
       setError(navigationError instanceof Error ? navigationError.message : 'Could not change question.');
     }
   }
 
-  async function toggleReview() {
-    if (!question || savingReview) return;
-    const marked = !markedIndexes.includes(currentIndex);
+  async function toggleReview(question: McqQuestionView) {
+    if (savingReview) return;
+    const index = question.index;
+    const marked = !markedIndexes.includes(index);
     setSavingReview(true);
     try {
       const response = await fetch(`/api/exams/${attemptId}/review`, {
@@ -459,8 +630,8 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
       setAttemptState((current) => {
         if (!current) return current;
         const nextMarked = marked
-          ? [...current.markedIndexes, currentIndex]
-          : current.markedIndexes.filter((index) => index !== currentIndex);
+          ? [...current.markedIndexes, index]
+          : current.markedIndexes.filter((item) => item !== index);
         return { ...current, markedIndexes: nextMarked };
       });
     } catch (flagError) {
@@ -470,11 +641,11 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
     }
   }
 
-  if (loading && !question) {
+  if (loading && !attemptState) {
     return <div className="max-w-4xl mx-auto p-8 text-sm text-muted-foreground">Loading exam…</div>;
   }
 
-  if (!attemptState || !question) {
+  if (!attemptState) {
     return (
       <div className="max-w-3xl mx-auto p-8 space-y-3">
         <h1 className="text-xl font-bold">Exam unavailable</h1>
@@ -486,21 +657,30 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
     );
   }
 
-  const currentAnswer = answers[currentIndex];
-  const currentMarked = markedIndexes.includes(currentIndex);
   const unansweredCount = attemptState.total - answeredCount;
   const timerLabel = attemptState.durationMinutes === null
     ? `Elapsed ${formatTime(elapsedSeconds)}`
     : `${formatTime(remainingSeconds ?? attemptState.durationMinutes * 60)} remaining`;
+  const isLearnMode = attemptState.mode === 'learn';
 
   return (
     <div className="min-h-[calc(100vh-7rem)] bg-background">
       <header className="sticky top-0 z-30 border-b border-border bg-card/95 px-4 py-3 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3">
           <div>
-            <p className="text-sm font-bold">Master English MCQ Exam</p>
+            <p className="text-sm font-bold">
+              Master English MCQ Exam{' '}
+              <span className="ml-1 rounded-full bg-secondary px-2 py-0.5 text-[11px] font-bold text-muted-foreground">
+                {isLearnMode ? 'Learn mode — instant feedback' : 'Exam mode'}
+              </span>
+              {attemptState.negativeMarking > 0 && (
+                <span className="ml-1 rounded-full bg-rose-100 px-2 py-0.5 text-[11px] font-bold text-rose-700">
+                  −{attemptState.negativeMarking} per wrong
+                </span>
+              )}
+            </p>
             <p className="text-xs text-muted-foreground">
-              Question {currentIndex + 1} of {attemptState.total} · {answeredCount} answered
+              Page {pageIndex + 1} of {totalPages} · Questions {pageStart + 1}–{pageEnd} of {attemptState.total} · {answeredCount} answered
             </p>
           </div>
           <div className="flex items-center gap-3">
@@ -518,65 +698,133 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
 
       <main className="mx-auto grid max-w-6xl gap-5 p-4 sm:p-6 lg:grid-cols-[minmax(0,2fr)_minmax(16rem,1fr)]">
         <section className="space-y-4">
-          <div className="rounded-2xl border border-border bg-card p-5 sm:p-7">
-            <div className="mb-5 flex flex-wrap items-center justify-between gap-3 border-b border-border pb-4">
-              <div>
-                <p className="text-xs font-bold uppercase text-muted-foreground">
-                  {question.topic} · {currentIndex + 1} of {attemptState.total}
-                </p>
-                <p className="mt-1 font-mono text-[11px] text-muted-foreground">{question.serial}</p>
-              </div>
-              <button
-                type="button"
-                onClick={toggleReview}
-                disabled={savingReview}
-                className={`rounded-lg border px-3 py-2 text-xs font-bold disabled:opacity-50 ${currentMarked ? 'border-amber-500 bg-amber-500/10 text-amber-700' : 'border-border'}`}
-              >
-                {currentMarked ? 'Marked for review' : 'Mark for review'}
-              </button>
+          {pageLoading ? (
+            <div className="rounded-2xl border border-border bg-card p-8 text-sm text-muted-foreground">
+              Loading questions {pageStart + 1}–{pageEnd}…
             </div>
-            <h1 className="text-lg font-semibold leading-relaxed">{question.question}</h1>
-            <div className="mt-6 space-y-3">
-              {question.options.map((option, optionIndex) => {
-                const isSelected = currentAnswer === optionIndex;
-                return (
-                  <button
-                    key={`${question.serial}-option-${optionIndex}`}
-                    type="button"
-                    disabled={saving}
-                    onClick={() => void selectOption(optionIndex)}
-                    aria-pressed={isSelected}
-                    className={`flex w-full items-center gap-3 rounded-xl border p-4 text-left text-sm transition ${isSelected ? 'border-primary bg-primary/5 font-semibold' : 'border-border hover:bg-secondary/50'} disabled:opacity-60`}
-                  >
-                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border text-xs font-bold">
-                      {String.fromCharCode(65 + optionIndex)}
+          ) : (
+            pageQuestions.map((pageQuestion) => {
+              const qIndex = pageQuestion.index;
+              const currentAnswer = answers[qIndex];
+              const currentMarked = markedIndexes.includes(qIndex);
+              const itemFeedback = feedback[qIndex];
+              const questionConfidence = confidence[qIndex] ?? 'sure';
+              return (
+                <article
+                  key={pageQuestion.serial}
+                  id={`mcq-question-${qIndex}`}
+                  className="rounded-2xl border border-border bg-card p-5 sm:p-7 scroll-mt-24"
+                >
+                  <div className="mb-5 flex flex-wrap items-center justify-between gap-3 border-b border-border pb-4">
+                    <div>
+                      <p className="text-xs font-bold uppercase text-muted-foreground">
+                        {pageQuestion.topic} · Question {qIndex + 1} of {attemptState.total}
+                      </p>
+                      <p className="mt-1 font-mono text-[11px] text-muted-foreground">{pageQuestion.serial}</p>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => void toggleReview(pageQuestion)}
+                      disabled={savingReview}
+                      className={`rounded-lg border px-3 py-2 text-xs font-bold disabled:opacity-50 ${currentMarked ? 'border-amber-500 bg-amber-500/10 text-amber-700' : 'border-border'}`}
+                    >
+                      {currentMarked ? 'Marked for review' : 'Mark for review'}
+                    </button>
+                  </div>
+                  <h2 className="text-lg font-semibold leading-relaxed">{pageQuestion.question}</h2>
+                  <div className="mt-6 space-y-3">
+                    {pageQuestion.options.map((option, optionIndex) => {
+                      const isSelected = currentAnswer === optionIndex;
+                      const isCorrectOption = itemFeedback?.correctIndex === optionIndex;
+                      return (
+                        <button
+                          key={`${pageQuestion.serial}-option-${optionIndex}`}
+                          type="button"
+                          disabled={saving}
+                          onClick={() => void selectOption(pageQuestion, optionIndex)}
+                          aria-pressed={isSelected}
+                          className={`flex w-full items-center gap-3 rounded-xl border p-4 text-left text-sm transition disabled:opacity-60 ${
+                            itemFeedback && isCorrectOption
+                              ? 'border-emerald-500 bg-emerald-50 font-semibold'
+                              : itemFeedback && isSelected
+                                ? 'border-rose-500 bg-rose-50 font-semibold'
+                                : isSelected
+                                  ? 'border-primary bg-primary/5 font-semibold'
+                                  : 'border-border hover:bg-secondary/50'
+                          }`}
+                        >
+                          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border text-xs font-bold">
+                            {String.fromCharCode(65 + optionIndex)}
+                          </span>
+                          <span>{option}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                  <div className="mt-4 flex flex-wrap items-center gap-2 text-xs">
+                    <span className="font-semibold text-muted-foreground">How sure are you?</span>
+                    {(['sure', 'guess'] as const).map((level) => (
+                      <button
+                        key={level}
+                        type="button"
+                        onClick={() => setQuestionConfidence(qIndex, level)}
+                        aria-pressed={questionConfidence === level}
+                        className={`rounded-full px-3 py-1.5 font-bold ${questionConfidence === level ? 'bg-primary text-primary-foreground' : 'bg-secondary text-muted-foreground'}`}
+                      >
+                        {level === 'sure' ? 'Sure' : 'Guess'}
+                      </button>
+                    ))}
+                    <span className="text-muted-foreground">
+                      {answeredSeconds[qIndex] !== undefined
+                        ? `Answered in ${answeredSeconds[qIndex]}s`
+                        : 'Not answered yet'}
                     </span>
-                    <span>{option}</span>
-                  </button>
-                );
-              })}
-            </div>
-            {saving && <p className="mt-3 text-xs text-muted-foreground">Saving answer…</p>}
-          </div>
+                  </div>
+                  {itemFeedback && (
+                    <div className={`mt-4 rounded-xl border p-4 text-sm leading-relaxed ${itemFeedback.correct ? 'border-emerald-500/40 bg-emerald-50' : 'border-rose-500/40 bg-rose-50'}`} role="status">
+                      <p className="font-bold">{itemFeedback.correct ? 'Correct.' : `Not quite — the answer is ${itemFeedback.answerText}.`}</p>
+                      <p className="mt-1 text-muted-foreground">{itemFeedback.rule}</p>
+                    </div>
+                  )}
+                </article>
+              );
+            })
+          )}
+          {saving && <p className="text-xs text-muted-foreground">Saving answer…</p>}
 
           <div className="flex items-center justify-between">
             <button
               type="button"
-              onClick={() => void navigateTo(currentIndex - 1)}
-              disabled={currentIndex === 0}
-              className="rounded-lg border border-border px-4 py-2 text-sm font-semibold disabled:opacity-40"
+              onClick={() => setPageIndex((page) => Math.max(0, page - 1))}
+              disabled={pageIndex === 0}
+              className="rounded-lg border border-border bg-card px-4 py-2 text-sm font-semibold disabled:opacity-40"
             >
-              Previous
+              Previous page
             </button>
+            <span className="text-xs font-semibold text-muted-foreground">
+              Page {pageIndex + 1} of {totalPages}
+            </span>
             <button
               type="button"
-              onClick={() => void navigateTo(currentIndex + 1)}
-              disabled={currentIndex === attemptState.total - 1}
-              className="rounded-lg border border-border px-4 py-2 text-sm font-semibold disabled:opacity-40"
+              onClick={() => setPageIndex((page) => Math.min(totalPages - 1, page + 1))}
+              disabled={pageIndex >= totalPages - 1}
+              className="rounded-lg border border-border bg-card px-4 py-2 text-sm font-semibold disabled:opacity-40"
             >
-              Next
+              Next page
             </button>
           </div>
+
+          <button
+            type="button"
+            onClick={() => setSubmitDialogOpen(true)}
+            disabled={submitting}
+            className="w-full rounded-xl bg-[#BBF451] px-6 py-3.5 text-sm font-bold text-[#181818] hover:bg-[#A6DB46] disabled:opacity-50"
+          >
+            Submit mock test ({answeredCount}/{attemptState.total} answered)
+          </button>
+          <p className="text-center text-xs text-muted-foreground">
+            Submitting ends this page and the whole test — answers on every page are included.
+          </p>
         </section>
 
         <aside className="space-y-4">
@@ -605,7 +853,7 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
                     type="button"
                     onClick={() => void navigateTo(index)}
                     aria-label={`Go to question ${index + 1}`}
-                    className={`h-9 rounded-lg border text-xs font-bold ${index === currentIndex ? 'border-primary ring-2 ring-primary/40' : 'border-border'} ${isMarked ? 'bg-amber-500 text-white' : isAnswered ? 'bg-primary text-primary-foreground' : 'bg-background'}`}
+                    className={`h-9 rounded-lg border text-xs font-bold ${index >= pageStart && index < pageEnd ? 'border-primary ring-2 ring-primary/40' : 'border-border'} ${isMarked ? 'bg-amber-500 text-white' : isAnswered ? 'bg-primary text-primary-foreground' : 'bg-background'}`}
                   >
                     {index + 1}
                   </button>

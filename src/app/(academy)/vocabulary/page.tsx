@@ -5,6 +5,7 @@ import { useSearchParams } from 'next/navigation';
 import { Search, ArrowLeft, ArrowRight } from 'lucide-react';
 import { VOCABULARY } from '@/lib/mock-data';
 import { VocabularyCard } from '@/components/vocabulary/VocabularyCard';
+import { VocabularyClusters } from '@/components/vocabulary/VocabularyClusters';
 import { cn } from '@/lib/utils';
 import { getSavedWordIds, isDemoStudent } from '@/lib/store';
 import { useHasHydrated } from '@/lib/use-hydrated';
@@ -229,6 +230,10 @@ function VocabularyContent() {
           </div>
         </div>
       )}
+
+      {/* Clusters first: words in meaning families, tested four ways,
+          with the spaced-repetition deck. The A–Z list below stays. */}
+      <VocabularyClusters />
 
       {/* LIST VIEW */}
       {activeTab !== 'flashcards' && (
