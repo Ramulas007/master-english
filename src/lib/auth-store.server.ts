@@ -3,6 +3,7 @@ import 'server-only';
 import { pbkdf2, randomBytes, randomUUID, timingSafeEqual } from 'node:crypto';
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { get as getBlob, put as putBlob } from '@vercel/blob';
 import type { PaymentTransaction, SubscriptionPlan, UserAccount } from './types';
 import { EXAM_CATALOG } from './exam-catalog';
 
@@ -30,20 +31,51 @@ const storePath = path.join(process.cwd(), 'data', 'auth', 'users.json');
 const passwordIterations = 310_000;
 let writeQueue: Promise<void> = Promise.resolve();
 
-// Interim store: local JSON file. This is replaced by Supabase next;
-// it is not durable across Vercel serverless invocations.
+// Interim store: Vercel Blob (private object) when BLOB_STORE_ID is set,
+// local JSON file otherwise (local development only). Blob auth uses
+// Vercel OIDC on the server, so no token is stored in the repo or env.
+// This is replaced by Supabase next; concurrent writes from separate
+// serverless instances are last-write-wins, so signups racing each other
+// can lose one account. That is acceptable for the demo while Supabase
+// access is unblocked.
+const blobPath = 'auth/users.json';
+
+function usesBlobStore(): boolean {
+  return Boolean(process.env.BLOB_STORE_ID);
+}
+
+function parseStoreJson(contents: string): AuthStore {
+  const data = JSON.parse(contents) as Partial<AuthStore>;
+  if (!Array.isArray(data.users) || !Array.isArray(data.transactions)) {
+    throw new Error('The saved account store has an invalid format.');
+  }
+  return data as AuthStore;
+}
+
+async function readBlobStore(): Promise<AuthStore> {
+  const result = await getBlob(blobPath, { access: 'private', useCache: false });
+  if (!result || result.statusCode !== 200 || !result.stream) return { users: [], transactions: [] };
+  const contents = await new Response(result.stream).text();
+  return parseStoreJson(contents);
+}
+
+async function writeBlobStore(store: AuthStore): Promise<void> {
+  await putBlob(blobPath, JSON.stringify(store), {
+    access: 'private',
+    addRandomSuffix: false,
+    allowOverwrite: true,
+  });
+}
+
 function isNodeError(error: unknown, code: string): boolean {
   return error instanceof Error && 'code' in error && error.code === code;
 }
 
 async function readStore(): Promise<AuthStore> {
+  if (usesBlobStore()) return readBlobStore();
   try {
     const contents = await readFile(storePath, 'utf8');
-    const data = JSON.parse(contents) as Partial<AuthStore>;
-    if (!Array.isArray(data.users) || !Array.isArray(data.transactions)) {
-      throw new Error('The saved account store has an invalid format.');
-    }
-    return data as AuthStore;
+    return parseStoreJson(contents);
   } catch (error) {
     if (isNodeError(error, 'ENOENT')) return { users: [], transactions: [] };
     throw error;
@@ -51,6 +83,7 @@ async function readStore(): Promise<AuthStore> {
 }
 
 async function writeStore(store: AuthStore): Promise<void> {
+  if (usesBlobStore()) return writeBlobStore(store);
   const directory = path.dirname(storePath);
   await mkdir(directory, { recursive: true });
   const temporaryPath = `${storePath}.${randomUUID()}.tmp`;
