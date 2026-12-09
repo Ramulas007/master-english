@@ -73,82 +73,128 @@ export class McqExamError extends Error {
   }
 }
 
-const attempts = new Map<string, Attempt>();
 interface StoredAttempt extends Omit<Attempt, 'optionOrderBySerial' | 'answers' | 'markedSerials'> {
   optionOrderBySerial: Array<[string, number[]]>;
   answers: Array<[string, number]>;
   markedSerials: string[];
 }
 
-const attemptsPath = path.join(process.cwd(), 'data', 'mcq-attempts', 'attempts.json');
-const attemptsBlobPath = 'mcq-attempts/attempts.json';
+// One blob per attempt: `mcq-attempts/<attemptId>.json` (Blob) or
+// `data/mcq-attempts/<attemptId>.json` (local dev). Every read loads the
+// attempt fresh from storage, so no server instance can serve a stale
+// copy — the old design kept all attempts in one in-memory Map, loaded
+// the whole snapshot once per instance, and overwrote other instances'
+// answers with whole-file saves. That is what caused "Exam attempt not
+// found" on warm instances and lost answers. There is no in-memory
+// attempts cache anymore.
+const attemptsDirectory = path.join(process.cwd(), 'data', 'mcq-attempts');
+const legacyAttemptsPath = path.join(attemptsDirectory, 'attempts.json');
+const legacyAttemptsBlobPath = 'mcq-attempts/attempts.json';
 const reportsDirectory = path.join(process.cwd(), 'data', 'mcq-reports');
 let answerKeyCache: Map<string, AnswerKey> | undefined;
-let attemptsLoadPromise: Promise<void> | undefined;
-let attemptsLoaded = false;
 let attemptsWriteQueue: Promise<void> = Promise.resolve();
 
 function isNodeError(error: unknown, code: string): boolean {
   return error instanceof Error && 'code' in error && error.code === code;
 }
 
-async function ensureAttemptsLoaded(): Promise<void> {
-  if (attemptsLoaded) return;
-  if (!attemptsLoadPromise) {
-    attemptsLoadPromise = (async () => {
-      try {
-        // On Vercel the attempts live in Blob (the local file cannot be
-        // written there); locally they live in data/mcq-attempts/attempts.json.
-        const stored = usesBlobStore()
-          ? ((await readBlobJson<StoredAttempt[]>(attemptsBlobPath)) ?? [])
-          : (JSON.parse(await readFile(attemptsPath, 'utf8')) as StoredAttempt[]);
-        if (!Array.isArray(stored)) throw new Error('The saved MCQ attempt store has an invalid format.');
-        for (const attempt of stored) {
-          if (
-            typeof attempt.id !== 'string' ||
-            typeof attempt.userId !== 'string' ||
-            !Array.isArray(attempt.questions) ||
-            !Array.isArray(attempt.optionOrderBySerial) ||
-            !Array.isArray(attempt.answers) ||
-            !Array.isArray(attempt.markedSerials) ||
-            typeof attempt.startedAt !== 'number'
-          ) {
-            throw new Error('The saved MCQ attempt store contains an invalid attempt.');
-          }
-          attempts.set(attempt.id, {
-            ...attempt,
-            optionOrderBySerial: new Map(attempt.optionOrderBySerial),
-            answers: new Map(attempt.answers),
-            markedSerials: new Set(attempt.markedSerials),
-          });
-        }
-      } catch (error) {
-        if (!isNodeError(error, 'ENOENT')) throw error;
-      }
-      attemptsLoaded = true;
-    })();
-  }
-  await attemptsLoadPromise;
+function attemptBlobPath(attemptId: string): string {
+  return `mcq-attempts/${attemptId}.json`;
 }
 
-async function persistAttempts(): Promise<void> {
-  const stored: StoredAttempt[] = [...attempts.values()].map((attempt) => ({
+function attemptFilePath(attemptId: string): string {
+  return path.join(attemptsDirectory, `${attemptId}.json`);
+}
+
+function toStoredAttempt(attempt: Attempt): StoredAttempt {
+  return {
     ...attempt,
     optionOrderBySerial: [...attempt.optionOrderBySerial.entries()],
     answers: [...attempt.answers.entries()],
     markedSerials: [...attempt.markedSerials],
-  }));
+  };
+}
+
+function fromStoredAttempt(stored: StoredAttempt): Attempt {
+  if (
+    typeof stored.id !== 'string' ||
+    typeof stored.userId !== 'string' ||
+    !Array.isArray(stored.questions) ||
+    !Array.isArray(stored.optionOrderBySerial) ||
+    !Array.isArray(stored.answers) ||
+    !Array.isArray(stored.markedSerials) ||
+    typeof stored.startedAt !== 'number'
+  ) {
+    throw new Error('The saved MCQ attempt has an invalid format.');
+  }
+  return {
+    ...stored,
+    optionOrderBySerial: new Map(stored.optionOrderBySerial),
+    answers: new Map(stored.answers),
+    markedSerials: new Set(stored.markedSerials),
+  };
+}
+
+async function readAttemptBlob(attemptId: string): Promise<StoredAttempt | null> {
+  try {
+    if (usesBlobStore()) {
+      return await readBlobJson<StoredAttempt>(attemptBlobPath(attemptId));
+    }
+    return JSON.parse(await readFile(attemptFilePath(attemptId), 'utf8')) as StoredAttempt;
+  } catch (error) {
+    if (isNodeError(error, 'ENOENT')) return null;
+    // A missing Blob key surfaces as a not-found error, not null.
+    if (error instanceof Error && /not found/i.test(error.message)) return null;
+    throw error;
+  }
+}
+
+async function readLegacyAttempt(attemptId: string): Promise<StoredAttempt | null> {
+  // Attempts created before the per-attempt store live in the old
+  // whole-file snapshot. Read it once, migrate the attempt to its own
+  // blob, and never touch the snapshot again.
+  try {
+    const stored = usesBlobStore()
+      ? ((await readBlobJson<StoredAttempt[]>(legacyAttemptsBlobPath)) ?? [])
+      : (JSON.parse(await readFile(legacyAttemptsPath, 'utf8')) as StoredAttempt[]);
+    if (!Array.isArray(stored)) return null;
+    return stored.find((attempt) => attempt.id === attemptId) ?? null;
+  } catch (error) {
+    if (isNodeError(error, 'ENOENT')) return null;
+    if (error instanceof Error && /not found/i.test(error.message)) return null;
+    throw error;
+  }
+}
+
+async function loadAttempt(attemptId: string, userId: string): Promise<Attempt> {
+  const fromBlob = await readAttemptBlob(attemptId);
+  const stored = fromBlob ?? (await readLegacyAttempt(attemptId));
+  if (!stored) throw new McqExamError('Exam attempt not found.', 404);
+  const attempt = fromStoredAttempt(stored);
+  if (attempt.userId !== userId) throw new McqExamError('Exam attempt not found.', 404);
+  // Migrate a legacy-snapshot attempt to its own blob on first read, so
+  // the next read never needs the snapshot again.
+  if (fromBlob === null) await saveAttempt(attempt);
+  return attempt;
+}
+
+async function saveAttempt(attempt: Attempt): Promise<void> {
+  const stored = toStoredAttempt(attempt);
   const snapshot = JSON.stringify(stored);
+  // Serialize writes within this instance so two saves cannot interleave.
+  // Cross-instance races are still last-write-wins on Blob (Supabase will
+  // fix that with real rows); each save re-reads fresh first, so a save
+  // can only clobber answers written after its own read in the same
+  // request — and every mutation here loads fresh, then writes immediately.
   const write = attemptsWriteQueue.catch(() => undefined).then(async () => {
     if (usesBlobStore()) {
-      await writeBlobJson(attemptsBlobPath, stored);
+      await writeBlobJson(attemptBlobPath(attempt.id), stored);
       return;
     }
-    const directory = path.dirname(attemptsPath);
-    await mkdir(directory, { recursive: true });
-    const temporaryPath = `${attemptsPath}.${randomUUID()}.tmp`;
+    await mkdir(attemptsDirectory, { recursive: true });
+    const temporaryPath = `${attemptFilePath(attempt.id)}.${randomUUID()}.tmp`;
     await writeFile(temporaryPath, snapshot, { encoding: 'utf8', mode: 0o600 });
-    await rename(temporaryPath, attemptsPath);
+    await rename(temporaryPath, attemptFilePath(attempt.id));
   });
   attemptsWriteQueue = write;
   await write;
@@ -161,13 +207,6 @@ function shuffle<T>(items: T[]): T[] {
     [shuffled[index], shuffled[swapIndex]] = [shuffled[swapIndex], shuffled[index]];
   }
   return shuffled;
-}
-
-function getAttempt(attemptId: string, userId: string): Attempt {
-  const attempt = attempts.get(attemptId);
-  if (!attempt) throw new McqExamError('Exam attempt not found.', 404);
-  if (attempt.userId !== userId) throw new McqExamError('Exam attempt not found.', 404);
-  return attempt;
 }
 
 function assertInProgress(attempt: Attempt): void {
@@ -194,7 +233,6 @@ export async function startMcqAttempt(input: {
   /** Optional serials for a mistake re-test: only these questions are used. */
   serials?: string[];
 }): Promise<{ attemptId: string; total: number; durationMinutes: number | null; startedAt: string }> {
-  await ensureAttemptsLoaded();
   if (!Array.isArray(input.topics) || input.topics.length === 0 || input.topics.some((topic) => typeof topic !== 'string')) {
     throw new McqExamError('Select at least one valid topic.', 400);
   }
@@ -273,7 +311,7 @@ export async function startMcqAttempt(input: {
 
   const id = randomUUID();
   const startedAt = Date.now();
-  attempts.set(id, {
+  const attempt: Attempt = {
     id,
     userId: input.userId,
     questions: selectedQuestions,
@@ -295,8 +333,8 @@ export async function startMcqAttempt(input: {
     },
     startedAt,
     submitted: null,
-  });
-  await persistAttempts();
+  };
+  await saveAttempt(attempt);
 
   return {
     attemptId: id,
@@ -307,8 +345,7 @@ export async function startMcqAttempt(input: {
 }
 
 export async function getMcqAttemptQuestion(attemptId: string, userId: string, index: number) {
-  await ensureAttemptsLoaded();
-  const attempt = getAttempt(attemptId, userId);
+  const attempt = await loadAttempt(attemptId, userId);
   assertInProgress(attempt);
   assertWithinTime(attempt);
   if (!Number.isInteger(index) || index < 0 || index >= attempt.questions.length) {
@@ -329,8 +366,7 @@ export async function getMcqAttemptQuestion(attemptId: string, userId: string, i
 }
 
 export async function saveMcqAnswer(attemptId: string, userId: string, serial: string, selectedIndex: number): Promise<{ ok: true }> {
-  await ensureAttemptsLoaded();
-  const attempt = getAttempt(attemptId, userId);
+  const attempt = await loadAttempt(attemptId, userId);
   assertInProgress(attempt);
   assertWithinTime(attempt);
   if (!attempt.questions.some((question) => question.serial === serial)) {
@@ -340,13 +376,12 @@ export async function saveMcqAnswer(attemptId: string, userId: string, serial: s
     throw new McqExamError('selectedIndex must be between 0 and 3.', 400);
   }
   attempt.answers.set(serial, selectedIndex);
-  await persistAttempts();
+  await saveAttempt(attempt);
   return { ok: true };
 }
 
 export async function setMcqReviewFlag(attemptId: string, userId: string, serial: string, marked: boolean): Promise<{ ok: true }> {
-  await ensureAttemptsLoaded();
-  const attempt = getAttempt(attemptId, userId);
+  const attempt = await loadAttempt(attemptId, userId);
   assertInProgress(attempt);
   assertWithinTime(attempt);
   if (!attempt.questions.some((question) => question.serial === serial)) {
@@ -355,13 +390,12 @@ export async function setMcqReviewFlag(attemptId: string, userId: string, serial
   if (typeof marked !== 'boolean') throw new McqExamError('marked must be a boolean.', 400);
   if (marked) attempt.markedSerials.add(serial);
   else attempt.markedSerials.delete(serial);
-  await persistAttempts();
+  await saveAttempt(attempt);
   return { ok: true };
 }
 
 export async function getMcqAttemptState(attemptId: string, userId: string) {
-  await ensureAttemptsLoaded();
-  const attempt = getAttempt(attemptId, userId);
+  const attempt = await loadAttempt(attemptId, userId);
   assertInProgress(attempt);
   const answers: Record<number, number> = {};
   const markedIndexes: number[] = [];
@@ -394,8 +428,7 @@ export async function checkMcqAnswer(
   serial: string,
   selectedIndex: number,
 ): Promise<{ correct: boolean; correctIndex: number; answerText: string; rule: string }> {
-  await ensureAttemptsLoaded();
-  const attempt = getAttempt(attemptId, userId);
+  const attempt = await loadAttempt(attemptId, userId);
   assertInProgress(attempt);
   if ((attempt.mode ?? 'exam') !== 'learn') {
     throw new McqExamError('Instant feedback is only available in Learn mode.', 403);
@@ -424,14 +457,13 @@ export async function checkMcqAnswer(
 }
 
 export async function setMcqCurrentIndex(attemptId: string, userId: string, index: number): Promise<{ ok: true }> {
-  await ensureAttemptsLoaded();
-  const attempt = getAttempt(attemptId, userId);
+  const attempt = await loadAttempt(attemptId, userId);
   assertInProgress(attempt);
   if (!Number.isInteger(index) || index < 0 || index >= attempt.questions.length) {
     throw new McqExamError('Question index is out of range.', 400);
   }
   attempt.currentIndex = index;
-  await persistAttempts();
+  await saveAttempt(attempt);
   return { ok: true };
 }
 
@@ -541,26 +573,23 @@ async function scoreAttempt(attempt: Attempt): Promise<McqExamResult> {
 }
 
 export async function submitMcqAttempt(attemptId: string, userId: string): Promise<McqExamResult> {
-  await ensureAttemptsLoaded();
-  const attempt = getAttempt(attemptId, userId);
+  const attempt = await loadAttempt(attemptId, userId);
   assertInProgress(attempt);
   const result = await scoreAttempt(attempt);
   if (attempt.submitted) throw new McqExamError('This attempt has already been submitted.', 409);
   attempt.submitted = result;
-  await persistAttempts();
+  await saveAttempt(attempt);
   return result;
 }
 
 export async function getSubmittedMcqResult(attemptId: string, userId: string): Promise<McqExamResult> {
-  await ensureAttemptsLoaded();
-  const attempt = getAttempt(attemptId, userId);
+  const attempt = await loadAttempt(attemptId, userId);
   if (!attempt.submitted) throw new McqExamError('This attempt has not been submitted.', 409);
   return attempt.submitted;
 }
 
 export async function logMcqExamEvent(attemptId: string, userId: string, eventType: ExamEventType): Promise<{ ok: true }> {
-  await ensureAttemptsLoaded();
-  getAttempt(attemptId, userId);
+  await loadAttempt(attemptId, userId);
   if (!['focus', 'blur', 'visibility-hidden', 'visibility-visible'].includes(eventType)) {
     throw new McqExamError('Invalid focus event type.', 400);
   }
@@ -582,8 +611,7 @@ export async function reportMcqQuestion(
   serial: string,
   note: string,
 ): Promise<{ ok: true }> {
-  await ensureAttemptsLoaded();
-  const attempt = getAttempt(attemptId, userId);
+  const attempt = await loadAttempt(attemptId, userId);
   if (!attempt.submitted) throw new McqExamError('Submit the attempt before reporting a question.', 409);
   if (!attempt.questions.some((question) => question.serial === serial)) {
     throw new McqExamError('Question does not belong to this attempt.', 400);
