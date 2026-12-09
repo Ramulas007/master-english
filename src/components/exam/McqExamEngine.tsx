@@ -475,14 +475,14 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
 
   // Load one page of 30 questions at a time. Answers are already saved
   // server-side per question, so reloading a page never loses progress.
-  // NOTE: this effect must NOT depend on attemptState — answering a
-  // question updates attemptState, and re-running this effect then
-  // refetched the whole page, showed the loading skeleton and jumped the
-  // student back to the top. It now runs only when the page changes.
-  const totalRef = React.useRef(0);
-  React.useEffect(() => {
-    if (attemptState) totalRef.current = attemptState.total;
-  }, [attemptState]);
+  // NOTE: this effect depends on attemptState.total, not attemptState.
+  // Depending on the whole attemptState re-ran this effect on every
+  // answer (refetching all questions, flashing the loading skeleton and
+  // jumping the student to the top). But depending on nothing broke
+  // loading entirely: the effect fired once while attemptState was still
+  // null and never again. total only changes once (undefined -> N) when
+  // the attempt loads, so this runs on load and on page change, never on
+  // answer.
   React.useEffect(() => {
     if (!attemptState) return;
     let active = true;
@@ -492,7 +492,7 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
       pageLoadedAt.current = Date.now();
       try {
         const start = pageIndex * PAGE_SIZE;
-        const end = Math.min(totalRef.current, start + PAGE_SIZE);
+        const end = Math.min(attemptState!.total, start + PAGE_SIZE);
         const indexes = Array.from({ length: end - start }, (_, i) => start + i);
         const loaded = await Promise.all(
           indexes.map(async (index) => {
@@ -513,9 +513,10 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
     return () => {
       active = false;
     };
-    // Deliberately not depending on attemptState: see the note above.
+    // Deliberately depending on total, not the whole attemptState: see the
+    // note above the effect.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [attemptId, pageIndex]);
+  }, [attemptId, pageIndex, attemptState?.total]);
 
   // After a palette jump, scroll to the requested question on its page.
   React.useEffect(() => {

@@ -273,8 +273,7 @@ export default function MarketingHomePage() {
               Simple process
             </span>
             <h2 className="text-[40px] sm:text-[52px] lg:text-[60px] font-semibold leading-[1.12] tracking-[-0.02em]">
-              <span className="text-[#181818]">How the engine </span>{" "}
-              <span className="text-[#8E8E8E]">works</span>
+              <span className="text-[#181818]">How the engine</span>{' '}<span className="text-[#8E8E8E]">works</span>
             </h2>
             <p className="text-[18px] sm:text-[20px] text-[#8E8E8E] max-w-[580px] mx-auto leading-[1.4] tracking-[-0.01em]">
               Competitive English exams reward deep grammatical intuition and high-speed retrieval, not superficial memorization.
@@ -364,8 +363,7 @@ export default function MarketingHomePage() {
               The Learning Engine
             </span>
             <h2 className="text-[40px] sm:text-[52px] lg:text-[60px] font-semibold leading-[1.12] tracking-[-0.02em]">
-              <span className="text-[#181818]">Why Master English </span>{" "}
-              <span className="text-[#8E8E8E]">stands out</span>
+              <span className="text-[#181818]">Why Master English</span>{' '}<span className="text-[#8E8E8E]">stands out</span>
             </h2>
             <p className="text-[18px] sm:text-[20px] text-[#8E8E8E] max-w-[620px] mx-auto leading-[1.4] tracking-[-0.01em]">
               Built on proven cognitive &amp; psychometric principles tailored specifically for Bangladeshi admission and job exams.
@@ -438,8 +436,7 @@ export default function MarketingHomePage() {
                     <div className="flex items-center justify-between">
                       <span className="px-2.5 py-0.5 rounded-full bg-[#BBF451] text-[#181818] text-[11px] font-semibold">
                         Unlocked Target
-                      </span>{" "}
-                      <span className="font-mono text-[12px] text-[#BBF451]">78% Mastery</span>
+                     </span>{' '}<span className="font-mono text-[12px] text-[#BBF451]">78% Mastery</span>
                     </div>
                     <div className="flex items-center justify-between gap-2">
                       <div>
@@ -482,8 +479,7 @@ export default function MarketingHomePage() {
                     <div className="flex items-center justify-between">
                       <span className="px-2.5 py-1 rounded-full bg-[#F5F5F5] text-[#181818] text-[11px] font-semibold">
                         DU KHA · -0.25 Penalty
-                      </span>{" "}
-                      <span className="px-2.5 py-1 rounded-[8px] bg-[#181818] text-[#BBF451] font-mono text-[11px] font-semibold">
+                     </span>{' '}<span className="px-2.5 py-1 rounded-[8px] bg-[#181818] text-[#BBF451] font-mono text-[11px] font-semibold">
                         14:32
                       </span>
                     </div>
@@ -557,8 +553,7 @@ export default function MarketingHomePage() {
                   <div className="flex items-center justify-between">
                     <span className="px-3 py-1 rounded-full bg-[#F5F5F5] font-mono text-[11px] text-[#8E8E8E]">
                       Adjective · /ɪˈfem.ər.əl/
-                    </span>{" "}
-                    <span className="px-2.5 py-0.5 rounded-full bg-[#181818] text-[#BBF451] text-[11px] font-semibold">
+                   </span>{' '}<span className="px-2.5 py-0.5 rounded-full bg-[#181818] text-[#BBF451] text-[11px] font-semibold">
                       High-Yield
                     </span>
                   </div>
@@ -691,8 +686,7 @@ export default function MarketingHomePage() {
               Clear Differentiation
             </span>
             <h2 className="text-[36px] sm:text-[48px] lg:text-[54px] font-semibold leading-[1.12] tracking-[-0.02em]">
-              <span className="text-white">Why students choose </span>{" "}
-              <span className="text-[#8E8E8E]">Master English</span>
+              <span className="text-white">Why students choose</span>{' '}<span className="text-[#8E8E8E]">Master English</span>
             </h2>
             <p className="text-[16px] sm:text-[18px] text-[#8E8E8E]">
               A methodical comparison against traditional guidebooks and static PDF question banks.
@@ -739,8 +733,7 @@ export default function MarketingHomePage() {
               Simple, Honest Access
             </span>
             <h2 className="text-[40px] sm:text-[52px] lg:text-[60px] font-semibold leading-[1.12] tracking-[-0.02em]">
-              <span className="text-[#181818]">Transparent </span>{" "}
-              <span className="text-[#8E8E8E]">learning passes</span>
+              <span className="text-[#181818]">Transparent</span>{' '}<span className="text-[#8E8E8E]">learning passes</span>
             </h2>
             <p className="text-[18px] sm:text-[20px] text-[#8E8E8E] max-w-[560px] mx-auto leading-[1.4] tracking-[-0.01em]">
               Start practicing free. Upgrade to Full Academy Access for complete question banks, unlimited mock exams, and readiness analytics.

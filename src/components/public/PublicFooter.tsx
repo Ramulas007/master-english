@@ -15,9 +15,7 @@ export function PublicFooter() {
           </Link>
 
           <h2 className="mt-8 text-[44px] sm:text-[56px] lg:text-[64px] font-semibold tracking-[-0.025em] leading-[1.08]">
-            <span className="text-white">Ready to</span>
-            {' '}
-            <span className="text-[#8E8E8E]">start?</span>
+            <span className="text-white">Ready to</span>{' '}<span className="text-[#8E8E8E]">start?</span>
           </h2>
 
           <p className="mt-4 text-[17px] sm:text-[20px] text-white/90 max-w-[440px] mx-auto leading-[1.45] tracking-[-0.01em] font-normal">
