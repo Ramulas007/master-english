@@ -423,8 +423,8 @@ async function getAnswerKey(): Promise<Map<string, AnswerKey>> {
     ? path.resolve(process.env.MASTER_ENGLISH_ANSWER_KEY_PATH)
     : path.join(process.cwd(), 'src', 'mcq-json', 'answer-key-server-full.json');
   const entries = JSON.parse(await readFile(keyPath, 'utf8')) as AnswerKey[];
-  if (!Array.isArray(entries) || entries.length !== 11219) {
-    throw new Error('The server answer key must contain exactly 11,219 entries.');
+  if (!Array.isArray(entries) || entries.length !== 11211) {
+    throw new Error('The server answer key must contain exactly 11,211 entries.');
   }
   const keys = new Map<string, AnswerKey>();
   for (const entry of entries) {
