@@ -212,6 +212,106 @@ const FULL_LESSONS: Record<string, Omit<LessonTemplate, 'topic' | 'slug' | 'full
       'অপশনগুলো পাশাপাশি রেখে পার্থক্য খুঁজো — প্রায়শই একটি অক্ষরই আলাদা।',
     ],
   },
+  Voice: {
+    ruleBn:
+      'Active-এ subject কাজ করে, passive-এ subject কাজের ফল ভোগ করে। Passive গঠন: be-verb (tense অনুযায়ী) + past participle; doer থাকলে by দিয়ে আসে। Tense বদলায় না — শুধু গঠন বদলায়।',
+    ruleEn:
+      'In active voice the subject does the action; in passive the subject receives it. Passive = be-verb (in the same tense) + past participle; the doer, if shown, comes after by. The tense never changes — only the structure does.',
+    examples: [
+      { sentence: 'She wrote a letter. → A letter was written by her.', bengali: 'সে চিঠি লিখেছিল → তার দ্বারা চিঠি লেখা হয়েছিল।' },
+      { sentence: 'They are building a bridge. → A bridge is being built by them.', bengali: 'তারা সেতু বানাচ্ছে → তাদের দ্বারা সেতু বানানো হচ্ছে।' },
+      { sentence: 'I will finish the work. → The work will be finished by me.', bengali: 'আমি কাজটি শেষ করব → আমার দ্বারা কাজটি শেষ করা হবে।' },
+    ],
+    traps: [
+      'Continuous-এ being ভুলো না: is being built, was being done।',
+      'Perfect-এ been ভুলো না: has been done, had been written।',
+      'যে tense-এ active, সেই tense-এই passive — present-কে past বানিও না।',
+    ],
+  },
+
+
+
+
+  Verb: {
+    ruleBn:
+      'Verb বাক্যের প্রাণ। Main verb, auxiliary (be/have/do), modal (can, will, should) আলাদা করে চিনতে হয়। Modal-এর পর সবসময় base form বসে — কখনও -s, -ed বা -ing নয়।',
+    ruleEn:
+      'The verb is the heart of the sentence. Know main verbs, auxiliaries (be/have/do) and modals (can, will, should) apart. After a modal always comes the base form — never -s, -ed or -ing.',
+    examples: [
+      { sentence: 'She can swim. (not “cans” or “swimming”)', bengali: 'Modal-এর পর base form।' },
+      { sentence: 'He has finished the work.', bengali: 'Have + past participle = perfect।' },
+      { sentence: 'They are playing football.', bengali: 'Be + -ing = continuous।' },
+    ],
+    traps: [
+      'Modal + base form — can went নয়, can go।',
+      'Have/has/had-এর পর past participle — has went নয়, has gone।',
+      'Subject singular হলে verb-এ -s যোগ হয় — he go নয়, he goes।',
+    ],
+  },
+  Pronoun: {
+    ruleBn:
+      'Pronoun noun-এর বদলে বসে এবং noun-এর number, person ও gender মেনে চলে। Relative pronoun (who/which/that) — মানুষের জন্য who, জিনিসের জন্য which, দুটোর জন্য that।',
+    ruleEn:
+      'A pronoun stands in for a noun and must agree with it in number, person and gender. Relative pronouns: who for people, which for things, that for both.',
+    examples: [
+      { sentence: 'The boy who came here is my friend.', bengali: 'মানুষের জন্য who।' },
+      { sentence: 'This is the book which I bought.', bengali: 'জিনিসের জন্য which।' },
+      { sentence: 'Each of the students has done his work.', bengali: 'Each-এর পর singular pronoun।' },
+    ],
+    traps: [
+      'Who (মানুষ) বনাম which (জিনিস) গুলিও না।',
+      'Each, every, either, neither-এর পর singular pronoun বসে।',
+      'Pronoun-এর antecedent স্পষ্ট হতে হবে — অস্পষ্ট it/they বসিও না।',
+    ],
+  },
+  Articles: {
+    ruleBn:
+      'A/an — অনির্দিষ্ট, the — নির্দিষ্ট। Vowel sound-এর আগে an (an hour, an honest man), consonant sound-এর আগে a (a university, a one-eyed man)। নাম, ভাষা ও খেলার আগে article বসে না।',
+    ruleEn:
+      'A/an is indefinite, the is definite. an comes before a vowel sound (an hour, an honest man), a before a consonant sound (a university, a one-eyed man). No article before names, languages or games.',
+    examples: [
+      { sentence: 'He is an honest man.', bengali: 'h উচ্চারিত হয় না — তাই an।' },
+      { sentence: 'Dhaka is the capital of Bangladesh.', bengali: 'নির্দিষ্ট স্থান — the।' },
+      { sentence: 'She speaks English fluently.', bengali: 'ভাষার আগে article নেই।' },
+    ],
+    traps: [
+      'উচ্চারণ দেখো, বানান নয়: an hour, a university, an MBA।',
+      'Superlative-এর আগে the বসে: the best, the tallest।',
+      'স্কুল/হাসপাতাল — উদ্দেশ্য বুঝে the: go to school (পড়তে) বনাম go to the school (দেখতে)।',
+    ],
+  },
+  'Position of Parts of Speech': {
+    ruleBn:
+      'প্রতিটি part of speech-এর নির্দিষ্ট জায়গা আছে: adjective বসে noun-এর আগে, adverb বসে verb/adjective-এর আগে বা পরে, preposition বসে noun/pronoun-এর আগে। underlined শব্দটি কোথায় বসেছে, সেটাই তার পরিচয়।',
+    ruleEn:
+      'Every part of speech has its place: adjectives before nouns, adverbs before or after verbs and adjectives, prepositions before nouns or pronouns. Where the underlined word sits tells you what it is.',
+    examples: [
+      { sentence: 'She is a beautiful girl. (beautiful — adjective, before noun)', bengali: 'Adjective noun-এর আগে।' },
+      { sentence: 'He runs quickly. (quickly — adverb, after verb)', bengali: 'Adverb verb-এর পরে।' },
+      { sentence: 'The book is on the table. (on — preposition, before noun)', bengali: 'Preposition noun-এর আগে।' },
+    ],
+    traps: [
+      'একই শব্দ জায়গা বদলে ভিন্ন part of speech হয় — round (adjective/adverb/preposition)।',
+      'Ly থাকলেই adverb নয়: friendly, lovely হলো adjective।',
+      'Underlined শব্দের আগের ও পরের শব্দ দেখো — সেটাই পরিচয় বলে দেয়।',
+    ],
+  },
+  'Conjunction & Linkers': {
+    ruleBn:
+      'Conjunction দুটি clause বা শব্দ জোড়ে: and, but, or (coordinating); because, although, if, when (subordinating); either–or, neither–nor (correlative)। ভুল জোড়া মানেই ভুল বাক্য।',
+    ruleEn:
+      'Conjunctions join clauses or words: and, but, or (coordinating); because, although, if, when (subordinating); either–or, neither–nor (correlative). A wrong pair means a wrong sentence.',
+    examples: [
+      { sentence: 'Either he or his friends are coming.', bengali: 'Either–or জোড়া — কাছের subject অনুযায়ী verb।' },
+      { sentence: 'Although he was tired, he finished the work.', bengali: 'Although-এর পরও মূল clause পূর্ণ থাকে।' },
+      { sentence: 'He is rich but unhappy.', bengali: 'But বিপরীত ভাব জোড়ে।' },
+    ],
+    traps: [
+      'Either–or / neither–nor-এ verb বসে কাছের subject অনুযায়ী।',
+      'Although থাকলে but বসে না — দুটি একসঙ্গে নয়।',
+      'Because দিয়ে বাক্য শুরু করলে মূল clause-টি পূর্ণ হতে হবে।',
+    ],
+  },
 };
 
 export function getLessonTemplate(topicName: string): LessonTemplate | null {
