@@ -11,7 +11,6 @@
     "validate:mcq-data": "node scripts/validate-mcq-data.mjs"
   },
   "dependencies": {
-    "@netlify/database": "^2.0.4",
     "@radix-ui/react-dialog": "^1.1.23",
     "@radix-ui/react-dropdown-menu": "^2.1.24",
     "@radix-ui/react-progress": "^1.1.16",

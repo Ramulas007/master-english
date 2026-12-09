@@ -9,7 +9,7 @@ Master English is a web-based English learning and exam-preparation platform, fo
 - Next.js 16 App Router with React 19 and TypeScript
 - Tailwind CSS 4 for styling
 - JSON files for question content and local development data
-- Netlify Database (Postgres) for account and payment-transaction data when deployed on Netlify
+- Deployed on Vercel; Supabase is planned as the database for account and payment-transaction data
 - HMAC-signed session tokens stored in HttpOnly cookies
 
 ## Main areas
@@ -299,15 +299,15 @@ The `/admin` route family is role-gated. Students who try to access it receive t
 ## Accounts and student state
 
 - Sessions use an HMAC-signed cookie; `SESSION_SECRET` must be at least 32 bytes.
-- In local development, account credentials and payment transactions are stored in `data/auth/users.json`. On Netlify, these are stored in the Netlify Postgres database created by the migration under `netlify/database/migrations/`.
+- Account credentials and payment transactions are stored in `data/auth/users.json` for now; Supabase will replace this store.
 - Student learning state (such as practice activity, mastery, mistakes, saved words, and attempts) is stored in browser `localStorage`, namespaced by user ID. It does not sync across devices and is not server-side account data.
 - MCQ attempt records are file-backed in `data/mcq-attempts/attempts.json`. This is not a shared or durable database store for multi-instance/serverless production.
 - Demo profiles and seeded learning values are sample data; new students start with empty progress.
 
 ## Important constraints
 
-- Set `SESSION_SECRET` for Netlify Functions; use a value containing at least 32 bytes.
-- The local account JSON store and MCQ attempt-file store are intended for a single persistent application instance. Netlify account storage uses Postgres, but MCQ attempts remain file-backed and may not persist reliably across serverless invocations.
+- Set `SESSION_SECRET` in the Vercel project environment variables (Production scope); use a value containing at least 32 bytes.
+- The local account JSON store and MCQ attempt-file store are intended for a single persistent application instance. MCQ attempts remain file-backed and may not persist reliably across Vercel serverless invocations.
 - Keep answer-bearing source material and the answer key server-only. Do not put them in `public/` or expose them through `NEXT_PUBLIC_` environment variables.
 - Student progress is browser-local, so clearing browser data or switching devices will not preserve it.
 
