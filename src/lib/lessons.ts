@@ -312,6 +312,166 @@ const FULL_LESSONS: Record<string, Omit<LessonTemplate, 'topic' | 'slug' | 'full
       'Because দিয়ে বাক্য শুরু করলে মূল clause-টি পূর্ণ হতে হবে।',
     ],
   },
+  'Interchange of Parts of Speech': {
+    ruleBn:
+      'একই শব্দ ভিন্ন ভিন্ন part of speech হতে পারে — গঠন বদলে অর্থ একই থাকে। Noun থেকে verb (beauty → beautify), adjective থেকে adverb (quick → quickly), verb থেকে noun (decide → decision)। Suffix-ই পরিচয় বদলায়।',
+    ruleEn:
+      'One word can be different parts of speech — the meaning stays while the form changes. Noun to verb (beauty → beautify), adjective to adverb (quick → quickly), verb to noun (decide → decision). The suffix does the changing.',
+    examples: [
+      { sentence: 'Beauty (noun) → beautify (verb) → beautiful (adjective) → beautifully (adverb).', bengali: 'একই মূল শব্দ, চারটি রূপ।' },
+      { sentence: 'He decided (verb) to take the decision (noun).', bengali: 'Decide → decision।' },
+      { sentence: 'She is a quick (adjective) learner; she learns quickly (adverb).', bengali: 'Quick → quickly।' },
+    ],
+    traps: [
+      'Suffix দেখে part of speech চিনতে শেখো: -tion/-ment = noun, -ly = adverb (বেশিরভাগ)।',
+      '-ly থাকলেই adverb নয় — friendly, lovely হলো adjective।',
+      'পরীক্ষায় প্রায়শই ভুল রূপটি অপশনে থাকে — বাক্যে কী দরকার, সেটা আগে ঠিক করো।',
+    ],
+  },
+  Vocabulary: {
+    ruleBn:
+      'Vocabulary মানে শুধু অর্থ মুখস্থ নয় — শব্দের পরিবার (root, prefix, suffix) আর ব্যবহার শিখতে হয়। Un- (না), re- (আবার), -less (ছাড়া) জানলে অচেনা শব্দের অর্থও আন্দাজ করা যায়।',
+    ruleEn:
+      'Vocabulary is not just memorised meanings — learn word families (roots, prefixes, suffixes) and usage. Knowing un- (not), re- (again) and -less (without) lets you guess unfamiliar words.',
+    examples: [
+      { sentence: 'Unhappy = un (not) + happy.', bengali: 'Prefix-ই অর্থ বদলে দেয়।' },
+      { sentence: 'Careless = care + less (without care).', bengali: 'Suffix-ই অর্থ বদলে দেয়।' },
+      { sentence: 'Rewrite = re (again) + write.', bengali: 'Re- মানে আবার।' },
+    ],
+    traps: [
+      'এক শব্দের অনেক অর্থ হয় — বাক্যের প্রসঙ্গ দেখে অর্থ বেছে নাও।',
+      'Synonym আর antonym গুলিও না — প্রশ্নটি কী চায়, সেটা আগে পড়ো।',
+      'প্রতিদিন ১০টি নতুন শব্দ বাক্যে ব্যবহার করে শেখো — শুধু তালিকা পড়লে মনে থাকে না।',
+    ],
+  },
+  Antonym: {
+    ruleBn:
+      'Antonym মানে বিপরীত অর্থের শব্দ। প্রশ্নে শব্দটির ঠিক বিপরীতটি চাওয়া হয় — প্রায়-বিপরীত নয়। Prefix (un-, dis-, in-) দিয়ে অনেক antonym তৈরি হয়, তবে সব নয়।',
+    ruleEn:
+      'An antonym is the opposite meaning of a word. Exams want the exact opposite — not a near-opposite. Many antonyms come from prefixes (un-, dis-, in-), but not all.',
+    examples: [
+      { sentence: 'Happy ↔ sad; brave ↔ cowardly; victory ↔ defeat.', bengali: 'ঠিক বিপরীতটি বেছে নাও।' },
+      { sentence: 'Honest ↔ dishonest; possible ↔ impossible.', bengali: 'Prefix দিয়ে বিপরীত।' },
+      { sentence: 'Ancient ↔ modern; generous ↔ miserly.', bengali: 'অর্থের দিক থেকে বিপরীত।' },
+    ],
+    traps: [
+      'প্রায়-বিপরীত আর ঠিক-বিপরীত আলাদা — সবচেয়ে বিপরীতটি বেছে নাও।',
+      'শব্দটির কোন অর্থে ব্যবহৃত হয়েছে, সেটা দেখো — এক শব্দের বিপরীতও একাধিক হয়।',
+      'Negative prefix থাকলেই antonym হয় না — inflammable আর flammable একই অর্থ!',
+    ],
+  },
+  'Degree of Comparison': {
+    ruleBn:
+      'Adjective/adverb-এর তিনটি degree: positive (good), comparative (better), superlative (best)। দুটির মধ্যে তুলনা হলে comparative + than; তিন বা তার বেশি হলে superlative + the।',
+    ruleEn:
+      'Adjectives and adverbs have three degrees: positive (good), comparative (better), superlative (best). Comparing two things takes the comparative + than; three or more take the superlative + the.',
+    examples: [
+      { sentence: 'Rahim is taller than Karim.', bengali: 'দুজনের তুলনা — comparative + than।' },
+      { sentence: 'She is the tallest girl in the class.', bengali: 'সবার মধ্যে — superlative + the।' },
+      { sentence: 'This book is more interesting than that one.', bengali: 'লম্বা adjective-এ more + adjective।' },
+    ],
+    traps: [
+      'দুজনের তুলনায় superlative নয় — comparative ব্যবহার করো।',
+      'Double comparative নয়: more better ভুল — better-ই যথেষ্ট।',
+      'Irregular form মুখস্থ রাখো: good–better–best, bad–worse–worst, little–less–least।',
+    ],
+  },
+  'Narration/Speech': {
+    ruleBn:
+      'Direct থেকে indirect-এ নিতে হলে: reporting verb past হলে tense এক ধাপ পেছনে যায় (present → past), pronoun বদলায়, here/now/today বদলে যায় (there/then/that day)। Universal truth-এর tense বদলায় না।',
+    ruleEn:
+      'To change direct into indirect speech: if the reporting verb is past, the tense shifts one step back (present → past), pronouns change, and here/now/today become there/then/that day. Universal truths never shift.',
+    examples: [
+      { sentence: 'He said, “I am busy.” → He said that he was busy.', bengali: 'Present → past।' },
+      { sentence: 'She said, “I will come tomorrow.” → She said that she would come the next day.', bengali: 'Will → would, tomorrow → the next day।' },
+      { sentence: 'The teacher said, “The earth moves round the sun.” → The teacher said that the earth moves round the sun.', bengali: 'Universal truth — tense বদলায় না।' },
+    ],
+    traps: [
+      'Reporting verb present হলে (says) tense বদলায় না।',
+      'Said to বদলে told হয় — said him নয়, told him।',
+      'Question-এ if/whether আসে আর উল্টো প্রশ্নচিহ্ন থাকে না।',
+    ],
+  },
+  Number: {
+    ruleBn:
+      'Number মানে বচন: singular (একটি) বনাম plural (একাধিক)। নিয়মিত plural-এ -s/-es যোগ হয়; -y থাকলে -ies (city → cities); f/fe থাকলে -ves (knife → knives); কিছু শব্দ অনিয়মিত (child → children, foot → feet)।',
+    ruleEn:
+      'Number means singular vs plural. Regular plurals add -s/-es; -y becomes -ies (city → cities); f/fe becomes -ves (knife → knives); some are irregular (child → children, foot → feet).',
+    examples: [
+      { sentence: 'One box, two boxes; one city, two cities.', bengali: '-es আর -ies-এর নিয়ম।' },
+      { sentence: 'One child, two children; one foot, two feet.', bengali: 'অনিয়মিত plural।' },
+      { sentence: 'The data are correct. (data — plural of datum)', bengali: 'কিছু শব্দ সবসময় plural verb নেয়।' },
+    ],
+    traps: [
+      'Uncountable noun-এর plural হয় না: information, furniture, advice।',
+      'Singular subject + singular verb — বচন মিলিয়ে নাও।',
+      'ভুল plural-এ ধরা পড়ো না: phenomenon → phenomena, criterion → criteria।',
+    ],
+  },
+  'Conditional Sentence': {
+    ruleBn:
+      'Conditional-এর তিনটি ধরন: 1st — If + present, will + verb (সম্ভাবনা); 2nd — If + past, would + verb (কল্পনা); 3rd — If + had + past participle, would have + past participle (অতীতের অসম্ভব)।',
+    ruleEn:
+      'Three conditionals: 1st — If + present, will + verb (likely); 2nd — If + past, would + verb (imagined); 3rd — If + had + past participle, would have + past participle (past impossible).',
+    examples: [
+      { sentence: 'If it rains, I will stay home. (1st conditional)', bengali: 'সম্ভাব্য ঘটনা।' },
+      { sentence: 'If I were rich, I would travel the world. (2nd conditional)', bengali: 'কল্পনা — were, was নয়।' },
+      { sentence: 'If he had studied, he would have passed. (3rd conditional)', bengali: 'অতীতের আফসোস।' },
+    ],
+    traps: [
+      '2nd conditional-এ I/he/she-এর পরও were বসে — was নয়।',
+      'If-এর clause-এ will/would বসে না — মূল clause-এ বসে।',
+      'Unless মানে if not — unless-এর পর not বসিও না।',
+    ],
+  },
+  Proverbs: {
+    ruleBn:
+      'Proverb হলো সংক্ষিপ্ত, প্রচলিত জ্ঞানের কথা — এর অর্থ আক্ষরিক নয়, ভাবার্থে বুঝতে হয়। পরীক্ষায় প্রবাদটির অর্থ বা বাক্যে সঠিক ব্যবহার জিজ্ঞেস করা হয়।',
+    ruleEn:
+      'A proverb is a short, traditional saying — understand its sense, not its literal words. Exams ask for its meaning or its correct use in a sentence.',
+    examples: [
+      { sentence: '“A stitch in time saves nine.” — সময়মতো কাজ করলে বড় ক্ষতি এড়ানো যায়।', bengali: 'সময়মতো সেলাই করলে নয়টি সেলাই বাঁচে।' },
+      { sentence: '“Slow and steady wins the race.” — ধীর ও স্থিরই জেতে।', bengali: 'ধৈর্য আর ধারাবাহিকতাই জয় আনে।' },
+      { sentence: '“Honesty is the best policy.” — সততাই সেরা নীতি।', bengali: 'সৎ থাকাই সবচেয়ে ভালো।' },
+    ],
+    traps: [
+      'আক্ষরিক অর্থ দিয়ে উত্তর বেছে নিও না — প্রবাদটির ভাবার্থ দেখো।',
+      'একই ভাবের দুটি প্রবাদ গুলিয়ে ফেলো না।',
+      'প্রবাদটির মূল শব্দগুলো ঠিক রাখো — একটি শব্দ বদলালেই প্রবাদ বদলে যায়।',
+    ],
+  },
+  Miscellaneous: {
+    ruleBn:
+      'Miscellaneous মানে বিবিধ — এখানে বিভিন্ন ধরনের প্রশ্ন একসঙ্গে আসে। কোনো একটি নিয়ম নয়, বরং আগের সব টপিকের নিয়ম একসঙ্গে কাজে লাগাতে হয়। প্রশ্নটি কোন টপিকের, সেটা আগে চিনতে হয়।',
+    ruleEn:
+      'Miscellaneous means mixed — many question types appear together. No single rule applies; you use the rules from all earlier topics. First identify which topic the question belongs to.',
+    examples: [
+      { sentence: 'Choose the correct sentence: “He goes to school every day.”', bengali: 'প্রথমে ভুলটি খুঁজো, তারপর নিয়ম মেলাও।' },
+      { sentence: 'Find the synonym of “Abandon”. → Leave.', bengali: 'প্রশ্নের ধরন চিনে উত্তর দাও।' },
+      { sentence: 'Fill in the blank: “She is good ___ English.” → at.', bengali: 'Appropriate preposition চিনতে পারলে উত্তর সহজ।' },
+    ],
+    traps: [
+      'তাড়াহুড়ো কোরো না — প্রশ্নটি কোন টপিকের, সেটা আগে ঠিক করো।',
+      'অপশনগুলো একে একে বাদ দাও — দুটি ভুল বাদ দিলেই উত্তর প্রায় পেয়ে যাবে।',
+      'দুর্বল টপিকটি চিহ্নিত করে সেটা আলাদা করে পড়ো।',
+    ],
+  },
+  'Identification of Parts of Speech': {
+    ruleBn:
+      'Underlined শব্দটির part of speech চিনতে হলে দেখো: শব্দটি বাক্যে কী কাজ করছে। Noun — নাম বোঝায়; verb — কাজ; adjective — noun-এর দোষ-গুণ; adverb — verb/adjective-এর অবস্থা; preposition — সম্পর্ক; conjunction — জোড়া।',
+    ruleEn:
+      'To identify the underlined word’s part of speech, look at what it does in the sentence. Noun names, verb acts, adjective describes a noun, adverb describes a verb or adjective, preposition shows relation, conjunction joins.',
+    examples: [
+      { sentence: '“Water” the plants. (water — verb, কাজ বোঝাচ্ছে)', bengali: 'একই শব্দ কাজ করলে verb।' },
+      { sentence: 'Drink “water”. (water — noun, নাম বোঝাচ্ছে)', bengali: 'নাম বোঝালে noun।' },
+      { sentence: 'She is a “fast” runner. (fast — adjective, noun-এর আগে)', bengali: 'Noun-এর আগে থাকলে adjective।' },
+    ],
+    traps: [
+      'শব্দের অর্থ নয়, বাক্যে তার কাজ দেখো — একই শব্দ ভিন্ন ভিন্ন part of speech হয়।',
+      'Ly থাকলেই adverb নয় — friendly, lovely হলো adjective।',
+      'Underlined শব্দের আগের ও পরের শব্দ দেখো — সেটাই পরিচয় বলে দেয়।',
+    ],
+  },
 };
 
 export function getLessonTemplate(topicName: string): LessonTemplate | null {
