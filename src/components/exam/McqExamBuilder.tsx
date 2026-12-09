@@ -45,6 +45,8 @@ export function McqExamBuilder({
   const presetConfig = preset ? PRESETS[preset] : undefined;
   const [selectedTopics, setSelectedTopics] = React.useState<string[]>(() => {
     if (presetConfig) return presetConfig.topics.filter((topic) => topics.some((item) => item.topic === topic));
+    // topic=all (from the Practice Lab) means every topic in the bank.
+    if (initialTopic === 'all') return topics.map((item) => item.topic);
     return initialTopic && topics.some((item) => item.topic === initialTopic) ? [initialTopic] : [];
   });
   const [topicQuery, setTopicQuery] = React.useState('');
@@ -131,7 +133,13 @@ export function McqExamBuilder({
     return (
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center space-y-3">
         <p className="text-lg font-bold text-foreground">Starting your {count === 'all' ? '' : `${count}-question `}check…</p>
-        <p className="text-sm text-muted-foreground">Picking questions from {selectedTopics.join(', ')}.</p>
+        <p className="text-sm text-muted-foreground">
+          Picking questions from{' '}
+          {selectedTopics.length > 3
+            ? `${selectedTopics.length} topics`
+            : selectedTopics.join(', ')}
+          .
+        </p>
       </div>
     );
   }

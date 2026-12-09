@@ -45,7 +45,7 @@ export default function PrivacyPolicyPage() {
 
         <h2 className="text-xl font-bold text-foreground">4. Data Retention & Account Deletion</h2>
         <p className="text-xs sm:text-sm">
-          Account records and payment transactions use local JSON files in development and on Vercel for now, with Supabase planned as the database. MCQ attempts still use a local JSON file and may not persist reliably across Vercel serverless invocations. You retain the right to request a complete export or deletion of your student diagnostic profile at any time. Simply contact us at{' '}
+          Account records and exam attempts are stored in Vercel Blob storage (private objects, not publicly readable) while the service runs on Vercel; a managed Supabase database is planned as the long-term store. In local development only, the same records use local JSON files. Payment processing is not yet live, so no payment details are stored. You retain the right to request a complete export or deletion of your student diagnostic profile at any time. Simply contact us at{' '}
           <a href="mailto:support@masterenglish.academy" className="text-primary underline">
             support@masterenglish.academy
           </a>.

@@ -209,7 +209,7 @@ export default function PricingPage() {
               </div>
               <ul className="space-y-3 text-[14px] text-[#181818] pt-2">
                 {[
-                  'All 40+ Concept Modules & 11,211 MCQ Bank',
+                  'All 59 topics & 11,211-question MCQ bank',
                   'Unlimited Practice Questions (Zero Daily Limits)',
                   'Unlimited Mock Exams with Negative Marking',
                   'Uncapped 5-State Mistake Recovery FSM',

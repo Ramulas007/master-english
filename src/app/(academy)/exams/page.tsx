@@ -5,6 +5,23 @@ import Link from 'next/link';
 import { Clock, FileText, ArrowRight, ShieldAlert, Sparkles } from 'lucide-react';
 import { MOCK_EXAMS } from '@/lib/mock-data';
 import { MockPresets } from '@/components/exam/MockPresets';
+import { LEARN_TOPICS } from '@/lib/learn-groups';
+
+// Track totals computed from the real bank (LEARN_TOPICS, 59 topics /
+// 11,211 questions) — never hardcoded. A topic can belong to more than
+// one track, so the three tracks' totals overlap by design.
+function trackStats(track: 'du' | 'bcs' | 'bank') {
+  const topics = LEARN_TOPICS.filter((topic) => topic.tracks.includes(track));
+  return {
+    topics: topics.length,
+    questions: topics.reduce((sum, topic) => sum + topic.count, 0),
+  };
+}
+const TRACK_STATS = {
+  du: trackStats('du'),
+  bcs: trackStats('bcs'),
+  bank: trackStats('bank'),
+};
 
 export default function ExamsIndexPage() {
   return (
@@ -45,9 +62,9 @@ export default function ExamsIndexPage() {
               Dhaka University (Unit A/B/C), RU, CU, and GST entrance English syllabus.
             </p>
             <div className="flex gap-3 text-[12px] font-mono text-[#8E8E8E] pt-1">
-              <span>12 Topics</span>
+              <span>{TRACK_STATS.du.topics} Topics</span>
               <span>·</span>
-              <span>850+ Questions</span>
+              <span>{TRACK_STATS.du.questions.toLocaleString()} Questions</span>
             </div>
           </div>
           <Link
@@ -70,9 +87,9 @@ export default function ExamsIndexPage() {
               46th/47th BCS Preliminary &amp; non-cadre government competitive exams.
             </p>
             <div className="flex gap-3 text-[12px] font-mono text-[#8E8E8E] pt-1">
-              <span>18 Topics</span>
+              <span>{TRACK_STATS.bcs.topics} Topics</span>
               <span>·</span>
-              <span>1,240+ Questions</span>
+              <span>{TRACK_STATS.bcs.questions.toLocaleString()} Questions</span>
             </div>
           </div>
           <Link
@@ -95,9 +112,9 @@ export default function ExamsIndexPage() {
               Bangladesh Bank AD and Combined 8 Banks Officer recruitment exams.
             </p>
             <div className="flex gap-3 text-[12px] font-mono text-[#181818]/75 pt-1">
-              <span>15 Topics</span>
+              <span>{TRACK_STATS.bank.topics} Topics</span>
               <span>·</span>
-              <span>980+ Questions</span>
+              <span>{TRACK_STATS.bank.questions.toLocaleString()} Questions</span>
             </div>
           </div>
           <Link
