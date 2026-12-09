@@ -308,7 +308,7 @@ export default function MarketingHomePage() {
                   </h3>
                 </div>
                 <p className="text-[16px] leading-[1.5] text-[#181818]/80">
-                  Start with 40+ atomic grammar topics organized into strict dependency paths — zero fragmented, out-of-context rules.
+                  Start with 59 grammar topics organized into strict dependency paths — zero fragmented, out-of-context rules.
                 </p>
               </div>
 
@@ -385,7 +385,7 @@ export default function MarketingHomePage() {
                     Prerequisite Concept Graph (DAG)
                   </h3>
                   <p className="text-[17px] leading-[1.5] text-[#8E8E8E]">
-                    Subject-Verb Agreement cannot be mastered without understanding Prepositional Phrases and Gerund subjects first. Our curriculum organizes 40+ atomic topics into strict dependency paths.
+                    Subject-Verb Agreement cannot be mastered without understanding Prepositional Phrases and Gerund subjects first. Our curriculum organizes 59 topics into strict dependency paths.
                   </p>
                 </div>
               </div>
@@ -811,7 +811,7 @@ export default function MarketingHomePage() {
                   <ul className="space-y-2.5 text-[15px] text-[#181818]">
                     <li className="flex items-center gap-2.5">
                       <Check className="h-4 w-4 text-[#181818] shrink-0" />
-                      <span>All 40+ Concept Modules &amp; Full Question Bank</span>
+                      <span>All 59 topics &amp; full question bank</span>
                     </li>
                     <li className="flex items-center gap-2.5">
                       <Check className="h-4 w-4 text-[#181818] shrink-0" />

@@ -14,7 +14,7 @@ import {
 import { getAuthenticatedUser, processSimulatedPayment } from '@/lib/auth';
 
 const FEATURE_MATRIX = [
-  { name: 'Atomic Concept Modules', free: '10 Foundational', monthly: 'All 40+ Topics', season: 'All 40+ Topics' },
+  { name: 'Topics', free: '10 Foundational', monthly: 'All 59 topics', season: 'All 59 topics' },
   { name: 'Daily Practice Limit', free: '10 questions/day', monthly: 'Unlimited', season: 'Unlimited' },
   { name: 'Full Mock Exams', free: '1 per track', monthly: 'Unlimited', season: 'Unlimited' },
   { name: 'Negative Marking Simulation', free: 'Standard (-0.25)', monthly: 'Exact by Track', season: 'Exact by Track' },
