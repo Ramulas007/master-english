@@ -475,6 +475,14 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
 
   // Load one page of 30 questions at a time. Answers are already saved
   // server-side per question, so reloading a page never loses progress.
+  // NOTE: this effect must NOT depend on attemptState — answering a
+  // question updates attemptState, and re-running this effect then
+  // refetched the whole page, showed the loading skeleton and jumped the
+  // student back to the top. It now runs only when the page changes.
+  const totalRef = React.useRef(0);
+  React.useEffect(() => {
+    if (attemptState) totalRef.current = attemptState.total;
+  }, [attemptState]);
   React.useEffect(() => {
     if (!attemptState) return;
     let active = true;
@@ -484,7 +492,7 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
       pageLoadedAt.current = Date.now();
       try {
         const start = pageIndex * PAGE_SIZE;
-        const end = Math.min(attemptState!.total, start + PAGE_SIZE);
+        const end = Math.min(totalRef.current, start + PAGE_SIZE);
         const indexes = Array.from({ length: end - start }, (_, i) => start + i);
         const loaded = await Promise.all(
           indexes.map(async (index) => {
@@ -505,7 +513,9 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
     return () => {
       active = false;
     };
-  }, [attemptId, attemptState, pageIndex]);
+    // Deliberately not depending on attemptState: see the note above.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [attemptId, pageIndex]);
 
   // After a palette jump, scroll to the requested question on its page.
   React.useEffect(() => {
@@ -515,8 +525,10 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
     target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }, [pageLoading, pageQuestions]);
 
+  // Focus/visibility logging is an Exam-mode anti-cheating measure only.
+  // In Learn mode it only frightens students, so no listeners are attached.
   React.useEffect(() => {
-    if (!attemptState) return;
+    if (!attemptState || attemptState.mode !== 'exam') return;
     const sendEvent = async (eventType: string) => {
       try {
         const response = await fetch(`/api/exams/${attemptId}/event`, {
@@ -708,7 +720,9 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
               const currentAnswer = answers[qIndex];
               const currentMarked = markedIndexes.includes(qIndex);
               const itemFeedback = feedback[qIndex];
-              const questionConfidence = confidence[qIndex] ?? 'sure';
+              // No default: confidence is unset until the student picks
+              // one. Defaulting to 'Sure' overstated every answer.
+              const questionConfidence = confidence[qIndex];
               return (
                 <article
                   key={pageQuestion.serial}
@@ -879,9 +893,11 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
               <p>{markedCount} marked for review</p>
             </div>
           </section>
-          <p className="rounded-xl border border-amber-300 bg-amber-50 p-4 text-xs leading-relaxed text-amber-900">
-            Focus and visibility changes are logged for this attempt. This does not detect AI extensions.
-          </p>
+          {attemptState.mode === 'exam' && (
+            <p className="rounded-xl border border-amber-300 bg-amber-50 p-4 text-xs leading-relaxed text-amber-900">
+              Focus and visibility changes are logged for this attempt. This does not detect AI extensions.
+            </p>
+          )}
           {eventWarning && <p role="status" className="text-xs text-rose-600">{eventWarning}</p>}
         </aside>
       </main>

@@ -201,14 +201,23 @@ export async function startMcqAttempt(input: {
   if (new Set(input.topics).size !== input.topics.length) {
     throw new McqExamError('Topics must not be repeated.', 400);
   }
+  // Any count from 1 to 100 (or 'all'): mistake re-tests and 1-question
+  // drills must be allowed, not just the preset sizes.
   if (
     input.count !== 'all' &&
-    (!Number.isInteger(input.count) || ![10, 20, 25, 50, 100].includes(input.count))
+    (!Number.isInteger(input.count) || input.count < 1 || input.count > 100)
   ) {
-    throw new McqExamError('Question count must be 10, 20, 25, 50, 100, or all.', 400);
+    throw new McqExamError('Question count must be between 1 and 100, or all.', 400);
   }
-  if (input.durationMinutes !== null && ![10, 20, 30, 60].includes(input.durationMinutes)) {
-    throw new McqExamError('Duration must be 10, 20, 30, 60, or no limit.', 400);
+  // Any whole-minute duration from 5 to 120: the DU (25 min) and BCS
+  // (35 min) presets must pass validation.
+  if (
+    input.durationMinutes !== null &&
+    (!Number.isInteger(input.durationMinutes) ||
+      input.durationMinutes < 5 ||
+      input.durationMinutes > 120)
+  ) {
+    throw new McqExamError('Duration must be between 5 and 120 minutes, or no limit.', 400);
   }
   if (!['shuffled', 'topic'].includes(input.questionOrder)) {
     throw new McqExamError('Invalid question order.', 400);

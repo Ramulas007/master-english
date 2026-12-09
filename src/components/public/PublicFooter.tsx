@@ -15,7 +15,8 @@ export function PublicFooter() {
           </Link>
 
           <h2 className="mt-8 text-[44px] sm:text-[56px] lg:text-[64px] font-semibold tracking-[-0.025em] leading-[1.08]">
-            <span className="text-white">Ready to </span>
+            <span className="text-white">Ready to</span>
+            {' '}
             <span className="text-[#8E8E8E]">start?</span>
           </h2>
 
@@ -133,7 +134,7 @@ export function PublicFooter() {
             Master English Academy
           </p>
           <p className="text-[#8E8E8E]">
-            &copy; {currentYear} Master English. All rights reserved.
+            &copy;{' '}{currentYear} Master English. All rights reserved.
           </p>
         </div>
       </div>

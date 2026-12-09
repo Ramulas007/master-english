@@ -10,7 +10,7 @@ interface TopicSummary {
 }
 
 const QUESTION_COUNTS: Array<number | 'all'> = [10, 20, 25, 50, 100, 'all'];
-const DURATIONS: Array<number | null> = [10, 20, 30, 60, null];
+const DURATIONS: Array<number | null> = [10, 20, 25, 30, 35, 60, null];
 
 /** Presets from the Practice Engine: diagnostic (10 Q / 10 min) and the daily challenge (10 mixed Q). */
 const PRESETS: Record<string, { topics: string[]; count: number; durationMinutes: number; label: string }> = {
