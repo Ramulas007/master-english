@@ -49,8 +49,14 @@ export function AcademySidebar() {
   const [profile] = React.useState(getStoredProfile);
   const [user] = React.useState(getAuthenticatedUser);
   // Streak and XP are the server stats — the same numbers as Dashboard
-  // and Progress — not the old seeded profile values.
-  const { stats } = useStudentStats();
+  // and Progress — not the old seeded profile values. While they are
+  // still loading (no server seed and no cached copy yet) a literal 0
+  // must never be painted: on a full load the sidebar would flash
+  // "0d streak / 0 XP" for a student with real progress. A neutral
+  // skeleton is shown instead; once loading ends the real numbers
+  // appear — including honest 0 for a genuinely new student, whose
+  // server seed already carries 0 and therefore never loads.
+  const { stats, loading: statsLoading } = useStudentStats();
   const [avatarUrl, setAvatarUrl] = React.useState<string | null>(null);
 
   React.useEffect(() => {
@@ -116,7 +122,13 @@ export function AcademySidebar() {
           </button>
           <div className="flex items-center gap-1 h-9 px-2.5 rounded-[12px] bg-[#BBF451] text-[#181818] text-xs font-semibold">
             <Flame className="h-3.5 w-3.5" />
-            <span>{isHydrated ? stats.streakDays : 0}d</span>
+            <span>
+              {statsLoading ? (
+                <span className="inline-block h-3 w-5 animate-pulse rounded bg-[#D8D8D8]" aria-label="Loading streak" />
+              ) : (
+                `${stats.streakDays}d`
+              )}
+            </span>
           </div>
           <Link
             href="/profile"
@@ -215,13 +227,21 @@ export function AcademySidebar() {
             <div className="flex items-center gap-1.5 px-2.5 py-2 rounded-[12px] bg-[#F5F5F5]">
               <Flame className="h-3.5 w-3.5 text-[#181818] fill-[#BBF451] shrink-0" />
               <span className="text-[12px] font-semibold text-[#181818]">
-                {isHydrated ? stats.streakDays : 0}d streak
+                {statsLoading ? (
+                  <span className="inline-block h-3 w-6 animate-pulse rounded bg-[#D8D8D8]" aria-label="Loading streak" />
+                ) : (
+                  `${stats.streakDays}d streak`
+                )}
               </span>
             </div>
             <div className="flex items-center gap-1.5 px-2.5 py-2 rounded-[12px] bg-[#F5F5F5]">
               <Zap className="h-3.5 w-3.5 text-[#007AFF] fill-[#007AFF] shrink-0" />
               <span className="text-[12px] font-semibold text-[#181818] truncate">
-                {isHydrated ? stats.xp.toLocaleString() : '0'} XP
+                {statsLoading ? (
+                  <span className="inline-block h-3 w-8 animate-pulse rounded bg-[#D8D8D8]" aria-label="Loading XP" />
+                ) : (
+                  `${stats.xp.toLocaleString()} XP`
+                )}
               </span>
             </div>
           </div>
