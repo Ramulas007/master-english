@@ -667,7 +667,7 @@
     "serial": "COND-0052",
     "topicSerial": 52,
     "topic": "Conditional Sentence",
-    "question": "If i had known Rifat was coming —. If I had known you were coming —. [23\" BCS, InU (8) 07-08, RU 09-10, TU 08) 10-11, (BBA) 13-14, IKKNIU) 12-13, KU (BBA) 13-14, 0.) 14-15]",
+    "question": "If I had known you were coming —.",
     "options": [
       "I would go to the station",
       "I would have gone to the station",
@@ -914,7 +914,7 @@
     "serial": "COND-0072",
     "topicSerial": 72,
     "topic": "Conditional Sentence",
-    "question": "—,Vm sure he would have eaten it.",
+    "question": "—, I'm sure he would have eaten it.",
     "options": [
       "Unless he had been hungry",
       "Had he not been hungry",
@@ -966,7 +966,7 @@
     "serial": "COND-0076",
     "topicSerial": 76,
     "topic": "Conditional Sentence",
-    "question": "If I — a bird, I would have flown in the sky. If I — millionaire, I would have removed proverty.",
+    "question": "If I — a bird, I would have flown in the sky. If I — a millionaire, I would have removed poverty.",
     "options": [
       "become",
       "was",
@@ -2006,7 +2006,7 @@
     "serial": "COND-0158",
     "topicSerial": 158,
     "topic": "Conditional Sentence",
-    "question": "If i fail my exams, my parents — let me go to Cox’s Bazar this summer.",
+    "question": "If I fail my exams, my parents — let me go to Cox’s Bazar this summer.",
     "options": [
       "would not have",
       "wouldn’t",
@@ -2062,7 +2062,7 @@
     "options": [
       "would be",
       "were",
-      "wastobe",
+      "was to be",
       "would have been"
     ]
   },

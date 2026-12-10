@@ -43,12 +43,12 @@
     "serial": "ANT-0004",
     "topicSerial": 4,
     "topic": "Antonym",
-    "question": "The antonym of ‘pure?",
+    "question": "The antonym of ‘pure’",
     "options": [
       "hard",
       "rough",
       "adulterated",
-      "acule"
+      "acute"
     ]
   },
   {
@@ -58,7 +58,7 @@
     "topic": "Antonym",
     "question": "Select the antonym for ‘pride’",
     "options": [
-      "cgo",
+      "ego",
       "dignity",
       "self-esteem",
       "humility"
@@ -836,7 +836,7 @@
     "serial": "ANT-0067",
     "topicSerial": 67,
     "topic": "Antonym",
-    "question": "duty The opposite of ‘desirable’ is:",
+    "question": "The opposite of ‘desirable’ is:",
     "options": [
       "nondesirable",
       "undesirable",
@@ -888,7 +888,7 @@
     "serial": "ANT-0072",
     "topicSerial": 72,
     "topic": "Antonym",
-    "question": "The antonym of the word ‘discreet? is :",
+    "question": "The antonym of the word ‘discreet’ is :",
     "options": [
       "undiscreet",
       "nondiscreet",
@@ -1005,7 +1005,7 @@
     "serial": "ANT-0081",
     "topicSerial": 81,
     "topic": "Antonym",
-    "question": "The antonym of the word <sombre/somber? is- —_",
+    "question": "The antonym of the word ‘sombre/somber’ is -",
     "options": [
       "sleepy",
       "dismal",
@@ -1083,7 +1083,7 @@
     "serial": "ANT-0087",
     "topicSerial": 87,
     "topic": "Antonym",
-    "question": "The antonym of ‘Repulse’ is - _ Re-aere areata Fee Barcer/ ete Frat Peo",
+    "question": "The antonym of ‘Repulse’ is -",
     "options": [
       "Reside",
       "Emphasize",
@@ -1096,12 +1096,12 @@
     "serial": "ANT-0088",
     "topicSerial": 88,
     "topic": "Antonym",
-    "question": "igh the opposite of ‘black’?",
+    "question": "The opposite of ‘black’?",
     "options": [
-      "bright ae) BY ae",
-      "grey (B%-ael)",
+      "bright",
+      "grey",
       "white",
-      "none of theses"
+      "none of these"
     ]
   },
   {
@@ -1213,12 +1213,12 @@
     "serial": "ANT-0097",
     "topicSerial": 97,
     "topic": "Antonym",
-    "question": "The antonym of the word ‘Recaleitrant? is- a",
+    "question": "The antonym of the word ‘Recalcitrant’ is -",
     "options": [
       "compliant",
       "passive",
       "indifferent",
-      "careful ' ' Safe"
+      "careful"
     ]
   },
   {
@@ -1421,12 +1421,12 @@
     "serial": "ANT-0113",
     "topicSerial": 113,
     "topic": "Antonym",
-    "question": "The antonym of the word ‘Meager ? is -",
+    "question": "The antonym of the word ‘Meager’ is -",
     "options": [
-      "cnough",
+      "enough",
       "miser",
       "little",
-      "scant ] ) ardent b) serious flippant d) sincere"
+      "scant"
     ]
   },
   {
@@ -1759,7 +1759,7 @@
     "serial": "ANT-0139",
     "topicSerial": 139,
     "topic": "Antonym",
-    "question": "The antonym of ‘robust? is",
+    "question": "The antonym of ‘robust’ is",
     "options": [
       "weak",
       "pleasant",
@@ -1802,7 +1802,7 @@
     "options": [
       "Admire",
       "Abhor",
-      "Concem",
+      "Concern",
       "Loathe"
     ]
   },
@@ -1814,9 +1814,9 @@
     "question": "Antonym of ‘Adept’ is-",
     "options": [
       "inept",
-      "skilled By sharp",
-      "professional y Jad, Find theantonym",
-      "Lengthen b) Hallow Exonerate d) Saturate"
+      "skilled",
+      "professional",
+      "Lengthen"
     ]
   },
   {
@@ -1850,10 +1850,10 @@
     "serial": "ANT-0147",
     "topicSerial": 147,
     "topic": "Antonym",
-    "question": "Antonym of the word ‘symmetry ’ is-",
+    "question": "Antonym of the word ‘symmetry’ is -",
     "options": [
       "asymmetry",
-      "non-symetry",
+      "non-symmetry",
       "not-symmetry",
       "none"
     ]
@@ -1876,7 +1876,7 @@
     "serial": "ANT-0149",
     "topicSerial": 149,
     "topic": "Antonym",
-    "question": "The antonym of ‘indictment? is-",
+    "question": "The antonym of ‘indictment’ is -",
     "options": [
       "harangue",
       "eulogy",
@@ -2006,7 +2006,7 @@
     "serial": "ANT-0159",
     "topicSerial": 159,
     "topic": "Antonym",
-    "question": "An antonym for ‘weary (S&atff)’ is-",
+    "question": "An antonym for ‘weary’ is -",
     "options": [
       "tired",
       "angry",
@@ -2205,7 +2205,7 @@
     "options": [
       "loyal",
       "poverty",
-      "tumcoat",
+      "turncoat",
       "false"
     ]
   },
@@ -2383,11 +2383,11 @@
     "serial": "ANT-0188",
     "topicSerial": 188,
     "topic": "Antonym",
-    "question": "‘Natural’ “fos antonym ---",
+    "question": "‘Natural’ — antonym ---",
     "options": [
       "Inherent",
       "Original",
-      "Kindom",
+      "Kingdom",
       "Abnormal"
     ]
   },
@@ -2422,7 +2422,7 @@
     "serial": "ANT-0191",
     "topicSerial": 191,
     "topic": "Antonym",
-    "question": "Antonym of ‘legal’ is - ‘",
+    "question": "Antonym of ‘legal’ is -",
     "options": [
       "true",
       "inlegal",
@@ -2513,9 +2513,9 @@
     "serial": "ANT-0198",
     "topicSerial": 198,
     "topic": "Antonym",
-    "question": "y Choose the antonym ‘Accept? is : if",
+    "question": "Choose the antonym ‘Accept’ is :",
     "options": [
-      "Teject",
+      "Reject",
       "respond",
       "repudiate",
       "retort"
@@ -2565,7 +2565,7 @@
     "serial": "ANT-0202",
     "topicSerial": 202,
     "topic": "Antonym",
-    "question": "Antonym of ‘agreement? is-",
+    "question": "Antonym of ‘agreement’ is -",
     "options": [
       "union",
       "discord",
@@ -2648,7 +2648,7 @@
       "war and contention",
       "bright and shiny",
       "death and dissolution",
-      "plight and relicf"
+      "plight and relief"
     ]
   },
   {

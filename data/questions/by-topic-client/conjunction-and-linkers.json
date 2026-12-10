@@ -247,19 +247,6 @@
     ]
   },
   {
-    "id": 1670,
-    "serial": "CONJ-0020",
-    "topicSerial": 20,
-    "topic": "Conjunction & Linkers",
-    "question": "She broke a cup, — she bought another one.",
-    "options": [
-      "because",
-      "so",
-      "PS",
-      "and"
-    ]
-  },
-  {
     "id": 1671,
     "serial": "CONJ-0021",
     "topicSerial": 21,
@@ -386,7 +373,7 @@
       "Although",
       "However",
       "Despite",
-      "Inspite"
+      "In spite"
     ]
   },
   {
@@ -1057,7 +1044,7 @@
     "serial": "CONJ-0082",
     "topicSerial": 82,
     "topic": "Conjunction & Linkers",
-    "question": "It has been over three centuries – Shahjahan – the Tajmahal.",
+    "question": "It has been over three centuries – Shahjahan – the Taj Mahal.",
     "options": [
       "ago, build",
       "years, dreamt",
@@ -2139,7 +2126,7 @@
     "question": "— the rain, the cricket match was not cancelled.",
     "options": [
       "Due to",
-      "pb",
+      "Because of",
       "Although",
       "Despite"
     ]
@@ -2649,19 +2636,6 @@
       "that",
       "though",
       "as"
-    ]
-  },
-  {
-    "id": 1855,
-    "serial": "CONJ-0205",
-    "topicSerial": 205,
-    "topic": "Conjunction & Linkers",
-    "question": "You should insure your bicycle — stolen.",
-    "options": [
-      "if it is",
-      "in case it is",
-      "G)ifit will be",
-      "di"
     ]
   },
   {

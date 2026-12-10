@@ -98,9 +98,9 @@
     "question": "Barren : Fecund :",
     "options": [
       "Dry",
-      "Incessant : Continuous i",
+      "Incessant : Continuous",
       "Naked",
-      "Hanckneyed : Original"
+      "Hackneyed : Original"
     ]
   },
   {
@@ -153,19 +153,6 @@
       "Graceful : Ugly (art)",
       "Generous : Unkind",
       "Well-informed"
-    ]
-  },
-  {
-    "id": 10452,
-    "serial": "ANALOGY-0024",
-    "topicSerial": 24,
-    "topic": "Analogy",
-    "question": "Choose the pair which hest expresses a relationship similar to that expressed the capitalised pair, DOCTOR : DISEASE",
-    "options": [
-      "symtom : cure",
-      "psychiatrist",
-      "headmaster ; teacher",
-      "broker ; stock"
     ]
   },
   {
@@ -308,7 +295,7 @@
       "brush: touch",
       "skip : walk",
       "whimper: whine",
-      "listen: hear Q: Peifer a :"
+      "listen: hear"
     ]
   },
   {
@@ -854,7 +841,7 @@
       "black",
       "dark",
       "gray",
-      "cbony"
+      "ebony"
     ]
   },
   {
@@ -914,10 +901,10 @@
     "serial": "ANALOGY-0101",
     "topicSerial": 101,
     "topic": "Analogy",
-    "question": "ve Seer : Prophecy :: ‘",
+    "question": "Seer : Prophecy ::",
     "options": [
       "Mentor : Reward",
-      "Sage : Wisdom P",
+      "Sage : Wisdom",
       "Pilgrim",
       "Diplomat"
     ]

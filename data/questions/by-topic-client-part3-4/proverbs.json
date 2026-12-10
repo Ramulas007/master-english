@@ -4,12 +4,12 @@
     "serial": "PROV-0001",
     "topicSerial": 1,
     "topic": "Proverbs",
-    "question": "‘Two heads are better than one’ aamfoa orang cataib?",
+    "question": "‘Two heads are better than one’ means —",
     "options": [
       "Comprehension",
       "Correction",
       "Compromise",
-      "Consultation ‘"
+      "Consultation"
     ]
   },
   {
@@ -56,7 +56,7 @@
     "serial": "PROV-0005",
     "topicSerial": 5,
     "topic": "Proverbs",
-    "question": "Many a little pickle makes a—.",
+    "question": "Many a little makes a—.",
     "options": [
       "tickle",
       "sickle",
@@ -108,7 +108,7 @@
     "serial": "PROV-0015",
     "topicSerial": 15,
     "topic": "Proverbs",
-    "question": "Speechissilver,butsilenceis—. SSSCeprareg erator efimrea (aieabay-sy",
+    "question": "Speech is silver, but silence is —.",
     "options": [
       "Divine",
       "Simple",
@@ -212,7 +212,7 @@
     "serial": "PROV-0027",
     "topicSerial": 27,
     "topic": "Proverbs",
-    "question": "Better late than —. “rater f aca?",
+    "question": "Better late than —.",
     "options": [
       "ever",
       "never",
@@ -264,7 +264,7 @@
     "serial": "PROV-0033",
     "topicSerial": 33,
     "topic": "Proverbs",
-    "question": "The expression ‘fit for tat? is synonymous with:",
+    "question": "The expression ‘tit for tat’ is synonymous with:",
     "options": [
       "call spade a spade",
       "a stitch in time saves nine",
@@ -279,9 +279,9 @@
     "topic": "Proverbs",
     "question": "The proverb ‘blood is thicker than water’ means:",
     "options": [
-      "Two different things cannot mix Wer ag",
-      "Blood and water are two different things caeraires amr Hae Rear",
-      "Family relationships are stronger than any others i!",
+      "Two different things cannot mix",
+      "Blood and water are two different things",
+      "Family relationships are stronger than any others",
       "Blood is heavier than water"
     ]
   },
@@ -342,7 +342,7 @@
     "serial": "PROV-0048",
     "topicSerial": 48,
     "topic": "Proverbs",
-    "question": "AT Stel” Ataris Hise Secater orga VI Which is the correct proverb?",
+    "question": "Which is the correct proverb?",
     "options": [
       "All is well that ends well",
       "All are well that ends well",
@@ -371,7 +371,7 @@
     "question": "The correct proverb is —",
     "options": [
       "Silence is capital",
-      "Silence is value Serta SIReCAT",
+      "Silence is value",
       "Silence is golden",
       "Silence is meritorious"
     ]
@@ -654,7 +654,7 @@
     "serial": "PROV-0077",
     "topicSerial": 77,
     "topic": "Proverbs",
-    "question": "a A barking dog seldom —.",
+    "question": "A barking dog seldom —.",
     "options": [
       "shouts",
       "cries",
@@ -758,7 +758,7 @@
     "serial": "PROV-0085",
     "topicSerial": 85,
     "topic": "Proverbs",
-    "question": "teal ote Time and tide wait for —.",
+    "question": "Time and tide wait for —.",
     "options": [
       "everyone",
       "everybody",
@@ -771,7 +771,7 @@
     "serial": "PROV-0086",
     "topicSerial": 86,
     "topic": "Proverbs",
-    "question": "Great — are never good doers. (aca +e GBA) Great — are never great doers.",
+    "question": "Great — are never good doers.",
     "options": [
       "talkers",
       "talkative",

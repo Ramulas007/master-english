@@ -529,7 +529,7 @@
       "in, at",
       "within, at",
       "at, in",
-      "at, wthine"
+      "at, within"
     ]
   },
   {
@@ -654,7 +654,7 @@
     "serial": "PREP-0051",
     "topicSerial": 51,
     "topic": "Preposition",
-    "question": "Water boils – 100 degree Celsious. Water freezes – 0° C.",
+    "question": "Water boils – 100 degree Celsius. Water freezes – 0° C.",
     "options": [
       "by",
       "with",
@@ -719,7 +719,7 @@
     "serial": "PREP-0056",
     "topicSerial": 56,
     "topic": "Preposition",
-    "question": "I went to Narshindi – Monday last.",
+    "question": "I went to Narsingdi – Monday last.",
     "options": [
       "on",
       "in",
@@ -3077,7 +3077,7 @@
       "Noun",
       "Pronoun",
       "Preposition",
-      "Cinjunction"
+      "Conjunction"
     ]
   },
   {
@@ -4294,7 +4294,7 @@
     "serial": "PREP-0334",
     "topicSerial": 334,
     "topic": "Preposition",
-    "question": "The Agra Fort is situated — the gardens of the Tajmahal.",
+    "question": "The Agra Fort is situated — the gardens of the Taj Mahal.",
     "options": [
       "to",
       "next to",

@@ -4,7 +4,7 @@
     "serial": "CORR-0001",
     "topicSerial": 1,
     "topic": "Correction",
-    "question": "Whi i is correct one?",
+    "question": "Which is correct one?",
     "options": [
       "Paper is made of wood",
       "Paper is made from wood",
@@ -225,7 +225,7 @@
     "serial": "CORR-0020",
     "topicSerial": 20,
     "topic": "Correction",
-    "question": "Which onc is incorrect?",
+    "question": "Which one is incorrect?",
     "options": [
       "They have several offspring",
       "He insisted upon his innocence",
@@ -667,12 +667,12 @@
     "serial": "CORR-0055",
     "topicSerial": 55,
     "topic": "Correction",
-    "question": "feet CIA sTaaie wea?",
+    "question": "Choose the correct sentence.",
     "options": [
       "He gave me some advice",
       "Anwar requested for my help",
-      "Lam very better today",
-      "He took nap. b) requested for aid"
+      "I am very better today",
+      "He took nap."
     ]
   },
   {
@@ -706,7 +706,7 @@
     "serial": "CORR-0059",
     "topicSerial": 59,
     "topic": "Correction",
-    "question": "- carat ara?",
+    "question": "Choose the correct sentence.",
     "options": [
       "Where are your luggages?",
       "Can you give me an advice?",
@@ -984,7 +984,7 @@
       "He sat before me",
       "The earth goes round the sun",
       "She is good at drawing",
-      "He is suffering of ilIness"
+      "He is suffering of illness"
     ]
   },
   {
@@ -1348,7 +1348,7 @@
       "He is a boy of three",
       "He is a boy of three years old boy",
       "He is a boy of three years old",
-      "He isa boy of three years age.”"
+      "He is a boy of three years age."
     ]
   },
   {

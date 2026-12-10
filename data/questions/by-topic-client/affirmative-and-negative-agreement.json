@@ -61,7 +61,7 @@
       "Seldom we do",
       "Seldom do we",
       "seldomly we do",
-      "Rerely we"
+      "Rarely we"
     ]
   },
   {
@@ -238,7 +238,7 @@
     "serial": "AFF-NEG-0019",
     "topicSerial": 19,
     "topic": "Affirmative & Negative Agreement",
-    "question": "If you don't do it, I won't do it —. তুমি যদি এটা না কর তবে আমিও করব না)",
+    "question": "If you don't do it, I won't do it —. তুমি যদি এটা না কর তবে আমিও করব না",
     "options": [
       "too",
       "also",

@@ -251,7 +251,7 @@
     "serial": "NUM-0020",
     "topicSerial": 20,
     "topic": "Number",
-    "question": "Which one of the following is the plural form of ‘Hypothesis’? Pores ব্যাংক-১২]",
+    "question": "Which one of the following is the plural form of ‘Hypothesis’?",
     "options": [
       "Hypothesises",
       "Hypotheses",
@@ -316,7 +316,7 @@
     "serial": "NUM-0025",
     "topicSerial": 25,
     "topic": "Number",
-    "question": "What is the plural of ‘Magus ’ is-",
+    "question": "What is the plural of ‘Magus’?",
     "options": [
       "Magus",
       "Maguses",
@@ -849,7 +849,7 @@
     "serial": "NUM-0068",
     "topicSerial": 68,
     "topic": "Number",
-    "question": "The plural form of ‘thief? is:",
+    "question": "The plural form of ‘thief’ is:",
     "options": [
       "thiefs",
       "thieves",
@@ -1772,7 +1772,7 @@
     "serial": "NUM-0139",
     "topicSerial": 139,
     "topic": "Number",
-    "question": "Which of the follwing is not a plural form of ‘Buffalo’?",
+    "question": "Which of the following is not a plural form of ‘Buffalo’?",
     "options": [
       "Buffaloss",
       "Buffalos",

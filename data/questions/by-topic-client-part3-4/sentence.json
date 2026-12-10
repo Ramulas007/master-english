@@ -381,7 +381,7 @@
     "serial": "SENT2-0031",
     "topicSerial": 31,
     "topic": "Sentence",
-    "question": "‘Man is mortal’ Negative sentence Mie?",
+    "question": "‘Man is mortal’ Negative sentence",
     "options": [
       "Man is not mortal",
       "Man is immortal",
@@ -448,7 +448,7 @@
     "topic": "Sentence",
     "question": "The sentence, ‘what a delicious meal!’ is a/an-",
     "options": [
-      "Interrrogative sentence",
+      "Interrogative sentence",
       "Optative sentence",
       "Imperative sentence",
       "Exclamatory sentence"
@@ -641,9 +641,9 @@
     "serial": "SENT2-0051",
     "topicSerial": 51,
     "topic": "Sentence",
-    "question": "Laie into negative sentence “He tried all plans”",
+    "question": "Make into negative sentence “He tried all plans”",
     "options": [
-      "He tried left no plan untried",
+      "He left no plan untried",
       "He tried no plans",
       "He untried no plans",
       "He did not try all plans"
@@ -797,7 +797,7 @@
     "serial": "SENT2-0064",
     "topicSerial": 64,
     "topic": "Sentence",
-    "question": "‘May you recover soon? belongs to-—-._",
+    "question": "‘May you recover soon’ belongs to —",
     "options": [
       "Affirmative sentence",
       "Assertive sentence",
@@ -828,7 +828,7 @@
       "He merely visits my house",
       "He rarely visits my house",
       "He never visits my house",
-      "bothb &c"
+      "both b & c"
     ]
   },
   {

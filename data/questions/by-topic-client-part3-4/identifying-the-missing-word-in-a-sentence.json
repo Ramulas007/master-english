@@ -4,12 +4,12 @@
     "serial": "MISS-0001",
     "topicSerial": 1,
     "topic": "Identifying the missing word in a sentence",
-    "question": "Before Mamun Icft Bangladesh, his father had gone to the airport to see him.",
+    "question": "Before Mamun left Bangladesh, his father had gone to the airport to see him.",
     "options": [
       "on",
       "of",
       "off",
-      "in see him a off TAI sce off- faata GIAIcAT"
+      "in"
     ]
   },
   {
@@ -35,7 +35,7 @@
       "like",
       "as",
       "so",
-      "such your doctor says clause fia Ite as TIA"
+      "such"
     ]
   },
   {
@@ -46,9 +46,9 @@
     "question": "No sooner had Kashem left Karim came.",
     "options": [
       "than",
-      "when ° when",
-      "after Karim came clause Sct than",
-      "No sooner CFC than"
+      "when",
+      "after",
+      "then"
     ]
   },
   {
@@ -121,7 +121,7 @@
     "serial": "MISS-0010",
     "topicSerial": 10,
     "topic": "Identifying the missing word in a sentence",
-    "question": "Most People trayel by air néwadays because is cheaper and quicker.",
+    "question": "Most People travel by air nowadays because is cheaper and quicker.",
     "options": [
       "when",
       "during",
@@ -173,12 +173,12 @@
     "serial": "MISS-0016",
     "topicSerial": 16,
     "topic": "Identifying the missing word in a sentence",
-    "question": "faa Runa is tallest girl in the class.",
+    "question": "Runa is tallest girl in the class.",
     "options": [
       "a",
       "at",
       "the",
-      "of \""
+      "of"
     ]
   },
   {
@@ -238,7 +238,7 @@
     "serial": "MISS-0021",
     "topicSerial": 21,
     "topic": "Identifying the missing word in a sentence",
-    "question": "Rasjshahi has one of lowest motor fatality rates in the country.",
+    "question": "Rajshahi has one of lowest motor fatality rates in the country.",
     "options": [
       "is",
       "the",
@@ -277,7 +277,7 @@
     "serial": "MISS-0026",
     "topicSerial": 26,
     "topic": "Identifying the missing word in a sentence",
-    "question": "Now howev'rs she has grown weary the media which she knows will make capital out of her marital split. rT",
+    "question": "Now however she has grown weary the media which she knows will make capital out of her marital split.",
     "options": [
       "of",
       "angry",

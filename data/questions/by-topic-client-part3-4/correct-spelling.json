@@ -550,7 +550,7 @@
     "serial": "SPELL-0043",
     "topicSerial": 43,
     "topic": "Correct Spelling",
-    "question": "Which one is the correct spelling? th",
+    "question": "Which one is the correct spelling?",
     "options": [
       "Credential",
       "Credancial",
@@ -819,19 +819,6 @@
     ]
   },
   {
-    "id": 7446,
-    "serial": "SPELL-0064",
-    "topicSerial": 64,
-    "topic": "Correct Spelling",
-    "question": "GAB ST?",
-    "options": [
-      "Decathlon",
-      "De",
-      "Decatholone",
-      "Decethlone a) Dysentry b"
-    ]
-  },
-  {
     "id": 7447,
     "serial": "SPELL-0065",
     "topicSerial": 65,
@@ -855,19 +842,6 @@
       "diarrhea",
       "diarhea",
       "atb '"
-    ]
-  },
-  {
-    "id": 7449,
-    "serial": "SPELL-0067",
-    "topicSerial": 67,
-    "topic": "Correct Spelling",
-    "question": "Choose the correct spelling.",
-    "options": [
-      "di",
-      "disscussion",
-      "disscusion",
-      "discussion"
     ]
   },
   {
@@ -1369,7 +1343,7 @@
     "serial": "SPELL-0107",
     "topicSerial": 107,
     "topic": "Correct Spelling",
-    "question": "Find out the correct spelling. = |",
+    "question": "Find out the correct spelling.",
     "options": [
       "Jurisdiction",
       "Jaurisdiction",
@@ -1733,7 +1707,7 @@
     "serial": "SPELL-0135",
     "topicSerial": 135,
     "topic": "Correct Spelling",
-    "question": "i The correct spelling is - - - un",
+    "question": "The correct spelling is —",
     "options": [
       "protactore",
       "protactor",
@@ -2123,7 +2097,7 @@
     "serial": "SPELL-0166",
     "topicSerial": 166,
     "topic": "Correct Spelling",
-    "question": "eee Which one is the correct Spelling? os a",
+    "question": "Which one is the correct Spelling?",
     "options": [
       "Shakespeare",
       "Shakspeare",
@@ -2409,7 +2383,7 @@
     "serial": "SPELL-0188",
     "topicSerial": 188,
     "topic": "Correct Spelling",
-    "question": "GRREBATES COATT HSH Seca TAT TAB?",
+    "question": "Choose the correct spelling.",
     "options": [
       "Lieafienant",
       "Leaiftenant",
@@ -2435,12 +2409,12 @@
     "serial": "SPELL-0190",
     "topicSerial": 190,
     "topic": "Correct Spelling",
-    "question": "Which of the following spellings is correct? '",
+    "question": "Which of the following spellings is correct?",
     "options": [
       "Questionaire",
       "Secretariat",
       "Succesful",
-      "Dangerus \\"
+      "Dangerus"
     ]
   },
   {
@@ -2617,7 +2591,7 @@
     "serial": "SPELL-0204",
     "topicSerial": 204,
     "topic": "Correct Spelling",
-    "question": "CHIP stare larefie serial Free",
+    "question": "Choose the correct spelling.",
     "options": [
       "Parsonnel",
       "Personel",
@@ -2851,7 +2825,7 @@
     "serial": "SPELL-0222",
     "topicSerial": 222,
     "topic": "Correct Spelling",
-    "question": "Choose the correct spelling. , .",
+    "question": "Choose the correct spelling.",
     "options": [
       "Anounce",
       "Announce",
@@ -3267,7 +3241,7 @@
     "serial": "SPELL-0254",
     "topicSerial": 254,
     "topic": "Correct Spelling",
-    "question": "' Select the word that is spelled correctly. (seer rca Ptr",
+    "question": "Select the word that is spelled correctly.",
     "options": [
       "Truely",
       "Truly",
@@ -3293,7 +3267,7 @@
     "serial": "SPELL-0256",
     "topicSerial": 256,
     "topic": "Correct Spelling",
-    "question": "Select the word that is spelled correctly. (peafeata Frare Praca arte Barr BREA.",
+    "question": "Select the word that is spelled correctly.",
     "options": [
       "Temperament",
       "Temperment",

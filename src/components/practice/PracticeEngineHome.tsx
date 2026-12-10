@@ -69,7 +69,7 @@ export function PracticeEngineHome({
             Your daily loop — diagnose, drill, mock, fix
           </h2>
           <p className="text-[13px] text-white/70">
-            One mastery score per topic, shared across Learn, Practice and Mock. 11,065 exam-ready questions.
+            One mastery score per topic, shared across Learn, Practice and Mock. 11,055 exam-ready questions.
           </p>
         </div>
         <div className="flex items-center gap-2 text-[13px] font-semibold shrink-0">

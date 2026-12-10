@@ -3,9 +3,9 @@
 // meaning, root, synonym and antonym together, and one real exam-style
 // sentence. The four-way test (synonym, antonym, fill-in-the-blank,
 // one-word substitution) is built from this data by the cluster quiz.
-// Words here are high-frequency competitive-exam words; the 2,362
-// vocabulary questions in the bank (Synonym 399, Antonym 207,
-// Substitution 405, Idioms 686, Group Verbs 452, Vocabulary 213) are the
+// Words here are high-frequency competitive-exam words; the 2,360
+// vocabulary questions in the bank (Synonym 398, Antonym 207,
+// Substitution 405, Idioms 685, Group Verbs 452, Vocabulary 213) are the
 // practice source for the same words.
 
 export interface ClusterWord {

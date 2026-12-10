@@ -8,7 +8,7 @@ import { MockPresets } from '@/components/exam/MockPresets';
 import { LEARN_TOPICS } from '@/lib/learn-groups';
 
 // Track totals computed from the real bank (LEARN_TOPICS, 59 topics /
-// 11,065 questions) — never hardcoded. A topic can belong to more than
+// 11,055 questions) — never hardcoded. A topic can belong to more than
 // one track, so the three tracks' totals overlap by design.
 function trackStats(track: 'du' | 'bcs' | 'bank') {
   const topics = LEARN_TOPICS.filter((topic) => topic.tracks.includes(track));
@@ -158,7 +158,7 @@ export default function ExamsIndexPage() {
         <div className="space-y-1.5">
           <div className="flex items-center gap-2">
             <span className="px-2.5 py-0.5 rounded-full bg-[#BBF451] text-[#181818] text-[11px] font-semibold">
-              11,065 Questions
+              11,055 Questions
             </span>
             <span className="text-[12px] text-[#8E8E8E]">Custom exams: no negative marking · One-tap mocks &amp; model tests use the track penalty</span>
           </div>

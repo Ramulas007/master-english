@@ -4,7 +4,7 @@
     "serial": "PIN-0002",
     "topicSerial": 2,
     "topic": "Pinpoint error",
-    "question": "ii The professor",
+    "question": "The professor",
     "options": [
       "is thinking",
       "to go the conference",
@@ -43,12 +43,12 @@
     "serial": "PIN-0007",
     "topicSerial": 7,
     "topic": "Pinpoint error",
-    "question": "a A selection of Nazrul’s poems have been published to the joy of the readers, lig",
+    "question": "A selection of Nazrul’s poems have been published to the joy of the readers",
     "options": [
       "Selection",
       "Have been published",
       "To",
-      "Readers — hi"
+      "Readers"
     ]
   },
   {

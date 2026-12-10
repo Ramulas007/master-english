@@ -1,11 +1,11 @@
 // Learn grouping for the Master English question bank.
 //
-// The bank holds 59 topics and 11,065 exam-ready questions (cleaned set;
+// The bank holds 59 topics and 11,055 exam-ready questions (cleaned set;
 // see data/questions/topics.json). Learn previously showed only the 6
 // hand-written topics in mock-data. These groups are the single source of
 // truth for the Learn index: 7 subjects, topics inside, sorted by exam
 // weight (question count) rather than alphabetically. Counts below are the
-// cleaned counts from topics.json and sum to exactly 11,065. No answer
+// cleaned counts from topics.json and sum to exactly 11,055. No answer
 // keys live in this file or anywhere client-side.
 
 export type ExamTrack = 'du' | 'bcs' | 'bank';
@@ -21,7 +21,7 @@ export interface LearnTopic {
   description: string;
   /** Which exam tracks this topic matters most for. */
   tracks: ExamTrack[];
-  /** True for the 12 highest-weight topics (6,176 questions, 56% of the bank). */
+  /** True for the 12 highest-weight topics (6,170 questions, 56% of the bank). */
   top12: boolean;
 }
 
@@ -66,7 +66,7 @@ export const LEARN_SUBJECTS: LearnSubject[] = [
       topic('Adverb', 41, 'ক্রিয়া বিশেষণ', 'Adverb position, manner, frequency and degree.', ['du', 'bcs']),
       topic('Articles', 231, 'আর্টিকেল', 'A, an and the — definite, indefinite and zero article rules.', ['du', 'bcs', 'bank']),
       topic('Preposition', 333, 'প্রিপজিশন', 'Prepositions of time, place and direction, and prepositional phrases.', ['du', 'bcs', 'bank'], true),
-      topic('Conjunction & Linkers', 228, 'সংযোজক', 'Coordinating, subordinating and correlative conjunctions.', ['du', 'bcs']),
+      topic('Conjunction & Linkers', 226, 'সংযোজক', 'Coordinating, subordinating and correlative conjunctions.', ['du', 'bcs']),
       topic('Interchange of Parts of Speech', 222, 'Parts of Speech পরিবর্তন', 'Turning nouns into verbs, adjectives into adverbs, and back.', ['du', 'bcs']),
       topic('Identification of Parts of Speech', 128, 'Parts of Speech শনাক্তকরণ', 'Spot the part of speech of an underlined word in context.', ['du', 'bcs']),
       topic('Position of Parts of Speech', 163, 'Parts of Speech-এর অবস্থান', 'Where adjectives, adverbs and determiners sit in a sentence.', ['du', 'bcs']),
@@ -111,14 +111,14 @@ export const LEARN_SUBJECTS: LearnSubject[] = [
     bengaliTitle: 'শব্দভাণ্ডার',
     description: 'Synonyms, antonyms, idioms, group verbs and one-word substitutions — tested in context, not as lists.',
     topics: [
-      topic('Idioms & Phrases', 686, 'বাগধারা', 'High-frequency idioms and their meanings, as they appear in exams.', ['du', 'bcs', 'bank'], true),
+      topic('Idioms & Phrases', 685, 'বাগধারা', 'High-frequency idioms and their meanings, as they appear in exams.', ['du', 'bcs', 'bank'], true),
       topic('Group Verbs/Phrasal verbs/Verbal Idioms', 452, 'Group Verb', 'Look up, give in, put off — phrasal verbs with their real meanings.', ['du', 'bcs', 'bank'], true),
       topic('Substitution/Single Word', 405, 'এক শব্দে প্রকাশ', 'One word for a phrase: the fastest marks in vocabulary.', ['du', 'bcs', 'bank'], true),
-      topic('Synonym', 399, 'সমার্থক শব্দ', 'Closest-meaning words, with the near-miss distractors explained.', ['du', 'bcs', 'bank'], true),
+      topic('Synonym', 398, 'সমার্থক শব্দ', 'Closest-meaning words, with the near-miss distractors explained.', ['du', 'bcs', 'bank'], true),
       topic('Vocabulary', 213, 'শব্দার্থ', 'High-frequency exam words and their meanings.', ['du', 'bcs', 'bank']),
       topic('Antonym', 207, 'বিপরীতার্থক শব্দ', 'Opposite-meaning words — the mirror of the synonym set.', ['du', 'bcs', 'bank']),
       topic('Proverbs', 92, 'প্রবাদ', 'Proverbs and their meanings, in exam form.', ['bcs']),
-      topic('Analogy', 79, 'সাদৃশ্য', 'Word-pair relationships: part to whole, cause to effect.', ['bank', 'bcs']),
+      topic('Analogy', 78, 'সাদৃশ্য', 'Word-pair relationships: part to whole, cause to effect.', ['bank', 'bcs']),
       topic('Difference Between Words', 100, 'শব্দের পার্থক্য', 'Confusing pairs: similar words, different meanings.', ['du', 'bcs', 'bank']),
       topic('Foreign Phrases', 68, 'বিদেশি শব্দগুচ্ছ', 'Latin and French phrases used in English.', ['bcs']),
       topic('Latin Adjectives', 34, 'ল্যাটিন বিশেষণ', 'Latin-derived adjectives and their meanings.', ['bcs']),
@@ -139,9 +139,9 @@ export const LEARN_SUBJECTS: LearnSubject[] = [
     bengaliTitle: 'সাহিত্য ও অনুবাদ',
     description: 'English literature, quotations, figures of speech and Bangla–English translation.',
     topics: [
-      topic('Literature, Literary terms, Titles, Authors & their works', 446, 'সাহিত্য', 'Periods, authors, titles and literary terms — the BCS literature block.', ['bcs', 'du'], true),
+      topic('Literature, Literary terms, Titles, Authors & their works', 444, 'সাহিত্য', 'Periods, authors, titles and literary terms — the BCS literature block.', ['bcs', 'du'], true),
       topic('Translation', 500, 'অনুবাদ', 'Bangla to English and English to Bangla translation.', ['du', 'bcs'], true),
-      topic('Quotations', 119, 'উক্তি', 'Famous quotations and who said them.', ['bcs']),
+      topic('Quotations', 118, 'উক্তি', 'Famous quotations and who said them.', ['bcs']),
       topic('Figures of Speech', 99, 'অলঙ্কার', 'Simile, metaphor, personification, irony and more.', ['bcs', 'du']),
     ],
   },
@@ -151,7 +151,7 @@ export const LEARN_SUBJECTS: LearnSubject[] = [
     bengaliTitle: 'বানান, সংশোধন ও ভুল',
     description: 'Correct spelling, sentence correction and pinpointing the error.',
     topics: [
-      topic('Correct Spelling', 301, 'সঠিক বানান', 'The most commonly misspelled exam words.', ['du', 'bcs', 'bank'], true),
+      topic('Correct Spelling', 299, 'সঠিক বানান', 'The most commonly misspelled exam words.', ['du', 'bcs', 'bank'], true),
       topic('Correction', 111, 'সংশোধন', 'Choose the correct sentence from four near-identical ones.', ['du', 'bcs', 'bank']),
       topic('Identifying the missing word in a sentence', 31, 'অনুপস্থিত শব্দ', 'Find the missing word that completes the sentence.', ['du', 'bcs']),
       topic('Pinpoint error', 9, 'ভুল শনাক্তকরণ', 'Spot the underlined part that is wrong.', ['du', 'bcs']),

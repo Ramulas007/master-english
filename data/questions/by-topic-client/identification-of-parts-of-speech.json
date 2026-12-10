@@ -238,7 +238,7 @@
     "serial": "ID-POS-0019",
     "topicSerial": 19,
     "topic": "Identification of Parts of Speech",
-    "question": "Which is adjective? a",
+    "question": "Which is adjective?",
     "options": [
       "special",
       "laugh",
@@ -654,7 +654,7 @@
     "serial": "ID-POS-0051",
     "topicSerial": 51,
     "topic": "Identification of Parts of Speech",
-    "question": "The word ‘symphathise’ is-",
+    "question": "The word ‘sympathise’ is —",
     "options": [
       "an adjective",
       "a verb",
@@ -684,7 +684,7 @@
     "options": [
       "Heaven ness",
       "Heavinity",
-      "cj Heavenly",
+      "Heavenly",
       "Heavned"
     ]
   },
@@ -1153,7 +1153,7 @@
       "priestcraft",
       "priestly",
       "priesthood",
-      "pr i es ty"
+      "priesty"
     ]
   },
   {
@@ -1369,7 +1369,7 @@
     "serial": "ID-POS-0106",
     "topicSerial": 106,
     "topic": "Identification of Parts of Speech",
-    "question": "Which of the follwing words is an adjective?",
+    "question": "Which of the following words is an adjective?",
     "options": [
       "hogwash",
       "hokum",
@@ -1541,7 +1541,7 @@
     "question": "Which of the following is a verb?",
     "options": [
       "misleading",
-      "lacklustere",
+      "lacklustre",
       "jab",
       "dealer"
     ]

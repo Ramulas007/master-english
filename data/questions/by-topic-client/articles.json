@@ -355,7 +355,7 @@
     "serial": "ART-0028",
     "topicSerial": 28,
     "topic": "Articles",
-    "question": "Benares is — holy city. 'Sunday is not — holiday for us.",
+    "question": "Benares is — holy city. Sunday is not — holiday for us.",
     "options": [
       "a",
       "an",
@@ -758,7 +758,7 @@
     "serial": "ART-0059",
     "topicSerial": 59,
     "topic": "Articles",
-    "question": "He struck me on the head. Here the word 'the' is the - 'He struck me on the head.' Here 'the' is used as -",
+    "question": "'He struck me on the head.' Here 'the' is used as -",
     "options": [
       "familiar 'the'",
       "generalizing 'the'",
@@ -1283,7 +1283,7 @@
       "a",
       "an",
       "the",
-      "No aricle"
+      "No article"
     ]
   },
   {
@@ -1460,7 +1460,7 @@
     "serial": "ART-0113",
     "topicSerial": 113,
     "topic": "Articles",
-    "question": "At the scence, — mother arose in her. Check – beast in you. – mother rose in her. Seeing the baby – mother rose in her.",
+    "question": "At the scene, — mother arose in her. Check – beast in you. – mother rose in her. Seeing the baby – mother rose in her.",
     "options": [
       "a",
       "an",
@@ -1530,7 +1530,7 @@
       "the, the",
       "a, the",
       "a, a",
-      "a,an"
+      "a, an"
     ]
   },
   {
@@ -2214,7 +2214,7 @@
     "serial": "ART-0172",
     "topicSerial": 172,
     "topic": "Articles",
-    "question": "Industry is – mother of goodluck.",
+    "question": "Industry is – mother of good luck.",
     "options": [
       "a",
       "an",
@@ -2253,7 +2253,7 @@
     "serial": "ART-0175",
     "topicSerial": 175,
     "topic": "Articles",
-    "question": "My friend holds – unique position. It was – unique sight. This is – unique problem. This is – unique oppotunity. It is – unique picture.",
+    "question": "My friend holds – unique position. It was – unique sight. This is – unique problem. This is – unique opportunity. It is – unique picture.",
     "options": [
       "an",
       "a",
@@ -2578,7 +2578,7 @@
     "serial": "ART-0200",
     "topicSerial": 200,
     "topic": "Articles",
-    "question": "I want to play — guitar. The best article is Adiba is learning to play — piano.",
+    "question": "I want to play — guitar.",
     "options": [
       "a",
       "an",
@@ -2656,7 +2656,7 @@
     "serial": "ART-0206",
     "topicSerial": 206,
     "topic": "Articles",
-    "question": "Los Angeles has — ideal climate. Put – 'h' here.",
+    "question": "Los Angeles has — ideal climate.",
     "options": [
       "a",
       "an",
@@ -2764,7 +2764,7 @@
     "options": [
       "the",
       "an",
-      "no ariticle",
+      "no article",
       "a"
     ]
   },

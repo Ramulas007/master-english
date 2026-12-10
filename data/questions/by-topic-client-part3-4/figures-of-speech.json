@@ -82,7 +82,7 @@
     "serial": "FIG-0007",
     "topicSerial": 7,
     "topic": "Figures of Speech",
-    "question": "‘Pyonyang and Washington have finally come to a consensus.’",
+    "question": "‘Pyongyang and Washington have finally come to a consensus.’",
     "options": [
       "metaphor",
       "metonym",
@@ -108,7 +108,7 @@
     "serial": "FIG-0010",
     "topicSerial": 10,
     "topic": "Figures of Speech",
-    "question": "; ‘Mina’s lovely voice was music to our ears? is an example of- “a",
+    "question": "‘Mina’s lovely voice was music to our ears’ is an example of —",
     "options": [
       "metaphor",
       "metonym",
@@ -238,7 +238,7 @@
     "serial": "FIG-0020",
     "topicSerial": 20,
     "topic": "Figures of Speech",
-    "question": "A—statement is an — comparison; it does not compare things explicitly but suggest a likeness berween them.",
+    "question": "A — statement is an — comparison; it does not compare things explicitly but suggests a likeness between them.",
     "options": [
       "sarcastic",
       "metaphorical",
@@ -290,11 +290,11 @@
     "serial": "FIG-0024",
     "topicSerial": 24,
     "topic": "Figures of Speech",
-    "question": "A graphic novel is a novel in the form of-. é",
+    "question": "A graphic novel is a novel in the form of —.",
     "options": [
       "a poem",
-      "acomic strip",
-      "a audiop clip",
+      "a comic strip",
+      "an audio clip",
       "a video clip"
     ]
   },
@@ -329,7 +329,7 @@
     "serial": "FIG-0027",
     "topicSerial": 27,
     "topic": "Figures of Speech",
-    "question": "‘Jaws of death’ isanexampleof—",
+    "question": "‘Jaws of death’ is an example of —",
     "options": [
       "Metaphor",
       "Simile",
@@ -459,10 +459,10 @@
     "serial": "FIG-0038",
     "topicSerial": 38,
     "topic": "Figures of Speech",
-    "question": "; The figure of speech found in “I have known the eyes already, known them all” is ,",
+    "question": "The figure of speech found in “I have known the eyes already, known them all” is —",
     "options": [
       "Synecdoche",
-      "Personofication",
+      "Personification",
       "Irony",
       "Eulogy"
     ]
@@ -706,7 +706,7 @@
     "serial": "FIG-0057",
     "topicSerial": 57,
     "topic": "Figures of Speech",
-    "question": "‘The Bench found him guilty.’ Here 'Bench' is- _",
+    "question": "‘The Bench found him guilty.’ Here 'Bench' is —",
     "options": [
       "Synecdoche",
       "Metonymy",
@@ -771,7 +771,7 @@
     "serial": "FIG-0062",
     "topicSerial": 62,
     "topic": "Figures of Speech",
-    "question": "‘i \\ “A way of speaking or writing that makes something sound better, more exiciting, po dangerous etc, than it is really is.” This can be the best definition of the term- \\ a",
+    "question": "“A way of speaking or writing that makes something sound better, more exciting, or dangerous, etc., than it really is.” This can be the best definition of the term —",
     "options": [
       "personification",
       "simile",
@@ -827,7 +827,7 @@
     "options": [
       "an impossibility",
       "something miraculous",
-      "aperfect model orcopy",
+      "a perfect model or copy",
       "an improbable combination of opposing qualities"
     ]
   },
@@ -849,7 +849,7 @@
     "serial": "FIG-0068",
     "topicSerial": 68,
     "topic": "Figures of Speech",
-    "question": "Ifa part of a speech or writing breaks the theme, it is called-",
+    "question": "If a part of a speech or writing breaks the theme, it is called —",
     "options": [
       "pomposity",
       "digression",
@@ -875,7 +875,7 @@
     "serial": "FIG-0070",
     "topicSerial": 70,
     "topic": "Figures of Speech",
-    "question": "‘I wondered lonely as a cloud? is an example of —",
+    "question": "‘I wandered lonely as a cloud’ is an example of —",
     "options": [
       "a symbol",
       "a simile",
@@ -1018,7 +1018,7 @@
     "serial": "FIG-0081",
     "topicSerial": 81,
     "topic": "Figures of Speech",
-    "question": "He was moving as fast asa train. Here ‘asfastas’is—- ———————",
+    "question": "He was moving as fast as a train. Here ‘as fast as’ is —",
     "options": [
       "Metaphor",
       "Simile",
@@ -1031,7 +1031,7 @@
     "serial": "FIG-0082",
     "topicSerial": 82,
     "topic": "Figures of Speech",
-    "question": "Which figure of speech do you find in the expression? wondered lonely as a cloud”",
+    "question": "Which figure of speech do you find in the expression ‘I wandered lonely as a cloud’?",
     "options": [
       "personification",
       "metaphor",
@@ -1044,7 +1044,7 @@
     "serial": "FIG-0083",
     "topicSerial": 83,
     "topic": "Figures of Speech",
-    "question": "“My love is like a red, red rose” is an example ofa —-",
+    "question": "“My love is like a red, red rose” is an example of a —",
     "options": [
       "metaphor",
       "simile",
@@ -1083,7 +1083,7 @@
     "serial": "FIG-0086",
     "topicSerial": 86,
     "topic": "Figures of Speech",
-    "question": "‘mist and mellow fruitfulnes’ Which of the following figure of speech is used in this sentence?",
+    "question": "‘mist and mellow fruitfulness’ Which of the following figure of speech is used in this sentence?",
     "options": [
       "personification",
       "metaphor",
@@ -1109,9 +1109,9 @@
     "serial": "FIG-0088",
     "topicSerial": 88,
     "topic": "Figures of Speech",
-    "question": "Alliteration is the repetition of the same sound or of the same kinds of sounds at ae the beginning of words or in stressed syllables. Which one is the best example of alliteration? a",
+    "question": "Alliteration is the repetition of the same sound or of the same kinds of sounds at the beginning of words or in stressed syllables. Which one is the best example of alliteration?",
     "options": [
-      "\"And, doubly dying, shall go down\" alliteration y",
+      "\"And, doubly dying, shall go down\"",
       "\"Living shall forfeit fair renown\"",
       "\"Despite those titles, power and pelf\"",
       "\"Unwept, unhonoured and unsung\""

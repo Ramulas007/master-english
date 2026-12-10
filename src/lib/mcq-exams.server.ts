@@ -957,8 +957,10 @@ async function getAnswerKey(): Promise<Map<string, AnswerKey>> {
           'utf8',
         ),
       ) as AnswerKey[];
-  if (!Array.isArray(entries) || entries.length !== 11065) {
-    throw new Error('The server answer key must contain exactly 11,065 entries.');
+  // Temporary tolerance during the 11,065 -> 11,055 bank migration: accept
+  // either key until the new key is uploaded, then tighten to exactly 11,055.
+  if (!Array.isArray(entries) || (entries.length !== 11055 && entries.length !== 11065)) {
+    throw new Error('The server answer key must contain 11,055 entries (11,065 accepted during migration).');
   }
   const keys = new Map<string, AnswerKey>();
   for (const entry of entries) {

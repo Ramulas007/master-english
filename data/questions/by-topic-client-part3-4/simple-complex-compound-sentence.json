@@ -121,7 +121,7 @@
     "serial": "SCC-0010",
     "topicSerial": 10,
     "topic": "Simple, Complex, Compound Sentence",
-    "question": "= Which one is a complex sentence? aN",
+    "question": "Which one is a complex sentence?",
     "options": [
       "Despite his poverty, he is honest",
       "Having reached in London, he will attend a conference",
@@ -202,7 +202,7 @@
     "question": "Which of the following is a complex sentence?",
     "options": [
       "Let them do or they will die",
-      "Ifhe helps us we will win",
+      "If he helps us we will win",
       "Move or you will die",
       "Work hard or you can’t prosper in life"
     ]
@@ -216,7 +216,7 @@
     "options": [
       "simple",
       "complex",
-      "compund",
+      "compound",
       "interrogative"
     ]
   },
@@ -264,7 +264,7 @@
     "serial": "SCC-0021",
     "topicSerial": 21,
     "topic": "Simple, Complex, Compound Sentence",
-    "question": "If you read, you will learn. This sentence isa —",
+    "question": "If you read, you will learn. This sentence is a —",
     "options": [
       "simple sentence",
       "complex sentence",
@@ -433,7 +433,7 @@
     "serial": "SCC-0034",
     "topicSerial": 34,
     "topic": "Simple, Complex, Compound Sentence",
-    "question": "‘Lsaw a boy who was poor’ is a-",
+    "question": "‘I saw a boy who was poor’ is a-",
     "options": [
       "simple sentence",
       "compound sentence",
@@ -498,10 +498,10 @@
     "serial": "SCC-0039",
     "topicSerial": 39,
     "topic": "Simple, Complex, Compound Sentence",
-    "question": "\"The sentence \"ei diligent, therefore he wil succeed?",
+    "question": "‘He is diligent, therefore he will succeed’ is a/an —",
     "options": [
       "compound-complex sentence",
-      "compound sentence (D)",
+      "compound sentence",
       "simple sentence",
       "complex sentence"
     ]
@@ -607,7 +607,7 @@
       "Complex sentence",
       "Compound sentence",
       "Simple sentence",
-      "Negative'sentence"
+      "Negative sentence"
     ]
   },
   {
@@ -906,7 +906,7 @@
       "He died in his village",
       "He was born in a village and died in the same village",
       "He died in his native village",
-      "He died ina village where his birth took place"
+      "He died in a village where his birth took place"
     ]
   },
   {
@@ -966,7 +966,7 @@
     "serial": "SCC-0076",
     "topicSerial": 76,
     "topic": "Simple, Complex, Compound Sentence",
-    "question": "\"Where there is life, there is hope' the simple form of the sentence is-",
+    "question": "‘Where there is life, there is hope’ the simple form of the sentence is-",
     "options": [
       "There is no life without hope",
       "There is life so there is hope",
@@ -1005,9 +1005,9 @@
     "serial": "SCC-0080",
     "topicSerial": 80,
     "topic": "Simple, Complex, Compound Sentence",
-    "question": "It is heyond doubt that he is a brave man. (Simple)",
+    "question": "It is beyond doubt that he is a brave man. (Simple)",
     "options": [
-      "It is doubtless that he isa brave man",
+      "It is doubtless that he is a brave man",
       "There is no doubt that he is a brave man",
       "Undoubtedly he is a brave man",
       "He is a brave man and there is no doubt about it"
@@ -1031,7 +1031,7 @@
     "serial": "SCC-0082",
     "topicSerial": 82,
     "topic": "Simple, Complex, Compound Sentence",
-    "question": "Choose the appropriate simple sentence of : freer etre cee d The student was disobedient and so the teacher punished him.",
+    "question": "Choose the appropriate simple sentence of: The student was disobedient and so the teacher punished him.",
     "options": [
       "The teacher punished the student because he was disobedient",
       "As the student was disobedient teacher punished him",

@@ -82,7 +82,7 @@
     "serial": "SYN-0007",
     "topicSerial": 7,
     "topic": "Synonym",
-    "question": "The word ‘recalcitrant? means- .",
+    "question": "The word ‘recalcitrant’ means- .",
     "options": [
       "mutinous",
       "amenable",
@@ -121,11 +121,11 @@
     "serial": "SYN-0010",
     "topicSerial": 10,
     "topic": "Synonym",
-    "question": "_ Which one is not the synonym of ‘definite’? \"",
+    "question": "Which one is not the synonym of ‘definite’?",
     "options": [
       "bound",
       "certain",
-      "guranteed",
+      "guaranteed",
       "vague"
     ]
   },
@@ -134,7 +134,7 @@
     "serial": "SYN-0011",
     "topicSerial": 11,
     "topic": "Synonym",
-    "question": "K The synonym of ‘sagacious? is-",
+    "question": "The synonym of ‘sagacious’ is-",
     "options": [
       "malicious",
       "malice",
@@ -160,12 +160,12 @@
     "serial": "SYN-0013",
     "topicSerial": 13,
     "topic": "Synonym",
-    "question": "ute The word ‘Icon’ means-",
+    "question": "The word ‘Icon’ means-",
     "options": [
       "celebrity",
       "picture",
       "symbol",
-      "eyecatching"
+      "eye-catching"
     ]
   },
   {
@@ -225,7 +225,7 @@
     "serial": "SYN-0018",
     "topicSerial": 18,
     "topic": "Synonym",
-    "question": "‘Hardly’ means- fear seaiit fires (on",
+    "question": "‘Hardly’ means-",
     "options": [
       "frequently",
       "very often",
@@ -290,7 +290,7 @@
     "serial": "SYN-0023",
     "topicSerial": 23,
     "topic": "Synonym",
-    "question": "Thesynonym of the word ‘alter’ is-",
+    "question": "The synonym of the word ‘alter’ is-",
     "options": [
       "increase",
       "decrease",
@@ -329,9 +329,9 @@
     "serial": "SYN-0026",
     "topicSerial": 26,
     "topic": "Synonym",
-    "question": "“The synonym of Subseq uent?",
+    "question": "“The synonym of Subsequent?",
     "options": [
-      "Aurrent",
+      "Current",
       "Antecedent",
       "Recent",
       "Consequent"
@@ -420,7 +420,7 @@
     "serial": "SYN-0033",
     "topicSerial": 33,
     "topic": "Synonym",
-    "question": "The word ‘glowing’ means- PIT Tea Pamt ofinecan Pea",
+    "question": "The word ‘glowing’ means-",
     "options": [
       "pale",
       "shining",
@@ -602,7 +602,7 @@
     "serial": "SYN-0048",
     "topicSerial": 48,
     "topic": "Synonym",
-    "question": "a The synonym of false is —.",
+    "question": "The synonym of false is —.",
     "options": [
       "wrong",
       "right",
@@ -680,7 +680,7 @@
     "serial": "SYN-0054",
     "topicSerial": 54,
     "topic": "Synonym",
-    "question": "‘Proseribe’ means",
+    "question": "‘Proscribe’ means",
     "options": [
       "advise",
       "seize",
@@ -771,7 +771,7 @@
     "serial": "SYN-0061",
     "topicSerial": 61,
     "topic": "Synonym",
-    "question": "Asynonym of the word ‘calculate’ is-",
+    "question": "A synonym of the word ‘calculate’ is-",
     "options": [
       "conjecture",
       "surmise",
@@ -797,7 +797,7 @@
     "serial": "SYN-0063",
     "topicSerial": 63,
     "topic": "Synonym",
-    "question": "The synonym of the word ‘Diligent? is",
+    "question": "The synonym of the word ‘Diligent’ is",
     "options": [
       "Industrious",
       "Lazy",
@@ -1044,7 +1044,7 @@
     "serial": "SYN-0083",
     "topicSerial": 83,
     "topic": "Synonym",
-    "question": "i The meaning of ‘yield? is-",
+    "question": "The meaning of ‘yield’ is-",
     "options": [
       "produce",
       "youth",
@@ -1057,12 +1057,12 @@
     "serial": "SYN-0085",
     "topicSerial": 85,
     "topic": "Synonym",
-    "question": "‘i The meaning of the word ‘coherent? is- a ve",
+    "question": "The meaning of the word ‘coherent’ is-",
     "options": [
       "clumsy",
       "dislike",
       "common",
-      "consistent '"
+      "consistent"
     ]
   },
   {
@@ -1070,11 +1070,11 @@
     "serial": "SYN-0086",
     "topicSerial": 86,
     "topic": "Synonym",
-    "question": "‘The price of all commodities in the market is ‘exorbitant’. Ration are:",
+    "question": "‘The price of all commodities in the market is ‘exorbitant’.",
     "options": [
       "exaggerated",
       "preposterous",
-      "sumpluous",
+      "sumptuous",
       "excessive"
     ]
   },
@@ -1150,7 +1150,7 @@
     "topic": "Synonym",
     "question": "What is the synonym of the word ‘Petulant’?",
     "options": [
-      "Geedy",
+      "Greedy",
       "Dishonest",
       "Gracious",
       "Impatient"
@@ -1174,9 +1174,9 @@
     "serial": "SYN-0094",
     "topicSerial": 94,
     "topic": "Synonym",
-    "question": "TRUCULENT Oo",
+    "question": "TRUCULENT",
     "options": [
-      "Turgid ‘",
+      "Turgid",
       "Pacifist",
       "Aggressive",
       "Munificent"
@@ -1525,7 +1525,7 @@
     "serial": "SYN-0121",
     "topicSerial": 121,
     "topic": "Synonym",
-    "question": "The synonym of the word Zyranny is",
+    "question": "The synonym of the word Tyranny is",
     "options": [
       "democratic",
       "dictatorship",
@@ -1603,7 +1603,7 @@
     "serial": "SYN-0127",
     "topicSerial": 127,
     "topic": "Synonym",
-    "question": "The synonym of the word ‘Conjecture? is-",
+    "question": "The synonym of the word ‘Conjecture’ is-",
     "options": [
       "Grave",
       "Outward",
@@ -1889,12 +1889,12 @@
     "serial": "SYN-0150",
     "topicSerial": 150,
     "topic": "Synonym",
-    "question": "‘Squander’ means- :",
+    "question": "‘Squander’ means-",
     "options": [
       "spenthrift",
       "spend less",
       "spend nothing",
-      "spend lavishly »"
+      "spend lavishly"
     ]
   },
   {
@@ -2071,12 +2071,12 @@
     "serial": "SYN-0164",
     "topicSerial": 164,
     "topic": "Synonym",
-    "question": "My The word ‘fabricate’ is nearest in meaning to - /",
+    "question": "The word ‘fabricate’ is nearest in meaning to -",
     "options": [
       "manufacture",
       "demolish",
       "refresh",
-      "arrange (TSI, He Fat)"
+      "arrange"
     ]
   },
   {
@@ -2240,7 +2240,7 @@
     "serial": "SYN-0177",
     "topicSerial": 177,
     "topic": "Synonym",
-    "question": "The student is discourtcous; he grumbles no matter how one tries to please him. Here’ Grumble’ means-",
+    "question": "The student is discourteous; he grumbles no matter how one tries to please him. Here’ Grumble’ means-",
     "options": [
       "giggles",
       "scolds",
@@ -2357,12 +2357,12 @@
     "serial": "SYN-0186",
     "topicSerial": 186,
     "topic": "Synonym",
-    "question": "' The synonym of ‘Nepotism’ is-",
+    "question": "The synonym of ‘Nepotism’ is-",
     "options": [
       "Terrorism",
-      "Despotism °",
+      "Despotism",
       "Hooliganism",
-      "Fayouritism"
+      "Favouritism"
     ]
   },
   {
@@ -2401,7 +2401,7 @@
       "improve",
       "exhaust",
       "cut out",
-      "mub out"
+      "rub out"
     ]
   },
   {
@@ -2778,7 +2778,7 @@
       "Defray",
       "Cheat",
       "Debunk",
-      "Fradently"
+      "Fraudulently"
     ]
   },
   {
@@ -2825,7 +2825,7 @@
     "serial": "SYN-0222",
     "topicSerial": 222,
     "topic": "Synonym",
-    "question": "The meaning of the word ‘supportive? is-",
+    "question": "The meaning of the word ‘supportive’ is-",
     "options": [
       "dangerous",
       "active",
@@ -2933,7 +2933,7 @@
     "options": [
       "Love for nature",
       "Self love",
-      "Dignity craayd",
+      "Dignity",
       "Admiration for beauty"
     ]
   },
@@ -2951,28 +2951,15 @@
     ]
   },
   {
-    "id": 8135,
-    "serial": "SYN-0232",
-    "topicSerial": 232,
-    "topic": "Synonym",
-    "question": "' The leaders invited the workers to go onastrike.",
-    "options": [
-      "inhibit",
-      "instigate",
-      "cause",
-      "forgive ' What is meaning of the word ‘Intrepid’?"
-    ]
-  },
-  {
     "id": 8136,
     "serial": "SYN-0233",
     "topicSerial": 233,
     "topic": "Synonym",
-    "question": "Synonym of ‘deformed?-",
+    "question": "Synonym of ‘deformed’-",
     "options": [
       "Crippled",
       "Beautiful",
-      "Determincd",
+      "Determined",
       "Handsome"
     ]
   },
@@ -2981,7 +2968,7 @@
     "serial": "SYN-0234",
     "topicSerial": 234,
     "topic": "Synonym",
-    "question": "The word ‘constraint? means-",
+    "question": "The word ‘constraint’ means-",
     "options": [
       "freedom",
       "limitation",
@@ -2994,7 +2981,7 @@
     "serial": "SYN-0235",
     "topicSerial": 235,
     "topic": "Synonym",
-    "question": "The synonym of ‘embellish’ is- |",
+    "question": "The synonym of ‘embellish’ is-",
     "options": [
       "adorn",
       "shock",
@@ -3046,7 +3033,7 @@
     "serial": "SYN-0239",
     "topicSerial": 239,
     "topic": "Synonym",
-    "question": "‘He hardly works’. In this statement ‘hardly means:",
+    "question": "‘He hardly works’. In this statement ‘hardly’ means:",
     "options": [
       "very hard",
       "rather",
@@ -3098,9 +3085,9 @@
     "serial": "SYN-0243",
     "topicSerial": 243,
     "topic": "Synonym",
-    "question": "‘Counsel? means- .",
+    "question": "‘Counsel’ means- .",
     "options": [
-      "Meeting ‘",
+      "Meeting",
       "Advice",
       "Trade",
       "Cabinet"
@@ -3189,7 +3176,7 @@
     "serial": "SYN-0250",
     "topicSerial": 250,
     "topic": "Synonym",
-    "question": "itn The synonym of LINGUIST \"",
+    "question": "The synonym of LINGUIST",
     "options": [
       "Absconded",
       "Swindler",
@@ -3202,11 +3189,11 @@
     "serial": "SYN-0251",
     "topicSerial": 251,
     "topic": "Synonym",
-    "question": "Synonym of Monumental is- \" :",
+    "question": "Synonym of Monumental is-",
     "options": [
       "massive",
       "tiny",
-      "mimuscule",
+      "minuscule",
       "small"
     ]
   },
@@ -3254,12 +3241,12 @@
     "serial": "SYN-0255",
     "topicSerial": 255,
     "topic": "Synonym",
-    "question": "Asynonym of ‘admit’ is - _",
+    "question": "A synonym of ‘admit’ is -",
     "options": [
       "confess",
       "access",
       "apply",
-      "defend (oar Fat)"
+      "defend"
     ]
   },
   {
@@ -3683,10 +3670,10 @@
     "serial": "SYN-0288",
     "topicSerial": 288,
     "topic": "Synonym",
-    "question": "The synonym of ‘Franchise? is-",
+    "question": "The synonym of ‘Franchise’ is-",
     "options": [
       "suffrage",
-      "French ° utility",
+      "French",
       "socialize",
       "feverish"
     ]
@@ -3813,7 +3800,7 @@
     "serial": "SYN-0298",
     "topicSerial": 298,
     "topic": "Synonym",
-    "question": "Hamlet means: - (sfirerern asec Rei AROETE-OW, (B) (A, cars)",
+    "question": "Hamlet means: -",
     "options": [
       "A small village",
       "Shakespeare",
@@ -4138,7 +4125,7 @@
     "serial": "SYN-0323",
     "topicSerial": 323,
     "topic": "Synonym",
-    "question": "Gort Heed! cas mane",
+    "question": "The synonym of ‘Heed’ is-",
     "options": [
       "Ignore",
       "Notice",
@@ -4190,7 +4177,7 @@
     "serial": "SYN-0327",
     "topicSerial": 327,
     "topic": "Synonym",
-    "question": "GHAI 'benefit' “ca anes >?",
+    "question": "The synonym of ‘benefit’ is-",
     "options": [
       "Injury",
       "Favour",
@@ -4203,7 +4190,7 @@
     "serial": "SYN-0328",
     "topicSerial": 328,
     "topic": "Synonym",
-    "question": "\"Immortal' Fate GFT?",
+    "question": "The synonym of ‘Immortal’ is-",
     "options": [
       "mortal",
       "deathless",
@@ -4281,7 +4268,7 @@
     "serial": "SYN-0334",
     "topicSerial": 334,
     "topic": "Synonym",
-    "question": "‘Obvious? means-_",
+    "question": "‘Obvious’ means-",
     "options": [
       "clear",
       "obscure",
@@ -4372,7 +4359,7 @@
     "serial": "SYN-0341",
     "topicSerial": 341,
     "topic": "Synonym",
-    "question": "The synonym of ‘Vertical? is-",
+    "question": "The synonym of ‘Vertical’ is-",
     "options": [
       "Horizontal",
       "Inclined",
@@ -4411,7 +4398,7 @@
     "serial": "SYN-0344",
     "topicSerial": 344,
     "topic": "Synonym",
-    "question": "Synonym of ‘hardness? is-",
+    "question": "Synonym of ‘hardness’ is-",
     "options": [
       "toughness",
       "softness",
@@ -4606,7 +4593,7 @@
     "serial": "SYN-0359",
     "topicSerial": 359,
     "topic": "Synonym",
-    "question": "Caf “Vacant? mate -",
+    "question": "The synonym of ‘Vacant’ is-",
     "options": [
       "Blank",
       "Engaged",
@@ -4658,12 +4645,12 @@
     "serial": "SYN-0363",
     "topicSerial": 363,
     "topic": "Synonym",
-    "question": "The synonym of ‘Latent? is-",
+    "question": "The synonym of ‘Latent’ is-",
     "options": [
       "visible",
       "concealed",
       "evident",
-      "conscious (IF)"
+      "conscious"
     ]
   },
   {
@@ -4957,7 +4944,7 @@
     "serial": "SYN-0386",
     "topicSerial": 386,
     "topic": "Synonym",
-    "question": "The synonym of ‘increase? is—",
+    "question": "The synonym of ‘increase’ is—",
     "options": [
       "augment",
       "decrease",
@@ -5152,7 +5139,7 @@
     "serial": "SYN-0402",
     "topicSerial": 402,
     "topic": "Synonym",
-    "question": "What does ‘apartheid’ refer to -- ppra-caferata-sv, ATEO-s¥, (L) (A)",
+    "question": "What does ‘apartheid’ refer to --",
     "options": [
       "Discrimination",
       "Distance",
@@ -5178,7 +5165,7 @@
     "serial": "SYN-0404",
     "topicSerial": 404,
     "topic": "Synonym",
-    "question": "The Taka has dropped by three poisa against the dollar after being steady against the greenback for more than eight months. _",
+    "question": "The Taka has dropped by three poisa against the dollar after being steady against the greenback for more than eight months.",
     "options": [
       "strong",
       "fixed",

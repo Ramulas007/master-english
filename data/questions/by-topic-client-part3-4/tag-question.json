@@ -30,10 +30,10 @@
     "serial": "TAG-0003",
     "topicSerial": 3,
     "topic": "Tag Question",
-    "question": "\\ She could have been more discreet, — al",
+    "question": "She could have been more discreet, —",
     "options": [
-      "didn’tshe?",
-      "can’tshe",
+      "didn’t she?",
+      "can’t she",
       "won’t she",
       "couldn’t she?"
     ]
@@ -56,10 +56,10 @@
     "serial": "TAG-0005",
     "topicSerial": 5,
     "topic": "Tag Question",
-    "question": "I don tlike talking in the class, --? ,",
+    "question": "I don’t like talking in the class, --?",
     "options": [
-      "dol",
-      "areT",
+      "do I",
+      "are I",
       "nor I",
       "I like"
     ]
@@ -86,7 +86,7 @@
     "options": [
       "did he",
       "had he",
-      "nothe",
+      "not he",
       "could he"
     ]
   },

@@ -4,7 +4,7 @@
     "serial": "PHR-0001",
     "topicSerial": 1,
     "topic": "Identification of Phrase",
-    "question": "Agroup of words that does not make a complete sense and does not contain a finite verb is-",
+    "question": "A group of words that does not make a complete sense and does not contain a finite verb is —",
     "options": [
       "sentence",
       "phrase",
@@ -82,10 +82,10 @@
     "serial": "PHR-0007",
     "topicSerial": 7,
     "topic": "Identification of Phrase",
-    "question": "Bipulisa man of letters. :",
+    "question": "Bipul is a man of letters.",
     "options": [
       "Noun phrase",
-      "Verbal phrase man of letters",
+      "Verbal phrase",
       "Adjective phrase",
       "Infinitive phrase"
     ]
@@ -95,12 +95,12 @@
     "serial": "PHR-0008",
     "topicSerial": 8,
     "topic": "Identification of Phrase",
-    "question": "He is an eyesore to me. Bit PH) Atay eyesore xafb cet phrase?",
+    "question": "He is an eyesore to me. What type of phrase is ‘eyesore’?",
     "options": [
       "Prepositional phrase",
       "Adjective phrase",
       "Adverbial phrase",
-      "Noun phrase gets, eyesore I unpleasant thing (PH, race wafer ear"
+      "Noun phrase"
     ]
   },
   {
@@ -199,10 +199,10 @@
     "serial": "PHR-0016",
     "topicSerial": 16,
     "topic": "Identification of Phrase",
-    "question": "i F He worked with all sincerity. The underlined phrase is",
+    "question": "He worked with all sincerity. The underlined phrase is —",
     "options": [
       "A noun phrase",
-      "An adjective phrase steaett",
+      "An adjective phrase",
       "An infinitive phrase",
       "An adverbial phrase"
     ]
@@ -225,7 +225,7 @@
     "serial": "PHR-0018",
     "topicSerial": 18,
     "topic": "Identification of Phrase",
-    "question": "He is in the room. (waa SITE) (B, Law)",
+    "question": "He is in the room.",
     "options": [
       "prepositional clause",
       "adverbial adjunct",
@@ -290,7 +290,7 @@
     "serial": "PHR-0023",
     "topicSerial": 23,
     "topic": "Identification of Phrase",
-    "question": "Fahim as well as his friends has decided to visit London. Here, ‘as wellas’ isa.",
+    "question": "Fahim as well as his friends has decided to visit London. Here, ‘as well as’ is a —.",
     "options": [
       "Conjunctional phrase",
       "verb phrase",
@@ -407,7 +407,7 @@
     "serial": "PHR-0032",
     "topicSerial": 32,
     "topic": "Identification of Phrase",
-    "question": "Dipta went to Australia to receive higher education. /Lhave seen a fair number of parents eager to support their children’s efforts.",
+    "question": "Dipta went to Australia to receive higher education.",
     "options": [
       "Noun phrase",
       "Adverbial phrase",
@@ -490,7 +490,7 @@
       "Asraful was the man of the match",
       "The girl in yellow is my sister",
       "The teacher is in the class",
-      "What is lotted cannot be blotted Pas Waestve"
+      "What is lotted cannot be blotted"
     ]
   },
   {
@@ -537,7 +537,7 @@
     "serial": "PHR-0042",
     "topicSerial": 42,
     "topic": "Identification of Phrase",
-    "question": "Toread newspaper is a good habit, Here 'to read",
+    "question": "To read newspaper is a good habit, Here 'to read",
     "options": [
       "Adjective phrase",
       "Adverbial phrase",

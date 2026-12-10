@@ -43,12 +43,12 @@
     "serial": "INTER-POS-0004",
     "topicSerial": 4,
     "topic": "Interchange of Parts of Speech",
-    "question": "Find out the adverb of the word ‘awe ’ –",
+    "question": "Find out the adverb of the word ‘awe’ –",
     "options": [
       "aweful",
-      "awesome _",
-      "a we fully",
-      "aw ef ul ness"
+      "awesome",
+      "awfully",
+      "awfulness"
     ]
   },
   {
@@ -2188,7 +2188,7 @@
     "serial": "INTER-POS-0171",
     "topicSerial": 171,
     "topic": "Interchange of Parts of Speech",
-    "question": "The word ‘subtantiate’ is a/an-",
+    "question": "The word ‘substantiate’ is a/an-",
     "options": [
       "verb",
       "adjective",

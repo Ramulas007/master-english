@@ -4,7 +4,7 @@
     "serial": "QUOT-0001",
     "topicSerial": 1,
     "topic": "Quotations",
-    "question": "‘Child is the father of man’ is taken from the poem/writings of- pee _ : a",
+    "question": "‘Child is the father of man’ is taken from the poem/writings of —",
     "options": [
       "W. Wordsworth",
       "P.B. Shelley",
@@ -30,7 +30,7 @@
     "serial": "QUOT-0003",
     "topicSerial": 3,
     "topic": "Quotations",
-    "question": "\"Be You Ever So High, the Law is Above You\" US",
+    "question": "“Be You Ever So High, the Law is Above You”",
     "options": [
       "Justice Atkinson",
       "Justice Marshal",
@@ -69,7 +69,7 @@
     "serial": "QUOT-0006",
     "topicSerial": 6,
     "topic": "Quotations",
-    "question": "Who snid \"An unexamined life is not worth living’?",
+    "question": "Who said “An unexamined life is not worth living’?",
     "options": [
       "Socrates",
       "Plato",
@@ -176,7 +176,7 @@
     "question": "‘Good face is the best letter of recommendation ’ was stated by-",
     "options": [
       "Queen Elizabeth",
-      "Indira Gandhic",
+      "Indira Gandhi",
       "Mother Teresa",
       "Robert Browning"
     ]
@@ -191,7 +191,7 @@
       "Hitler",
       "Mujib",
       "Napoleon",
-      "Abraham Linkoln"
+      "Abraham Lincoln"
     ]
   },
   {
@@ -251,9 +251,9 @@
     "serial": "QUOT-0020",
     "topicSerial": 20,
     "topic": "Quotations",
-    "question": "“Justice delayed is justice denied” was stated tenor anew (=f, (C) (B) ARMA AT PT SHEA at Bat WaT sets lets ATBIAS-DO, ACHAT (AVA (B, Law)",
+    "question": "“Justice delayed is justice denied” was stated by —",
     "options": [
-      "Disaraeli",
+      "Disraeli",
       "Emerson",
       "Gladstone",
       "Shakespeare"
@@ -277,12 +277,12 @@
     "serial": "QUOT-0022",
     "topicSerial": 22,
     "topic": "Quotations",
-    "question": "The last word of the proverb “Justice delayed is justice » is-",
+    "question": "The last word of the proverb “Justice delayed is justice —” is-",
     "options": [
       "refused",
       "denied",
       "negated",
-      "none Seeman sit"
+      "none"
     ]
   },
   {
@@ -303,12 +303,12 @@
     "serial": "QUOT-0024",
     "topicSerial": 24,
     "topic": "Quotations",
-    "question": "Injustice to anywhere is a threat to justice everywhere",
+    "question": "Who said, “Injustice anywhere is a threat to justice everywhere”?",
     "options": [
-      "Lord Dennings",
-      "Justice Marshal (E)",
+      "Lord Denning",
+      "Justice Marshal",
       "Martin Luther King",
-      "A.V. Diecy"
+      "A.V. Dicey"
     ]
   },
   {
@@ -329,7 +329,7 @@
     "serial": "QUOT-0026",
     "topicSerial": 26,
     "topic": "Quotations",
-    "question": "H ‘Poetry is the spontaneous overflow of powerful feelings’ is said by- : Who believed that poetry is the spontaneous overflow of emotions?",
+    "question": "‘Poetry is the spontaneous overflow of powerful feelings’ is said by —",
     "options": [
       "Coleridge",
       "Wordsworth",
@@ -420,7 +420,7 @@
     "serial": "QUOT-0033",
     "topicSerial": 33,
     "topic": "Quotations",
-    "question": "\"Corruption wins not more than honesty'-Ofeft \"The upright judge condemns crimes but he does not hate the criminals\"-Ofeft",
+    "question": "\"Corruption wins not more than honesty' \"The upright judge condemns crimes but he does not hate the criminals\"",
     "options": [
       "William Shakespeare",
       "Seneca",
@@ -435,8 +435,8 @@
     "topic": "Quotations",
     "question": "‘Some books are to be tasted, others to be swallowed; and some few to be chewed and digested.’ said —",
     "options": [
-      "Joseph Addisonb",
-      "Dr, Johnson",
+      "Joseph Addison",
+      "Dr. Johnson",
       "Charles Lamb",
       "Francis Bacon"
     ]
@@ -576,10 +576,10 @@
     "serial": "QUOT-0045",
     "topicSerial": 45,
     "topic": "Quotations",
-    "question": "Whose dying words were, ‘Crito, I owe a cock to Asceleping; will you remember to the debt.’",
+    "question": "Whose dying words were, ‘Crito, I owe a cock to Asclepius; will you remember to pay the debt.’",
     "options": [
       "Aristotle",
-      "Tules",
+      "Thales",
       "Socrates",
       "Aristotle Onassis"
     ]
@@ -602,7 +602,7 @@
     "serial": "QUOT-0047",
     "topicSerial": 47,
     "topic": "Quotations",
-    "question": "“There are more things in heaven and earth, Horatio, than are dreamt of in our philosophy.” Bie crac CHADS CATH WHS Sea?",
+    "question": "“There are more things in heaven and earth, Horatio, than are dreamt of in our philosophy.”",
     "options": [
       "Hamlet",
       "King Lear",
@@ -618,9 +618,9 @@
     "question": "Where is expressed the view that ‘There is a divinity that shapes our ends?’",
     "options": [
       "In King Lear",
-      "In merry Wives of Windor",
+      "In merry Wives of Windsor",
       "In the Tempest",
-      "In Hamlet F"
+      "In Hamlet"
     ]
   },
   {
@@ -670,7 +670,7 @@
     "question": "Who quoted ‘Justice is truth in action’?",
     "options": [
       "William Penn",
-      "Benjamin Disaraeli",
+      "Benjamin Disraeli",
       "Confucius",
       "Burke"
     ]
@@ -706,7 +706,7 @@
     "serial": "QUOT-0055",
     "topicSerial": 55,
     "topic": "Quotations",
-    "question": "; “Judges like Caesar’s wife should be above suspicion”. OSie",
+    "question": "“Judges like Caesar’s wife should be above suspicion”.",
     "options": [
       "Bowen L J",
       "Sir William Blackstone",
@@ -724,7 +724,7 @@
       "William Blake",
       "Henrik Ibsen",
       "Thomas Kyd",
-      "Bolinbrooke"
+      "Bolingbroke"
     ]
   },
   {
@@ -758,9 +758,9 @@
     "serial": "QUOT-0059",
     "topicSerial": 59,
     "topic": "Quotations",
-    "question": "‘Hamlet? is a— by Shakespeare.",
+    "question": "‘Hamlet’ is a— by Shakespeare.",
     "options": [
-      "pocm",
+      "poem",
       "epic",
       "story",
       "drama"
@@ -797,7 +797,7 @@
     "serial": "QUOT-0062",
     "topicSerial": 62,
     "topic": "Quotations",
-    "question": "Which one of the following plays is not a tragedy? wifes",
+    "question": "Which one of the following plays is not a tragedy?",
     "options": [
       "Hamlet",
       "Tempest",
@@ -810,7 +810,7 @@
     "serial": "QUOT-0063",
     "topicSerial": 63,
     "topic": "Quotations",
-    "question": "Who of the following is not a poet? |",
+    "question": "Who of the following is not a poet?",
     "options": [
       "William Shakespeare",
       "G.B. Shaw",
@@ -914,10 +914,10 @@
     "serial": "QUOT-0071",
     "topicSerial": 71,
     "topic": "Quotations",
-    "question": "Which of the following is not an American poct?",
+    "question": "Which of the following is not an American poet?",
     "options": [
       "Robert Frost",
-      "W. B",
+      "W. B. Yeats",
       "Emily Dickinson",
       "Langston Hughes"
     ]
@@ -927,7 +927,7 @@
     "serial": "QUOT-0072",
     "topicSerial": 72,
     "topic": "Quotations",
-    "question": "Tennyson’s ‘In Memoriam?’ is an elegy on the death of -",
+    "question": "Tennyson’s ‘In Memoriam’ is an elegy on the death of -",
     "options": [
       "John Milton",
       "John Keats",
@@ -966,7 +966,7 @@
     "serial": "QUOT-0075",
     "topicSerial": 75,
     "topic": "Quotations",
-    "question": "'Man’s love is of man’s life a thing apart, 'Tis woman's whole existence.' This is taken from the poem of- |",
+    "question": "'Man’s love is of man’s life a thing apart, 'Tis woman's whole existence.' This is taken from the poem of-",
     "options": [
       "P.B. Shelley",
       "Lord Byron",
@@ -1005,7 +1005,7 @@
     "serial": "QUOT-0078",
     "topicSerial": 78,
     "topic": "Quotations",
-    "question": "'The old order changeth, yielding place to new.’- a This line is extracted from Tennyson’s poem -",
+    "question": "'The old order changeth, yielding place to new.’ This line is extracted from Tennyson’s poem -",
     "options": [
       "The Lotos-Eaters",
       "Tithonus",
@@ -1018,7 +1018,7 @@
     "serial": "QUOT-0079",
     "topicSerial": 79,
     "topic": "Quotations",
-    "question": "Who is the central character of \"Wuthering Heights’ by Emile Bronte? —_",
+    "question": "Who is the central character of \"Wuthering Heights’ by Emily Bronte?",
     "options": [
       "Mr. Earnshaw",
       "Catherine",
@@ -1044,7 +1044,7 @@
     "serial": "QUOT-0081",
     "topicSerial": 81,
     "topic": "Quotations",
-    "question": "_ The short story 'The Diamond Necklace' was written by- .",
+    "question": "The short story 'The Diamond Necklace' was written by-",
     "options": [
       "Guy de Maupassant",
       "O Henry",
@@ -1070,7 +1070,7 @@
     "serial": "QUOT-0083",
     "topicSerial": 83,
     "topic": "Quotations",
-    "question": "Who translated the ‘Rubaiyat of Omar Khayyam! into English? ,",
+    "question": "Who translated the ‘Rubaiyat of Omar Khayyam’ into English?",
     "options": [
       "Thomas Carlyle",
       "Edward Fitzgerald",
@@ -1096,9 +1096,9 @@
     "serial": "QUOT-0085",
     "topicSerial": 85,
     "topic": "Quotations",
-    "question": "'Why, then, tis none to you, for there is nothing cither good or bad, but thinking i makes it so.' This extract is taken from the drama- ‘",
+    "question": "'Why, then, tis none to you, for there is nothing either good or bad, but thinking makes it so.' This extract is taken from the drama- ‘",
     "options": [
-      "KingLear",
+      "King Lear",
       "Macbeth",
       "Hamlet",
       "As you Like It"
@@ -1135,7 +1135,7 @@
     "serial": "QUOT-0088",
     "topicSerial": 88,
     "topic": "Quotations",
-    "question": "\"Was this the face that launch'd a thousand ships, ( And burnt the topless towers of Ilium?' Who speaks the famous lines? |",
+    "question": "\"Was this the face that launch'd a thousand ships, And burnt the topless towers of Ilium?' Who speaks the famous lines?",
     "options": [
       "Caesar",
       "Antony",
@@ -1163,8 +1163,8 @@
     "topic": "Quotations",
     "question": "The poem ‘The Love Song of J. Alfred Prufrock’ is written by —",
     "options": [
-      "W. B",
-      "T. S",
+      "W. B. Yeats",
+      "T. S. Eliot",
       "Walter Scott",
       "Robert Browning"
     ]
@@ -1213,7 +1213,7 @@
     "serial": "QUOT-0094",
     "topicSerial": 94,
     "topic": "Quotations",
-    "question": "The play ‘The Birthday Party’ is written by- _ |",
+    "question": "The play ‘The Birthday Party’ is written by- _",
     "options": [
       "Samuel Beckett",
       "Henry Livings",
@@ -1239,7 +1239,7 @@
     "serial": "QUOT-0097",
     "topicSerial": 97,
     "topic": "Quotations",
-    "question": "Epigram is a short poem that does not exceed more than: |",
+    "question": "Epigram is a short poem that does not exceed more than:",
     "options": [
       "six lines",
       "eight lines",
@@ -1291,7 +1291,7 @@
     "serial": "QUOT-0101",
     "topicSerial": 101,
     "topic": "Quotations",
-    "question": "Who is the author of ‘Istanbul’? “f",
+    "question": "Who is the author of ‘Istanbul’?",
     "options": [
       "Orhan Pamuk",
       "Elif Shafak",
@@ -1307,7 +1307,7 @@
     "question": "Who of the following is a novelist?",
     "options": [
       "William Wordsworth",
-      "John Keats i al",
+      "John Keats",
       "Charles Dickens",
       "John Milton"
     ]
@@ -1336,19 +1336,6 @@
       "Hamlet",
       "Iliad",
       "As You Like It"
-    ]
-  },
-  {
-    "id": 11102,
-    "serial": "QUOT-0105",
-    "topicSerial": 105,
-    "topic": "Quotations",
-    "question": ": Duncan aiocea Cpt dia?",
-    "options": [
-      "Macbeth",
-      "Othello",
-      "Hamlet",
-      "King Lear"
     ]
   },
   {
@@ -1451,7 +1438,7 @@
     "options": [
       "Robert Browning",
       "John Keats",
-      "Gerand Manley Hopkins",
+      "Gerard Manley Hopkins",
       "Edward Thomas"
     ]
   },
@@ -1465,7 +1452,7 @@
       "H G Wells",
       "Victor Hugo",
       "Jules Verne",
-      "Hugo Gernback"
+      "Hugo Gernsback"
     ]
   },
   {
@@ -1473,11 +1460,11 @@
     "serial": "QUOT-0115",
     "topicSerial": 115,
     "topic": "Quotations",
-    "question": "‘Climax? means-",
+    "question": "‘Climax’ means-",
     "options": [
       "Peak Point",
       "Missing Point",
-      "Vague Pointd",
+      "Vague Point",
       "All of these"
     ]
   },

@@ -9,7 +9,7 @@ npm run prepare:mcq-data
 npm run validate:mcq-data
 ```
 
-The prepared data excludes `PIN-0001`, `PIN-0003`, `PIN-0005`, `PIN-0014`, `CORR-0062`, `SPELL-0068`, `IDIOM-0345`, and `CORR-0008`. This yields 11,065 questions across 59 topics. The wrong-answer audit file was not available during preparation, so the printed answer keys remain unverified. Most Pinpoint error questions were not present in the source data.
+The prepared data excludes `PIN-0001`, `PIN-0003`, `PIN-0005`, `PIN-0014`, `CORR-0062`, `SPELL-0068`, `IDIOM-0345`, and `CORR-0008`. This yields 11,055 questions across 59 topics. The wrong-answer audit file was not available during preparation, so the printed answer keys remain unverified. Most Pinpoint error questions were not present in the source data.
 
 ## Server-only answer key
 

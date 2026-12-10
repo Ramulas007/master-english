@@ -944,7 +944,7 @@
     "options": [
       "subject + verb + object",
       "subject + linking verb + noun phrase",
-      "subject +transitive verb +object",
+      "subject + transitive verb + object",
       "subject + intransitive verb + adjective"
     ]
   },
@@ -1356,7 +1356,7 @@
     "serial": "VERB-0105",
     "topicSerial": 105,
     "topic": "Verb",
-    "question": "I loved to play chess when I was at college. Here 'to play' is a/an She loves to cook Chinese dishes. The underlined word is a/an",
+    "question": "I loved to play chess when I was at college. Here 'to play' is a/an",
     "options": [
       "participle",
       "noun",
@@ -1421,7 +1421,7 @@
     "serial": "VERB-0110",
     "topicSerial": 110,
     "topic": "Verb",
-    "question": "A rolling stone gathers no moss. Here 'rolling' is a-- — I helped a drowning man. Here 'drowning ' is a:",
+    "question": "A rolling stone gathers no moss. Here 'rolling' is a-- —",
     "options": [
       "verbal adjective",
       "gerund",
@@ -1473,7 +1473,7 @@
     "serial": "VERB-0114",
     "topicSerial": 114,
     "topic": "Verb",
-    "question": "‘The nightingale is a singing bird.’ এই বাক্যে singing শব্দটি নিচের কোনটি? The nightingale is a singing bird. In this sentence 'singing' is a/an-",
+    "question": "The nightingale is a singing bird. In this sentence 'singing' is a/an-",
     "options": [
       "verbal noun",
       "gerund",
@@ -1486,7 +1486,7 @@
     "serial": "VERB-0115",
     "topicSerial": 115,
     "topic": "Verb",
-    "question": "A swimming snake bit him in the leg. Here 'swimming' is a Do not get down from a running train. Here running is a -",
+    "question": "A swimming snake bit him in the leg. Here 'swimming' is a",
     "options": [
       "verbal noun",
       "gerund",
@@ -1616,7 +1616,7 @@
     "serial": "VERB-0125",
     "topicSerial": 125,
     "topic": "Verb",
-    "question": "The class bores the students. It is a — class. The film is really —. The TV program was so — that I fell asleep.",
+    "question": "The class bores the students. It is a — class.",
     "options": [
       "borring",
       "boring",
@@ -1720,7 +1720,7 @@
     "serial": "VERB-0133",
     "topicSerial": 133,
     "topic": "Verb",
-    "question": "Some of the people — to the party can't come. Some of our persons — to the party will not come tonight.",
+    "question": "Some of the people — to the party can't come.",
     "options": [
       "inviting",
       "invited",
@@ -1902,7 +1902,7 @@
     "serial": "VERB-0147",
     "topicSerial": 147,
     "topic": "Verb",
-    "question": "The reading of books is a good practice. Here 'the reading of' is a — The reading of history is interesting. The reading of history is interesting. এখানে reading কী হিসেবে ব্যবহত হয়েছে?",
+    "question": "The reading of books is a good practice. Here 'the reading of' is a —",
     "options": [
       "verbal noun",
       "gerund",
@@ -2123,7 +2123,7 @@
     "serial": "VERB-0164",
     "topicSerial": 164,
     "topic": "Verb",
-    "question": "Swimming is good for health. The underlined word is a Walking is good for health. The word 'Walking' is",
+    "question": "Swimming is good for health. The underlined word is a",
     "options": [
       "Gerund",
       "Participle",
@@ -2201,7 +2201,7 @@
     "serial": "VERB-0171",
     "topicSerial": 171,
     "topic": "Verb",
-    "question": "'Reading is a good habit.' Here 'reading' is a —. Reading is one of the best means of developing language skills. Smoking is a bad habit. Here 'Smoking' is —",
+    "question": "'Reading is a good habit.' Here 'reading' is a —.",
     "options": [
       "verbal noun",
       "verb",
@@ -2279,7 +2279,7 @@
     "serial": "VERB-0177",
     "topicSerial": 177,
     "topic": "Verb",
-    "question": "Hearing the noise, the boy woke up. Here the word ‘hearing? is a/an-",
+    "question": "Hearing the noise, the boy woke up. Here the word ‘hearing’ is a/an-",
     "options": [
       "noun",
       "participle",
@@ -2292,7 +2292,7 @@
     "serial": "VERB-0178",
     "topicSerial": 178,
     "topic": "Verb",
-    "question": "He was born in 1980. What kind of verbis it?",
+    "question": "He was born in 1980. What kind of verb is it?",
     "options": [
       "transitive",
       "intransitive",
@@ -2331,7 +2331,7 @@
     "serial": "VERB-0181",
     "topicSerial": 181,
     "topic": "Verb",
-    "question": "I like reading literature. Here 'reading' is: John likes gardening. 'Gardening' in the sentence is —",
+    "question": "I like reading literature. Here 'reading' is:",
     "options": [
       "main verb",
       "modal verb",
@@ -2370,7 +2370,7 @@
     "serial": "VERB-0184",
     "topicSerial": 184,
     "topic": "Verb",
-    "question": "Reading history makes one wise. Here 'reading' is Watching television is my favourite pastime. The underlined word is-",
+    "question": "Reading history makes one wise. Here 'reading' is",
     "options": [
       "Gerund",
       "Verbal noun",
@@ -2539,7 +2539,7 @@
     "serial": "VERB-0197",
     "topicSerial": 197,
     "topic": "Verb",
-    "question": "The past participle of ‘bleed? is —",
+    "question": "The past participle of ‘bleed’ is —",
     "options": [
       "bled",
       "bleded",
@@ -3384,7 +3384,7 @@
     "serial": "VERB-0262",
     "topicSerial": 262,
     "topic": "Verb",
-    "question": "The past participle of the word 'seek' is- The past tense of 'seek ' is-",
+    "question": "The past participle of the word 'seek' is-",
     "options": [
       "seeked",
       "sought",

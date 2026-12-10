@@ -1837,7 +1837,7 @@
     "serial": "POSN-0197",
     "topicSerial": 197,
     "topic": "Position of Parts of Speech",
-    "question": "There has been a breakthrough in the treatment of dengue (Gof). Here ‘breakthrough’ is a/an:",
+    "question": "There has been a breakthrough in the treatment of dengue. Here ‘breakthrough’ is a/an:",
     "options": [
       "adjective",
       "verb",
@@ -1863,7 +1863,7 @@
     "serial": "POSN-0199",
     "topicSerial": 199,
     "topic": "Position of Parts of Speech",
-    "question": "Their house is opposite the Red Cresecnt Hospital. Here ‘opposite’ is used a/an",
+    "question": "Their house is opposite the Red Crescent Hospital. Here ‘opposite’ is used a/an",
     "options": [
       "preposition",
       "adjective",
@@ -1980,7 +1980,7 @@
     "serial": "POSN-0218",
     "topicSerial": 218,
     "topic": "Position of Parts of Speech",
-    "question": "May you live long. Here ‘long? is a/an:",
+    "question": "May you live long. Here ‘long’ is a/an:",
     "options": [
       "adjective",
       "noun",
@@ -2115,7 +2115,7 @@
       "Adverb",
       "Noun",
       "Adjective",
-      "Pronoum"
+      "Pronoun"
     ]
   }
 ]

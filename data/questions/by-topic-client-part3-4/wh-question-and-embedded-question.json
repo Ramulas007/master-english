@@ -82,7 +82,7 @@
     "serial": "WHQ-0007",
     "topicSerial": 7,
     "topic": "WH Question & Embedded Question",
-    "question": "Choose the correet sentence, (fife erst or cat",
+    "question": "Choose the correct sentence.",
     "options": [
       "Do you know where does he live?",
       "Do you know where he lives?",
@@ -121,7 +121,7 @@
     "serial": "WHQ-0010",
     "topicSerial": 10,
     "topic": "WH Question & Embedded Question",
-    "question": "Iwish you would tell me —.",
+    "question": "I wish you would tell me —.",
     "options": [
       "who is being lived next door",
       "who does live next door",
@@ -173,10 +173,10 @@
     "serial": "WHQ-0014",
     "topicSerial": 14,
     "topic": "WH Question & Embedded Question",
-    "question": "Lasked him ----,",
+    "question": "I asked him ----,",
     "options": [
       "what is his name",
-      "what was his name BonerT",
+      "what was his name",
       "what his name is",
       "what his name was"
     ]
@@ -238,7 +238,7 @@
     "serial": "WHQ-0019",
     "topicSerial": 19,
     "topic": "WH Question & Embedded Question",
-    "question": "When —- to her? a",
+    "question": "When —- to her?",
     "options": [
       "you talked",
       "talked you",
@@ -251,12 +251,12 @@
     "serial": "WHQ-0020",
     "topicSerial": 20,
     "topic": "WH Question & Embedded Question",
-    "question": "Where —--? io de",
+    "question": "Where —--?",
     "options": [
       "were you born",
-      "are you born WMA Hibs -o¢",
-      "have you been bom",
-      "did you born ieee Choose the correct"
+      "are you born",
+      "have you been born",
+      "did you born"
     ]
   },
   {
@@ -342,7 +342,7 @@
     "serial": "WHQ-0027",
     "topicSerial": 27,
     "topic": "WH Question & Embedded Question",
-    "question": "Idon’t remember ------ -",
+    "question": "I don’t remember ------ -",
     "options": [
       "what is her name",
       "her name is what",
@@ -576,7 +576,7 @@
     "serial": "WHQ-0045",
     "topicSerial": 45,
     "topic": "WH Question & Embedded Question",
-    "question": "I‘ve no iden, a",
+    "question": "I‘ve no idea",
     "options": [
       "where did he go",
       "if he did go",
@@ -615,7 +615,7 @@
     "serial": "WHQ-0048",
     "topicSerial": 48,
     "topic": "WH Question & Embedded Question",
-    "question": "Heasked me---.",
+    "question": "He asked me---.",
     "options": [
       "when did I go there",
       "when went I there",
@@ -680,7 +680,7 @@
     "serial": "WHQ-0053",
     "topicSerial": 53,
     "topic": "WH Question & Embedded Question",
-    "question": "What — at ten o'clock when I Phoned?",
+    "question": "What — at ten o'clock when I phoned?",
     "options": [
       "did you do",
       "you were doing",
@@ -711,7 +711,7 @@
       "I speak",
       "did I speak",
       "I spoke",
-      "dol speak"
+      "do I speak"
     ]
   },
   {
@@ -771,7 +771,7 @@
     "serial": "WHQ-0060",
     "topicSerial": 60,
     "topic": "WH Question & Embedded Question",
-    "question": "Idon’t know-.",
+    "question": "I don’t know-.",
     "options": [
       "when will he come",
       "when he came",
@@ -927,7 +927,7 @@
     "serial": "WHQ-0072",
     "topicSerial": 72,
     "topic": "WH Question & Embedded Question",
-    "question": "The English Translation of “qoatt cotety acofer?”",
+    "question": "The English Translation of “দুর্ঘটনাটি কোথায় ঘটেছিল?”",
     "options": [
       "Where happened the accident?",
       "Where was the accident happened?",
@@ -942,10 +942,10 @@
     "topic": "WH Question & Embedded Question",
     "question": "Choose the correct interrogative form?",
     "options": [
-      "When did you passed you HSC?",
-      "When did you pass you HSC?",
-      "When are you pass you HSC?",
-      "When have you pass you HSC?"
+      "When did you passed your HSC?",
+      "When did you pass your HSC?",
+      "When are you pass your HSC?",
+      "When have you pass your HSC?"
     ]
   },
   {

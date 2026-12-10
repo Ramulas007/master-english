@@ -152,10 +152,10 @@ export default function AboutPage() {
                 Academic Integrity
               </span>
               <h2 className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.02em] leading-tight">
-                Built from 11,065 exam questions
+                Built from 11,055 exam questions
               </h2>
               <p className="text-[15px] text-white/75 leading-relaxed">
-                Our bank holds 11,065 exam questions across 59 topics, drawn from the MASTER English book. Answers are checked server-side, and every mistake you make is saved to your notebook.
+                Our bank holds 11,055 exam questions across 59 topics, drawn from the MASTER English book. Answers are checked server-side, and every mistake you make is saved to your notebook.
               </p>
             </div>
 

@@ -1,8 +1,8 @@
 {
  "sourceTotal": 11219,
- "baseTotal": 11065,
+ "baseTotal": 11055,
  "auditExcludedSerials": [],
- "total": 11065,
+ "total": 11055,
  "topics": [
   {
    "topic": "Adjective",
@@ -27,7 +27,7 @@
   },
   {
    "topic": "Analogy",
-   "count": 79,
+   "count": 78,
    "files": [
     "by-topic-client-part3-4/analogy.json"
    ]
@@ -62,14 +62,14 @@
   },
   {
    "topic": "Conjunction & Linkers",
-   "count": 228,
+   "count": 226,
    "files": [
     "by-topic-client/conjunction-and-linkers.json"
    ]
   },
   {
    "topic": "Correct Spelling",
-   "count": 301,
+   "count": 299,
    "files": [
     "by-topic-client-part3-4/correct-spelling.json"
    ]
@@ -174,7 +174,7 @@
   },
   {
    "topic": "Idioms & Phrases",
-   "count": 686,
+   "count": 685,
    "files": [
     "by-topic-client-part3-4/idioms-and-phrases.json"
    ]
@@ -209,7 +209,7 @@
   },
   {
    "topic": "Literature, Literary terms, Titles, Authors & their works",
-   "count": 446,
+   "count": 444,
    "files": [
     "by-topic-client-part3-4/literature-literary-terms-titles-authors-and-their-works.json"
    ]
@@ -300,7 +300,7 @@
   },
   {
    "topic": "Quotations",
-   "count": 119,
+   "count": 118,
    "files": [
     "by-topic-client-part3-4/quotations.json"
    ]
@@ -371,7 +371,7 @@
   },
   {
    "topic": "Synonym",
-   "count": 399,
+   "count": 398,
    "files": [
     "by-topic-client-part3-4/synonym.json"
    ]

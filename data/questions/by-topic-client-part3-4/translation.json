@@ -563,7 +563,7 @@
     "serial": "TRANS-0047",
     "topicSerial": 47,
     "topic": "Translation",
-    "question": "Toerr is human.",
+    "question": "To err is human.",
     "options": [
       "ভুল করা অমানবিক",
       "ভুল করা পাপ",
@@ -1252,7 +1252,7 @@
     "serial": "TRANS-0109",
     "topicSerial": 109,
     "topic": "Translation",
-    "question": "Greck meets a Greek.",
+    "question": "Greek meets a Greek.",
     "options": [
       "গ্রিকরা বন্ধু হয়ে যায়",
       "সমানে সমানে লড়াই",
@@ -1283,7 +1283,7 @@
       "Fishes cannot fly, what can?",
       "Fishes cannot fly, is it?",
       "Fishes cannot fly? do it?",
-      "Fishes cannot fly,canthey?"
+      "Fishes cannot fly, can't they?"
     ]
   },
   {
@@ -1464,7 +1464,7 @@
     "options": [
       "Mir Musharraf Hussain was a miscellaneous writer",
       "Mir Musharraf Hussain was a versatile writer",
-      "Mir Musharraf Hussain wrote descritively",
+      "Mir Musharraf Hussain wrote descriptively",
       "Mir Musharraf Hussain was a wonderful writer"
     ]
   },
@@ -1971,7 +1971,7 @@
     "options": [
       "This year cold has fallen",
       "It is very cold this year",
-      "Itisa very cold this year",
+      "It is a very cold this year",
       "This year will be cold"
     ]
   },
@@ -2594,7 +2594,7 @@
     "question": "Translate into English: সে সাঁতরে নদী পার হলো।",
     "options": [
       "He swam through the river",
-      "He swam across the river fla",
+      "He swam across the river",
       "He crossed river by swimming",
       "He passed the river through swimming"
     ]
@@ -2908,7 +2908,7 @@
       "The girl looks after her mother",
       "The girl takes in her mother",
       "The girl takes after her mother",
-      "The girl scems to be her mother"
+      "The girl seems to be her mother"
     ]
   },
   {
@@ -3308,7 +3308,7 @@
     "topic": "Translation",
     "question": "Translate into English: বাংলাদেশে আমার বন্ধু খুব কমই আছে।",
     "options": [
-      "Ihave alittle friends in Bangladesh",
+      "I have a little friends in Bangladesh",
       "I have little friends in Bangladesh",
       "I have few friends in Bangladesh",
       "I have a few friends in Bangladesh"
@@ -3543,7 +3543,7 @@
     "question": "Translate into English: সে আমাকে দিয়ে তার কাজ করাল।",
     "options": [
       "He made me work for him",
-      "He made me to work forhim",
+      "He made me to work for him",
       "He has made to work for him",
       "He had made me to work for him"
     ]

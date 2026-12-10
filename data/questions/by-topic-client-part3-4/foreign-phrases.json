@@ -238,7 +238,7 @@
     "serial": "FOREIGN-0019",
     "topicSerial": 19,
     "topic": "Foreign Phrases",
-    "question": "Inareport or textbook, ‘e.g. or means-",
+    "question": "In a report or textbook, ‘e.g.’ means —",
     "options": [
       "extra",
       "not equal to",
@@ -290,10 +290,10 @@
     "serial": "FOREIGN-0023",
     "topicSerial": 23,
     "topic": "Foreign Phrases",
-    "question": "post facto’ means --",
+    "question": "‘post facto’ means —",
     "options": [
       "Near the death",
-      "After the facte",
+      "After the fact",
       "After the life",
       "After the retirement"
     ]
@@ -407,12 +407,12 @@
     "serial": "FOREIGN-0032",
     "topicSerial": 32,
     "topic": "Foreign Phrases",
-    "question": "The term “Lingua franca” means- seem afimecaa wea AROS, (Law)",
+    "question": "The term “Lingua franca” means —",
     "options": [
       "the French language",
       "language of brothers",
       "the common language",
-      "the first language ¢"
+      "the first language"
     ]
   },
   {
@@ -524,7 +524,7 @@
     "serial": "FOREIGN-0042",
     "topicSerial": 42,
     "topic": "Foreign Phrases",
-    "question": "The meaning of ‘modus operandi? is —",
+    "question": "The meaning of ‘modus operandi’ is —",
     "options": [
       "method of keeping files",
       "method of thinking",
@@ -591,10 +591,10 @@
     "topic": "Foreign Phrases",
     "question": "What is the meaning of the word ‘Post mortem’?",
     "options": [
-      "Before operationb",
+      "Before operation",
       "After death",
       "Before death",
-      "Surgical operation §"
+      "Surgical operation"
     ]
   },
   {
@@ -631,7 +631,7 @@
     "question": "The word ‘Quorum’ means-",
     "options": [
       "number",
-      "required number Praati'a aPaeSPS afer",
+      "required number",
       "allowed number",
       "additional number"
     ]
@@ -758,7 +758,7 @@
     "serial": "FOREIGN-0060",
     "topicSerial": 60,
     "topic": "Foreign Phrases",
-    "question": "The speaker abeyanced the meeting of the Jatio Sangsad for sine die. In this sentence ‘sine die Gir)’ means —",
+    "question": "The speaker abeyanced the meeting of the Jatio Sangsad for sine die. In this sentence ‘sine die’ means —",
     "options": [
       "specific period",
       "definite period",
@@ -836,11 +836,11 @@
     "serial": "FOREIGN-0066",
     "topicSerial": 66,
     "topic": "Foreign Phrases",
-    "question": "The phrase 'De Jure' means- X",
+    "question": "The phrase 'De Jure' means —",
     "options": [
       "By law",
       "Successful",
-      "Tilegal",
+      "Illegal",
       "Compromising"
     ]
   },

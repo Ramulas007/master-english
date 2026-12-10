@@ -446,7 +446,7 @@
     "serial": "NOUN-0037",
     "topicSerial": 37,
     "topic": "Noun",
-    "question": "The jury were divided in their opinions. Here 'jury' is a — The audience remains seated during the intermission.",
+    "question": "The jury were divided in their opinions. Here 'jury' is a —",
     "options": [
       "Proper noun",
       "Collective noun",
@@ -1486,7 +1486,7 @@
     "serial": "NOUN-0120",
     "topicSerial": 120,
     "topic": "Noun",
-    "question": "Abstract noun of the word ‘Long? is -—-.",
+    "question": "Abstract noun of the word ‘Long’ is —.",
     "options": [
       "Length",
       "Longer",
@@ -2474,11 +2474,11 @@
     "serial": "NOUN-0198",
     "topicSerial": 198,
     "topic": "Noun",
-    "question": "We have to stop the car and buy some petrol because there —in the tank.",
+    "question": "We have to stop the car and buy some petrol because there — in the tank.",
     "options": [
       "aren’t many",
       "isn’t much",
-      "aren’tany",
+      "aren’t any",
       "isn’t many"
     ]
   },
@@ -2724,7 +2724,7 @@
     "question": "The determiner ‘some’ is used before- nouns.",
     "options": [
       "both count and non-count",
-      "pb",
+      "singular count",
       "non-count",
       "plural count"
     ]
@@ -2971,8 +2971,8 @@
     "question": "Prices have increased by —— 300 per cent.",
     "options": [
       "as much as",
-      "asmanyas",
-      "asfewas",
+      "as many as",
+      "as few as",
       "so much"
     ]
   },
@@ -3878,7 +3878,7 @@
     "serial": "NOUN-0307",
     "topicSerial": 307,
     "topic": "Noun",
-    "question": "Emma looked for dark spots on the apples. She didn’t see — spot, hoyyever.",
+    "question": "Emma looked for dark spots on the apples. She didn’t see — spot, however.",
     "options": [
       "any",
       "some",
