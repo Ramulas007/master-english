@@ -14,7 +14,7 @@ export default function ProgressPage() {
   // Every number here is computed from this student's real submitted
   // attempts. Nothing is seeded: with no attempts, solved is 0, the
   // activity chart is empty and no achievement shows as earned.
-  const { stats } = useStudentStats();
+  const { stats, loading: statsLoading } = useStudentStats();
   const weeklyActivity = stats.activity;
   const maxDailyQuestions = Math.max(1, ...weeklyActivity.map((item) => item.questions));
   const goalName = user?.primaryExamGoalId ? getExamConfig(user.primaryExamGoalId).shortName : 'DU KHA Unit';
@@ -50,7 +50,14 @@ export default function ProgressPage() {
     },
   ];
 
-  if (!isHydrated) {
+  // While the stats are still loading and no real numbers exist yet,
+  // show the loading state instead of the empty stats (same full-load
+  // fault as the dashboard: a slow fetch painted "0 solved" as fact).
+  // A student with genuinely no attempts still sees the honest zeros
+  // once loading ends.
+  const statsAreEmpty =
+    stats.answered === 0 && stats.correct === 0 && stats.xp === 0 && stats.submittedAttempts === 0;
+  if (!isHydrated || (statsLoading && statsAreEmpty)) {
     return (
       <div className="max-w-[1160px] mx-auto px-6 py-12 text-center text-[14px] text-[#8E8E8E]">
         Loading your progress...

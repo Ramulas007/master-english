@@ -3,6 +3,7 @@
 import * as React from 'react';
 import { usePathname } from 'next/navigation';
 import type { StudentMistake, StudentStats } from './mcq-exams.server';
+import { useStudentStatsSeed } from '@/components/academy/StudentStatsProvider';
 
 export type { StudentMistake, StudentStats };
 
@@ -30,25 +31,43 @@ export const XP_RULE = '10 XP per correct answer · +20 XP per mistake resolved'
 
 let cachedStats: StudentStats | null = null;
 let fetchSequence = 0;
+// One shared in-flight fetch: the sidebar, header and page all mount at
+// once and would otherwise each run the full stats scan (a Blob list plus
+// one read per attempt) in parallel. Callers after a submit must not
+// reuse a pre-submit fetch, so invalidateStudentStats() abandons it.
+let inFlightStats: Promise<StudentStats> | null = null;
 
 export function invalidateStudentStats(): void {
   cachedStats = null;
+  inFlightStats = null;
+  // Bump the generation so a pre-submit fetch resolving late can neither
+  // overwrite the shared cache nor be treated as fresh by its awaiters.
+  fetchSequence += 1;
   if (typeof window !== 'undefined') {
     window.dispatchEvent(new Event('master-english-stats-updated'));
   }
 }
 
 export async function fetchStudentStats(): Promise<StudentStats> {
-  const sequence = ++fetchSequence;
-  const response = await fetch('/api/student/stats', { cache: 'no-store' });
-  if (!response.ok) throw new Error('Could not load your progress.');
-  const stats = (await response.json()) as StudentStats;
-  // Only the latest in-flight fetch may update the shared cache: an
-  // older fetch resolving late must not overwrite fresher numbers.
-  if (sequence === fetchSequence) {
-    cachedStats = stats;
+  if (inFlightStats) return inFlightStats;
+  const run = (async (): Promise<StudentStats> => {
+    const sequence = ++fetchSequence;
+    const response = await fetch('/api/student/stats', { cache: 'no-store' });
+    if (!response.ok) throw new Error('Could not load your progress.');
+    const stats = (await response.json()) as StudentStats;
+    // Only the latest in-flight fetch may update the shared cache: an
+    // older fetch resolving late must not overwrite fresher numbers.
+    if (sequence === fetchSequence) {
+      cachedStats = stats;
+    }
+    return stats;
+  })();
+  inFlightStats = run;
+  try {
+    return await run;
+  } finally {
+    if (inFlightStats === run) inFlightStats = null;
   }
-  return stats;
 }
 
 /**
@@ -61,25 +80,49 @@ export async function fetchStudentStats(): Promise<StudentStats> {
  * here. The old 30-second early return was a second dashboard-zero path:
  * a page that mounted while the shared cache still held the empty stats
  * written at login showed 0 and never refetched, even though the server
- * already had the submitted attempt. The cached copy is only the first
- * paint; every mount fetches the real numbers.
+ * already had the submitted attempt.
+ *
+ * The first paint is seeded from the layout's server-computed stats
+ * (see StudentStatsProvider): on a full load the numbers are already
+ * real before the client fetch resolves, so the page never shows the
+ * empty stats as if they were the student's actual progress. The seed
+ * is only the first paint — the mount fetch below always runs, so a
+ * seed that is one navigation stale is corrected immediately, and the
+ * shared cache (from a fresher fetch) always wins over the seed.
  */
 export function useStudentStats(): { stats: StudentStats; loading: boolean; error: string | null; refresh: () => Promise<void> } {
   const pathname = usePathname();
-  const [stats, setStats] = React.useState<StudentStats>(cachedStats ?? EMPTY_STATS);
-  // A cached copy only seeds the first paint; loading starts false only
-  // while that copy is shown, and the effect below always refetches.
-  const [loading, setLoading] = React.useState(() => !cachedStats);
+  const seed = useStudentStatsSeed();
+  const [stats, setStats] = React.useState<StudentStats>(() => cachedStats ?? seed ?? EMPTY_STATS);
+  // With a server seed (or a cached copy) the first paint already shows
+  // real numbers, so loading starts false; without either, the page is
+  // still waiting on the fetch and must not present empty stats as fact.
+  const [loading, setLoading] = React.useState(() => !cachedStats && !seed);
   const [error, setError] = React.useState<string | null>(null);
   // Guard against out-of-order fetches: only the latest fetch started by
-  // this instance may set its state.
+  // this instance may set its state. Also records whether this instance
+  // has ever received a real fetch result, so a late-arriving seed can
+  // never overwrite fresher fetched numbers.
   const requestSeq = React.useRef(0);
+  const fetchedRef = React.useRef(false);
+
+  // Adopt a server seed that arrives after this instance mounted (the
+  // layout streams it with the document; hydration can finish first).
+  // Only when nothing fresher exists: the shared cache wins over the
+  // seed, and a completed fetch always wins over both.
+  React.useEffect(() => {
+    if (seed && !cachedStats && !fetchedRef.current) {
+      cachedStats = seed;
+      setStats(seed);
+    }
+  }, [seed]);
 
   const refresh = React.useCallback(async () => {
     const sequence = ++requestSeq.current;
     try {
       const fresh = await fetchStudentStats();
       if (sequence !== requestSeq.current) return;
+      fetchedRef.current = true;
       setStats(fresh);
       setError(null);
     } catch (refreshError) {
@@ -92,26 +135,36 @@ export function useStudentStats(): { stats: StudentStats; loading: boolean; erro
 
   React.useEffect(() => {
     // Always fetch on mount and on route change — never trust a cached
-    // copy to still be true after a submit on another page.
+    // copy to still be true after a submit on another page. A failed
+    // fetch is retried once: a single transient failure used to leave
+    // the page on the empty stats forever, with no error shown.
     let cancelled = false;
+    let retryTimer: ReturnType<typeof setTimeout> | undefined;
     const sequence = ++requestSeq.current;
-    fetchStudentStats()
-      .then((fresh) => {
-        if (!cancelled && sequence === requestSeq.current) {
-          setStats(fresh);
-          setError(null);
+    const load = async (attempt: number): Promise<void> => {
+      try {
+        const fresh = await fetchStudentStats();
+        if (cancelled || sequence !== requestSeq.current) return;
+        fetchedRef.current = true;
+        setStats(fresh);
+        setError(null);
+        setLoading(false);
+      } catch (fetchError) {
+        if (cancelled || sequence !== requestSeq.current) return;
+        if (attempt === 0) {
+          retryTimer = setTimeout(() => {
+            if (!cancelled && sequence === requestSeq.current) void load(1);
+          }, 1500);
+          return;
         }
-      })
-      .catch((fetchError: unknown) => {
-        if (!cancelled && sequence === requestSeq.current) {
-          setError(fetchError instanceof Error ? fetchError.message : 'Could not load your progress.');
-        }
-      })
-      .finally(() => {
-        if (!cancelled && sequence === requestSeq.current) setLoading(false);
-      });
+        setError(fetchError instanceof Error ? fetchError.message : 'Could not load your progress.');
+        setLoading(false);
+      }
+    };
+    void load(0);
     return () => {
       cancelled = true;
+      if (retryTimer) clearTimeout(retryTimer);
     };
   }, [pathname]);
 

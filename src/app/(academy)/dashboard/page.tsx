@@ -38,20 +38,27 @@ export default function DashboardPage() {
   const [expandedWhy, setExpandedWhy] = React.useState<Record<string, boolean>>({});
   // Every number on this page comes from the student's real submitted
   // attempts (server-side stats). Nothing here is seeded sample data.
-  const { stats } = useStudentStats();
+  const { stats, loading: statsLoading } = useStudentStats();
   const [realMistakes, setRealMistakes] = React.useState<StudentMistake[]>([]);
+  const [mistakesLoaded, setMistakesLoaded] = React.useState(false);
   React.useEffect(() => {
     let cancelled = false;
     fetchStudentMistakes()
       .then((mistakes) => {
-        if (!cancelled) setRealMistakes(mistakes.filter((m) => !m.resolved));
+        if (!cancelled) {
+          setRealMistakes(mistakes.filter((m) => !m.resolved));
+          setMistakesLoaded(true);
+        }
       })
       .catch(() => undefined);
     return () => {
       cancelled = true;
     };
   }, []);
-  const unresolvedMistakesCount = realMistakes.length;
+  // The count comes from the server-seeded stats until the mistake list
+  // itself loads: the list fetch used to leave "0 Active Mistakes" on
+  // the first paint even when the student had unresolved mistakes.
+  const unresolvedMistakesCount = mistakesLoaded ? realMistakes.length : stats.mistakesCount;
 
   // One goal name everywhere: the exam the account actually chose
   // (DU KHA Unit for the demo student). The exam date is the one the
@@ -96,7 +103,14 @@ export default function DashboardPage() {
     },
   }));
 
-  if (!isHydrated) {
+  // While the stats are still loading and no real numbers exist yet,
+  // show the loading state instead of the empty stats: a full load used
+  // to paint "0 XP / Not measured yet" as if the student had done
+  // nothing, and a slow or failed fetch left it there. A student with
+  // genuinely no attempts still sees the honest zeros once loading ends.
+  const statsAreEmpty =
+    stats.answered === 0 && stats.correct === 0 && stats.xp === 0 && stats.submittedAttempts === 0;
+  if (!isHydrated || (statsLoading && statsAreEmpty)) {
     return (
       <div className="max-w-[1160px] mx-auto px-6 py-12 text-center text-[14px] text-[#8E8E8E]">
         Loading your learning dashboard...

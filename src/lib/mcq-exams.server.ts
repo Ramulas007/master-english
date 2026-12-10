@@ -224,10 +224,18 @@ async function readAttemptIndex(userId: string): Promise<StudentAttemptIndexEntr
   }
   // Per-attempt entries win over the legacy file: they are the newer
   // write path, and each one is written by exactly one submit/start.
+  // Entries are read in parallel, not one await per entry: the old
+  // sequential loop made every stats call O(attempts) round trips, so
+  // the dashboard fetch got slower with every attempt the student took
+  // and a full load could still show the empty stats while it ran.
+  // One unreadable entry must not hide every other attempt.
   if (usesBlobStore()) {
     const prefix = `mcq-attempts/index/${studentFileKey(userId)}/`;
-    for (const pathname of await listBlobPathnames(prefix)) {
-      const entry = await readBlobJson<StudentAttemptIndexEntry>(pathname);
+    const pathnames = await listBlobPathnames(prefix);
+    const entries = await Promise.all(
+      pathnames.map((pathname) => readBlobJson<StudentAttemptIndexEntry>(pathname).catch(() => null)),
+    );
+    for (const entry of entries) {
       if (entry && typeof entry.attemptId === 'string') byId.set(entry.attemptId, entry);
     }
   } else {
@@ -238,13 +246,20 @@ async function readAttemptIndex(userId: string): Promise<StudentAttemptIndexEntr
     } catch {
       names = [];
     }
-    for (const name of names.filter((item) => item.endsWith('.json'))) {
-      try {
-        const entry = JSON.parse(await readFile(path.join(directory, name), 'utf8')) as StudentAttemptIndexEntry;
-        if (entry && typeof entry.attemptId === 'string') byId.set(entry.attemptId, entry);
-      } catch {
-        // A corrupt entry file must not hide every other attempt.
-      }
+    const entries = await Promise.all(
+      names
+        .filter((item) => item.endsWith('.json'))
+        .map(async (name) => {
+          try {
+            const entry = JSON.parse(await readFile(path.join(directory, name), 'utf8')) as StudentAttemptIndexEntry;
+            return entry && typeof entry.attemptId === 'string' ? entry : null;
+          } catch {
+            return null;
+          }
+        }),
+    );
+    for (const entry of entries) {
+      if (entry) byId.set(entry.attemptId, entry);
     }
   }
   return [...byId.values()];

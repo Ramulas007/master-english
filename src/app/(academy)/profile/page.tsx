@@ -347,10 +347,14 @@ export default function ProfilePage() {
                   {/* The date comes from the account's own currentPeriodEnd
                       (the demo account has Dec 31, 2026 stored). Never
                       invent an expiry: an account with no period end
-                      says so instead of showing a made-up date. */}
+                      says so instead of showing a made-up date. The
+                      stored value is end-of-day UTC, so it is rendered
+                      in UTC: rendering it in the viewer's timezone
+                      shifted it to Jan 1, 2027 in +06. */}
                   <p className="text-[15px] font-semibold text-[#181818] mt-1">
                     {user?.currentPeriodEnd
                       ? new Date(user.currentPeriodEnd).toLocaleDateString(undefined, {
+                          timeZone: 'UTC',
                           month: 'short',
                           day: 'numeric',
                           year: 'numeric',
