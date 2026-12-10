@@ -1,7 +1,7 @@
 // Lesson content for Learn: one template per topic.
 //
 // Full lessons (rule in Bangla, 3 examples, 3 traps) are written for the
-// top 12 topics. Every other topic gets the same template with a generic
+// top 38 topics. Every other topic gets the same template with a generic
 // rule and traps, so all 59 topics have a usable lesson page today and
 // full lessons can be added topic by topic. Examples are teaching
 // examples written for the lesson; they are not claimed to be verbatim
@@ -470,6 +470,166 @@ const FULL_LESSONS: Record<string, Omit<LessonTemplate, 'topic' | 'slug' | 'full
       'শব্দের অর্থ নয়, বাক্যে তার কাজ দেখো — একই শব্দ ভিন্ন ভিন্ন part of speech হয়।',
       'Ly থাকলেই adverb নয় — friendly, lovely হলো adjective।',
       'Underlined শব্দের আগের ও পরের শব্দ দেখো — সেটাই পরিচয় বলে দেয়।',
+    ],
+  },
+  Sentence: {
+    ruleBn:
+      'পূর্ণ বাক্যে একটি subject আর একটি finite verb থাকতেই হয়, এবং বাক্যটি একটি সম্পূর্ণ ভাব প্রকাশ করে। অর্থ অনুযায়ী বাক্য পাঁচ রকম: assertive (বিবৃতি), interrogative (প্রশ্ন), imperative (আদেশ/অনুরোধ), optative (ইচ্ছা/প্রার্থনা) ও exclamatory (বিস্ময়)। Fragment (অসম্পূর্ণ বাক্য) আর run-on (দুটি বাক্য জোড়া ছাড়া লেখা) — দুটোই ভুল।',
+    ruleEn:
+      'A complete sentence needs a subject and a finite verb and must express a complete thought. By meaning there are five kinds: assertive, interrogative, imperative, optative and exclamatory. A fragment (incomplete sentence) and a run-on (two sentences joined with nothing) are both wrong.',
+    examples: [
+      { sentence: 'Rahim reads a book every day.', bengali: 'রহিম প্রতিদিন একটি বই পড়ে।' },
+      { sentence: 'Did you finish your homework?', bengali: 'তুমি কি তোমার বাড়ির কাজ শেষ করেছ?' },
+      { sentence: 'Please open the door.', bengali: 'দয়া করে দরজাটি খোলো।' },
+    ],
+    traps: [
+      '“Because he was tired.” — এটি fragment; মূল clause ছাড়া because-এর অংশ পূর্ণ বাক্য হয় না।',
+      'Run-on দেখো: “He came home he slept.” — দুটি বাক্যের মাঝে full stop বা conjunction দরকার।',
+      'Imperative-এ subject you লুকানো থাকে — “Open the door.”-এও subject আছে, শুধু লেখা হয় না।',
+    ],
+  },
+  Quotations: {
+    ruleBn:
+      'Quotation-এর প্রশ্নে উক্তি আর তার লেখক — দুটোকে জোড়া হিসেবে মুখস্থ রাখতে হয়। শুধু উক্তি মুখস্থ করলে হবে না, কে বলেছেন সেটাও জানতে হবে। পরীক্ষায় সবচেয়ে বেশি আসে Shakespeare, Bacon, Franklin, Wordsworth ও Tagore-এর উক্তি।',
+    ruleEn:
+      'Quotation questions test the quote and its author as a pair — memorise both together. The most-asked authors are Shakespeare, Bacon, Franklin, Wordsworth and Tagore.',
+    examples: [
+      { sentence: '“To be, or not to be.” — William Shakespeare, Hamlet.', bengali: 'হ্যামলেটের বিখ্যাত উক্তি — শেকসপিয়র।' },
+      { sentence: '“Knowledge is power.” — Francis Bacon.', bengali: 'জ্ঞানই শক্তি — ফ্রান্সিস বেকন।' },
+      { sentence: '“Honesty is the best policy.” — Benjamin Franklin.', bengali: 'সততাই সেরা নীতি — বেঞ্জামিন ফ্র্যাঙ্কলিন।' },
+    ],
+    traps: [
+      'উক্তির ভাব দেখে লেখক অনুমান কোরো না — একই ভাবের উক্তি অনেক লেখকের আছে।',
+      'উক্তির মূল শব্দগুলো ঠিক রাখো — একটি শব্দ বদলালেই সেটি ভুল উক্তি হয়।',
+      'নাটকের নামও জানো: “To be, or not to be” — Hamlet, “All the world is a stage” — As You Like It।',
+    ],
+  },
+  Correction: {
+    ruleBn:
+      'Correction-এ চারটি প্রায়-একরকম বাক্যের মধ্যে শুধু একটিই পুরোপুরি শুদ্ধ। ভুল খুঁজতে ধাপে ধাপে দেখো: subject-verb agreement, tense, article, preposition, word order। যে বাক্যে একটিও ভুল নেই, সেটিই উত্তর।',
+    ruleEn:
+      'In Correction, only one of four near-identical sentences is fully correct. Check step by step: subject-verb agreement, tense, article, preposition and word order. The sentence with no error at all is the answer.',
+    examples: [
+      { sentence: 'Neither of the boys was present. (not “were present”)', bengali: 'Neither of + plural noun → singular verb।' },
+      { sentence: 'She is good at English. (not “good in English”)', bengali: 'Fixed preposition — good at।' },
+      { sentence: 'He has been living here since 2015. (not “from 2015”)', bengali: 'সময়ের শুরু বোঝাতে since, from নয়।' },
+    ],
+    traps: [
+      'প্রথমে verb-টি দেখো — subject-verb agreement-এই সবচেয়ে বেশি ভুল থাকে।',
+      'দেখতে শুদ্ধ মনে হলেও article বা preposition-এ ভুল থাকতে পারে — প্রতিটি শব্দ যাচাই করো।',
+      'দুটি বাক্য কাছাকাছি মনে হলে শব্দ-শব্দ মিলিয়ে পার্থক্যটি খুঁজো।',
+    ],
+  },
+  Analogy: {
+    ruleBn:
+      'Analogy-তে প্রথম জোড়ার সম্পর্ক দ্বিতীয় জোড়াতেও একই হতে হয় (A : B :: C : D)। আগে সম্পর্কটি চিনে নাও: synonym, antonym, part-whole, cause-effect, worker-tool, object-function। সম্পর্ক না মিললে উত্তর ভুল।',
+    ruleEn:
+      'In an analogy the first pair’s relationship must be the same in the second pair (A : B :: C : D). Identify the relationship first: synonym, antonym, part-whole, cause-effect, worker-tool or object-function.',
+    examples: [
+      { sentence: 'Book : Read :: Pen : Write', bengali: 'বই পড়া হয়, কলম দিয়ে লেখা হয় — বস্তু ও তার কাজ।' },
+      { sentence: 'Hot : Cold :: Happy : Sad', bengali: 'দুটোই বিপরীত অর্থের জোড়া — antonym।' },
+      { sentence: 'Doctor : Hospital :: Teacher : School', bengali: 'পেশা ও তার কাজের জায়গা — worker-place।' },
+    ],
+    traps: [
+      'শুধু A-এর সঙ্গে সম্পর্কিত শব্দ বেছে নিও না — B-এর সঙ্গে C : D-এর সম্পর্কও মিলতে হবে।',
+      'সম্পর্কের দিক খেয়াল করো: cause : effect-এ উল্টো জোড়া ভুল হয়।',
+      'দুটি অপশন কাছাকাছি মনে হলে সম্পর্কটি শব্দে শব্দে মিলিয়ে দেখো।',
+    ],
+  },
+  'Simple, Complex, Compound Sentence': {
+    ruleBn:
+      'Simple sentence-এ একটি মাত্র independent clause থাকে। Compound-এ দুটি independent clause থাকে, and/but/or বা semicolon দিয়ে জোড়া। Complex-এ একটি independent clause আর একটি dependent clause থাকে (because, although, if, when, who, which দিয়ে শুরু)।',
+    ruleEn:
+      'A simple sentence has one independent clause. A compound sentence has two independent clauses joined by and, but, or or a semicolon. A complex sentence has one independent clause plus a dependent clause (starting with because, although, if, when, who or which).',
+    examples: [
+      { sentence: 'He reads books. (simple — one clause)', bengali: 'একটি clause — simple।' },
+      { sentence: 'He reads books, and he writes poems. (compound — two clauses)', bengali: 'দুটি clause, and দিয়ে জোড়া — compound।' },
+      { sentence: 'He reads books because he loves knowledge. (complex — dependent clause)', bengali: 'Because দিয়ে dependent clause — complex।' },
+    ],
+    traps: [
+      'Although থাকলে but বসে না — দুটি একসঙ্গে নয়।',
+      'Because দিয়ে শুরু করা অংশ একা বাক্য নয় — মূল clause ছাড়া সেটি fragment।',
+      'Compound-এ and/but/or-এর আগে কমা বসে; semicolon দিয়েও দুটি clause জোড়া যায়।',
+    ],
+  },
+  'Difference Between Words': {
+    ruleBn:
+      'একই রকম দেখতে বা শুনতে দুটি শব্দের অর্থ আলাদা — এটাই এই টপিকের পরীক্ষা। Accept (গ্রহণ করা) বনাম except (ছাড়া), advice (noun) বনাম advise (verb), affect (verb) বনাম effect (noun) — এমন জোড়াগুলো আলাদা করে শিখতে হয়।',
+    ruleEn:
+      'Two words that look or sound alike can mean different things. Learn the pairs apart: accept vs except, advice (noun) vs advise (verb), affect (verb) vs effect (noun).',
+    examples: [
+      { sentence: 'Please accept my gift. / Everyone came except Rahim.', bengali: 'Accept — গ্রহণ করা; except — ছাড়া।' },
+      { sentence: 'He gave me good advice. / Please advise me.', bengali: 'Advice — noun; advise — verb।' },
+      { sentence: 'The rain will affect the match. / The effect was clear.', bengali: 'Affect — verb; effect — noun।' },
+    ],
+    traps: [
+      'একটি অক্ষরের পার্থক্যেই অর্থ বদলে যায় — বানান মনোযোগ দিয়ে দেখো।',
+      'Noun বনাম verb জোড়া গুলিও না: practice (noun) / practise (verb), advice / advise।',
+      'Beside (পাশে) বনাম besides (এছাড়া) — অর্থ সম্পূর্ণ আলাদা।',
+    ],
+  },
+  'Figures of Speech': {
+    ruleBn:
+      'Figure of speech হলো অলঙ্কার — শব্দের আক্ষরিক অর্থের বাইরে বিশেষ প্রকাশ। Simile-তে like/as থাকে, metaphor-এ সরাসরি তুলনা হয়, personification-এ জড় বস্তুকে মানবীয় গুণ দেওয়া হয়, hyperbole-তে অতিরঞ্জন হয়, irony-তে উল্টো অর্থ বোঝায়।',
+    ruleEn:
+      'Figures of speech are ornaments of language beyond literal meaning. A simile uses like or as, a metaphor compares directly, personification gives human qualities to things, hyperbole exaggerates, irony means the opposite.',
+    examples: [
+      { sentence: 'She is as brave as a lion. (simile)', bengali: 'As দিয়ে তুলনা — simile।' },
+      { sentence: 'Time is money. (metaphor)', bengali: 'সরাসরি তুলনা, like/as নেই — metaphor।' },
+      { sentence: 'The wind whispered through the trees. (personification)', bengali: 'বাতাসকে মানবীয় গুণ দেওয়া হয়েছে — personification।' },
+    ],
+    traps: [
+      'Like/as থাকলেই simile, না থাকলে metaphor — এই পার্থক্যটিই সবচেয়ে বেশি আসে।',
+      'Hyperbole আক্ষরিক নয়: “I have told you a million times” — আসলে দশ লাখ বার নয়।',
+      'Personification-এ জড় বস্তু মানুষের মতো কাজ করে — metaphor-এর সঙ্গে গুলিও না।',
+    ],
+  },
+  Gender: {
+    ruleBn:
+      'Gender মানে লিঙ্গ: masculine (পুংলিঙ্গ), feminine (স্ত্রীলিঙ্গ), common (উভয়) ও neuter (ক্লীব)। অনেক feminine হয় -ess, -ine বা -trix যোগে (lion → lioness, hero → heroine); কিছু জোড়া সম্পূর্ণ আলাদা শব্দ (king → queen, husband → wife)।',
+    ruleEn:
+      'Gender means masculine, feminine, common or neuter. Many feminines add -ess, -ine or -trix (lion → lioness, hero → heroine); some pairs are completely different words (king → queen, husband → wife).',
+    examples: [
+      { sentence: 'King → queen; hero → heroine; lion → lioness.', bengali: 'Masculine থেকে feminine — নিয়মিত ও অনিয়মিত দুই রকমই হয়।' },
+      { sentence: 'Actor → actress; host → hostess; poet → poetess.', bengali: '-ess যোগে feminine।' },
+      { sentence: 'Child, student, teacher — common gender; table, book — neuter gender.', bengali: 'উভয় লিঙ্গে ব্যবহার হলে common, জড় বস্তু হলে neuter।' },
+    ],
+    traps: [
+      'সব শব্দে -ess বসে না — কিছু জোড়া সম্পূর্ণ আলাদা শব্দে হয়।',
+      'Common gender-এর শব্দে he/she প্রসঙ্গ অনুযায়ী বসে — শব্দটি নিজে masculine বা feminine নয়।',
+      'Neuter gender-এর সঙ্গে it বসে — he/she নয়।',
+    ],
+  },
+  'Same Word used as Different Parts of Speech': {
+    ruleBn:
+      'একই শব্দ বাক্যে ভিন্ন ভিন্ন কাজ করলে ভিন্ন part of speech হয়। শব্দের অর্থ নয়, বাক্যে তার অবস্থান ও কাজই পরিচয় ঠিক করে: water — noun হলে নাম, verb হলে কাজ; fast — noun-এর আগে adjective, verb-এর পরে adverb।',
+    ruleEn:
+      'One word can be different parts of speech — what it does in the sentence decides, not its meaning. Water is a noun when it names and a verb when it acts; fast is an adjective before a noun and an adverb after a verb.',
+    examples: [
+      { sentence: 'Drink water. (noun) / Water the plants. (verb)', bengali: 'নাম বোঝালে noun, কাজ বোঝালে verb।' },
+      { sentence: 'She is a fast runner. (adjective) / She runs fast. (adverb)', bengali: 'Noun-এর আগে adjective, verb-এর পরে adverb।' },
+      { sentence: 'He sat round the table. (preposition) / The earth is round. (adjective)', bengali: 'অবস্থান বদলে part of speech বদলায়।' },
+    ],
+    traps: [
+      'শব্দের অর্থ দেখে part of speech ঠিক কোরো না — বাক্যে তার কাজ দেখো।',
+      '-ly থাকলেই adverb নয় — friendly, lovely হলো adjective।',
+      'Underlined শব্দের আগের ও পরের শব্দ দেখো — সেটাই পরিচয় বলে দেয়।',
+    ],
+  },
+  Derivatives: {
+    ruleBn:
+      'Derivative মানে মূল শব্দ (root) থেকে prefix বা suffix যোগে নতুন শব্দ তৈরি। Suffix-ই part of speech বদলায়: beauty (noun) → beautify (verb) → beautiful (adjective) → beautifully (adverb)। Prefix অর্থ বদলায়: happy → unhappy, possible → impossible।',
+    ruleEn:
+      'A derivative is a new word made from a root by adding a prefix or suffix. The suffix changes the part of speech: beauty (noun) → beautify (verb) → beautiful (adjective) → beautifully (adverb). The prefix changes the meaning: happy → unhappy.',
+    examples: [
+      { sentence: 'Beauty (noun) → beautify (verb) → beautiful (adjective) → beautifully (adverb).', bengali: 'একই মূল শব্দ, চারটি রূপ।' },
+      { sentence: 'Decide (verb) → decision (noun) → decisive (adjective).', bengali: 'Suffix-ই part of speech বদলায়।' },
+      { sentence: 'Happy (adjective) → happiness (noun) → unhappy (adjective) → happily (adverb).', bengali: 'Prefix অর্থ বদলায়, suffix রূপ বদলায়।' },
+    ],
+    traps: [
+      'Suffix দেখে part of speech চিনতে শেখো: -tion/-ment = noun, -ly = adverb (বেশিরভাগ)।',
+      'বানান বদলায়: happy → happiness-এ y বদলে i হয়; decide → decision-এ de বদলে si হয়।',
+      'Root চিনলে অচেনা শব্দের অর্থও আন্দাজ করা যায় — dict (বলা), port (বহন করা)।',
     ],
   },
 };
