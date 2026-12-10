@@ -2,7 +2,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 
 const root = path.join(process.cwd(), 'data', 'questions');
-const expectedBaseTotal = 11055;
+const expectedBaseTotal = 11053;
 const expectedTopics = 59;
 const expectedFiles = 60;
 const files = [];
