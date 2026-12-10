@@ -1,11 +1,11 @@
 // Learn grouping for the Master English question bank.
 //
-// The bank holds 59 topics and 11,211 exam-ready questions (cleaned set;
+// The bank holds 59 topics and 11,362 exam-ready questions (cleaned set;
 // see data/questions/topics.json). Learn previously showed only the 6
 // hand-written topics in mock-data. These groups are the single source of
 // truth for the Learn index: 7 subjects, topics inside, sorted by exam
 // weight (question count) rather than alphabetically. Counts below are the
-// cleaned counts from topics.json and sum to exactly 11,211. No answer
+// cleaned counts from topics.json and sum to exactly 11,362. No answer
 // keys live in this file or anywhere client-side.
 
 export type ExamTrack = 'du' | 'bcs' | 'bank';
@@ -21,7 +21,7 @@ export interface LearnTopic {
   description: string;
   /** Which exam tracks this topic matters most for. */
   tracks: ExamTrack[];
-  /** True for the 12 highest-weight topics (6,088 questions, 54% of the bank). */
+  /** True for the 12 highest-weight topics (6,239 questions, 55% of the bank). */
   top12: boolean;
 }
 
@@ -140,7 +140,7 @@ export const LEARN_SUBJECTS: LearnSubject[] = [
     description: 'English literature, quotations, figures of speech and Bangla–English translation.',
     topics: [
       topic('Literature, Literary terms, Titles, Authors & their works', 458, 'সাহিত্য', 'Periods, authors, titles and literary terms — the BCS literature block.', ['bcs', 'du'], true),
-      topic('Translation', 349, 'অনুবাদ', 'Bangla to English and English to Bangla translation.', ['du', 'bcs'], true),
+      topic('Translation', 500, 'অনুবাদ', 'Bangla to English and English to Bangla translation.', ['du', 'bcs'], true),
       topic('Quotations', 120, 'উক্তি', 'Famous quotations and who said them.', ['bcs']),
       topic('Figures of Speech', 102, 'অলঙ্কার', 'Simile, metaphor, personification, irony and more.', ['bcs', 'du']),
     ],

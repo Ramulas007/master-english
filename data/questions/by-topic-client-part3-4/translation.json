@@ -4,7 +4,7 @@
     "serial": "TRANS-0001",
     "topicSerial": 1,
     "topic": "Translation",
-    "question": "“SPT RMT Z- Translate into English-",
+    "question": "Translate into English: আমার খাওয়ার রুচি নেই।",
     "options": [
       "I’m full",
       "I have no appetite",
@@ -13,24 +13,11 @@
     ]
   },
   {
-    "id": 9951,
-    "serial": "TRANS-0002",
-    "topicSerial": 2,
-    "topic": "Translation",
-    "question": "<> The translation of the sentence SOT ASAT HA fet’ Ae",
-    "options": [
-      "Tam to go",
-      "I was to go",
-      "Ihave to go",
-      "I was supposed to go. eco i"
-    ]
-  },
-  {
     "id": 9952,
     "serial": "TRANS-0003",
     "topicSerial": 3,
     "topic": "Translation",
-    "question": "afer ffecr whe-Choose the correct translation.",
+    "question": "Translate into English: বাতিটা নিভিয়ে দাও।",
     "options": [
       "Put on the lamp",
       "Put out the lamp",
@@ -43,7 +30,7 @@
     "serial": "TRANS-0004",
     "topicSerial": 4,
     "topic": "Translation",
-    "question": "Translate into English : f¥ cacy Ateca??",
+    "question": "Translate into English: সে কি এই খবরটি পেয়ে থাকবে?",
     "options": [
       "Would this news get by him?",
       "Will he have got this news?",
@@ -56,7 +43,7 @@
     "serial": "TRANS-0005",
     "topicSerial": 5,
     "topic": "Translation",
-    "question": "The correct translation of SCs",
+    "question": "Translate into English: সে গণিতে দুর্বল।",
     "options": [
       "He is weak in mathematics",
       "He is bad in mathematics",
@@ -69,7 +56,7 @@
     "serial": "TRANS-0006",
     "topicSerial": 6,
     "topic": "Translation",
-    "question": "Translate into English: Ty",
+    "question": "Translate into English: লক্ষ করো! ওখানের পানি গভীর।",
     "options": [
       "Look! The water is deep here",
       "Notice! The water is deep there",
@@ -82,7 +69,7 @@
     "serial": "TRANS-0007",
     "topicSerial": 7,
     "topic": "Translation",
-    "question": "TRIS aes HRTEM | HSS Aecaler TANT CHANG?",
+    "question": "Translate into English: মানবজাতি এখন ঝুঁকির মুখে।",
     "options": [
       "Mankind are at a stake now",
       "Mankind are at dangers now",
@@ -95,7 +82,7 @@
     "serial": "TRANS-0008",
     "topicSerial": 8,
     "topic": "Translation",
-    "question": "A EIT ay’ Bealecw fos arth aise? e!",
+    "question": "Translate into English: বয়সের দিক দিয়ে সে আমার চেয়ে বড়।",
     "options": [
       "He is senior than me in age",
       "He is senior by me in respect of age",
@@ -108,7 +95,7 @@
     "serial": "TRANS-0009",
     "topicSerial": 9,
     "topic": "Translation",
-    "question": "“gPR re Fitcet SeTRY?",
+    "question": "Translate into English: তুমি কার সঙ্গে কথা বলছ?",
     "options": [
       "Whom are you speaking?",
       "Whom are you speaking with?",
@@ -121,7 +108,7 @@
     "serial": "TRANS-0010",
     "topicSerial": 10,
     "topic": "Translation",
-    "question": "SAT SMT HAC VTA | at",
+    "question": "Translate into English: অলস লোক কখনো সুখী হয় না।",
     "options": [
       "An idle man is always happy",
       "The idle man is always happy",
@@ -134,7 +121,7 @@
     "serial": "TRANS-0011",
     "topicSerial": 11,
     "topic": "Translation",
-    "question": "RAE BATS BATS STA is",
+    "question": "Translate into English: ছেলেটি কাঁদতে কাঁদতে আমার কাছে এলো।",
     "options": [
       "The boy came to me crying",
       "The boy came near me crying. (",
@@ -147,7 +134,7 @@
     "serial": "TRANS-0012",
     "topicSerial": 12,
     "topic": "Translation",
-    "question": "abil CUE Tits | ;",
+    "question": "Translate into English: শব্দটি কলম দিয়ে কেটে দাও।",
     "options": [
       "Pen through the word",
       "Cut the word \"",
@@ -160,7 +147,7 @@
     "serial": "TRANS-0013",
     "topicSerial": 13,
     "topic": "Translation",
-    "question": "a PT CTO I i",
+    "question": "Translate into English: আমরা বিষয়টি নিয়ে আলোচনা করব।",
     "options": [
       "We shall discuss to the matter",
       "We shall discuss about the matter. I t",
@@ -173,7 +160,7 @@
     "serial": "TRANS-0014",
     "topicSerial": 14,
     "topic": "Translation",
-    "question": "wat Sree Bre SAA |",
+    "question": "Translate into English: আমি তাকে নিয়ে হাসিনি।",
     "options": [
       "I did not laugh at him",
       "I did not laugh with him. aT",
@@ -186,7 +173,7 @@
     "serial": "TRANS-0015",
     "topicSerial": 15,
     "topic": "Translation",
-    "question": "wher AICS CAAT -Its English translation is",
+    "question": "Translate into English: আমি তাকে নাচতে দেখেছি।",
     "options": [
       "I saw her danced",
       "I saw her to dance. : i",
@@ -199,7 +186,7 @@
     "serial": "TRANS-0016",
     "topicSerial": 16,
     "topic": "Translation",
-    "question": "The correct translation of the sentence ‘gat Wifice afer Saat A is -",
+    "question": "Translate into English: তারা আসতে অস্বীকার করল।",
     "options": [
       "They refused to come",
       "They denied to come Be i i",
@@ -212,7 +199,7 @@
     "serial": "TRANS-0017",
     "topicSerial": 17,
     "topic": "Translation",
-    "question": "orf otter -aat Bera i",
+    "question": "Translate into English: আমি চা নিই না।",
     "options": [
       "I do not drink tea",
       "I do not take tea",
@@ -225,7 +212,7 @@
     "serial": "TRANS-0018",
     "topicSerial": 18,
     "topic": "Translation",
-    "question": "feo wea Tyee! The English translation of this sentence is- fees recat |",
+    "question": "Translate into English: নিত্যপ্রয়োজনীয় দ্রব্যের মূল্য লাফিয়ে লাফিয়ে বাড়ছে।",
     "options": [
       "The price of essential goods is rising leaps and bounds",
       "The price of essential goods is rising by leaps and bounds",
@@ -238,7 +225,7 @@
     "serial": "TRANS-0019",
     "topicSerial": 19,
     "topic": "Translation",
-    "question": "Choose the best translation: fort Secattea are TGF | t",
+    "question": "Translate into English: তিনি ইংরেজির একজন পণ্ডিত অধ্যাপক।",
     "options": [
       "He is an erudite professor of English. +",
       "He is a professor with outstanding knowledge in English",
@@ -251,7 +238,7 @@
     "serial": "TRANS-0020",
     "topicSerial": 20,
     "topic": "Translation",
-    "question": "Choose the English Translation of- f Seca Faqatens Preacel?",
+    "question": "Translate into English: তুমি কি কখনো কক্সবাজার গিয়েছ?",
     "options": [
       "Have you gone to Cox’s Bazar?",
       "Have you ever gone Cox’s Bazar?",
@@ -260,24 +247,11 @@
     ]
   },
   {
-    "id": 9970,
-    "serial": "TRANS-0021",
-    "topicSerial": 21,
-    "topic": "Translation",
-    "question": "Translate into English: “café ave Spice Het BEA |”",
-    "options": [
-      "The girl laughingly entered the room",
-      "The girl laughing entered the room",
-      "The girl laughed entered the room",
-      "The girl entered the room laughing"
-    ]
-  },
-  {
     "id": 9971,
     "serial": "TRANS-0022",
     "topicSerial": 22,
     "topic": "Translation",
-    "question": "i Translate into English: “ceofre Dstat Face |” =,",
+    "question": "Translate into English: কেটলিতে পানি অল্প আঁচে ফুটছে।",
     "options": [
       "The water is simmering in the kettle",
       "The water is boiling in the kettle",
@@ -290,7 +264,7 @@
     "serial": "TRANS-0023",
     "topicSerial": 23,
     "topic": "Translation",
-    "question": "“/\\ Translate into English : eacat gateiot Ficacer? Sad",
+    "question": "Translate into English: তুমি কি কখনো কুয়াকাটা ঘুরে এসেছ?",
     "options": [
       "Have you ever gone to Kuakata?",
       "Have you gone to Kuakata ever?",
@@ -305,10 +279,10 @@
     "topic": "Translation",
     "question": "‘The flower is about to bloom’-translate it into Bengali. .",
     "options": [
-      "Bae aca coteT",
-      "Bib Bi eras aie BoA AT",
-      "Fae aarg",
-      "Fath offer corer"
+      "ফুলটি ফুটেছে",
+      "ফুলটি আগামীকাল ফুটবে",
+      "ফুলটি ফুটতে চলেছে",
+      "ফুলটি শুকিয়ে গেছে"
     ]
   },
   {
@@ -318,10 +292,10 @@
     "topic": "Translation",
     "question": "The meaning of ‘It is a cock and bull story’ is- é",
     "options": [
-      "abt aera ster",
-      "abt aot wrretey ster",
-      "abt aait Hey TIT",
-      "abt watt cuast @ aICET"
+      "সত্য ঘটনা",
+      "আজগুবি গল্প",
+      "মজার গল্প",
+      "দুঃখের গল্প"
     ]
   },
   {
@@ -329,7 +303,7 @@
     "serial": "TRANS-0026",
     "topicSerial": 26,
     "topic": "Translation",
-    "question": "FitwtT BOTS AT | |",
+    "question": "Translate into English: সে সাঁতার কাটতে জানে না।",
     "options": [
       "He does not know swim",
       "He does not know to swimming",
@@ -342,7 +316,7 @@
     "serial": "TRANS-0027",
     "topicSerial": 27,
     "topic": "Translation",
-    "question": "SAS ay REM, BIR AT?",
+    "question": "Translate into English: সে একজন সৎ লোক ছিল, তাই নয় কি?",
     "options": [
       "He was trustful, was he?",
       "He was an honest man, wasn’t he?",
@@ -355,7 +329,7 @@
     "serial": "TRANS-0028",
     "topicSerial": 28,
     "topic": "Translation",
-    "question": "Poh BATS APTS HIATT BCE |",
+    "question": "Translate into English: শিশুটি হাসতে হাসতে আমার কাছে এলো।",
     "options": [
       "The baby came to me to laughing",
       "The baby came to me laughing",
@@ -368,7 +342,7 @@
     "serial": "TRANS-0029",
     "topicSerial": 29,
     "topic": "Translation",
-    "question": "aart st HSA AT |",
+    "question": "Translate into English: গুজবে কান দেওয়া উচিত নয়।",
     "options": [
       "One should not concentrate on rumour",
       "We should not hear rumour",
@@ -381,7 +355,7 @@
     "serial": "TRANS-0030",
     "topicSerial": 30,
     "topic": "Translation",
-    "question": "Aicw Sritew aetiey VT |",
+    "question": "Translate into English: সে হাঁপাতে হাঁপাতে এখানে এলো।",
     "options": [
       "He has come here exhausted",
       "He had come here running",
@@ -394,7 +368,7 @@
     "serial": "TRANS-0031",
     "topicSerial": 31,
     "topic": "Translation",
-    "question": "fog sata OCT Ort Fer COTA AHS | |",
+    "question": "Translate into English: ঝাঁপ দেওয়ার আগে দেখে নাও।",
     "options": [
       "Think before you do anything",
       "Look before you leap",
@@ -407,7 +381,7 @@
     "serial": "TRANS-0032",
     "topicSerial": 32,
     "topic": "Translation",
-    "question": "corrat f aeicr ets? |",
+    "question": "Translate into English: তুমি কি এখানে থাকো?",
     "options": [
       "Do you lives here?",
       "Does you live here?",
@@ -420,7 +394,7 @@
     "serial": "TRANS-0033",
     "topicSerial": 33,
     "topic": "Translation",
-    "question": "The correct translation of Cat Ty TAR BUT is-",
+    "question": "Translate into English: এখানে তার খুব কম বন্ধু আছে।",
     "options": [
       "He has no friends here at all",
       "He has few friends here",
@@ -433,7 +407,7 @@
     "serial": "TRANS-0034",
     "topicSerial": 34,
     "topic": "Translation",
-    "question": "The English translation of attr a qafeay” is",
+    "question": "Translate into English: গতকাল এখানে কি বৃষ্টি হয়েছিল?",
     "options": [
       "Was it rained here yesterday?",
       "What was rained here yesterday?",
@@ -446,7 +420,7 @@
     "serial": "TRANS-0035",
     "topicSerial": 35,
     "topic": "Translation",
-    "question": "The correct translation of steat cies aca |” is",
+    "question": "Translate into English: তার খাওয়ার রুচি ভালো।",
     "options": [
       "He can eat well",
       "He has a good appetite",
@@ -459,7 +433,7 @@
     "serial": "TRANS-0036",
     "topicSerial": 36,
     "topic": "Translation",
-    "question": "The English translation of ‘cotta atata cit St?",
+    "question": "Translate into English: তোমার বাবা কী করেন?",
     "options": [
       "What job is your father with?",
       "Who is your father?",
@@ -474,10 +448,10 @@
     "topic": "Translation",
     "question": "The Bangla translation of ‘I have come on time.’ is :",
     "options": [
-      "SIRT ore Routt GIES aca",
-      "wif aT Veat MAT aE",
-      "SiR rer acre",
-      "Sif aise ara ATARI"
+      "আমি দেরিতে এসেছি",
+      "আমি সময়মতো যাব",
+      "আমি সময়মতো আসিনি",
+      "আমি সময়মতো এসেছি"
     ]
   },
   {
@@ -485,7 +459,7 @@
     "serial": "TRANS-0038",
     "topicSerial": 38,
     "topic": "Translation",
-    "question": "SRNR AT COT atiaenta at Patani Seater AIA",
+    "question": "Translate into English: আমরা না হেসে পারলাম না।",
     "options": [
       "We laughed and did nothing",
       "We could but not laugh",
@@ -498,7 +472,7 @@
     "serial": "TRANS-0039",
     "topicSerial": 39,
     "topic": "Translation",
-    "question": "i The correct translation of ‘ei esattay ort |? e ;",
+    "question": "Translate into English: সে কিংকর্তব্যবিমূঢ় হয়ে পড়ল।",
     "options": [
       "He found himself at witts' end",
       "He found himself at his wits' end",
@@ -511,7 +485,7 @@
     "serial": "TRANS-0040",
     "topicSerial": 40,
     "topic": "Translation",
-    "question": "‘ Translate into English:",
+    "question": "Translate into English: রাজনীতিতে তার কোনো ব্যক্তিগত স্বার্থ নেই।",
     "options": [
       "He has no political axe to grind",
       "He has no political will to move on. \"",
@@ -524,7 +498,7 @@
     "serial": "TRANS-0041",
     "topicSerial": 41,
     "topic": "Translation",
-    "question": ": Choose the best translation of ‘apt earre GBs At I? is- __",
+    "question": "Translate into English: ঝোড়ো বাতাসের সঙ্গে গুঁড়ি গুঁড়ি বৃষ্টি পড়ছিল।",
     "options": [
       "The rain fell in torrents",
       "It was drizzling with gusty wind",
@@ -537,7 +511,7 @@
     "serial": "TRANS-0042",
     "topicSerial": 42,
     "topic": "Translation",
-    "question": "Ib Store Ute’ Ads translationn",
+    "question": "Translate into English: বাঁচো এবং বাঁচতে দাও।",
     "options": [
       "Live and lettolive",
       "Live and let live",
@@ -550,7 +524,7 @@
     "serial": "TRANS-0043",
     "topicSerial": 43,
     "topic": "Translation",
-    "question": "Choose the correct translation in English- ‘aay ary atabIe caw’ =",
+    "question": "Translate into English: রহিম প্রায় পুরো মাছটাই খেয়ে ফেলল।",
     "options": [
       "Rahim ate almost the whole fish",
       "Rahim almost ate the whole fish",
@@ -563,7 +537,7 @@
     "serial": "TRANS-0044",
     "topicSerial": 44,
     "topic": "Translation",
-    "question": "viet ery Regte? \\",
+    "question": "Translate into English: ঢাকা কিসের জন্য বিখ্যাত?",
     "options": [
       "What is Dhaka famous for?",
       "Why Dhaka is famous?",
@@ -572,24 +546,11 @@
     ]
   },
   {
-    "id": 9994,
-    "serial": "TRANS-0045",
-    "topicSerial": 45,
-    "topic": "Translation",
-    "question": "Pen through the GAIT :",
-    "options": [
-      "area Bora CRN",
-      "ISH aataa TTT OPANS",
-      "“IRAE cate Hite",
-      "Tani WE CPT"
-    ]
-  },
-  {
     "id": 9995,
     "serial": "TRANS-0046",
     "topicSerial": 46,
     "topic": "Translation",
-    "question": "Pata Set CATE fine At-Aealer WaT HAAG?",
+    "question": "Translate into English: কখনো হার মানার কথা বলো না।",
     "options": [
       "Never give up trying",
       "Never stop trying",
@@ -604,10 +565,10 @@
     "topic": "Translation",
     "question": "Toerr is human.",
     "options": [
-      "ArT aT",
-      "wATetfe afofeenerart",
-      "TRS BIAS Gat",
-      "AGATA"
+      "ভুল করা অমানবিক",
+      "ভুল করা পাপ",
+      "মানুষ মাত্রই ভুল করে",
+      "মানুষ কখনো ভুল করে না"
     ]
   },
   {
@@ -615,7 +576,7 @@
     "serial": "TRANS-0048",
     "topicSerial": 48,
     "topic": "Translation",
-    "question": "The English Translation of the sentence ‘“tetete fers arttttert orat Ba’ will be-",
+    "question": "Translate into English: দণ্ডপ্রাপ্ত আসামিকে আগামীকাল ফাঁসি দেওয়া হবে।",
     "options": [
       "The convict will be hung tomorrow",
       "The convict will be hanged tomorrow",
@@ -628,7 +589,7 @@
     "serial": "TRANS-0049",
     "topicSerial": 49,
     "topic": "Translation",
-    "question": "The English Translation of the sentence ‘late Alcs Aloe Lat AGT?",
+    "question": "Translate into English: চোরটি হাতেনাতে ধরা পড়ল।",
     "options": [
       "The thief was caught by red-handed",
       "The thief was caught red-handed",
@@ -641,7 +602,7 @@
     "serial": "TRANS-0050",
     "topicSerial": 50,
     "topic": "Translation",
-    "question": "The English Translation of the sentence stats fret ater Ateo will be- -",
+    "question": "Translate into English: সে সুখে-দুঃখে আমাকে সাহায্য করে।",
     "options": [
       "He helps me thick and thin",
       "He helps me in thick and thin",
@@ -654,7 +615,7 @@
     "serial": "TRANS-0051",
     "topicSerial": 51,
     "topic": "Translation",
-    "question": "wlan ain afta TS UAT eect!",
+    "question": "Translate into English: আহা, যদি আমি পাখির মতো উড়তে পারতাম!",
     "options": [
       "If I would have the wings of a bird!",
       "Had I the wings of bird!",
@@ -667,7 +628,7 @@
     "serial": "TRANS-0052",
     "topicSerial": 52,
     "topic": "Translation",
-    "question": "‘Slr comtt St?",
+    "question": "Translate into English: সে কী?",
     "options": [
       "What is his position?",
       "What is his capacity?",
@@ -680,7 +641,7 @@
     "serial": "TRANS-0053",
     "topicSerial": 53,
     "topic": "Translation",
-    "question": "| Ceit CICA!",
+    "question": "Translate into English: একজন ডাক্তার ডেকে আনো।",
     "options": [
       "Call doctor",
       "Call for doctor",
@@ -693,7 +654,7 @@
     "serial": "TRANS-0054",
     "topicSerial": 54,
     "topic": "Translation",
-    "question": "ahr atest aot’",
+    "question": "Translate into English: আমি যদি রাজা হতাম!",
     "options": [
       "Thinking, if I could be aking!",
       "I wish I was a king!",
@@ -706,7 +667,7 @@
     "serial": "TRANS-0055",
     "topicSerial": 55,
     "topic": "Translation",
-    "question": "seit wns shtcr creat staziba miss Scaler water Aes cata?",
+    "question": "Translate into English: আমাকে কাজটি করিয়ে নিতেই হবে।",
     "options": [
       "I must do the work",
       "I will have done the work surely",
@@ -715,37 +676,11 @@
     ]
   },
   {
-    "id": 10005,
-    "serial": "TRANS-0056",
-    "topicSerial": 56,
-    "topic": "Translation",
-    "question": "| ‘Everybody cried up her beauty’ qiifea zatee qatqan- i",
-    "options": [
-      "ACCT wis Fer",
-      "cues Ura Giracia Sat aie Saw",
-      "Sia at Fice eirorce fer FAIS",
-      "cracls Te OF eicercra Tes CTCL"
-    ]
-  },
-  {
-    "id": 10006,
-    "serial": "TRANS-0057",
-    "topicSerial": 57,
-    "topic": "Translation",
-    "question": "| i The singer has a very sonorous voice. @aviea \"fea qaqa :",
-    "options": [
-      "Isat Gare orbs wera",
-      "sitacea BCaAT",
-      "UCR tere ster te HEB",
-      "asi SIT ART"
-    ]
-  },
-  {
     "id": 10007,
     "serial": "TRANS-0058",
     "topicSerial": 58,
     "topic": "Translation",
-    "question": "The appropriate translation of the sentence PFs Sioa Gal eat aT TACT is:",
+    "question": "Translate into English: দেরি করার জন্য আমাদের শিক্ষক আমাদের বকাঝকা করলেন।",
     "options": [
       "Our teacher expelled us for being late",
       "Our teacher detained us for being late",
@@ -758,7 +693,7 @@
     "serial": "TRANS-0059",
     "topicSerial": 59,
     "topic": "Translation",
-    "question": "The English translation of atta Fata Gifs Fat is:",
+    "question": "Translate into English: আমার কথায় সে আপত্তি জানাল।",
     "options": [
       "He was unhappy at my words",
       "He rebuked me for my speech",
@@ -771,7 +706,7 @@
     "serial": "TRANS-0060",
     "topicSerial": 60,
     "topic": "Translation",
-    "question": "The English Translation of gate Wea FAR?”",
+    "question": "Translate into English: তুমি এখানে কার অপেক্ষা করছ?",
     "options": [
       "For whom you are waiting here?",
       "Who are you awaiting here for?",
@@ -786,10 +721,10 @@
     "topic": "Translation",
     "question": "The Bangla Translation of “You owe me takas.” is:",
     "options": [
-      "SIRT COMMIT PNR Go Bret a",
-      "Bit arata co Brat Ais",
-      "SIICe co Bet ata Frcatact",
-      "wht arta Co Brat coca"
+      "তুমি আমার কাছে টাকা ঋণী আছো",
+      "আমি তোমার কাছে টাকা ঋণী আছি",
+      "তুমি আমাকে টাকা দিয়েছ",
+      "আমি তোমাকে টাকা দিয়েছি"
     ]
   },
   {
@@ -797,7 +732,7 @@
     "serial": "TRANS-0062",
     "topicSerial": 62,
     "topic": "Translation",
-    "question": "“GaP ETS DAR’ a Beater",
+    "question": "Translate into English: ট্রেনটি সময়মতো চলছে।",
     "options": [
       "The train is running within time",
       "The train is running by time",
@@ -810,7 +745,7 @@
     "serial": "TRANS-0063",
     "topicSerial": 63,
     "topic": "Translation",
-    "question": "“tpt otgoS Teta? ost Secaler",
+    "question": "Translate into English: গল্পটি পড়তে আনন্দদায়ক।",
     "options": [
       "Reading of thie story is pleasant",
       "The story is pleasant for reading",
@@ -823,7 +758,7 @@
     "serial": "TRANS-0064",
     "topicSerial": 64,
     "topic": "Translation",
-    "question": "Translate it ‘afer Go HET",
+    "question": "Translate into English: বৃষ্টির দিনের জন্য কিছু সঞ্চয় করে রেখো।",
     "options": [
       "Save something for bad days",
       "Save something for rainy days",
@@ -836,7 +771,7 @@
     "serial": "TRANS-0065",
     "topicSerial": 65,
     "topic": "Translation",
-    "question": "acd sans seria fesatecs Piers",
+    "question": "Translate into English: তুমি কি কখনো রাজশাহী বিশ্ববিদ্যালয় ঘুরে এসেছ?",
     "options": [
       "Have you ever go to Rajshahi University?",
       "Have you ever been to Rajshahi University?",
@@ -849,7 +784,7 @@
     "serial": "TRANS-0066",
     "topicSerial": 66,
     "topic": "Translation",
-    "question": "sahet aft gfScahionpre ate | ;",
+    "question": "Translate into English: ভর্তি পরীক্ষা একটি প্রতিযোগিতামূলক পরীক্ষা।",
     "options": [
       "Admission test is a competitive exam",
       "Admission test is a competition exam",
@@ -858,37 +793,11 @@
     ]
   },
   {
-    "id": 10016,
-    "serial": "TRANS-0067",
-    "topicSerial": 67,
-    "topic": "Translation",
-    "question": "se “They are over the moon now.” i The above sentence means- j",
-    "options": [
-      "OAT aay Bron The wet CHAT",
-      "Sat AT",
-      "Oat aay Stem TITS STR",
-      "rat Sim Face scare ACE"
-    ]
-  },
-  {
-    "id": 10017,
-    "serial": "TRANS-0068",
-    "topicSerial": 68,
-    "topic": "Translation",
-    "question": "ay “The man has kicked the bucket.” The sentence means-",
-    "options": [
-      "Tete ast cote",
-      "crate arafeoe ane cacare",
-      "rete afte care Freee",
-      "cre tba ater cre If"
-    ]
-  },
-  {
     "id": 10018,
     "serial": "TRANS-0069",
     "topicSerial": 69,
     "topic": "Translation",
-    "question": "Choose the correct translation of “cotta tet atte AT |” if",
+    "question": "Translate into English: তোমার গায়ের শার্টটা খুব সুন্দর।",
     "options": [
       "The shirt of your body is very nice",
       "The shirt wearing you is very nice",
@@ -901,7 +810,7 @@
     "serial": "TRANS-0070",
     "topicSerial": 70,
     "topic": "Translation",
-    "question": "The translate of the sentence ‘ COT THES HCH Fy |? :",
+    "question": "Translate into English: তোমার বক্তব্য সংক্ষিপ্ত করো।",
     "options": [
       "Short your speech",
       "Cut your speech",
@@ -914,7 +823,7 @@
     "serial": "TRANS-0071",
     "topicSerial": 71,
     "topic": "Translation",
-    "question": "I Translate the sentence into English : ‘weit cta-sat ele |?",
+    "question": "Translate into English: কাজটি হতে দাও।",
     "options": [
       "Let the work done",
       "Let the work be done",
@@ -923,24 +832,11 @@
     ]
   },
   {
-    "id": 10021,
-    "serial": "TRANS-0072",
-    "topicSerial": 72,
-    "topic": "Translation",
-    "question": ": Translate into English:",
-    "options": [
-      "The water is simmering the kettle",
-      "The water is boiling the kettle",
-      "The water is rising high the kettle",
-      "The kettle is over flowing"
-    ]
-  },
-  {
     "id": 10022,
     "serial": "TRANS-0073",
     "topicSerial": 73,
     "topic": "Translation",
-    "question": "WET Fae CiScr Ts | The best translation is -",
+    "question": "Translate into English: সম্ভব হলে একবার ঢুঁ মেরে যেয়ো।",
     "options": [
       "If possible, try to visit",
       "If you can you may come",
@@ -949,24 +845,11 @@
     ]
   },
   {
-    "id": 10023,
-    "serial": "TRANS-0074",
-    "topicSerial": 74,
-    "topic": "Translation",
-    "question": "‘He was out in reckoning’-atayfoa wrqe Fara",
-    "options": [
-      "cnt Set RCH",
-      "ora cotter wat wate",
-      "ora force ca",
-      "set rat ae"
-    ]
-  },
-  {
     "id": 10024,
     "serial": "TRANS-0075",
     "topicSerial": 75,
     "topic": "Translation",
-    "question": "The right translation of wre aaifite is:",
+    "question": "Translate into English: তার বইটি সম্প্রতি প্রকাশিত হয়েছে।",
     "options": [
       "His book has recently been published",
       "His book was recently published",
@@ -981,10 +864,10 @@
     "topic": "Translation",
     "question": "Her eyes loomed large.",
     "options": [
-      "Os ORT AS",
-      "OF cacet OTeTcen",
-      "AG TY WHAT",
-      "ore core of ete"
+      "তার চোখ ছোট দেখাচ্ছিল",
+      "তার চোখ বন্ধ ছিল",
+      "তার চোখ দুটো বড় বড় হয়ে উঠল",
+      "তার চোখ লাল হয়ে গেল"
     ]
   },
   {
@@ -992,7 +875,7 @@
     "serial": "TRANS-0077",
     "topicSerial": 77,
     "topic": "Translation",
-    "question": "SRECT CART TCT |",
+    "question": "Translate into English: অন্ধকে আলো দাও।",
     "options": [
       "The body of the blind gives light",
       "The blind holds the light",
@@ -1005,7 +888,7 @@
     "serial": "TRANS-0078",
     "topicSerial": 78,
     "topic": "Translation",
-    "question": "Biro oft ate |",
+    "question": "Translate into English: তুমি এলে আমি যাব।",
     "options": [
       "If you come, I go",
       "If you will come, I will go",
@@ -1018,7 +901,7 @@
     "serial": "TRANS-0079",
     "topicSerial": 79,
     "topic": "Translation",
-    "question": "after sac GPT apt SACS ANAT |",
+    "question": "Translate into English: তুমি যদি কঠোর পরিশ্রম করে থাকতে, তাহলে পাস করতে পারতে।",
     "options": [
       "If you work hard, you would pass",
       "If you worked hard, you should pass",
@@ -1031,7 +914,7 @@
     "serial": "TRANS-0080",
     "topicSerial": 80,
     "topic": "Translation",
-    "question": "TET AICS AigTS ETE Ree che” Aecatey-",
+    "question": "Translate into English: সে গভীর রাতে পড়তে অভ্যস্ত হয়ে গেল।",
     "options": [
       "He used to reading at late night",
       "He got used to reading at late night",
@@ -1044,7 +927,7 @@
     "serial": "TRANS-0081",
     "topicSerial": 81,
     "topic": "Translation",
-    "question": "nd What is the correct translation of ‘@refta a *iteat’? curetoa oan HSE Rear AIT CHA?",
+    "question": "Translate into English: লোকটির কান পাতলা।",
     "options": [
       "The man’s ear is light",
       "The man cannot maintain secrecy",
@@ -1057,7 +940,7 @@
     "serial": "TRANS-0082",
     "topicSerial": 82,
     "topic": "Translation",
-    "question": "“Te Hee wbais creat Mepis RAY ARatoa TAIT i",
+    "question": "Translate into English: গত সপ্তাহ ধরে আমি ছোটাছুটিতে ব্যস্ত ছিলাম।",
     "options": [
       "I have been ongoing for the whole last week. on the go",
       "I have going for last week",
@@ -1070,7 +953,7 @@
     "serial": "TRANS-0083",
     "topicSerial": 83,
     "topic": "Translation",
-    "question": "State corata wert seq | Foor coat ide?",
+    "question": "Translate into English: আল্লাহ তোমাকে আশীর্বাদ করুন।",
     "options": [
       "May Allah bless you",
       "May Allah do you good ’",
@@ -1079,24 +962,11 @@
     ]
   },
   {
-    "id": 10033,
-    "serial": "TRANS-0084",
-    "topicSerial": 84,
-    "topic": "Translation",
-    "question": "“Sar eee Ret Age a”",
-    "options": [
-      "yellow and blue makes green colour",
-      "yellow and blue are green colour",
-      "yellow and blue equal green colour",
-      "yellow and blue green colour"
-    ]
-  },
-  {
     "id": 10034,
     "serial": "TRANS-0085",
     "topicSerial": 85,
     "topic": "Translation",
-    "question": "an What is the best translation of ‘or OUT STRAT ACT Cte? ? we,",
+    "question": "Translate into English: সে আনন্দে আত্মহারা হয়ে গেল।",
     "options": [
       "He was exceedingly happy",
       "He was excited with joy",
@@ -1109,7 +979,7 @@
     "serial": "TRANS-0086",
     "topicSerial": 86,
     "topic": "Translation",
-    "question": "The correct translation of vice Fett BRAN is, “i",
+    "question": "Translate into English: সে কতটা বুদ্ধিমান বলে তুমি মনে করো?",
     "options": [
       "How much intelligent do you think he is?",
       "How intelligent do you think he is?",
@@ -1122,7 +992,7 @@
     "serial": "TRANS-0087",
     "topicSerial": 87,
     "topic": "Translation",
-    "question": "Choose the appropriate translation of arte at Bier few ataeT SIT BOP",
+    "question": "Translate into English: তুমি যদি এটা আমাকে আগে দিতে পারতে, তাহলে আরও ভালো হতো।",
     "options": [
       "It would have been better if you could give it to me earlier",
       "It could have been better if you could give it earlier",
@@ -1135,7 +1005,7 @@
     "serial": "TRANS-0088",
     "topicSerial": 88,
     "topic": "Translation",
-    "question": "The most correct translation of ‘Sia Gey tat TTY’ is",
+    "question": "Translate into English: তার জন্য জায়গা করে দাও।",
     "options": [
       "Make place for him",
       "Manage place for him",
@@ -1148,7 +1018,7 @@
     "serial": "TRANS-0089",
     "topicSerial": 89,
     "topic": "Translation",
-    "question": "ASR AG ACER | ;",
+    "question": "Translate into English: সে গতকাল বাড়ি এলো।",
     "options": [
       "He had come home yesterday",
       "He has come home last day",
@@ -1161,7 +1031,7 @@
     "serial": "TRANS-0090",
     "topicSerial": 90,
     "topic": "Translation",
-    "question": "‘Brat Ft A, WAR’ The correct translation is:",
+    "question": "Translate into English: মীনা বলল যে সে অসুস্থ ছিল।",
     "options": [
       "Meena told that she has been ill",
       "Meena said that she is ill",
@@ -1170,24 +1040,11 @@
     ]
   },
   {
-    "id": 10040,
-    "serial": "TRANS-0091",
-    "topicSerial": 91,
-    "topic": "Translation",
-    "question": "‘He is yet to take in the situation’ Sxafe aterfoa warse TATA CATA?",
-    "options": [
-      "aeons RFR CHCA",
-      "oats RRS ae ATCA",
-      "Tarte ASRRfS Gat Tare aca",
-      "or came aIBICS ACA"
-    ]
-  },
-  {
     "id": 10041,
     "serial": "TRANS-0092",
     "topicSerial": 92,
     "topic": "Translation",
-    "question": "AaeT ae withFeT- Translate \"EKU MBSTU",
+    "question": "Translate into English: মুষলধারে বৃষ্টি হচ্ছিল।",
     "options": [
       "The rain came down with torrents",
       "The rain came down in torrents",
@@ -1200,7 +1057,7 @@
     "serial": "TRANS-0093",
     "topicSerial": 93,
     "topic": "Translation",
-    "question": "create rata CoC | (Translate into English) |",
+    "question": "Translate into English: মেয়েটি লেখার চেয়ে পড়তে বেশি পছন্দ করে।",
     "options": [
       "The girl prefers to read than to write",
       "The girl like to read than writing",
@@ -1213,7 +1070,7 @@
     "serial": "TRANS-0094",
     "topicSerial": 94,
     "topic": "Translation",
-    "question": "Translate: ttaecat fier fret oat So |",
+    "question": "Translate into English: গাছগুলো দিন দিন আরও লম্বা হচ্ছে।",
     "options": [
       "The trees are growing taller by the day",
       "The trees are growing taller day by day",
@@ -1226,7 +1083,7 @@
     "serial": "TRANS-0095",
     "topicSerial": 95,
     "topic": "Translation",
-    "question": "‘Steer wit eter fiber Ale / ataaiba Tide Seater CaTAIB?",
+    "question": "Translate into English: তাকে তার প্রাপ্য পেতে দাও।",
     "options": [
       "Let him have his due money",
       "Let him have what he owes",
@@ -1239,7 +1096,7 @@
     "serial": "TRANS-0096",
     "topicSerial": 96,
     "topic": "Translation",
-    "question": "The correct translation of the sentence ‘ omit AS Fat CSS is-",
+    "question": "Translate into English: তোমার এই কাজটি করা উচিত ছিল।",
     "options": [
       "You should did this work",
       "You should have done this work",
@@ -1252,7 +1109,7 @@
     "serial": "TRANS-0097",
     "topicSerial": 97,
     "topic": "Translation",
-    "question": "The correct translation of ‘ata # wait Gafge fez?",
+    "question": "Translate into English: আর কে কে সেখানে উপস্থিত ছিল?",
     "options": [
       "Who else were present there?",
       "Whom else were present there?",
@@ -1265,7 +1122,7 @@
     "serial": "TRANS-0098",
     "topicSerial": 98,
     "topic": "Translation",
-    "question": "What is the English translation of the proverb: ‘caigit",
+    "question": "Translate into English: মুখ বন্ধ রাখলে মাছি ধরে না।",
     "options": [
       "Deaf has no enemy",
       "Closed mouth catches no fly",
@@ -1278,7 +1135,7 @@
     "serial": "TRANS-0099",
     "topicSerial": 99,
     "topic": "Translation",
-    "question": "“ore aan He CHC ReHR Hale A RAAT",
+    "question": "Translate into English: তার স্কুলে যেতে একদমই মন চাইছিল না।",
     "options": [
       "She did not at all feel like going to school feel like (doing sth)",
       "She was not willing to go to school",
@@ -1291,7 +1148,7 @@
     "serial": "TRANS-0100",
     "topicSerial": 100,
     "topic": "Translation",
-    "question": "Bitaraereioe i SS",
+    "question": "Translate into English: তুমি কি গতকাল তোমার মাথার চুল কামিয়েছিলে?",
     "options": [
       "Have you shaved your hair off yesterday? !",
       "Did you shave your hair off yesterday?",
@@ -1304,7 +1161,7 @@
     "serial": "TRANS-0101",
     "topicSerial": 101,
     "topic": "Translation",
-    "question": "Gate otet ata | it",
+    "question": "Translate into English: ট্রেনটি ঢাকাগামী।",
     "options": [
       "The train is going to Dhaka",
       "The train is bound for Dhaka",
@@ -1317,7 +1174,7 @@
     "serial": "TRANS-0102",
     "topicSerial": 102,
     "topic": "Translation",
-    "question": "crabtree) - ae e ~",
+    "question": "Translate into English: সে আমার আপন ভাই।",
     "options": [
       "He is my brother",
       "He is my step brother",
@@ -1330,7 +1187,7 @@
     "serial": "TRANS-0103",
     "topicSerial": 103,
     "topic": "Translation",
-    "question": "Gler gear aT |",
+    "question": "Translate into English: জীবন ফুলশয্যা নয়।",
     "options": [
       "The life is not bed of roses",
       "A life is not bed of roses",
@@ -1343,7 +1200,7 @@
     "serial": "TRANS-0104",
     "topicSerial": 104,
     "topic": "Translation",
-    "question": "wairtat Pr set AT |",
+    "question": "Translate into English: জ্ঞানীরা বেশি কথা বলে না।",
     "options": [
       "The wises do not talk much",
       "The wise does not talk much",
@@ -1356,7 +1213,7 @@
     "serial": "TRANS-0105",
     "topicSerial": 105,
     "topic": "Translation",
-    "question": "Pet tmcw since wate sce aT |",
+    "question": "Translate into English: শিশুটি কাঁদতে কাঁদতে আমার কাছে এলো।",
     "options": [
       "The child comes to me run",
       "The child came to me running. \\",
@@ -1365,24 +1222,11 @@
     ]
   },
   {
-    "id": 10055,
-    "serial": "TRANS-0106",
-    "topicSerial": 106,
-    "topic": "Translation",
-    "question": "on ott Bae?",
-    "options": [
-      "The time is over",
-      "Time is over yaa, Time is up",
-      "Time is end",
-      "The time end"
-    ]
-  },
-  {
     "id": 10056,
     "serial": "TRANS-0107",
     "topicSerial": 107,
     "topic": "Translation",
-    "question": "‘sateen Hatter afer Teale?",
+    "question": "Translate into English: এবারের সংগ্রাম মুক্তির সংগ্রাম।",
     "options": [
       "This war is liberation war",
       "This is the war of liberation",
@@ -1395,7 +1239,7 @@
     "serial": "TRANS-0108",
     "topicSerial": 108,
     "topic": "Translation",
-    "question": "The translation of the sentence ‘cotta is-",
+    "question": "Translate into English: তোমার ভেতরের পশুটাকে দমন করো।",
     "options": [
       "Check the beast in you",
       "Catch the animal in you",
@@ -1410,10 +1254,10 @@
     "topic": "Translation",
     "question": "Greck meets a Greek.",
     "options": [
-      "STAN AT CTCET AN",
-      "Deca DATA | !",
-      "Ae cree Davart ore tre",
-      "Oya caters wer crt ANT"
+      "গ্রিকরা বন্ধু হয়ে যায়",
+      "সমানে সমানে লড়াই",
+      "গ্রিকরা পালিয়ে যায়",
+      "গ্রিকরা শান্তিতে থাকে"
     ]
   },
   {
@@ -1421,7 +1265,7 @@
     "serial": "TRANS-0110",
     "topicSerial": 110,
     "topic": "Translation",
-    "question": "Translate into English:",
+    "question": "Translate into English: সে শুধু বোকাই নয়, বাচালও বটে।",
     "options": [
       "He is foolish and talkative",
       "He is not only foolish but also talkative",
@@ -1430,24 +1274,11 @@
     ]
   },
   {
-    "id": 10060,
-    "serial": "TRANS-0111",
-    "topicSerial": 111,
-    "topic": "Translation",
-    "question": "Correct translation of ‘git f eacq ort fieR?? :",
-    "options": [
-      "Have you been to abroad?",
-      "Have you ever been to abroad?",
-      "You have been to abroad?",
-      "You have to abroad?"
-    ]
-  },
-  {
     "id": 10061,
     "serial": "TRANS-0112",
     "topicSerial": 112,
     "topic": "Translation",
-    "question": "ByCw ates At, tes FeTU (@) ararcast Hoe (ag GIA)-s¢, :",
+    "question": "Translate into English: মাছ উড়তে পারে না, পারে কি?",
     "options": [
       "Fishes cannot fly, what can?",
       "Fishes cannot fly, is it?",
@@ -1460,7 +1291,7 @@
     "serial": "TRANS-0113",
     "topicSerial": 113,
     "topic": "Translation",
-    "question": "BRT CAC ALIA? aT CATS GAA:",
+    "question": "Translate into English: কুকুর থেকে সাবধান!",
     "options": [
       "Beware of dogs!",
       "Beware from dogs! '",
@@ -1473,7 +1304,7 @@
     "serial": "TRANS-0114",
     "topicSerial": 114,
     "topic": "Translation",
-    "question": "Sear een apr atte Secale er-",
+    "question": "Translate into English: কানকথায় বিশ্বাস কোরো না।",
     "options": [
       "Do not believe in listening",
       "Do not believe in hearing",
@@ -1486,7 +1317,7 @@
     "serial": "TRANS-0115",
     "topicSerial": 115,
     "topic": "Translation",
-    "question": "“q Rerate arcat aM AAA”-The correct English Translation of this sentence is-",
+    "question": "Translate into English: এই আইনটি আরও তিন মাস বলবৎ থাকবে।",
     "options": [
       "This act will last for three",
       "This law will be applied for at least three months",
@@ -1499,7 +1330,7 @@
     "serial": "TRANS-0116",
     "topicSerial": 116,
     "topic": "Translation",
-    "question": "Or»,",
+    "question": "Translate into English: তার মজার গল্প শুনে ছেলেরা হাসতে হাসতে প্রায় গড়াগড়ি খাচ্ছিল।",
     "options": [
       "Listening to his comedy the boys rolled and laughed. es",
       "Listening to his funny story, the boys rolling laughed. wet",
@@ -1512,7 +1343,7 @@
     "serial": "TRANS-0117",
     "topicSerial": 117,
     "topic": "Translation",
-    "question": "fof ahr Cort aca OATS APT FAT |? ataaioa Hise Sealer cata?",
+    "question": "Translate into English: সে তোমার কাছে তোষামোদ করে যাতে সে নিজের উদ্দেশ্য হাসিল করতে পারে।",
     "options": [
       "He pays obedience to achieve his goal",
       "He dances attendance on you that he may achieve his own end",
@@ -1525,7 +1356,7 @@
     "serial": "TRANS-0118",
     "topicSerial": 118,
     "topic": "Translation",
-    "question": "“SUMCHT ACSA OTT GTA Ret |? aS atasioa Ade Scaler MAT cata?",
+    "question": "Translate into English: আমরা যা পেয়েছি তার চেয়ে বেশি হারিয়েছি।",
     "options": [
       "Our profit was greater than the loss",
       "Our loss was greater than the profit",
@@ -1538,7 +1369,7 @@
     "serial": "TRANS-0119",
     "topicSerial": 119,
     "topic": "Translation",
-    "question": "“aaft cary sibcR?”",
+    "question": "Translate into English: বইটি কেমন বিক্রি হচ্ছে?",
     "options": [
       "How does the book cut readers?",
       "Does the book cut well?",
@@ -1551,7 +1382,7 @@
     "serial": "TRANS-0120",
     "topicSerial": 120,
     "topic": "Translation",
-    "question": "COIS AT (BBA)",
+    "question": "Translate into English: মানুষেরা যেমন চায় তেমনই পায়।",
     "options": [
       "As you want so you get",
       "As man wants so does he get",
@@ -1564,7 +1395,7 @@
     "serial": "TRANS-0121",
     "topicSerial": 121,
     "topic": "Translation",
-    "question": "The correct translation ‘“ifeq yrs Ay Haw Aes |? is— .",
+    "question": "Translate into English: সাকিব ভালোভাবে গাইতে পারে।",
     "options": [
       "Sakib can sing nicely",
       "Sakib can sing well \\",
@@ -1577,7 +1408,7 @@
     "serial": "TRANS-0122",
     "topicSerial": 122,
     "topic": "Translation",
-    "question": "| |",
+    "question": "Translate into English: বাক্যটি কলম দিয়ে কেটে দাও।",
     "options": [
       "Pen through the sentence",
       "Cut the sentence",
@@ -1590,7 +1421,7 @@
     "serial": "TRANS-0123",
     "topicSerial": 123,
     "topic": "Translation",
-    "question": "Scrat aifsce aifSce peat cree Seale aya: a",
+    "question": "Translate into English: মেয়েটি নাচতে নাচতে চলে গেল।",
     "options": [
       "The girl went away dancing",
       "The girl went away dancing dancing",
@@ -1603,7 +1434,7 @@
     "serial": "TRANS-0124",
     "topicSerial": 124,
     "topic": "Translation",
-    "question": "TAR THOM SARS CA HSH caer IAT —-",
+    "question": "Translate into English: বাগ্মী হিসেবে বঙ্গবন্ধু ছিলেন অতুলনীয়।",
     "options": [
       "Asa lecturer Bangbondhu was second to none",
       "As a speaker Bangbondhu was second to none",
@@ -1616,7 +1447,7 @@
     "serial": "TRANS-0125",
     "topicSerial": 125,
     "topic": "Translation",
-    "question": "The correct translation of “TAT Ul, A comics Yrs Ca AN’-",
+    "question": "Translate into English: স্বপ্নই তোমাকে ঘুমাতে দেয় না।",
     "options": [
       "Dream doesn’t let you sleep",
       "It’s dream which doesn’t let you sleep",
@@ -1625,24 +1456,11 @@
     ]
   },
   {
-    "id": 10075,
-    "serial": "TRANS-0126",
-    "topicSerial": 126,
-    "topic": "Translation",
-    "question": "‘None has yet been held in the case’-Naua Ae Taya GAB? ~=—-",
-    "options": [
-      "SRF CAT ISTH AT",
-      "HSCs GACH AAA ST HAT A (B)",
-      "MUTE AACA ACH Sat UT",
-      "SOT ST aT ASS AAT ATT ST TE FI"
-    ]
-  },
-  {
     "id": 10076,
     "serial": "TRANS-0127",
     "topicSerial": 127,
     "topic": "Translation",
-    "question": "Choose the correct translation of the following sentence- Sis wear fener Fafoarest re”",
+    "question": "Translate into English: মীর মশাররফ হোসেন একজন বহুমুখী লেখক ছিলেন।",
     "options": [
       "Mir Musharraf Hussain was a miscellaneous writer",
       "Mir Musharraf Hussain was a versatile writer",
@@ -1651,24 +1469,11 @@
     ]
   },
   {
-    "id": 10077,
-    "serial": "TRANS-0128",
-    "topicSerial": 128,
-    "topic": "Translation",
-    "question": "‘crt orice wilt Fea cofacr Cte?",
-    "options": [
-      "Ten years have passed before eye ae",
-      "Ten years have been passed in twinkling of eye",
-      "cS been Sit",
-      "Ten years have been past on the eve of eye an eye"
-    ]
-  },
-  {
     "id": 10078,
     "serial": "TRANS-0129",
     "topicSerial": 129,
     "topic": "Translation",
-    "question": "The English translation of ‘fof wiFt aaa Aiba is SPT ARs",
+    "question": "Translate into English: তিনি আশি বছর বয়স পর্যন্ত বেঁচে ছিলেন।",
     "options": [
       "He lived to be eighty",
       "He was eighty years old",
@@ -1681,7 +1486,7 @@
     "serial": "TRANS-0130",
     "topicSerial": 130,
     "topic": "Translation",
-    "question": "ateta sea AibrohR AARAia",
+    "question": "Translate into English: হাজার বছর ধরে আমি পৃথিবীর পথে হাঁটছি।",
     "options": [
       "I am travelling the way of the world for thousand years",
       "I have been travelling the way of the world for years",
@@ -1694,7 +1499,7 @@
     "serial": "TRANS-0131",
     "topicSerial": 131,
     "topic": "Translation",
-    "question": "The correct translation of “Atta at FAcx’ is",
+    "question": "Translate into English: আমার মাথা ঝিমঝিম করছে।",
     "options": [
       "My head is circling",
       "I fell nowhere",
@@ -1707,7 +1512,7 @@
     "serial": "TRANS-0132",
     "topicSerial": 132,
     "topic": "Translation",
-    "question": "Choose the correct English Translation- Cte Stee |",
+    "question": "Translate into English: গরু ঘাস খেয়ে বাঁচে।",
     "options": [
       "The cow lives on grass",
       "The cow eats grass",
@@ -1720,7 +1525,7 @@
     "serial": "TRANS-0133",
     "topicSerial": 133,
     "topic": "Translation",
-    "question": "“wre WItR?’ Select the right translation of the sentence-",
+    "question": "Translate into English: সে আজ কেমন আছে?",
     "options": [
       "How is he today?",
       "What he is like today?",
@@ -1733,7 +1538,7 @@
     "serial": "TRANS-0134",
     "topicSerial": 134,
     "topic": "Translation",
-    "question": "The correct translation of SIT AGS Ses TAS is -",
+    "question": "Translate into English: তাকে কোনো কারণ ছাড়াই চাকরি থেকে বরখাস্ত করা হয়েছিল।",
     "options": [
       "He was dismissed reasonably",
       "He was dismissed without any rhyme and reason fi",
@@ -1746,7 +1551,7 @@
     "serial": "TRANS-0135",
     "topicSerial": 135,
     "topic": "Translation",
-    "question": "The correct translation of ‘OF Gry CHET Tet?",
+    "question": "Translate into English: ঢাকা কোন দেশের রাজধানী?",
     "options": [
       "Dhaka is which country’s capital",
       "Which country is Dhaka capital of? (the capital",
@@ -1759,7 +1564,7 @@
     "serial": "TRANS-0136",
     "topicSerial": 136,
     "topic": "Translation",
-    "question": "The correct translation of HBT ccs afd is-",
+    "question": "Translate into English: সকাল থেকে গুঁড়ি গুঁড়ি বৃষ্টি হচ্ছে।",
     "options": [
       "It is raining from morning",
       "It has been raining from morning",
@@ -1772,7 +1577,7 @@
     "serial": "TRANS-0137",
     "topicSerial": 137,
     "topic": "Translation",
-    "question": "Correct translation of ‘CTO AAA To is-",
+    "question": "Translate into English: সে আমার মনের মতো লোক।",
     "options": [
       "He is a man of my mind",
       "He is a man after my heart",
@@ -1785,25 +1590,12 @@
     "serial": "TRANS-0138",
     "topicSerial": 138,
     "topic": "Translation",
-    "question": "Sere wes forse sactt'- wiSs Reale",
+    "question": "Translate into English: কর্তৃপক্ষ তাকে তিরস্কার করল।",
     "options": [
       "The authority took him to task",
       "The authority criticised him",
       "The authority took him to book",
       "The authority gave reins to him"
-    ]
-  },
-  {
-    "id": 10088,
-    "serial": "TRANS-0139",
-    "topicSerial": 139,
-    "topic": "Translation",
-    "question": "‘He is out for your blood’ qeatta set aya carat?",
-    "options": [
-      "COMA ST ery",
-      "OMe TET er CaRCRTR",
-      "OENe TEEN aS FoR",
-      "CONT AS"
     ]
   },
   {
@@ -1813,23 +1605,10 @@
     "topic": "Translation",
     "question": "The correct translation of ‘I am sick of him’ is - :",
     "options": [
-      "St aaet",
-      "Or aniice cats freace (C) os",
-      "OKs OTA OR ATCT",
-      "OF OEE VHT"
-    ]
-  },
-  {
-    "id": 10090,
-    "serial": "TRANS-0141",
-    "topicSerial": 141,
-    "topic": "Translation",
-    "question": "I cannot spare an instant. qfoa ASS set Wya:— I cannot spare a moment. Appropriate translation is - ded",
-    "options": [
-      "Bit ae aes sare one AT",
-      "srs yess ate",
-      "ora ferare E",
-      "orate ere fet oR aT"
+      "আমি তাকে ভালোবাসি",
+      "আমি তার জন্য অসুস্থ",
+      "আমি তার প্রতি বিরক্ত হয়ে উঠেছি",
+      "আমি তার জন্য চিন্তিত"
     ]
   },
   {
@@ -1837,7 +1616,7 @@
     "serial": "TRANS-0142",
     "topicSerial": 142,
     "topic": "Translation",
-    "question": "‘or Ratt Ste ANI’ translate into English |",
+    "question": "Translate into English: সে নীরবে কাঁদতে শুরু করল।",
     "options": [
       "He started weeping silently",
       "He has started weeping silently",
@@ -1850,7 +1629,7 @@
     "serial": "TRANS-0143",
     "topicSerial": 143,
     "topic": "Translation",
-    "question": "The correct translation of ‘or Raw alow aT? is -",
+    "question": "Translate into English: সে হাড়ে হাড়ে দুষ্ট।",
     "options": [
       "He is wicked from the backbone",
       "He is wicked from bone to bone",
@@ -1863,7 +1642,7 @@
     "serial": "TRANS-0144",
     "topicSerial": 144,
     "topic": "Translation",
-    "question": "ROG WE \\",
+    "question": "Translate into English: সে হাড়ে হাড়ে বদমাশ।",
     "options": [
       "He is rogue (Gi) in bones",
       "He is a rogue to the backbone",
@@ -1872,37 +1651,11 @@
     ]
   },
   {
-    "id": 10094,
-    "serial": "TRANS-0145",
-    "topicSerial": 145,
-    "topic": "Translation",
-    "question": "He is very hard up now. @tafoa qeatae qatar:",
-    "options": [
-      "OF {aS AS IT",
-      "orcs Saher AIC",
-      "Oia fort STs BATE AT",
-      "OF frafoate eary"
-    ]
-  },
-  {
-    "id": 10095,
-    "serial": "TRANS-0146",
-    "topicSerial": 146,
-    "topic": "Translation",
-    "question": "The best translation of the sentence “Sift “I, it qae Sab CTE is",
-    "options": [
-      "Not I but you finished the job",
-      "I would rather you finished the job",
-      "I would rather you finish the job",
-      "You finished the job, not I"
-    ]
-  },
-  {
     "id": 10096,
     "serial": "TRANS-0147",
     "topicSerial": 147,
     "topic": "Translation",
-    "question": "What is the correct translation of the sentence SPice bic SIF’",
+    "question": "Translate into English: সে হাসতে চাইলে তাই হোক।",
     "options": [
       "He can laugh if he wants to laugh",
       "He will laugh unless he can wish to laugh",
@@ -1915,7 +1668,7 @@
     "serial": "TRANS-0148",
     "topicSerial": 148,
     "topic": "Translation",
-    "question": "aca aheats WaT CiIcAbis “a ats | The best translation of the sentence is --",
+    "question": "Translate into English: বাইরে গেলে তোমার সোয়েটার পরা ভালো।",
     "options": [
       "You should wear a sweater when you go out",
       "You wear a sweater when you go out",
@@ -1928,7 +1681,7 @@
     "serial": "TRANS-0149",
     "topicSerial": 149,
     "topic": "Translation",
-    "question": "Traslate the following ‘cattoa Boa Oat Faas",
+    "question": "Translate into English: মোটের ওপর তারা সবাই সুখী।",
     "options": [
       "On the total all of them are happy",
       "After all of them are happy",
@@ -1941,7 +1694,7 @@
     "serial": "TRANS-0150",
     "topicSerial": 150,
     "topic": "Translation",
-    "question": "Choose the right translation, ‘corta =a Bot ster Fat HET LOT AY?",
+    "question": "Translate into English: তোমার সাহায্য ছাড়া এই কাজ সম্ভব হতো না।",
     "options": [
       "This work could not be possible without your help",
       "This work would not have been possible without your help",
@@ -1954,7 +1707,7 @@
     "serial": "TRANS-0151",
     "topicSerial": 151,
     "topic": "Translation",
-    "question": "Translate in English ‘cit Cit Pea Sport Face’",
+    "question": "Translate into English: বাতাস শোঁ শোঁ করে বইছে।",
     "options": [
       "The wind is blowing",
       "The wind is making sound",
@@ -1969,10 +1722,10 @@
     "topic": "Translation",
     "question": "“He stood drinks all round?",
     "options": [
-      "OF Dias atte atafacat",
-      "CHAM AAT ATSC stand",
-      "Dratteet outa amr water",
-      "a cotatea"
+      "সে দাঁড়িয়ে পান করল",
+      "সে সবাইকে দাঁড় করিয়ে দিল",
+      "সে সকলকে পানীয় খাওয়াল",
+      "সে একা পান করল"
     ]
   },
   {
@@ -1980,7 +1733,7 @@
     "serial": "TRANS-0153",
     "topicSerial": 153,
     "topic": "Translation",
-    "question": "The correct translation of EAT SATAN TE?",
+    "question": "Translate into English: বিপদেরও মধুর ব্যবহার আছে।",
     "options": [
       "Sweet are the uses of adversity",
       "Sweet is the uses of adversity",
@@ -1993,7 +1746,7 @@
     "serial": "TRANS-0154",
     "topicSerial": 154,
     "topic": "Translation",
-    "question": "The right translation of ‘ware oF aferota sce Lat ——",
+    "question": "Translate into English: অবশেষে সে পুলিশের কাছে আত্মসমর্পণ করল।",
     "options": [
       "At last he surrendered the police",
       "At last he was caught by the police",
@@ -2006,7 +1759,7 @@
     "serial": "TRANS-0155",
     "topicSerial": 155,
     "topic": "Translation",
-    "question": "The right translation of ‘“qteette Ate? ---",
+    "question": "Translate into English: শিশুটিকে গোসল করতে দাও।",
     "options": [
       "Give a bath to the baby",
       "Bathing the baby",
@@ -2019,7 +1772,7 @@
     "serial": "TRANS-0156",
     "topicSerial": 156,
     "topic": "Translation",
-    "question": "‘at Best te’ ag Braet",
+    "question": "Translate into English: এই অঙ্কটি কঠিন।",
     "options": [
       "This sum is strong",
       "This mathematics is strong",
@@ -2034,23 +1787,10 @@
     "topic": "Translation",
     "question": "He can make you do this.",
     "options": [
-      "OF conta ery Sace sites",
-      "Or connce free ait estes inca",
-      "OF Cora aE eatew sted",
-      "COTNTCe ice ware atte"
-    ]
-  },
-  {
-    "id": 10107,
-    "serial": "TRANS-0158",
-    "topicSerial": 158,
-    "topic": "Translation",
-    "question": "He will make a good player. *fee atet Baa HATE?",
-    "options": [
-      "CTO CTT",
-      "oF ore catrans test are",
-      "TOIT CATATATS Ret",
-      "Or aeRO ceATATS"
+      "সে এটা করতে পারে না",
+      "সে তোমাকে দিয়ে এটা করাতে পারে",
+      "তুমি তাকে দিয়ে এটা করাতে পারো",
+      "সে তোমাকে এটা করতে বারণ করতে পারে"
     ]
   },
   {
@@ -2058,7 +1798,7 @@
     "serial": "TRANS-0159",
     "topicSerial": 159,
     "topic": "Translation",
-    "question": "caret ecg” Its most appropriate translation is",
+    "question": "Translate into English: পোকায় বইটি কেটে ফেলেছে।",
     "options": [
       "The moths have damaged the book",
       "The insects have destroyed the book",
@@ -2071,7 +1811,7 @@
     "serial": "TRANS-0160",
     "topicSerial": 160,
     "topic": "Translation",
-    "question": "(HATE EN a CAL S-",
+    "question": "Translate into English: সে খুব ধূর্ত।",
     "options": [
       "He is very cunning",
       "He is very sloppy",
@@ -2084,7 +1824,7 @@
     "serial": "TRANS-0161",
     "topicSerial": 161,
     "topic": "Translation",
-    "question": "What is the correct translation of AWS’ is.",
+    "question": "Translate into English: এখন রাত অনেক হয়েছে।",
     "options": [
       "It is very late at night now",
       "Now many nights",
@@ -2099,10 +1839,10 @@
     "topic": "Translation",
     "question": "“The crowd made way for the leader”",
     "options": [
-      "Sart TST Fal AIT",
-      "Stet TOI FRAT ACT",
-      "SAAT TOI Galette fret",
-      "GAIT COTS GAT ACT PAT"
+      "জনতা নেতাকে বাধা দিল",
+      "জনতা নেতার পথে দাঁড়াল",
+      "জনতা নেতার জন্য পথ ছেড়ে দিল",
+      "জনতা নেতাকে তাড়িয়ে দিল"
     ]
   },
   {
@@ -2112,10 +1852,10 @@
     "topic": "Translation",
     "question": "Which one of the following is the best translation in Bangla of the sentence “They had hardly spoken all evening”?",
     "options": [
-      "Stat at aDT Se",
-      "rat atba aan A TAT",
-      "Oat tet HraaTe etre cerca ATerfeT",
-      "rat tat HAT ATR ACT"
+      "তারা সারা সন্ধ্যা অনেক কথা বলেছিল",
+      "তারা সারা সন্ধ্যা চুপচাপ ঘুমিয়েছিল",
+      "সারা সন্ধ্যায় তারা প্রায় কিছুই বলেনি",
+      "তারা সন্ধ্যায় কথা বলতে শুরু করেছিল"
     ]
   },
   {
@@ -2123,7 +1863,7 @@
     "serial": "TRANS-0164",
     "topicSerial": 164,
     "topic": "Translation",
-    "question": "A FFT APCS AAT |",
+    "question": "Translate into English: সে হাসা ছাড়া আর কিছুই করেনি।",
     "options": [
       "He was only laughing",
       "He did nothing but laugh",
@@ -2136,7 +1876,7 @@
     "serial": "TRANS-0165",
     "topicSerial": 165,
     "topic": "Translation",
-    "question": "Bea AST HOTS BCA ?- Safes Aide CATE?",
+    "question": "Translate into English: রাকিব সাঁতার কাটতে জানে।",
     "options": [
       "Rakib knows swimming",
       "Rakib knows how to swim (D)",
@@ -2149,7 +1889,7 @@
     "serial": "TRANS-0166",
     "topicSerial": 166,
     "topic": "Translation",
-    "question": "The correct translation of ‘ateit BIR |’",
+    "question": "Translate into English: আকাশে মেঘ জমেছে।",
     "options": [
       "Clouds gathering in the sky",
       "Sky has gathering clouds",
@@ -2164,10 +1904,10 @@
     "topic": "Translation",
     "question": "Bengali translation of the sentence “I have finished the work in no time”?",
     "options": [
-      "SUSE AT TTA SHR",
-      "Sift staf wre ata ale",
-      "Sift ret rater Phat",
-      "Barca rafes aT"
+      "আমি কাজটি শেষ করতে পারিনি",
+      "আমি মুহূর্তের মধ্যে কাজটি শেষ করেছি",
+      "আমি অনেক সময় নিয়ে কাজটি শেষ করেছি",
+      "আমি কাজটি শুরু করেছি"
     ]
   },
   {
@@ -2177,23 +1917,10 @@
     "topic": "Translation",
     "question": "‘He saw himself the next leader’",
     "options": [
-      "or Ricerca corer Facies Tat",
-      "OF PRCT ATT COT ACM SIRT TIT",
-      "OF AAAS TOT SRT FT",
-      "OF AAAS HST ATH AT"
-    ]
-  },
-  {
-    "id": 10118,
-    "serial": "TRANS-0169",
-    "topicSerial": 169,
-    "topic": "Translation",
-    "question": "‘The patient will come round soon’ eer VATA TATA ---",
-    "options": [
-      "AE wigTETy eer",
-      "catenie Bez cay aT aca",
-      "UVES one fret asd",
-      "THERA STITT"
+      "সে নিজেকে পরবর্তী নেতা হিসেবে দেখেছিল",
+      "সে পরবর্তী নেতাকে দেখেছিল",
+      "সে নিজেকে নেতা হিসেবে দেখেনি",
+      "সে নিজেকে শেষ নেতা হিসেবে দেখেছিল"
     ]
   },
   {
@@ -2203,23 +1930,10 @@
     "topic": "Translation",
     "question": "‘Did he leave the country for good?",
     "options": [
-      "OFF orl BIOTA?",
-      "or ACER Ort BIBT?",
-      "Or Pawes ort ETT?",
-      "OF OTA BAT BIBT? r >"
-    ]
-  },
-  {
-    "id": 10120,
-    "serial": "TRANS-0171",
-    "topicSerial": 171,
-    "topic": "Translation",
-    "question": "wift aft cotta arity Qoty- translation GAP? —",
-    "options": [
-      "If | were in your shoes",
-      "If I were in your",
-      "If I was in your place",
-      "If I was in your situation"
+      "সে কি ভালোর জন্য দেশ ছেড়েছিল?",
+      "সে কি কিছুদিনের জন্য দেশ ছেড়েছিল?",
+      "সে কি চিরতরে দেশ ছেড়ে চলে গিয়েছিল?",
+      "সে কি দেশে ফিরে এসেছিল?"
     ]
   },
   {
@@ -2227,7 +1941,7 @@
     "serial": "TRANS-0172",
     "topicSerial": 172,
     "topic": "Translation",
-    "question": "aN GRTTHTH _ ae",
+    "question": "Translate into English: ভাইয়েরা আলাদা হয়ে যাবে।",
     "options": [
       "Brothers part",
       "Brothers will part",
@@ -2240,7 +1954,7 @@
     "serial": "TRANS-0173",
     "topicSerial": 173,
     "topic": "Translation",
-    "question": "Translate of ‘eran ay crtoT”",
+    "question": "Translate into English: সে একটা গবেট।",
     "options": [
       "He is a blockhead",
       "He is blockheaded blockhead",
@@ -2253,7 +1967,7 @@
     "serial": "TRANS-0174",
     "topicSerial": 174,
     "topic": "Translation",
-    "question": "Which is the best translation {ae ATHTR |",
+    "question": "Translate into English: এ বছর খুব ঠান্ডা।",
     "options": [
       "This year cold has fallen",
       "It is very cold this year",
@@ -2266,7 +1980,7 @@
     "serial": "TRANS-0175",
     "topicSerial": 175,
     "topic": "Translation",
-    "question": "Translate “Q@ia OAT CS |” I",
+    "question": "Translate into English: মৃত্যুর কোনো সময়সূচি নেই।",
     "options": [
       "Death has out of time",
       "Death has no follow time",
@@ -2279,7 +1993,7 @@
     "serial": "TRANS-0176",
     "topicSerial": 176,
     "topic": "Translation",
-    "question": "gra AAO Secale At? ;",
+    "question": "Translate into English: মৃত্যু সময় মেনে চলে না।",
     "options": [
       "Death has no time",
       "Death follows no time",
@@ -2292,7 +2006,7 @@
     "serial": "TRANS-0177",
     "topicSerial": 177,
     "topic": "Translation",
-    "question": "i Comma aca",
+    "question": "Translate into English: তোমার গায়ের শাড়িটা খুব সুন্দর।",
     "options": [
       "The saree on you is very beautiful",
       "You wearing saree is very beautiful",
@@ -2305,7 +2019,7 @@
     "serial": "TRANS-0178",
     "topicSerial": 178,
     "topic": "Translation",
-    "question": "lat att Boe aTeahe iatet HrcA |. ‘",
+    "question": "Translate into English: তারা এ বছর এইচএসসি পরীক্ষা দিয়েছে।",
     "options": [
       "They sat HSC examination this year",
       "They gave HSC examination this year",
@@ -2314,81 +2028,16 @@
     ]
   },
   {
-    "id": 10128,
-    "serial": "TRANS-0179",
-    "topicSerial": 179,
-    "topic": "Translation",
-    "question": "Wie SIS Aly Ale Sealer cal?",
-    "options": [
-      "Today is very cold, is it true?",
-      "Today is very cold, is n’t it?",
-      "It’s very cold today, is n’t it?",
-      "It’s very cold, isn’t today?"
-    ]
-  },
-  {
-    "id": 10129,
-    "serial": "TRANS-0180",
-    "topicSerial": 180,
-    "topic": "Translation",
-    "question": "‘I asked him to move in the",
-    "options": [
-      "ST Ore arts a Fee ARR",
-      "AIR ORs Ores gag Fine",
-      "wit ore Bratt aoe caTS ae",
-      "STAT ICs AAT CAR FAT cree"
-    ]
-  },
-  {
     "id": 10130,
     "serial": "TRANS-0181",
     "topicSerial": 181,
     "topic": "Translation",
-    "question": "“HAST ICRA AST aca AT” Which of the following is the correct translation?",
+    "question": "Translate into English: গাছ শরৎকালে তার পাতা ঝরায়।",
     "options": [
       "A tree shed it’s leaves in autumn",
       "A tree sheds its leaves in autumn",
       "A tree shed its leaves in autumn",
       "A tree shedding its leaves in autumn '"
-    ]
-  },
-  {
-    "id": 10131,
-    "serial": "TRANS-0182",
-    "topicSerial": 182,
-    "topic": "Translation",
-    "question": "He hates to part with his money OF TAR TAA -",
-    "options": [
-      "oF Bret aCe Fea",
-      "Brat ataee BIT AT",
-      "OF Diet RPT Sta Face OAT AT",
-      "UIA Brat Aap ALS OTT AT"
-    ]
-  },
-  {
-    "id": 10132,
-    "serial": "TRANS-0183",
-    "topicSerial": 183,
-    "topic": "Translation",
-    "question": "The boy is set on becoming a teacher AfSe WaT CHAE?",
-    "options": [
-      "Cari Pifirs ace bre",
-      "camtt Fre ore",
-      "arate Pres ara ware",
-      "eats Pree ace qaaihien"
-    ]
-  },
-  {
-    "id": 10133,
-    "serial": "TRANS-0184",
-    "topicSerial": 184,
-    "topic": "Translation",
-    "question": "He has broken with his friend tsioa",
-    "options": [
-      "ota aCe Fate reay",
-      "Clots tas Fear wcaR",
-      "UIs TALS BTA BAR",
-      "OF Ula Tas ACH AIT FATA"
     ]
   },
   {
@@ -2398,36 +2047,10 @@
     "topic": "Translation",
     "question": "He called me names",
     "options": [
-      "OF TCE A MCS GIST",
-      "i Sata AIT a",
-      "Tce ste exer",
-      "OTT eter Fat"
-    ]
-  },
-  {
-    "id": 10135,
-    "serial": "TRANS-0186",
-    "topicSerial": 186,
-    "topic": "Translation",
-    "question": "The fire is out-aterioa aioe WAIT g",
-    "options": [
-      "STer afer arcere",
-      "BION Fos cry",
-      "Stor atT",
-      "eae TOT"
-    ]
-  },
-  {
-    "id": 10136,
-    "serial": "TRANS-0187",
-    "topicSerial": 187,
-    "topic": "Translation",
-    "question": "The trial was held in camera @tqatt",
-    "options": [
-      "FRbrcant ster eke aT Reale",
-      "ROAR AT onset afore eather",
-      "ree fotsard foie eral",
-      "ier faorrarf waldo eafet"
+      "সে আমাকে নাম ধরে ডাকল",
+      "সে আমার নাম জিজ্ঞেস করল",
+      "সে আমাকে গালাগালি করল",
+      "সে আমার প্রশংসা করল"
     ]
   },
   {
@@ -2435,7 +2058,7 @@
     "serial": "TRANS-0188",
     "topicSerial": 188,
     "topic": "Translation",
-    "question": "What is the best translation of the sentence-GT St Gf&art Fst",
+    "question": "Translate into English: সে তার ভাইয়ের মতো লম্বা নয়।",
     "options": [
       "He is not as tall like his brother",
       "He is not tall",
@@ -2448,7 +2071,7 @@
     "serial": "TRANS-0189",
     "topicSerial": 189,
     "topic": "Translation",
-    "question": "‘The closest translation of:",
+    "question": "Translate into English: আমি তাকে মনে করতে পারছি না।",
     "options": [
       "don't remember his words",
       "My memory has lost his words",
@@ -2461,7 +2084,7 @@
     "serial": "TRANS-0190",
     "topicSerial": 190,
     "topic": "Translation",
-    "question": "ORT tee BET =PPHE GB\"-Which one is correct? =",
+    "question": "Translate into English: তার সঙ্গে আমার সুসম্পর্ক নেই।",
     "options": [
       "Lam not in good terms with him",
       "I am not on good terms with him",
@@ -2474,7 +2097,7 @@
     "serial": "TRANS-0191",
     "topicSerial": 191,
     "topic": "Translation",
-    "question": "AT FATS VT HEH eats CRAFT” —",
+    "question": "Translate into English: সে আমাকে অঙ্কটি কীভাবে করতে হয় দেখিয়ে দিল।",
     "options": [
       "He shows me to do the sum",
       "He showed me to do the sum",
@@ -2487,7 +2110,7 @@
     "serial": "TRANS-0192",
     "topicSerial": 192,
     "topic": "Translation",
-    "question": "What is the correct translation of, ate} icq btst | |",
+    "question": "Translate into English: গ্রামটি মেঘে ঢাকা।",
     "options": [
       "The clouds are covering the village",
       "The village is covered by the clouds",
@@ -2500,7 +2123,7 @@
     "serial": "TRANS-0193",
     "topicSerial": 193,
     "topic": "Translation",
-    "question": "Wit wice wets ft cats {EFT | |",
+    "question": "Translate into English: আমি তাকে অনেক দিন ধরে চিনি।",
     "options": [
       "I had knows him for a long time",
       "I knew him for a long time",
@@ -2513,7 +2136,7 @@
     "serial": "TRANS-0194",
     "topicSerial": 194,
     "topic": "Translation",
-    "question": "wit ice yaaa ats",
+    "question": "Translate into English: আমি তাকে দুই বছর ধরে চিনি।",
     "options": [
       "I have been knowing her for two years",
       "T have known her for two years",
@@ -2526,7 +2149,7 @@
     "serial": "TRANS-0195",
     "topicSerial": 195,
     "topic": "Translation",
-    "question": "Choose the English translation of “Ghetpency cad ACT wit Bacwe cotcafeaty”",
+    "question": "Translate into English: সৌভাগ্যবশত আমি পরের বাসটি ধরতে পারলাম।",
     "options": [
       "Fortunately I could get into the next bus",
       "Fortunately I managed the next bus",
@@ -2539,7 +2162,7 @@
     "serial": "TRANS-0196",
     "topicSerial": 196,
     "topic": "Translation",
-    "question": "The correct translation of—“CT StS At cle CHET PT A”? -",
+    "question": "Translate into English: সে ভাত না খেয়ে পানি খেল।",
     "options": [
       "He drank water instead of eating rice",
       "He drank water without rice",
@@ -2552,7 +2175,7 @@
     "serial": "TRANS-0197",
     "topicSerial": 197,
     "topic": "Translation",
-    "question": "Simcoe t—~—<S~sti‘—~*~=‘=‘“‘<‘<=<=;~;é‘;*™*™~™*;:C:CC A) it",
+    "question": "Translate into English: সে রাগে ফুটছে।",
     "options": [
       "He is burning with anger",
       "He is shouting in rage",
@@ -2567,10 +2190,10 @@
     "topic": "Translation",
     "question": "‘The leader gave a telling speech’",
     "options": [
-      "Tor BTA aera Freer",
-      "ovat srataraet seat freer | telling",
-      "GTot ara TEST HTT",
-      "cror arters Teer fact"
+      "নেতা একটি দীর্ঘ বক্তৃতা দিলেন",
+      "নেতা একটি বিরক্তিকর বক্তৃতা দিলেন",
+      "নেতা কোনো বক্তৃতা দিলেন না",
+      "নেতা একটি প্রভাবশালী বক্তৃতা দিলেন"
     ]
   },
   {
@@ -2578,7 +2201,7 @@
     "serial": "TRANS-0199",
     "topicSerial": 199,
     "topic": "Translation",
-    "question": "What is the correct translation of, ‘wife Sta’?",
+    "question": "Translate into English: নদীটি খুব গভীর।",
     "options": [
       "The river is very profound",
       "The river is too deep",
@@ -2591,7 +2214,7 @@
     "serial": "TRANS-0200",
     "topicSerial": 200,
     "topic": "Translation",
-    "question": "a Choose the correct translation of BeAIaAeT |",
+    "question": "Translate into English: সে খুব আবেগপ্রবণ।",
     "options": [
       "He is very passionate",
       "He is very conscientious",
@@ -2604,7 +2227,7 @@
     "serial": "TRANS-0201",
     "topicSerial": 201,
     "topic": "Translation",
-    "question": "water afat Fibahifoa ser | Becafeew- = ‘",
+    "question": "Translate into English: পাখিরা ভোরে কিচিরমিচির করে।",
     "options": [
       "Birds twitter at dawn",
       "Birds shout at dawn",
@@ -2617,7 +2240,7 @@
     "serial": "TRANS-0202",
     "topicSerial": 202,
     "topic": "Translation",
-    "question": "Choose the best translation of the sentence ‘SPt SNF GACT store i e a",
+    "question": "Translate into English: তুমি বরং তাকে এখানে পাঠিয়ে দাও।",
     "options": [
       "You send him here",
       "You had better send him here. ‘",
@@ -2632,23 +2255,10 @@
     "topic": "Translation",
     "question": "a! Choose the best translation of the sentence, ‘They are at dagger’s drawn.’",
     "options": [
-      "wrat eat cast Prater",
-      "wrat Gaye afar wiry feet",
-      "wrat cara Frat fer",
-      "ora “tar fer"
-    ]
-  },
-  {
-    "id": 10153,
-    "serial": "TRANS-0204",
-    "topicSerial": 204,
-    "topic": "Translation",
-    "question": "Man is the measure of all things. Bfefta wiatg- ;",
-    "options": [
-      "ayes fst war TEMA cote WIT",
-      "Aas Geis wrata Gores aS !",
-      "ae err aac fst aS tier",
-      "BCAA Pees aw HST Pada waTS"
+      "তারা বন্ধুত্বপূর্ণ সম্পর্কে আছে",
+      "তারা একসঙ্গে খেলা করছে",
+      "তারা পরস্পরের চরম শত্রু",
+      "তারা শান্তিতে বাস করছে"
     ]
   },
   {
@@ -2656,7 +2266,7 @@
     "serial": "TRANS-0205",
     "topicSerial": 205,
     "topic": "Translation",
-    "question": "The correct translation of ‘arta aft aft aria’",
+    "question": "Translate into English: আমার বমি বমি ভাব হচ্ছে।",
     "options": [
       "I feel nausea",
       "I am about to vomit",
@@ -2669,7 +2279,7 @@
     "serial": "TRANS-0206",
     "topicSerial": 206,
     "topic": "Translation",
-    "question": "The translation of ‘wat cetcas RRP?",
+    "question": "Translate into English: কখন থেকে বৃষ্টি হচ্ছে?",
     "options": [
       "When has it been raining?",
       "Since when has it been raining?",
@@ -2684,10 +2294,10 @@
     "topic": "Translation",
     "question": "‘The thief was caught red handed?",
     "options": [
-      "BTaTB RIS STEM AACA Rae",
-      "crate goonies eat rapfeT",
-      "HIRT APTS RICH CoTaAB seat oper",
-      "eat tpt coal ITS MOTT Cra RCHPRET"
+      "চোরটি পালিয়ে গেল",
+      "চোরটি হাতেনাতে ধরা পড়ল",
+      "চোরটির হাত লাল হয়ে গেল",
+      "চোরটি ছাড়া পেল"
     ]
   },
   {
@@ -2695,7 +2305,7 @@
     "serial": "TRANS-0208",
     "topicSerial": 208,
     "topic": "Translation",
-    "question": "Dre =A at Rea ARIA Corte?",
+    "question": "Translate into English: পাঁচ টাকা হলেই চলবে।",
     "options": [
       "Five taka is enough",
       "Five taka is sufficient",
@@ -2708,7 +2318,7 @@
     "serial": "TRANS-0209",
     "topicSerial": 209,
     "topic": "Translation",
-    "question": "Ota RIOR CST IPT HAR Tesiba aT TAMAS wea?",
+    "question": "Translate into English: তার হাতের লেখা খারাপ।",
     "options": [
       "He is not a set hand in writing",
       "He does not write well",
@@ -2717,24 +2327,11 @@
     ]
   },
   {
-    "id": 10159,
-    "serial": "TRANS-0210",
-    "topicSerial": 210,
-    "topic": "Translation",
-    "question": "<a RTA RHI RCH - AHN OF RAE SHAT CHP? i",
-    "options": [
-      "This news appeared in the newspaper",
-      "This news were appeared in the newspaper",
-      "This news was appeared in the newspaper.",
-      "Sacaa acaby"
-    ]
-  },
-  {
     "id": 10160,
     "serial": "TRANS-0211",
     "topicSerial": 211,
     "topic": "Translation",
-    "question": "areas GAP aba fat- art translation f",
+    "question": "Translate into English: ঘণ্টা বেজে ওঠার আগেই ট্রেনটি ছেড়ে গেল।",
     "options": [
       "The train had left before the bell",
       "The train left before the bell had rung",
@@ -2747,7 +2344,7 @@
     "serial": "TRANS-0212",
     "topicSerial": 212,
     "topic": "Translation",
-    "question": "Translate- cece VAR |",
+    "question": "Translate into English: সকাল থেকে গুঁড়ি গুঁড়ি বৃষ্টি হচ্ছে।",
     "options": [
       "It has been raining little since morning",
       "It have been drizzling since morning",
@@ -2760,7 +2357,7 @@
     "serial": "TRANS-0213",
     "topicSerial": 213,
     "topic": "Translation",
-    "question": ", Bit st cat? Which one of the following an acceptable translation? — a",
+    "question": "Translate into English: তোমার বাবা কে?",
     "options": [
       "What is your father?",
       "Who is your father? id",
@@ -2773,7 +2370,7 @@
     "serial": "TRANS-0214",
     "topicSerial": 214,
     "topic": "Translation",
-    "question": "Which is the best translation of “DIRS area BAR CA?",
+    "question": "Translate into English: টাইটানিক ডুবে গেল।",
     "options": [
       "The Titanic sank",
       "Down into water went the Titanic",
@@ -2786,7 +2383,7 @@
     "serial": "TRANS-0215",
     "topicSerial": 215,
     "topic": "Translation",
-    "question": "SCIT tat FAR |",
+    "question": "Translate into English: সে কলেরায় মারা গেল।",
     "options": [
       "He was died of cholera",
       "He died of cholera",
@@ -2795,37 +2392,11 @@
     ]
   },
   {
-    "id": 10165,
-    "serial": "TRANS-0216",
-    "topicSerial": 216,
-    "topic": "Translation",
-    "question": "‘Students are filled with high ideal’ ade",
-    "options": [
-      "eat See anc",
-      "wast Seo aad ae",
-      "Rear rT",
-      "azar ares er"
-    ]
-  },
-  {
-    "id": 10166,
-    "serial": "TRANS-0217",
-    "topicSerial": 217,
-    "topic": "Translation",
-    "question": "He has gone to dogs. ABs Tara CAB?",
-    "options": [
-      "SSAA FIR CMR",
-      "Ae AST",
-      "SEH Pree Comey",
-      "ones ore"
-    ]
-  },
-  {
     "id": 10167,
     "serial": "TRANS-0218",
     "topicSerial": 218,
     "topic": "Translation",
-    "question": "What is the correct translation of the following sentence?",
+    "question": "Translate into English: তোমার অনেক দেরি হয়ে গেছে।",
     "options": [
       "You are coming late",
       "You come lately",
@@ -2838,7 +2409,7 @@
     "serial": "TRANS-0219",
     "topicSerial": 219,
     "topic": "Translation",
-    "question": "Which of the following is the correct translation of the sentence? ‘i @ Bin",
+    "question": "Translate into English: তুমি কি জানো সে কে?",
     "options": [
       "Do you know who he is?",
       "Do you know who is he?",
@@ -2851,7 +2422,7 @@
     "serial": "TRANS-0220",
     "topicSerial": 220,
     "topic": "Translation",
-    "question": "FETA!",
+    "question": "Translate into English: মন্টুর দুই ভাই আছে।",
     "options": [
       "Montu is two brothers",
       "Montu has two brothers",
@@ -2864,7 +2435,7 @@
     "serial": "TRANS-0221",
     "topicSerial": 221,
     "topic": "Translation",
-    "question": "ale TEA IAT A CRG i",
+    "question": "Translate into English: ঘরটি আমাদের জন্য খুবই ছোট।",
     "options": [
       "The room very small for us",
       "The room is small us",
@@ -2877,7 +2448,7 @@
     "serial": "TRANS-0222",
     "topicSerial": 222,
     "topic": "Translation",
-    "question": "MOTT AMI Aaa aide Beale",
+    "question": "Translate into English: আমি ধনসম্পদের লোভ করি না।",
     "options": [
       "Tam not in need of wealth",
       "I do not hanker after wealth",
@@ -2886,24 +2457,11 @@
     ]
   },
   {
-    "id": 10172,
-    "serial": "TRANS-0223",
-    "topicSerial": 223,
-    "topic": "Translation",
-    "question": "He has put on much weight Hide Mat CHIE?",
-    "options": [
-      "Ger Cot caTETR",
-      "or cree ora aeATE \"i",
-      "Or OAs Gla frcaeR",
-      "aert caf"
-    ]
-  },
-  {
     "id": 10173,
     "serial": "TRANS-0224",
     "topicSerial": 224,
     "topic": "Translation",
-    "question": "Cait crte-a Sealer cetate?",
+    "question": "Translate into English: সে একটা নীচ লোক।",
     "options": [
       "He is a stupid man",
       "He is a poor man",
@@ -2916,7 +2474,7 @@
     "serial": "TRANS-0225",
     "topicSerial": 225,
     "topic": "Translation",
-    "question": "WaqaR Por tetas Secaler carafe?",
+    "question": "Translate into English: সরবরাহ কমে গিয়েছিল।",
     "options": [
       "Supplies are out of order",
       "Supplies were low",
@@ -2929,7 +2487,7 @@
     "serial": "TRANS-0226",
     "topicSerial": 226,
     "topic": "Translation",
-    "question": "TRE ace Secale TAI---",
+    "question": "Translate into English: ট্রেনটি ছাড়ার মুখে।",
     "options": [
       "The train is about to start",
       "The train is almost started (C)",
@@ -2942,7 +2500,7 @@
     "serial": "TRANS-0227",
     "topicSerial": 227,
     "topic": "Translation",
-    "question": "cite aaa eet |",
+    "question": "Translate into English: লোকটি মরতে যাচ্ছে।",
     "options": [
       "The man is to die",
       "The man is about to die",
@@ -2951,24 +2509,11 @@
     ]
   },
   {
-    "id": 10177,
-    "serial": "TRANS-0228",
-    "topicSerial": 228,
-    "topic": "Translation",
-    "question": "Lam no stranger to this place- taba qettrt aaryata-",
-    "options": [
-      "SFT Brrr HE",
-      "aarrort ofBIA",
-      "ita cnr Rewer eae",
-      "BIRT Grr ARABS"
-    ]
-  },
-  {
     "id": 10178,
     "serial": "TRANS-0229",
     "topicSerial": 229,
     "topic": "Translation",
-    "question": "Saft COMNtCe SheRTCAT |",
+    "question": "Translate into English: আমি তোমাকে খাওয়াব।",
     "options": [
       "I shall cat you",
       "I shall feed you feed-aneatett",
@@ -2981,7 +2526,7 @@
     "serial": "TRANS-0230",
     "topicSerial": 230,
     "topic": "Translation",
-    "question": "Translate into English :",
+    "question": "Translate into English: সে আমাকে অনেক উপদেশ দিল।",
     "options": [
       "He gave me a lot of advice",
       "He gave me many advice",
@@ -2994,7 +2539,7 @@
     "serial": "TRANS-0231",
     "topicSerial": 231,
     "topic": "Translation",
-    "question": "‘or tlt utr Fay <A Correct translation is-",
+    "question": "Translate into English: সে চিন্তায় মগ্ন ছিল।",
     "options": [
       "He was absorbed in thought",
       "He went deep to the mind",
@@ -3007,7 +2552,7 @@
     "serial": "TRANS-0232",
     "topicSerial": 232,
     "topic": "Translation",
-    "question": "or fet acer ft AT |",
+    "question": "Translate into English: সে দিন আনে দিন খায়।",
     "options": [
       "He lives from hand to mouth",
       "He lives by hand to mouth",
@@ -3022,23 +2567,10 @@
     "topic": "Translation",
     "question": "He lives from hand to mouth.",
     "options": [
-      "caterer Gora at",
-      "arm",
-      "Row caters wea, yet",
-      "Fer ate"
-    ]
-  },
-  {
-    "id": 10183,
-    "serial": "TRANS-0234",
-    "topicSerial": 234,
-    "topic": "Translation",
-    "question": "Water has no colour of its own \"OF Seater wan corte?",
-    "options": [
-      "afr CHAT ae",
-      "afta Frere cotcat a",
-      "it ae",
-      "ofa te ts Frees"
+      "সে বিলাসী জীবনযাপন করে",
+      "সে হাত দিয়ে মুখে খায়",
+      "সে প্রচুর সঞ্চয় করে",
+      "সে দিন আনে দিন খায়"
     ]
   },
   {
@@ -3046,7 +2578,7 @@
     "serial": "TRANS-0235",
     "topicSerial": 235,
     "topic": "Translation",
-    "question": "‘WIR ait wis BirIN.",
+    "question": "Translate into English: আগে যদি তার নামটা জানতাম!",
     "options": [
       "Had I known his name before!",
       "If has known his name before",
@@ -3059,7 +2591,7 @@
     "serial": "TRANS-0236",
     "topicSerial": 236,
     "topic": "Translation",
-    "question": "fT Translate into English- ‘or *iteta frre at Bea?",
+    "question": "Translate into English: সে সাঁতরে নদী পার হলো।",
     "options": [
       "He swam through the river",
       "He swam across the river fla",
@@ -3074,10 +2606,10 @@
     "topic": "Translation",
     "question": "Have patience in danger.",
     "options": [
-      "fam at OIE AT",
-      "Farrer Cer rat A",
-      "cra are eae frome",
-      "CHAR ara"
+      "বিপদে ভয় পাও",
+      "বিপদে ধৈর্য ধরো",
+      "বিপদ থেকে পালাও",
+      "বিপদে রাগ করো"
     ]
   },
   {
@@ -3085,7 +2617,7 @@
     "serial": "TRANS-0238",
     "topicSerial": 238,
     "topic": "Translation",
-    "question": "a Translate the sentence: ‘atatafe a Aer Bafa” * \\",
+    "question": "Translate into English: খাবারটা বাসি বলে মনে হলো।",
     "options": [
       "The food seem to be rotten",
       "The food seems rotting",
@@ -3100,10 +2632,10 @@
     "topic": "Translation",
     "question": "It is raining cats and dogs. {",
     "options": [
-      "Weeretet RAR",
-      "ges for a we <I x",
-      "tage amg shure",
-      "ease fur feere"
+      "মুষলধারে বৃষ্টি হচ্ছে",
+      "বিড়াল ও কুকুর পড়ছে",
+      "হালকা বৃষ্টি হচ্ছে",
+      "বৃষ্টি থেমে গেছে"
     ]
   },
   {
@@ -3113,10 +2645,10 @@
     "topic": "Translation",
     "question": "He killed himself. -",
     "options": [
-      "OF SGOT Feaheet",
-      "arcs Sort erate",
-      "OOS Bart eal | eee CO ae Scce line",
-      "ae"
+      "সে আত্মহত্যা করল",
+      "সে নিজেকে আহত করল",
+      "সে অন্য একজনকে হত্যা করল",
+      "সে নিজেকে বাঁচাল"
     ]
   },
   {
@@ -3124,7 +2656,7 @@
     "serial": "TRANS-0241",
     "topicSerial": 241,
     "topic": "Translation",
-    "question": "A PRT @BA",
+    "question": "Translate into English: সাধ্যের বাইরে জীবনযাপন কোরো না।",
     "options": [
       "Don t live beyond your means",
       "Don’t spend more than you earn",
@@ -3137,7 +2669,7 @@
     "serial": "TRANS-0242",
     "topicSerial": 242,
     "topic": "Translation",
-    "question": "CAT AIT THT APT PACS CAT | Beale ; ~ . TAT ANT CHIANG?",
+    "question": "Translate into English: কোনো মানুষ একা বাঁচতে পারে না।",
     "options": [
       "No man can live alone",
       "None can live alone, _attafirar reatit Pree",
@@ -3152,10 +2684,10 @@
     "topic": "Translation",
     "question": "May he prosper in life.",
     "options": [
-      "SICA AE",
-      "OF Gacy weer BTA |",
-      "CSAC CHAS TPS",
-      "tia Safe cae"
+      "সে জীবনে ব্যর্থ হোক",
+      "সে জীবনে অসুস্থ থাকুক",
+      "সে জীবনে উন্নতি লাভ করুক",
+      "সে জীবনে কষ্ট পাক"
     ]
   },
   {
@@ -3163,7 +2695,7 @@
     "serial": "TRANS-0244",
     "topicSerial": 244,
     "topic": "Translation",
-    "question": "rer GTAITAR",
+    "question": "Translate into English: তাকে খুশি দেখাচ্ছে।",
     "options": [
       "He is looking happy",
       "He has looked happy",
@@ -3176,7 +2708,7 @@
     "serial": "TRANS-0245",
     "topicSerial": 245,
     "topic": "Translation",
-    "question": "COE HIS CHAITER— ;",
+    "question": "Translate into English: তোমাকে ক্লান্ত দেখাচ্ছে।",
     "options": [
       "You are looking tired",
       "You are tired looking",
@@ -3191,10 +2723,10 @@
     "topic": "Translation",
     "question": "The examination is knocking at the door.",
     "options": [
-      "AAT HAST STATS FATE",
-      "arat afgaca/aae Feo aST | (D) i",
-      "Aare HAE PCR",
-      "ART AT FACT CATR"
+      "পরীক্ষা শেষ হয়ে গেছে",
+      "পরীক্ষা আসন্ন",
+      "পরীক্ষা বাতিল হয়ে গেছে",
+      "পরীক্ষা এখনো অনেক দূরে"
     ]
   },
   {
@@ -3202,7 +2734,7 @@
     "serial": "TRANS-0247",
     "topicSerial": 247,
     "topic": "Translation",
-    "question": "CHICA ICE IT HSS Slats CAA?",
+    "question": "Translate into English: সে কোনো কাজের নয়।",
     "options": [
       "He cannot do anything",
       "He cannot do any work",
@@ -3215,7 +2747,7 @@
     "serial": "TRANS-0248",
     "topicSerial": 248,
     "topic": "Translation",
-    "question": "CIS WIC TAT ACT? HSH ANT CHAI? a",
+    "question": "Translate into English: লোকে তাকে বোকা বলে।",
     "options": [
       "People call him fool",
       "People call him foolish",
@@ -3228,7 +2760,7 @@
     "serial": "TRANS-0249",
     "topicSerial": 249,
     "topic": "Translation",
-    "question": "UTMICe let aereT-et HSS Secale CHAT?",
+    "question": "Translate into English: সে আমাকে বোকা বলল।",
     "options": [
       "He called me a fool",
       "He said me a fool",
@@ -3241,7 +2773,7 @@
     "serial": "TRANS-0250",
     "topicSerial": 250,
     "topic": "Translation",
-    "question": "TOR GI A CATIA HSS ATA CHAO? i",
+    "question": "Translate into English: সে একটি স্বপ্ন দেখল।",
     "options": [
       "He saw a dream",
       "He viewed a dream é",
@@ -3254,7 +2786,7 @@
     "serial": "TRANS-0251",
     "topicSerial": 251,
     "topic": "Translation",
-    "question": "TORT Sey CHICA HOH TATA CHT?",
+    "question": "Translate into English: সে কানে খাটো।",
     "options": [
       "He is a deaf",
       "He has shortage of hearing",
@@ -3267,7 +2799,7 @@
     "serial": "TRANS-0252",
     "topicSerial": 252,
     "topic": "Translation",
-    "question": "Ulsia VOT Hide Aecaler AMT caryio?",
+    "question": "Translate into English: আমি যদি ডাক্তার হতাম!",
     "options": [
       "If I was a doctor",
       "If I want to become a doctor",
@@ -3276,24 +2808,11 @@
     ]
   },
   {
-    "id": 10202,
-    "serial": "TRANS-0253",
-    "topicSerial": 253,
-    "topic": "Translation",
-    "question": "He began to work hard lest he should SAM CAAT? r",
-    "options": [
-      "Before wer afer AT",
-      "OF echta ae ear at Be A ST | ay",
-      "CRF FOL RT A SCH HLTA “AT SAP TAT a\"",
-      "ICR PSH A GAT aha Ca HAT"
-    ]
-  },
-  {
     "id": 10203,
     "serial": "TRANS-0254",
     "topicSerial": 254,
     "topic": "Translation",
-    "question": "What is the correct English",
+    "question": "Translate into English: সে দৌড়াল, পাছে দেরি হয়ে যায়।",
     "options": [
       "He ran lest he should be late",
       "To began to run in fear that he will be late",
@@ -3306,7 +2825,7 @@
     "serial": "TRANS-0255",
     "topicSerial": 255,
     "topic": "Translation",
-    "question": "wift aaft ste crafe, Translation is-",
+    "question": "Translate into English: আমি একটি কাক দেখি।",
     "options": [
       "I am seeing a crow",
       "I see a crow",
@@ -3319,7 +2838,7 @@
     "serial": "TRANS-0256",
     "topicSerial": 256,
     "topic": "Translation",
-    "question": "Which one is the correct English translation of — ‘orata wht catia Bars BTAICe Tell me where you will -",
+    "question": "Translate into English: আমাকে বলো, ঢাকায় তুমি কোথায় উঠবে।",
     "options": [
       "put up in Dhaka",
       "get up in Dhaka i /",
@@ -3332,7 +2851,7 @@
     "serial": "TRANS-0257",
     "topicSerial": 257,
     "topic": "Translation",
-    "question": "al fort wer sia ate |",
+    "question": "Translate into English: সে অল্প কথার মানুষ।",
     "options": [
       "He is a man of short word",
       "He is a man of no word",
@@ -3345,7 +2864,7 @@
     "serial": "TRANS-0258",
     "topicSerial": 258,
     "topic": "Translation",
-    "question": "Translated into English the sentence “allt Faia Aye” would stand best as-",
+    "question": "Translate into English: জামাল অল্প কথার মানুষ।",
     "options": [
       "Jamal speak little",
       "Jamal does not say many things",
@@ -3360,36 +2879,10 @@
     "topic": "Translation",
     "question": ". The workers have called off their strike.",
     "options": [
-      "aficeat fas retest aca Free",
-      "aficrat fat corere call off",
-      "aificeat afecb weg",
-      "aificerat fas iter sary"
-    ]
-  },
-  {
-    "id": 10209,
-    "serial": "TRANS-0260",
-    "topicSerial": 260,
-    "topic": "Translation",
-    "question": "'The baby is always smiling.' Byaty Bet- The baby is always full of smiling.",
-    "options": [
-      "Pref er SPE",
-      "Pref rrr BCT",
-      "Frets aPice wat",
-      "Prefta ara ay ere BIR See"
-    ]
-  },
-  {
-    "id": 10210,
-    "serial": "TRANS-0261",
-    "topicSerial": 261,
-    "topic": "Translation",
-    "question": "Choose the correet translation of the following sonlence- Ca GUS TETAS!",
-    "options": [
-      "The boy is like his futher",
-      "‘Phe hoy enme his fathe “ha a Lo",
-      "The boy resembles his father",
-      "The boy resembles as his father"
+      "শ্রমিকরা তাদের ধর্মঘট প্রত্যাহার করেছে",
+      "শ্রমিকরা ধর্মঘট শুরু করেছে",
+      "শ্রমিকরা ধর্মঘট চালিয়ে যাচ্ছে",
+      "শ্রমিকরা কাজে ফিরতে অস্বীকার করেছে"
     ]
   },
   {
@@ -3397,7 +2890,7 @@
     "serial": "TRANS-0262",
     "topicSerial": 262,
     "topic": "Translation",
-    "question": "cacatt CATE ATT Te . a",
+    "question": "Translate into English: মেয়েটি তার মায়ের মতো হয়েছে।",
     "options": [
       "The e ris like her mother",
       "The girl looks as her mother",
@@ -3410,7 +2903,7 @@
     "serial": "TRANS-0263",
     "topicSerial": 263,
     "topic": "Translation",
-    "question": "The translation of “arate CRIES WHT Ata is-",
+    "question": "Translate into English: মেয়েটি তার মায়ের মতোই হয়েছে।",
     "options": [
       "The girl looks after her mother",
       "The girl takes in her mother",
@@ -3423,7 +2916,7 @@
     "serial": "TRANS-0264",
     "topicSerial": 264,
     "topic": "Translation",
-    "question": "Which one is the correct translation of “Gia BIT Ft CHB’ |",
+    "question": "Translate into English: তার দুঃখের সীমা নেই।",
     "options": [
       "He has no sorrows",
       "Sorrows has no limit",
@@ -3436,7 +2929,7 @@
     "serial": "TRANS-0265",
     "topicSerial": 265,
     "topic": "Translation",
-    "question": "The translation of UCT Cighie fee? is -",
+    "question": "Translate into English: সে আনন্দে আত্মহারা হয়ে গিয়েছিল।",
     "options": [
       "He was in joy",
       "He was beside himself with joy",
@@ -3445,37 +2938,11 @@
     ]
   },
   {
-    "id": 10215,
-    "serial": "TRANS-0266",
-    "topicSerial": 266,
-    "topic": "Translation",
-    "question": "wit aft Sts We AtTwTT",
-    "options": [
-      "I wish I were him!",
-      "I wish I were he!",
-      "I wish I was him!",
-      "I wish to be him!"
-    ]
-  },
-  {
-    "id": 10216,
-    "serial": "TRANS-0267",
-    "topicSerial": 267,
-    "topic": "Translation",
-    "question": "The translation of ‘Ward “IF” is- |",
-    "options": [
-      "Either of two may go",
-      "One go the two may go",
-      "One of two may go",
-      "Either of the two may go"
-    ]
-  },
-  {
     "id": 10217,
     "serial": "TRANS-0268",
     "topicSerial": 268,
     "topic": "Translation",
-    "question": "Choose the correct translation of ‘“tafoce arg",
+    "question": "Translate into English: গাছটিতে ফুল ফুটেছে।",
     "options": [
       "Flowers have caught in the tree",
       "The tree is in flower",
@@ -3490,10 +2957,10 @@
     "topic": "Translation",
     "question": "The correct translation of the sentence, “Where do you come from?” is -",
     "options": [
-      "WAR corel cece CIPI?",
-      "corre ale coer",
-      "Coma GAT re?",
-      "SAT corr crete aren?"
+      "তুমি কোথায় যাচ্ছ?",
+      "তুমি কোথা থেকে এসেছ?",
+      "তুমি কখন এসেছ?",
+      "তুমি কেন এসেছ?"
     ]
   },
   {
@@ -3501,7 +2968,7 @@
     "serial": "TRANS-0270",
     "topicSerial": 270,
     "topic": "Translation",
-    "question": "Which one is the correct translation of the sentence? “corita ort cee?” =",
+    "question": "Translate into English: তুমি কোথা থেকে আসো?",
     "options": [
       "Where is your house?",
       "Where is your home?",
@@ -3514,7 +2981,7 @@
     "serial": "TRANS-0271",
     "topicSerial": 271,
     "topic": "Translation",
-    "question": "il BPrta ae caret?",
+    "question": "Translate into English: তুমি কোথা থেকে আসো?",
     "options": [
       "Where is your house?",
       "Where are you come from? \"i",
@@ -3527,7 +2994,7 @@
     "serial": "TRANS-0272",
     "topicSerial": 272,
     "topic": "Translation",
-    "question": "| Ort aS ater -araaba aise ora",
+    "question": "Translate into English: সে রাজশাহী থেকে আসে।",
     "options": [
       "His house is in Rajshahi",
       "He comes from Rajshahi",
@@ -3540,7 +3007,7 @@
     "serial": "TRANS-0273",
     "topicSerial": 273,
     "topic": "Translation",
-    "question": "SANS Ietie seiba Seale -",
+    "question": "Translate into English: সে যশোর থেকে এসেছে।",
     "options": [
       "His house is in Jessore",
       "He lives in Jessore",
@@ -3555,10 +3022,10 @@
     "topic": "Translation",
     "question": "| I wonder where he may be now.",
     "options": [
-      "Tay HAT OTR I wre",
-      "SRT ware OF ATR",
-      "Sih at oF cory BNE",
-      "Sif SPT OF CHAT SITE"
+      "আমি ভাবছি সে এখন কোথায় থাকতে পারে",
+      "আমি জানি সে এখন কোথায় আছে",
+      "আমি ভাবছি সে গতকাল কোথায় ছিল",
+      "আমি ভাবছি সে কখন আসবে"
     ]
   },
   {
@@ -3566,7 +3033,7 @@
     "serial": "TRANS-0275",
     "topicSerial": 275,
     "topic": "Translation",
-    "question": "wale Diet CAAT AT |",
+    "question": "Translate into English: এই বাড়িটি ভাড়া দেওয়া হবে।",
     "options": [
       "This house is to let",
       "The house is for sale",
@@ -3575,24 +3042,11 @@
     ]
   },
   {
-    "id": 10225,
-    "serial": "TRANS-0276",
-    "topicSerial": 276,
-    "topic": "Translation",
-    "question": "reine Letitia arearh Fresno, Fiera",
-    "options": [
-      "The rain has set in",
-      "The rains have set in",
-      "The rains have set on",
-      "The rain has set out"
-    ]
-  },
-  {
     "id": 10226,
     "serial": "TRANS-0277",
     "topicSerial": 277,
     "topic": "Translation",
-    "question": "AM AT |",
+    "question": "Translate into English: সে বলল যে সে যাবে।",
     "options": [
       "He said that he will go",
       "He said that he would went",
@@ -3605,7 +3059,7 @@
     "serial": "TRANS-0278",
     "topicSerial": 278,
     "topic": "Translation",
-    "question": "ae ST FATA |",
+    "question": "Translate into English: ভিক্ষা করার চেয়ে আমি বরং মরব।",
     "options": [
       "I would rather die than beg",
       "I would rather to die than to beg",
@@ -3618,7 +3072,7 @@
     "serial": "TRANS-0279",
     "topicSerial": 279,
     "topic": "Translation",
-    "question": "i Cer |",
+    "question": "Translate into English: সে হেসে চলে গেল।",
     "options": [
       "He went away laugh",
       "He went away laughing and laughing",
@@ -3631,7 +3085,7 @@
     "serial": "TRANS-0280",
     "topicSerial": 280,
     "topic": "Translation",
-    "question": "Translate into English:",
+    "question": "Translate into English: আমি এটা না করে পারলাম না।",
     "options": [
       "I could not help do it",
       "I could not help doing it",
@@ -3646,10 +3100,10 @@
     "topic": "Translation",
     "question": "He has killed himself.",
     "options": [
-      "OF COMICH ROT FACE",
-      "Dice Rott Feary",
-      "oF stat Pca",
-      "STSRET Far"
+      "সে আত্মহত্যা করবে",
+      "সে অন্য একজনকে হত্যা করেছে",
+      "সে নিজেকে আহত করেছে",
+      "সে আত্মহত্যা করেছে"
     ]
   },
   {
@@ -3657,7 +3111,7 @@
     "serial": "TRANS-0282",
     "topicSerial": 282,
     "topic": "Translation",
-    "question": "cite test ATR?",
+    "question": "Translate into English: সে কি গতকাল এসেছিল?",
     "options": [
       "Did he come yesterday?",
       "Did he came yesterday?",
@@ -3670,7 +3124,7 @@
     "serial": "TRANS-0283",
     "topicSerial": 283,
     "topic": "Translation",
-    "question": "Waters COC PT AT | pare satire AeA Pres-ob, Pires aie AUG a Tats etacR SCAT",
+    "question": "Translate into English: অসম্মানের চেয়ে মৃত্যু শ্রেয়।",
     "options": [
       "Death is better than insult",
       "Death is preferable to dishonour",
@@ -3683,7 +3137,7 @@
     "serial": "TRANS-0284",
     "topicSerial": 284,
     "topic": "Translation",
-    "question": "weary wer TET a | ;",
+    "question": "Translate into English: আমি মৃত্যুকে অসম্মানের চেয়ে বেশি পছন্দ করি।",
     "options": [
       "I prefer death from dishonour",
       "I liked death more than dishonour",
@@ -3698,10 +3152,10 @@
     "topic": "Translation",
     "question": "| Were the birds chirping? |",
     "options": [
-      "afer fee oir wafer?",
-      "vuftar sit aca? \"",
-      "afar fefbatitba safer?",
-      "aitferen fefoatiioas Face?"
+      "পাখিরা কি উড়ছিল?",
+      "পাখিরা কি ঘুমাচ্ছিল?",
+      "পাখিরা কি কিচিরমিচির করছিল?",
+      "পাখিরা কি খাচ্ছিল?"
     ]
   },
   {
@@ -3711,10 +3165,10 @@
     "topic": "Translation",
     "question": "He used to come here every week.",
     "options": [
-      "for emere FeNR aAICT SIT",
-      "PERT arere ASTR GATT SPATS",
-      "fort arere mere eater acter",
-      "fort cere AeICy AAT ATT ATA"
+      "সে প্রতি সপ্তাহে এখানে আসে",
+      "সে প্রতি সপ্তাহে এখানে আসত",
+      "সে প্রতি মাসে এখানে আসত",
+      "সে প্রতি সপ্তাহে এখানে আসবে"
     ]
   },
   {
@@ -3724,10 +3178,10 @@
     "topic": "Translation",
     "question": "He starts for London tonight.",
     "options": [
-      "OTS Ace ASA",
-      "OTe AICS OF FTA",
-      "OF MNT AICS ASA AAT FCA",
-      "OF SIS ACS ASA SATA BCA"
+      "সে আজ রাতে লন্ডন থেকে ফিরবে",
+      "সে গত রাতে লন্ডনের উদ্দেশে রওনা হয়েছিল",
+      "সে আজ রাতে ঢাকার উদ্দেশে রওনা হবে",
+      "সে আজ রাতে লন্ডনের উদ্দেশে রওনা হবে"
     ]
   },
   {
@@ -3735,7 +3189,7 @@
     "serial": "TRANS-0288",
     "topicSerial": 288,
     "topic": "Translation",
-    "question": "Bat aafo wad Bat |",
+    "question": "Translate into English: এটি একটি অনন্য সুযোগ।",
     "options": [
       "This is a unique opportunity",
       "This is a nice opportunity",
@@ -3748,7 +3202,7 @@
     "serial": "TRANS-0289",
     "topicSerial": 289,
     "topic": "Translation",
-    "question": "stern fics fica Baie ears | :",
+    "question": "Translate into English: বাংলাদেশ দিন দিন সমৃদ্ধ হোক।",
     "options": [
       "Bangladesh is prospering day by day. oN",
       "Bangladesh is developing day by day. ss",
@@ -3761,7 +3215,7 @@
     "serial": "TRANS-0290",
     "topicSerial": 290,
     "topic": "Translation",
-    "question": "fern Saat TST SIT AT |",
+    "question": "Translate into English: দুর্ভাগ্য কখনো একা আসে না।",
     "options": [
       "Sorrow does not come alone",
       "Misfortune never comes alone",
@@ -3774,7 +3228,7 @@
     "serial": "TRANS-0291",
     "topicSerial": 291,
     "topic": "Translation",
-    "question": "aor sacra",
+    "question": "Translate into English: এটি কী ধরনের ফুল?",
     "options": [
       "What kind of flower this is?",
       "This is what kind of flower?",
@@ -3789,23 +3243,10 @@
     "topic": "Translation",
     "question": "The elephant is the largest quadruped animal in the world.",
     "options": [
-      "a ofeata aco ges GTS A",
-      "RAS Raa AACA BTS",
-      "afe fata wacoce axe sae ant",
-      "ale afeata AacocH FRs ATA"
-    ]
-  },
-  {
-    "id": 10242,
-    "serial": "TRANS-0293",
-    "topicSerial": 293,
-    "topic": "Translation",
-    "question": "‘He is at home in mathematics’ qen SHAM CHB?",
-    "options": [
-      "oF sifS enc",
-      "cratece afte sare ay",
-      "Ut siftice wet BIER",
-      "afgcs afte wpa"
+      "হাতি পৃথিবীর ক্ষুদ্রতম চতুষ্পদ প্রাণী",
+      "হাতি পৃথিবীর বৃহত্তম দ্বিপদ প্রাণী",
+      "হাতি পৃথিবীর বৃহত্তম জলচর প্রাণী",
+      "হাতি পৃথিবীর বৃহত্তম চতুষ্পদ প্রাণী"
     ]
   },
   {
@@ -3813,7 +3254,7 @@
     "serial": "TRANS-0294",
     "topicSerial": 294,
     "topic": "Translation",
-    "question": "WaT VaIBIoT SIE war aT GATT ————~aiw ei Prre-ve,",
+    "question": "Translate into English: জার্মানরা ফরাসিদের আক্রমণ করল।",
     "options": [
       "The Germans attacked French",
       "The German attacked the French",
@@ -3826,7 +3267,7 @@
     "serial": "TRANS-0295",
     "topicSerial": 295,
     "topic": "Translation",
-    "question": "COTTE SET COT |",
+    "question": "Translate into English: কাপটি আগুনের সমান গরম।",
     "options": [
       "The cup is hot as fire",
       "The cup is hot like fire",
@@ -3839,7 +3280,7 @@
     "serial": "TRANS-0296",
     "topicSerial": 296,
     "topic": "Translation",
-    "question": "The correct translation of the sentence is:",
+    "question": "Translate into English: ইভটিজিং একটি সামাজিক সমস্যা।",
     "options": [
       "Eve-teasing is a social crime",
       "Eve-teasing is a social fever",
@@ -3852,7 +3293,7 @@
     "serial": "TRANS-0297",
     "topicSerial": 297,
     "topic": "Translation",
-    "question": "BET AAAS SHOT Seca ITAA",
+    "question": "Translate into English: তুমি কোন শ্রেণিতে পড়ো?",
     "options": [
       "What class do you read in?",
       "What class are you reading in?",
@@ -3865,7 +3306,7 @@
     "serial": "TRANS-0298",
     "topicSerial": 298,
     "topic": "Translation",
-    "question": "Choose the correct sentence.",
+    "question": "Translate into English: বাংলাদেশে আমার বন্ধু খুব কমই আছে।",
     "options": [
       "Ihave alittle friends in Bangladesh",
       "I have little friends in Bangladesh",
@@ -3878,7 +3319,7 @@
     "serial": "TRANS-0299",
     "topicSerial": 299,
     "topic": "Translation",
-    "question": "Sat TRI APH HCA Fit CAPAC CTT”",
+    "question": "Translate into English: তীরটি লক্ষ্য ছাড়িয়ে চলে গেল।",
     "options": [
       "The arrow went past the target",
       "The arrow flew quickly avoiding the target",
@@ -3893,10 +3334,10 @@
     "topic": "Translation",
     "question": "I told the story briefly.",
     "options": [
-      "Tai wife fatfroetca",
-      "ate ont secret <r",
-      "ate nfs sent eet",
-      "Tet ons erst TTT"
+      "আমি গল্পটি বিস্তারিতভাবে বললাম",
+      "আমি গল্পটি সংক্ষেপে বললাম",
+      "আমি গল্পটি বলিনি",
+      "আমি গল্পটি লিখলাম"
     ]
   },
   {
@@ -3906,10 +3347,10 @@
     "topic": "Translation",
     "question": "Cleopatra was a paragon of beauty.",
     "options": [
-      "Brace woraet att far",
-      "focotat spat fee",
-      "fect saat are fecers",
-      "feaceiat acaa Hise Goran feces"
+      "ক্লিওপেট্রা ছিলেন কুৎসিত",
+      "ক্লিওপেট্রা ছিলেন একজন যোদ্ধা",
+      "ক্লিওপেট্রা ছিলেন একজন রানি মাত্র",
+      "ক্লিওপেট্রা সৌন্দর্যের প্রতিমূর্তি ছিলেন"
     ]
   },
   {
@@ -3917,7 +3358,7 @@
     "serial": "TRANS-0302",
     "topicSerial": 302,
     "topic": "Translation",
-    "question": "The appropriate English translation of, “If Taoe ait fret’ is- = J She took risk to jump into the river,",
+    "question": "Translate into English: সে ঝুঁকি সত্ত্বেও নদীতে ঝাঁপ দিল।",
     "options": [
       "She jumped into the river despite the risks",
       "To jump into the river she took risks",
@@ -3930,7 +3371,7 @@
     "serial": "TRANS-0303",
     "topicSerial": 303,
     "topic": "Translation",
-    "question": "pfit fir tet What THB steer” at ASHE CHEE?",
+    "question": "Translate into English: তুমি তার মানিব্যাগটি কীভাবে জোগাড় করলে?",
     "options": [
       "How did you come across his purse?",
       "How did you come to his purse? if",
@@ -3943,7 +3384,7 @@
     "serial": "TRANS-0304",
     "topicSerial": 304,
     "topic": "Translation",
-    "question": "What is the English translation of Pre arte Yee?",
+    "question": "Translate into English: সে হাসতে হাসতে ঘরে ঢুকল।",
     "options": [
       "He laughed and entered the room",
       "He entered the room laughing",
@@ -3956,7 +3397,7 @@
     "serial": "TRANS-0305",
     "topicSerial": 305,
     "topic": "Translation",
-    "question": "Aiett HBICTs Bry METCRT |",
+    "question": "Translate into English: এই ভদ্রমহিলা দুটি সন্তানের জন্ম দিয়েছেন।",
     "options": [
       "This lady was born two children",
       "This lady has borne two children",
@@ -3969,7 +3410,7 @@
     "serial": "TRANS-0306",
     "topicSerial": 306,
     "topic": "Translation",
-    "question": "Choose the most accurate translation of: ‘OS Gata Fy Ae’",
+    "question": "Translate into English: আজ আমি বিষণ্ণ বোধ করছি।",
     "options": [
       "Today my mind is bad",
       "Today I am feeling seek MBSTU (D)",
@@ -3982,7 +3423,7 @@
     "serial": "TRANS-0307",
     "topicSerial": 307,
     "topic": "Translation",
-    "question": "“OTA FIC ATRTS RCA Ha ACT TAM",
+    "question": "Translate into English: আমি তোমার সঙ্গে দেখা করার অপেক্ষায় আছি।",
     "options": [
       "I look forward to meet you",
       "I look forward to meeting you",
@@ -3995,7 +3436,7 @@
     "serial": "TRANS-0308",
     "topicSerial": 308,
     "topic": "Translation",
-    "question": "eit Atoxte Brats AIS’ HSS IAI CHAI?",
+    "question": "Translate into English: এটি পাঁচশত টাকার একটি নোট।",
     "options": [
       "This is a five hundred rupee note",
       "This is a five hundred rupees note",
@@ -4008,7 +3449,7 @@
     "serial": "TRANS-0309",
     "topicSerial": 309,
     "topic": "Translation",
-    "question": "GUPTA ‘iri- Pick up the appropriate translati k",
+    "question": "Translate into English: ধূমপান একটি বিপজ্জনক অভ্যাস।",
     "options": [
       "Smoking is an injurious ; P Sprite anslation. of ' a . practice",
       "Smokers are dangerous habit... ‘",
@@ -4023,10 +3464,10 @@
     "topic": "Translation",
     "question": "I cannot stand rich dishes.",
     "options": [
-      "ria",
-      "wifi ater ates etc",
-      "errors rata ae aT | ati",
-      "exons arated STATA SHS CAE"
+      "আমি গুরুপাক খাবার পছন্দ করি",
+      "আমি গুরুপাক খাবার সহ্য করতে পারি না",
+      "আমি গুরুপাক খাবার রান্না করতে পারি না",
+      "আমি গুরুপাক খাবারের সামনে দাঁড়াতে পারি না"
     ]
   },
   {
@@ -4034,7 +3475,7 @@
     "serial": "TRANS-0311",
     "topicSerial": 311,
     "topic": "Translation",
-    "question": "ART COTTA OCH SIT | i",
+    "question": "Translate into English: আমার কলমটি তোমারটির চেয়ে ভালো।",
     "options": [
       "My pen is better than you",
       "My pen is better from yours",
@@ -4047,7 +3488,7 @@
     "serial": "TRANS-0312",
     "topicSerial": 312,
     "topic": "Translation",
-    "question": "CTS RRS RCT | | F",
+    "question": "Translate into English: লোকটিকে গতকাল হত্যা করা হয়েছিল।",
     "options": [
       "The man Killed yesterday",
       "The man was killed yesterday. . {",
@@ -4060,7 +3501,7 @@
     "serial": "TRANS-0313",
     "topicSerial": 313,
     "topic": "Translation",
-    "question": "Tate Fer afc Pea | i",
+    "question": "Translate into English: জাভেদ নির্ধারিত সময়ের আগেই বিল দেয়।",
     "options": [
       "Javed ahead the time paid the bill",
       "Javed pays the bill before the time",
@@ -4073,7 +3514,7 @@
     "serial": "TRANS-0314",
     "topicSerial": 314,
     "topic": "Translation",
-    "question": "‘SHORT CATE SE MCR | ©. i",
+    "question": "Translate into English: লোকেরা ঠান্ডায় কষ্ট পাচ্ছে।",
     "options": [
       "Winter causes hardship among people",
       "People are suffering from cold",
@@ -4086,7 +3527,7 @@
     "serial": "TRANS-0315",
     "topicSerial": 315,
     "topic": "Translation",
-    "question": "BAR eter ATIC HTT ATT ATT ReTTRT CHATS? .",
+    "question": "Translate into English: তুমি আজ আমাকে মারতে যাচ্ছিলে।",
     "options": [
       "You are killing about me today",
       "You are to about killing me.today",
@@ -4099,7 +3540,7 @@
     "serial": "TRANS-0316",
     "topicSerial": 316,
     "topic": "Translation",
-    "question": "“Stas it Faw AT FAT’ Correct translation is- “i",
+    "question": "Translate into English: সে আমাকে দিয়ে তার কাজ করাল।",
     "options": [
       "He made me work for him",
       "He made me to work forhim",
@@ -4112,7 +3553,7 @@
     "serial": "TRANS-0317",
     "topicSerial": 317,
     "topic": "Translation",
-    "question": "The correct translation of “ceria arth Bion RNS 3532",
+    "question": "Translate into English: তোমার বরং জায়গাটি ছেড়ে যাওয়া ভালো।",
     "options": [
       "You should leave the place",
       "You had better leave the place. -»",
@@ -4125,7 +3566,7 @@
     "serial": "TRANS-0318",
     "topicSerial": 318,
     "topic": "Translation",
-    "question": "The correct translation of “qao-tit able?” is- i,",
+    "question": "Translate into English: দুর্ঘটনাটি কখন ঘটেছিল?",
     "options": [
       "When was the accident occurred?",
       "When did the accident occur?",
@@ -4138,7 +3579,7 @@
     "serial": "TRANS-0319",
     "topicSerial": 319,
     "topic": "Translation",
-    "question": "at azaiy wit fate ateaioa aise Secaier at AER -",
+    "question": "Translate into English: এই বইটিই আমি খুঁজছি।",
     "options": [
       "This book I am looking for",
       "This is the book I am looking for",
@@ -4151,7 +3592,7 @@
     "serial": "TRANS-0320",
     "topicSerial": 320,
     "topic": "Translation",
-    "question": "aeat ora Raat roars SrA | e .",
+    "question": "Translate into English: আমরা তার নিমন্ত্রণ ফিরিয়ে দিলাম।",
     "options": [
       "We denied his invitation",
       "We declined his invitation",
@@ -4164,7 +3605,7 @@
     "serial": "TRANS-0321",
     "topicSerial": 321,
     "topic": "Translation",
-    "question": "OTN UNC ARR AER eR GeO?",
+    "question": "Translate into English: সে বলল যে সে এখানে আর কখনো আসবে না।",
     "options": [
       "He said that he will never come here",
       "He said that he would never come here",
@@ -4177,7 +3618,7 @@
     "serial": "TRANS-0322",
     "topicSerial": 322,
     "topic": "Translation",
-    "question": "The correct translation of the sentence ‘aft f% yer Det Teer’ is-",
+    "question": "Translate into English: ট্রেনটি যথাসময়ে ঢাকায় পৌঁছেছিল।",
     "options": [
       "The train reached Dhaka to time",
       "The train reached at Dhaka at time",
@@ -4186,24 +3627,11 @@
     ]
   },
   {
-    "id": 10272,
-    "serial": "TRANS-0323",
-    "topicSerial": 323,
-    "topic": "Translation",
-    "question": "Dog's meat—aa we fy",
-    "options": [
-      "Saas",
-      "Feast",
-      "Sasa",
-      "wets are"
-    ]
-  },
-  {
     "id": 10273,
     "serial": "TRANS-0324",
     "topicSerial": 324,
     "topic": "Translation",
-    "question": "The best translation of the sentence, “HPHie TATISIed AAT AACR \\? |",
+    "question": "Translate into English: সমস্যাটি উপযুক্তভাবে সমাধান করা হয়েছে।",
     "options": [
       "The problem is solved as per direction. r al",
       "The problem is finished properly. . i",
@@ -4216,7 +3644,7 @@
     "serial": "TRANS-0325",
     "topicSerial": 325,
     "topic": "Translation",
-    "question": "The correct translation of CET IAA APE SAAT |” — |",
+    "question": "Translate into English: শুমন কথাগুলো শোনার পর অনেকক্ষণ ভাবল।",
     "options": [
       "Shumon is thinking for a long time after hearing the word. '",
       "Shumon throught about the words after a while. : iI",
@@ -4229,7 +3657,7 @@
     "serial": "TRANS-0326",
     "topicSerial": 326,
     "topic": "Translation",
-    "question": "Which is the correct translation of BBB WIE CHATS GOT AT |” | ‘",
+    "question": "Translate into English: চিঠিটি ডাকে দিতে ভুলো না।",
     "options": [
       "Don not be oblivious of putting the letter to the mail box",
       "Mail the letter does not forget",
@@ -4242,7 +3670,7 @@
     "serial": "TRANS-0327",
     "topicSerial": 327,
     "topic": "Translation",
-    "question": "Choose the correct translation of the Bengali sentence, TTT HA CATH AT, MICAS AT CHAT?",
+    "question": "Translate into English: মানুষের অতীত কোথায়, তার ভবিষ্যৎ কোথায়?",
     "options": [
       "Where is man coming from, from where is he going?",
       "Where did man come from, where will he be go to",
@@ -4251,37 +3679,11 @@
     ]
   },
   {
-    "id": 10277,
-    "serial": "TRANS-0328",
-    "topicSerial": 328,
-    "topic": "Translation",
-    "question": "The hard work is tellin m will have come. — ~— upon my health —",
-    "options": [
-      "a aoa rer Fae aE AT",
-      "aoe Rete ATA «in q Re OTE ees I aca GAT TAS",
-      "Iga eS wag",
-      "a aes ora aICga efeeA!"
-    ]
-  },
-  {
-    "id": 10278,
-    "serial": "TRANS-0329",
-    "topicSerial": 329,
-    "topic": "Translation",
-    "question": "COMI RITE ATT Reale (B)",
-    "options": [
-      "How many fingers do you have on each hand?",
-      "How many fingers do you have in each hand?",
-      "How many fingers do you have at each hand?",
-      "How many fingers do you have to each hand?"
-    ]
-  },
-  {
     "id": 10279,
     "serial": "TRANS-0330",
     "topicSerial": 330,
     "topic": "Translation",
-    "question": "HTT RAG TEE CRETR’",
+    "question": "Translate into English: মনে হয় ছেলেটি তার অ্যাসাইনমেন্টটি করে ফেলেছে।",
     "options": [
       "The boy seems to do his assignment",
       "The boy seems to be done his assignment",
@@ -4294,7 +3696,7 @@
     "serial": "TRANS-0331",
     "topicSerial": 331,
     "topic": "Translation",
-    "question": "SORT CaMATBCs PICTOU CAT TY?",
+    "question": "Translate into English: এতিম ছেলেটিকে কদাচিৎ দেখা যায়।",
     "options": [
       "The orphan boy is seen every now and then",
       "The orphan boy is seen in season and out of season",
@@ -4303,24 +3705,11 @@
     ]
   },
   {
-    "id": 10281,
-    "serial": "TRANS-0332",
-    "topicSerial": 332,
-    "topic": "Translation",
-    "question": "“ear ets Soe TTA a RIT ONLI",
-    "options": [
-      "You will find such a country nowhere",
-      "Now here you will find such a country",
-      "Nowhere will you find such a country",
-      "You will find a country like this nowhere"
-    ]
-  },
-  {
     "id": 10282,
     "serial": "TRANS-0333",
     "topicSerial": 333,
     "topic": "Translation",
-    "question": "Which one is the appropriate translation?",
+    "question": "Translate into English: ঢাকার জাদুঘরটি দেখার মতো।",
     "options": [
       "The Museum of Dhaka is a good thing to see",
       "The Museum of Dhaka is nice for seeing \"",
@@ -4333,7 +3722,7 @@
     "serial": "TRANS-0334",
     "topicSerial": 334,
     "topic": "Translation",
-    "question": "What is the correct translation of: “SUA Jara BCR Tat TASTS era Hts BIT HAT |”",
+    "question": "Translate into English: অনেক গৃহবধূ আছেন, যাঁরা প্রায় সারাদিন কাজ করেন।",
     "options": [
       "There are many housewives who work almost all day",
       "Many housewives work at home almost all day",
@@ -4348,10 +3737,10 @@
     "topic": "Translation",
     "question": "The Vice-Chancellor of University took the chair in the meeting.",
     "options": [
-      "frafaenracas Boron wer coated PT",
-      "Frafemtercra Sorord WATT ASH TAT FCAT",
-      "feafenracas Sorort sera cata Fat",
-      "Reafroricna Gator Aer AerAfey FATT!"
+      "উপাচার্য সভায় উপস্থিত ছিলেন না",
+      "উপাচার্য সভায় চেয়ারটি নিয়ে গেলেন",
+      "উপাচার্য সভা থেকে চলে গেলেন",
+      "বিশ্ববিদ্যালয়ের উপাচার্য সভায় সভাপতিত্ব করলেন"
     ]
   },
   {
@@ -4359,7 +3748,7 @@
     "serial": "TRANS-0336",
     "topicSerial": 336,
     "topic": "Translation",
-    "question": "Sera Yea a-CTD fde GAIA?",
+    "question": "Translate into English: সুন্দর মুখ সব জয় করে।",
     "options": [
       "Good face wins all",
       "Good looking face is liked by every body",
@@ -4372,7 +3761,7 @@
     "serial": "TRANS-0337",
     "topicSerial": 337,
     "topic": "Translation",
-    "question": "What is the correct translation:",
+    "question": "Translate into English: খাদ্য নিরাপত্তার জন্য কৃষি শিক্ষা এড়ানো যায় না।",
     "options": [
       "The agricultural education is inevitable for food securit",
       "Agricultural education is essential for food scurity. *",
@@ -4385,7 +3774,7 @@
     "serial": "TRANS-0338",
     "topicSerial": 338,
     "topic": "Translation",
-    "question": "Identify the correct translation:",
+    "question": "Translate into English: আসল ফুলের গন্ধ এর চেয়ে ভালো হতেই পারত না।",
     "options": [
       "Real flowers hardly could have smelt better",
       "Real flowers could hardly have smelt better",
@@ -4398,7 +3787,7 @@
     "serial": "TRANS-0339",
     "topicSerial": 339,
     "topic": "Translation",
-    "question": "ort S Pal CAT IT |",
+    "question": "Translate into English: সে স্প্যানিশ ও ফরাসি ভাষায় কথা বলে।",
     "options": [
       "She speaks Spanish and French",
       "She speaks not only Spanish but French as well",
@@ -4411,7 +3800,7 @@
     "serial": "TRANS-0340",
     "topicSerial": 340,
     "topic": "Translation",
-    "question": "AAAS, SARS ae PASI IIE ATT ~ ERU",
+    "question": "Translate into English: সে ভালোবাসাহীন, অপরিচিত ও নিঃস্ব অবস্থায় মারা গেল।",
     "options": [
       "He died unloved, unknown and without money",
       "He died unloved, unknown and penniless",
@@ -4424,7 +3813,7 @@
     "serial": "TRANS-0341",
     "topicSerial": 341,
     "topic": "Translation",
-    "question": "AAT COMA AAP MCT OUT PAC. a HSH RACAL AT IAI?",
+    "question": "Translate into English: রানা অনেকক্ষণ ধরে তোমার জন্য অপেক্ষা করছে।",
     "options": [
       "Rana has been waiting for you for a long time",
       "Rana has been waiting for your for a long time",
@@ -4437,7 +3826,7 @@
     "serial": "TRANS-0342",
     "topicSerial": 342,
     "topic": "Translation",
-    "question": "wie crtetoce wis aT Forces eal?",
+    "question": "Translate into English: তুমি কি লোকটিকে জিজ্ঞেস করেছিলে তার নাম কী ছিল?",
     "options": [
       "Did you ask the man what his name is?",
       "Did you ask the man what his name was?",
@@ -4450,7 +3839,7 @@
     "serial": "TRANS-0343",
     "topicSerial": 343,
     "topic": "Translation",
-    "question": "‘wie Gait WET Say Clee Correct",
+    "question": "Translate into English: তাকে একদিন পর পর ওষুধ খেতে হয়।",
     "options": [
       "He takes medicine on alternate days",
       "He has to take medicine on alternate days",
@@ -4463,7 +3852,7 @@
     "serial": "TRANS-0344",
     "topicSerial": 344,
     "topic": "Translation",
-    "question": "Ve wiatora acsteyE ator Ate ION stem ore | ISH Recall --——",
+    "question": "Translate into English: বই আমাদের শ্রেষ্ঠ সমাজের সঙ্গে পরিচয় করিয়ে দেয়।",
     "options": [
       "Book introduce to the best society",
       "Books introduce to the best society. she",
@@ -4476,7 +3865,7 @@
     "serial": "TRANS-0345",
     "topicSerial": 345,
     "topic": "Translation",
-    "question": "= “ei aw Aes citg?- Appropriate translation is—- a",
+    "question": "Translate into English: সব অশান্তির মূলে তুমিই আছো।",
     "options": [
       "It is you who are at the root of all mischiefs. is",
       "You are at the root of all mischiefs",
@@ -4489,7 +3878,7 @@
     "serial": "TRANS-0346",
     "topicSerial": 346,
     "topic": "Translation",
-    "question": "FOES A FATS Correct translation is-—",
+    "question": "Translate into English: এমন ছেলে বাঁচুক বা মরুক, তাতে কিছু যায় আসে না।",
     "options": [
       "It is all the same whether such a boy live or die. live or diess",
       "It is all the same whether such a boy lives or die. fee bad English",
@@ -4504,23 +3893,10 @@
     "topic": "Translation",
     "question": "‘I took him to be a man of taste’",
     "options": [
-      "SRR Stew ewer wef ITS TCT wea man of taste",
-      "SUR Steer ere arena are Races abet cae take for/to be",
-      "Sift acm aT, FORT cate ae ATE",
-      "Sit Stew amet epfsarT TET Fears"
-    ]
-  },
-  {
-    "id": 10297,
-    "serial": "TRANS-0348",
-    "topicSerial": 348,
-    "topic": "Translation",
-    "question": "‘He got out a few words’ ataiba aise aatqatr",
-    "options": [
-      "Fear er",
-      "OF at wer BET tet",
-      "att ere",
-      "FST ace SeHaT Fat AAT"
+      "আমি তাকে রুচিশীল মানুষ বলে মনে করলাম",
+      "আমি তাকে রুচিহীন মানুষ বলে মনে করলাম",
+      "আমি তাকে একজন শিল্পী বলে মনে করলাম",
+      "আমি তাকে ধনী মানুষ বলে মনে করলাম"
     ]
   },
   {
@@ -4528,12 +3904,2599 @@
     "serial": "TRANS-0349",
     "topicSerial": 349,
     "topic": "Translation",
-    "question": "RelA ace ste",
+    "question": "Translate into English: ক্ষুধার অবস্থায় পৃথিবী নীরস।",
     "options": [
       "The world is hungry",
       "The world is prosaic in the state of hunger",
       "The world is rolling in the state of hunger",
       "The world has a hunger appearance"
+    ]
+  },
+  {
+    "id": 11220,
+    "serial": "TRANS-0350",
+    "topicSerial": 350,
+    "topic": "Translation",
+    "question": "Translate into English: অতি লোভে তাঁতি নষ্ট।",
+    "options": [
+      "Too much greed makes a man great.",
+      "Grasp all, lose all.",
+      "A greedy man is always happy.",
+      "Greed brings success."
+    ]
+  },
+  {
+    "id": 11221,
+    "serial": "TRANS-0351",
+    "topicSerial": 351,
+    "topic": "Translation",
+    "question": "Translate into English: কষ্ট ছাড়া কেষ্ট মেলে না।",
+    "options": [
+      "No pain, no loss.",
+      "Pains bring only loss.",
+      "No pains, no gains.",
+      "Gains come without pains."
+    ]
+  },
+  {
+    "id": 11222,
+    "serial": "TRANS-0352",
+    "topicSerial": 352,
+    "topic": "Translation",
+    "question": "Translate into English: সততাই সর্বোত্তম নীতি।",
+    "options": [
+      "Honesty is the best policy.",
+      "Honesty is the best habit.",
+      "Honesty is the worst policy.",
+      "Dishonesty is the best policy."
+    ]
+  },
+  {
+    "id": 11223,
+    "serial": "TRANS-0353",
+    "topicSerial": 353,
+    "topic": "Translation",
+    "question": "Translate into English: সময় ও স্রোত কারও জন্য অপেক্ষা করে না।",
+    "options": [
+      "Time and tide wait for all.",
+      "Time and tide wait for the rich.",
+      "Time and tide never pass.",
+      "Time and tide wait for none."
+    ]
+  },
+  {
+    "id": 11224,
+    "serial": "TRANS-0354",
+    "topicSerial": 354,
+    "topic": "Translation",
+    "question": "Translate into English: চকচক করলেই সোনা হয় না।",
+    "options": [
+      "All that glitters is gold.",
+      "All that glitters is not gold.",
+      "Nothing that glitters is gold.",
+      "Gold always glitters."
+    ]
+  },
+  {
+    "id": 11225,
+    "serial": "TRANS-0355",
+    "topicSerial": 355,
+    "topic": "Translation",
+    "question": "Translate into English: একতাই বল।",
+    "options": [
+      "Unity is strength.",
+      "Unity is weakness.",
+      "Division is strength.",
+      "Unity is danger."
+    ]
+  },
+  {
+    "id": 11226,
+    "serial": "TRANS-0356",
+    "topicSerial": 356,
+    "topic": "Translation",
+    "question": "Translate into English: যেমন কর্ম তেমন ফল।",
+    "options": [
+      "As you sow, so shall you lose.",
+      "As you reap, so shall you sow.",
+      "As you sow, so shall you reap.",
+      "You reap what you never sow."
+    ]
+  },
+  {
+    "id": 11227,
+    "serial": "TRANS-0357",
+    "topicSerial": 357,
+    "topic": "Translation",
+    "question": "Translate into English: অল্প বিদ্যা ভয়ঙ্কর।",
+    "options": [
+      "A little learning is a good thing.",
+      "Little learning is a safe thing.",
+      "A little learning is a wonderful thing.",
+      "A little learning is a dangerous thing."
+    ]
+  },
+  {
+    "id": 11228,
+    "serial": "TRANS-0358",
+    "topicSerial": 358,
+    "topic": "Translation",
+    "question": "Translate into English: সে আমার ডান হাত।",
+    "options": [
+      "He is my right leg.",
+      "He is my right hand.",
+      "He is my left hand.",
+      "He is my right eye."
+    ]
+  },
+  {
+    "id": 11229,
+    "serial": "TRANS-0359",
+    "topicSerial": 359,
+    "topic": "Translation",
+    "question": "Translate into English: সে দুধের মাছি।",
+    "options": [
+      "He is a fair-weather friend.",
+      "He is a true friend.",
+      "He is a milk fly.",
+      "He is a bosom friend."
+    ]
+  },
+  {
+    "id": 11230,
+    "serial": "TRANS-0360",
+    "topicSerial": 360,
+    "topic": "Translation",
+    "question": "Translate into English: সে পরিবারের কালো ভেড়া।",
+    "options": [
+      "He is the white sheep of the family.",
+      "He is the black goat of the family.",
+      "He is the black sheep of the family.",
+      "He is the pride of the family."
+    ]
+  },
+  {
+    "id": 11231,
+    "serial": "TRANS-0361",
+    "topicSerial": 361,
+    "topic": "Translation",
+    "question": "Translate into English: খবরটি শুনে তার মাথায় আকাশ ভেঙে পড়ল।",
+    "options": [
+      "He was delighted to hear the news.",
+      "He was struck by lightning to hear the news.",
+      "He laughed loudly to hear the news.",
+      "He was thunderstruck to hear the news."
+    ]
+  },
+  {
+    "id": 11232,
+    "serial": "TRANS-0362",
+    "topicSerial": 362,
+    "topic": "Translation",
+    "question": "Translate into English: সে আমার চোখের মণি।",
+    "options": [
+      "He is the apple of my nose.",
+      "He is the apple of my eye.",
+      "He is the ball of my eye.",
+      "He is the jewel of my hand."
+    ]
+  },
+  {
+    "id": 11233,
+    "serial": "TRANS-0363",
+    "topicSerial": 363,
+    "topic": "Translation",
+    "question": "Translate into English: সে কানে তুলো দিয়ে বসে আছে।",
+    "options": [
+      "He has turned a deaf ear.",
+      "He has put cotton in his ears.",
+      "He is listening carefully.",
+      "He has lent his ears to all."
+    ]
+  },
+  {
+    "id": 11234,
+    "serial": "TRANS-0364",
+    "topicSerial": 364,
+    "topic": "Translation",
+    "question": "Translate into English: আমার ঘড়িটা আজ সকালে বন্ধ হয়ে গেছে।",
+    "options": [
+      "My watch has stopped this morning.",
+      "My watch is stopped this morning.",
+      "My watch stopped this morning.",
+      "My watch had stopped this morning."
+    ]
+  },
+  {
+    "id": 11235,
+    "serial": "TRANS-0365",
+    "topicSerial": 365,
+    "topic": "Translation",
+    "question": "Translate into English: ট্রেনটি দুই ঘণ্টা দেরিতে চলছে।",
+    "options": [
+      "The train is running two hours early.",
+      "The train is running two hours late.",
+      "The train is running two hours before time.",
+      "The train is running two hours slowly."
+    ]
+  },
+  {
+    "id": 11236,
+    "serial": "TRANS-0366",
+    "topicSerial": 366,
+    "topic": "Translation",
+    "question": "Translate into English: দয়া করে দরজাটা বন্ধ করুন।",
+    "options": [
+      "Please shut the door.",
+      "Please open the door.",
+      "Please shut the window.",
+      "Kindly break the door."
+    ]
+  },
+  {
+    "id": 11237,
+    "serial": "TRANS-0367",
+    "topicSerial": 367,
+    "topic": "Translation",
+    "question": "Translate into English: আমাকে এক গ্লাস পানি দিন।",
+    "options": [
+      "Give me a glass of juice.",
+      "Give me a cup of water.",
+      "Give me two glasses of water.",
+      "Give me a glass of water."
+    ]
+  },
+  {
+    "id": 11238,
+    "serial": "TRANS-0368",
+    "topicSerial": 368,
+    "topic": "Translation",
+    "question": "Translate into English: সে প্রতিদিন সকালে হাঁটতে যায়।",
+    "options": [
+      "He goes out for a walk every evening.",
+      "He goes out for a walk every morning.",
+      "He goes out for a run every morning.",
+      "He goes out for a walk every night."
+    ]
+  },
+  {
+    "id": 11239,
+    "serial": "TRANS-0369",
+    "topicSerial": 369,
+    "topic": "Translation",
+    "question": "Translate into English: আজ খুব গরম পড়েছে।",
+    "options": [
+      "It is very cold today.",
+      "It is very hot yesterday.",
+      "It is very hot today.",
+      "It was very hot today."
+    ]
+  },
+  {
+    "id": 11240,
+    "serial": "TRANS-0370",
+    "topicSerial": 370,
+    "topic": "Translation",
+    "question": "Translate into English: আমি সাঁতার শিখছি।",
+    "options": [
+      "I am learning to swim.",
+      "I have learnt to swim.",
+      "I am teaching to swim.",
+      "I am learning to dive."
+    ]
+  },
+  {
+    "id": 11241,
+    "serial": "TRANS-0371",
+    "topicSerial": 371,
+    "topic": "Translation",
+    "question": "Translate into English: আমি আগামীকাল ঢাকা যাব।",
+    "options": [
+      "I shall go to Dhaka yesterday.",
+      "I went to Dhaka tomorrow.",
+      "I shall come to Dhaka tomorrow.",
+      "I shall go to Dhaka tomorrow."
+    ]
+  },
+  {
+    "id": 11242,
+    "serial": "TRANS-0372",
+    "topicSerial": 372,
+    "topic": "Translation",
+    "question": "Translate into English: শিক্ষাই জাতির মেরুদণ্ড।",
+    "options": [
+      "Education is the backbone of a man.",
+      "Education is the backbone of a nation.",
+      "Education is the backbone of a family.",
+      "Education is the backbone of a school."
+    ]
+  },
+  {
+    "id": 11243,
+    "serial": "TRANS-0373",
+    "topicSerial": 373,
+    "topic": "Translation",
+    "question": "Translate into English: স্বাস্থ্যই সম্পদ।",
+    "options": [
+      "Health is wealth.",
+      "Health is money.",
+      "Wealth is health.",
+      "Health is happiness."
+    ]
+  },
+  {
+    "id": 11244,
+    "serial": "TRANS-0374",
+    "topicSerial": 374,
+    "topic": "Translation",
+    "question": "Translate into English: জ্ঞানই শক্তি।",
+    "options": [
+      "Knowledge is money.",
+      "Power is knowledge.",
+      "Knowledge is power.",
+      "Knowledge is wealth."
+    ]
+  },
+  {
+    "id": 11245,
+    "serial": "TRANS-0375",
+    "topicSerial": 375,
+    "topic": "Translation",
+    "question": "Translate into English: দুর্নীতি জাতির জন্য অভিশাপ।",
+    "options": [
+      "Corruption is a blessing for the nation.",
+      "Corruption is a curse for the family.",
+      "Corruption is a gift for the nation.",
+      "Corruption is a curse for the nation."
+    ]
+  },
+  {
+    "id": 11246,
+    "serial": "TRANS-0376",
+    "topicSerial": 376,
+    "topic": "Translation",
+    "question": "Translate into English: আমাদের উচিত আইন মেনে চলা।",
+    "options": [
+      "We should break the law.",
+      "We should abide by the law.",
+      "We should abide by the rules.",
+      "We should avoid the law."
+    ]
+  },
+  {
+    "id": 11247,
+    "serial": "TRANS-0377",
+    "topicSerial": 377,
+    "topic": "Translation",
+    "question": "Translate into English: পরীক্ষা আগামী সোমবার থেকে শুরু হবে।",
+    "options": [
+      "The examination will begin next Monday.",
+      "The examination will begin last Monday.",
+      "The examination will end next Monday.",
+      "The examination began next Monday."
+    ]
+  },
+  {
+    "id": 11248,
+    "serial": "TRANS-0378",
+    "topicSerial": 378,
+    "topic": "Translation",
+    "question": "Translate into English: আবেদনপত্রটি যথাসময়ে জমা দিতে হবে।",
+    "options": [
+      "The application must be submitted late.",
+      "The application must be withdrawn in due time.",
+      "The application must be submitted in due time.",
+      "The application must be rejected in due time."
+    ]
+  },
+  {
+    "id": 11249,
+    "serial": "TRANS-0379",
+    "topicSerial": 379,
+    "topic": "Translation",
+    "question": "Translate into English: আমি গতকাল বইটি কিনেছি।",
+    "options": [
+      "I have bought the book yesterday.",
+      "I buy the book yesterday.",
+      "I had bought the book yesterday.",
+      "I bought the book yesterday."
+    ]
+  },
+  {
+    "id": 11250,
+    "serial": "TRANS-0380",
+    "topicSerial": 380,
+    "topic": "Translation",
+    "question": "Translate into English: আমি তিন বছর ধরে এখানে বাস করছি।",
+    "options": [
+      "I have lived here since three years.",
+      "I have been living here for three years.",
+      "I am living here for three years.",
+      "I live here for three years."
+    ]
+  },
+  {
+    "id": 11251,
+    "serial": "TRANS-0381",
+    "topicSerial": 381,
+    "topic": "Translation",
+    "question": "Translate into English: সে যখন এলো, আমি পড়ছিলাম।",
+    "options": [
+      "When he came, I was reading.",
+      "When he came, I am reading.",
+      "When he comes, I was reading.",
+      "When he came, I read."
+    ]
+  },
+  {
+    "id": 11252,
+    "serial": "TRANS-0382",
+    "topicSerial": 382,
+    "topic": "Translation",
+    "question": "Translate into English: বৃষ্টি হওয়ার আগেই আমরা বাড়ি পৌঁছে গিয়েছিলাম।",
+    "options": [
+      "We reached home before it had rained.",
+      "We had reached home after it rained.",
+      "We had reached home before it rained.",
+      "We have reached home before it rained."
+    ]
+  },
+  {
+    "id": 11253,
+    "serial": "TRANS-0383",
+    "topicSerial": 383,
+    "topic": "Translation",
+    "question": "Translate into English: আমি আগামীকাল এ সময়ে পড়ব।",
+    "options": [
+      "I shall have read at this time tomorrow.",
+      "I shall be reading at this time tomorrow.",
+      "I am reading at this time tomorrow.",
+      "I shall be read at this time tomorrow."
+    ]
+  },
+  {
+    "id": 11254,
+    "serial": "TRANS-0384",
+    "topicSerial": 384,
+    "topic": "Translation",
+    "question": "Translate into English: চোরটি গতকাল গ্রেপ্তার হলো।",
+    "options": [
+      "The thief arrested yesterday.",
+      "The thief has arrested yesterday.",
+      "The thief is arrested yesterday.",
+      "The thief was arrested yesterday."
+    ]
+  },
+  {
+    "id": 11255,
+    "serial": "TRANS-0385",
+    "topicSerial": 385,
+    "topic": "Translation",
+    "question": "Translate into English: কাজটি গতকাল শেষ করা হয়েছিল।",
+    "options": [
+      "The work was finished yesterday.",
+      "The work has been finished yesterday.",
+      "The work is finished yesterday.",
+      "The work had finished yesterday."
+    ]
+  },
+  {
+    "id": 11256,
+    "serial": "TRANS-0386",
+    "topicSerial": 386,
+    "topic": "Translation",
+    "question": "Translate into English: তুমি যদি পড়তে, তাহলে পাস করতে।",
+    "options": [
+      "If you studied, you would pass.",
+      "If you had studied, you would pass.",
+      "If you had studied, you would have passed.",
+      "If you study, you will pass."
+    ]
+  },
+  {
+    "id": 11257,
+    "serial": "TRANS-0387",
+    "topicSerial": 387,
+    "topic": "Translation",
+    "question": "Translate into English: শিক্ষক বললেন, তোমরা আগামীকাল পরীক্ষা দেবে।",
+    "options": [
+      "The teacher said that we will sit for the examination tomorrow.",
+      "The teacher said that we would sit for the examination the next day.",
+      "The teacher said that we would sit for the examination tomorrow.",
+      "The teacher said that they would sit for the examination the next day."
+    ]
+  },
+  {
+    "id": 11258,
+    "serial": "TRANS-0388",
+    "topicSerial": 388,
+    "topic": "Translation",
+    "question": "Translate into Bengali: A stitch in time saves nine.",
+    "options": [
+      "সময়ের এক ফোঁড় অসময়ের দশ ফোঁড়।",
+      "সময়ের এক ফোঁড় নয়টি ফোঁড় বাঁচায়।",
+      "অসময়ে ফোঁড় দিলে নয়টি লাগে।",
+      "সময়মতো সেলাই করলে কাপড় নষ্ট হয়।"
+    ]
+  },
+  {
+    "id": 11259,
+    "serial": "TRANS-0389",
+    "topicSerial": 389,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Where there is a will, there is a way.",
+    "options": [
+      "ইচ্ছা থাকলে পথ বন্ধ হয়।",
+      "যেখানে ইচ্ছা সেখানে পথ নেই।",
+      "ইচ্ছা না থাকলে উপায় হয়।",
+      "ইচ্ছা থাকলে উপায় হয়।"
+    ]
+  },
+  {
+    "id": 11260,
+    "serial": "TRANS-0390",
+    "topicSerial": 390,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Cut your coat according to your cloth.",
+    "options": [
+      "কাপড় অনুযায়ী কোট কাটো।",
+      "আয় বুঝে ব্যয় করো।",
+      "আয় না বুঝে ব্যয় করো।",
+      "কোট কাটার সময় কাপড় বাঁচাও।"
+    ]
+  },
+  {
+    "id": 11261,
+    "serial": "TRANS-0391",
+    "topicSerial": 391,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Rome was not built in a day.",
+    "options": [
+      "রোম একদিনে তৈরি হয়েছিল।",
+      "রোম একদিনে ধ্বংস হয়েছিল।",
+      "রোম একদিনে গড়ে ওঠেনি।",
+      "রোম কখনো গড়ে ওঠেনি।"
+    ]
+  },
+  {
+    "id": 11262,
+    "serial": "TRANS-0392",
+    "topicSerial": 392,
+    "topic": "Translation",
+    "question": "Translate into Bengali: A rolling stone gathers no moss.",
+    "options": [
+      "ঘূর্ণায়মান পাথরে শেওলা জমে না।",
+      "ঘূর্ণায়মান পাথরে শেওলা জমে।",
+      "স্থির পাথরে শেওলা জমে না।",
+      "পাথর ঘুরলে শেওলা বাড়ে।"
+    ]
+  },
+  {
+    "id": 11263,
+    "serial": "TRANS-0393",
+    "topicSerial": 393,
+    "topic": "Translation",
+    "question": "Translate into Bengali: The pen is mightier than the sword.",
+    "options": [
+      "তলোয়ার কলমের চেয়ে শক্তিশালী।",
+      "কলম তলোয়ারের চেয়ে দুর্বল।",
+      "কলম ও তলোয়ার সমান শক্তিশালী।",
+      "কলম তলোয়ারের চেয়ে শক্তিশালী।"
+    ]
+  },
+  {
+    "id": 11264,
+    "serial": "TRANS-0394",
+    "topicSerial": 394,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Practice makes a man perfect.",
+    "options": [
+      "মানুষ জন্মগতভাবেই নিখুঁত।",
+      "অভ্যাসই মানুষকে নিখুঁত করে তোলে।",
+      "অভ্যাস মানুষকে অলস করে তোলে।",
+      "নিখুঁত হতে অভ্যাসের দরকার নেই।"
+    ]
+  },
+  {
+    "id": 11265,
+    "serial": "TRANS-0395",
+    "topicSerial": 395,
+    "topic": "Translation",
+    "question": "Translate into Bengali: He is a man of letters.",
+    "options": [
+      "তিনি একজন চিঠি লেখক।",
+      "তিনি একজন অশিক্ষিত ব্যক্তি।",
+      "তিনি একজন বিদ্বান ব্যক্তি।",
+      "তিনি একজন ডাকপিয়ন।"
+    ]
+  },
+  {
+    "id": 11266,
+    "serial": "TRANS-0396",
+    "topicSerial": 396,
+    "topic": "Translation",
+    "question": "Translate into Bengali: The earth moves round the sun.",
+    "options": [
+      "পৃথিবী সূর্যের চারদিকে ঘোরে।",
+      "সূর্য পৃথিবীর চারদিকে ঘোরে।",
+      "পৃথিবী স্থির থাকে।",
+      "পৃথিবী চাঁদের চারদিকে ঘোরে।"
+    ]
+  },
+  {
+    "id": 11267,
+    "serial": "TRANS-0397",
+    "topicSerial": 397,
+    "topic": "Translation",
+    "question": "Translate into Bengali: He has been ill since Monday.",
+    "options": [
+      "সে সোমবার থেকে সুস্থ।",
+      "সে সোমবারে অসুস্থ হয়েছিল।",
+      "সে সোমবার থেকে অসুস্থ হবে।",
+      "সে সোমবার থেকে অসুস্থ।"
+    ]
+  },
+  {
+    "id": 11268,
+    "serial": "TRANS-0398",
+    "topicSerial": 398,
+    "topic": "Translation",
+    "question": "Translate into Bengali: The patient died before the doctor came.",
+    "options": [
+      "ডাক্তার আসার পর রোগী মারা গেল।",
+      "ডাক্তার আসার আগেই রোগী মারা গেল।",
+      "রোগী আসার আগেই ডাক্তার মারা গেল।",
+      "ডাক্তার আসার আগেই রোগী সুস্থ হলো।"
+    ]
+  },
+  {
+    "id": 11269,
+    "serial": "TRANS-0399",
+    "topicSerial": 399,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Better late than never.",
+    "options": [
+      "কখনো না আসার চেয়ে দেরিতে আসা খারাপ।",
+      "দেরিতে আসা মোটেই ভালো নয়।",
+      "দেরিতে হলেও ভালো।",
+      "দেরি কখনো ভালো নয়।"
+    ]
+  },
+  {
+    "id": 11270,
+    "serial": "TRANS-0400",
+    "topicSerial": 400,
+    "topic": "Translation",
+    "question": "Translate into English: যত গর্জে তত বর্ষে না।",
+    "options": [
+      "Dogs that bark always bite.",
+      "Barking dogs seldom bite.",
+      "Thundering clouds always bring rain.",
+      "A loud dog is a dangerous dog."
+    ]
+  },
+  {
+    "id": 11271,
+    "serial": "TRANS-0401",
+    "topicSerial": 401,
+    "topic": "Translation",
+    "question": "Translate into English: আগে ভাবো, পরে করো।",
+    "options": [
+      "Act before you think.",
+      "Think after you act.",
+      "Think before you act.",
+      "Act first, think later."
+    ]
+  },
+  {
+    "id": 11272,
+    "serial": "TRANS-0402",
+    "topicSerial": 402,
+    "topic": "Translation",
+    "question": "Translate into English: নাচতে না জানলে উঠান বাঁকা।",
+    "options": [
+      "A good workman never quarrels with his tools.",
+      "A bad dancer always practises hard.",
+      "The courtyard is crooked for a dancer.",
+      "A bad workman quarrels with his tools."
+    ]
+  },
+  {
+    "id": 11273,
+    "serial": "TRANS-0403",
+    "topicSerial": 403,
+    "topic": "Translation",
+    "question": "Translate into English: চোরে চোরে মাসতুতো ভাই।",
+    "options": [
+      "Thieves are always brothers.",
+      "Honest men flock together.",
+      "Birds of a feather flock together.",
+      "Birds of a feather live alone."
+    ]
+  },
+  {
+    "id": 11274,
+    "serial": "TRANS-0404",
+    "topicSerial": 404,
+    "topic": "Translation",
+    "question": "Translate into English: কাঁচায় না নোয়ালে বাঁশ, পাকলে করে টাশটাশ।",
+    "options": [
+      "Spare the rod and spoil the child.",
+      "Bend the bamboo only after it ripens.",
+      "Beat the child and spoil the bamboo.",
+      "A green bamboo never breaks."
+    ]
+  },
+  {
+    "id": 11275,
+    "serial": "TRANS-0405",
+    "topicSerial": 405,
+    "topic": "Translation",
+    "question": "Translate into English: সময়ের এক ফোঁড় অসময়ের দশ ফোঁড়।",
+    "options": [
+      "A stitch in time saves nine.",
+      "A stitch in time wastes nine.",
+      "A stitch too late saves nine.",
+      "Nine stitches save time."
+    ]
+  },
+  {
+    "id": 11276,
+    "serial": "TRANS-0406",
+    "topicSerial": 406,
+    "topic": "Translation",
+    "question": "Translate into English: গাছে কাঁঠাল গোঁফে তেল।",
+    "options": [
+      "Count your chickens before they hatch.",
+      "Do not count your jackfruit before it ripens.",
+      "Jackfruit grows on the moustache.",
+      "Do not count your chickens before they are hatched."
+    ]
+  },
+  {
+    "id": 11277,
+    "serial": "TRANS-0407",
+    "topicSerial": 407,
+    "topic": "Translation",
+    "question": "Translate into English: মন্ত্রের সাধন কিংবা শরীর পাতন।",
+    "options": [
+      "Do and die.",
+      "Die or do nothing.",
+      "Do or die.",
+      "Try or give up."
+    ]
+  },
+  {
+    "id": 11278,
+    "serial": "TRANS-0408",
+    "topicSerial": 408,
+    "topic": "Translation",
+    "question": "Translate into English: এক মাঘে শীত যায় না।",
+    "options": [
+      "One swallow does not make a summer.",
+      "One winter does not make a year.",
+      "A single cold day is not winter.",
+      "Swallows come only in summer."
+    ]
+  },
+  {
+    "id": 11279,
+    "serial": "TRANS-0409",
+    "topicSerial": 409,
+    "topic": "Translation",
+    "question": "Translate into English: বিপদে বন্ধুর পরিচয়।",
+    "options": [
+      "A friend in need is a friend indeed.",
+      "A friend in need is a friend in danger.",
+      "A friend in joy is a friend indeed.",
+      "A friend in need is no friend at all."
+    ]
+  },
+  {
+    "id": 11280,
+    "serial": "TRANS-0410",
+    "topicSerial": 410,
+    "topic": "Translation",
+    "question": "Translate into English: বাঁশের চেয়ে কঞ্চি দড়।",
+    "options": [
+      "The bamboo is stronger than the twig.",
+      "The dog wags its tail.",
+      "The twig is weaker than the bamboo.",
+      "The tail wags the dog."
+    ]
+  },
+  {
+    "id": 11281,
+    "serial": "TRANS-0411",
+    "topicSerial": 411,
+    "topic": "Translation",
+    "question": "Translate into English: অসৎ সঙ্গে সর্বনাশ।",
+    "options": [
+      "Evil company ruins a man.",
+      "Good company makes a man.",
+      "A man is known by his wealth.",
+      "Bad company is good for learning."
+    ]
+  },
+  {
+    "id": 11282,
+    "serial": "TRANS-0412",
+    "topicSerial": 412,
+    "topic": "Translation",
+    "question": "Translate into English: পরিশ্রম সৌভাগ্যের প্রসূতি।",
+    "options": [
+      "Idleness is the mother of good luck.",
+      "Industry is the mother of good luck.",
+      "Industry is the father of bad luck.",
+      "Industry is the mother of good health."
+    ]
+  },
+  {
+    "id": 11283,
+    "serial": "TRANS-0413",
+    "topicSerial": 413,
+    "topic": "Translation",
+    "question": "Translate into English: আগুন নিয়ে খেলো না।",
+    "options": [
+      "Do not play with fire.",
+      "Do not play with water.",
+      "Play with fire.",
+      "Do not play with the fire of yesterday."
+    ]
+  },
+  {
+    "id": 11284,
+    "serial": "TRANS-0414",
+    "topicSerial": 414,
+    "topic": "Translation",
+    "question": "Translate into English: তার মাথায় আকাশ ভেঙে পড়ল।",
+    "options": [
+      "The sky broke on his head.",
+      "He fell down from the sky.",
+      "The roof fell on his head.",
+      "He was thunderstruck."
+    ]
+  },
+  {
+    "id": 11285,
+    "serial": "TRANS-0415",
+    "topicSerial": 415,
+    "topic": "Translation",
+    "question": "Translate into English: ঘরের শত্রু বিভীষণ।",
+    "options": [
+      "A friend in the house is the best.",
+      "The enemy outside the house is dangerous.",
+      "An enemy within the house is the worst enemy.",
+      "A stranger in the house is dangerous."
+    ]
+  },
+  {
+    "id": 11286,
+    "serial": "TRANS-0416",
+    "topicSerial": 416,
+    "topic": "Translation",
+    "question": "Translate into English: বিষয়টি তার নখদর্পণে।",
+    "options": [
+      "He has the matter under his nails.",
+      "He has the matter at his fingertips.",
+      "He has the matter at his toes.",
+      "He has the matter in his pocket."
+    ]
+  },
+  {
+    "id": 11287,
+    "serial": "TRANS-0417",
+    "topicSerial": 417,
+    "topic": "Translation",
+    "question": "Translate into English: সে কথায় কথায় রেগে যায়।",
+    "options": [
+      "He flies into a rage at the slightest thing.",
+      "He flies into joy at the slightest thing.",
+      "He becomes calm at the slightest thing.",
+      "He flies into a rage at the greatest thing."
+    ]
+  },
+  {
+    "id": 11288,
+    "serial": "TRANS-0418",
+    "topicSerial": 418,
+    "topic": "Translation",
+    "question": "Translate into English: সে প্রতিদিন সকালে দৌড়ায়।",
+    "options": [
+      "He runs every morning.",
+      "He is running every morning.",
+      "He ran every morning.",
+      "He has run every morning."
+    ]
+  },
+  {
+    "id": 11289,
+    "serial": "TRANS-0419",
+    "topicSerial": 419,
+    "topic": "Translation",
+    "question": "Translate into English: আমার এক কাপ চা দরকার।",
+    "options": [
+      "I need a glass of tea.",
+      "I need a cup of milk.",
+      "I need a cup of tea.",
+      "I need two cups of tea."
+    ]
+  },
+  {
+    "id": 11290,
+    "serial": "TRANS-0420",
+    "topicSerial": 420,
+    "topic": "Translation",
+    "question": "Translate into English: কাজের বেলায় কাজী, কাজ ফুরালে পাজী।",
+    "options": [
+      "The workman is honoured after the work is done.",
+      "A workman is always respected.",
+      "Work is worship.",
+      "Once the work is done, the workman is forgotten."
+    ]
+  },
+  {
+    "id": 11291,
+    "serial": "TRANS-0421",
+    "topicSerial": 421,
+    "topic": "Translation",
+    "question": "Translate into English: আবেদনপত্রটি যথাযথ কর্তৃপক্ষের কাছে জমা দাও।",
+    "options": [
+      "Submit the application to the proper authority.",
+      "Submit the application to the wrong authority.",
+      "Send the application to the proper authority.",
+      "Submit the letter to the proper authority."
+    ]
+  },
+  {
+    "id": 11292,
+    "serial": "TRANS-0422",
+    "topicSerial": 422,
+    "topic": "Translation",
+    "question": "Translate into English: সভাটি আগামী সোমবার অনুষ্ঠিত হবে।",
+    "options": [
+      "The meeting was held last Monday.",
+      "The meeting will be held next Sunday.",
+      "The meeting is being held next Monday.",
+      "The meeting will be held next Monday."
+    ]
+  },
+  {
+    "id": 11293,
+    "serial": "TRANS-0423",
+    "topicSerial": 423,
+    "topic": "Translation",
+    "question": "Translate into English: দয়া করে আপনার অভিযোগটি লিখিতভাবে জানান।",
+    "options": [
+      "Please lodge your complaint orally.",
+      "Please withdraw your complaint in writing.",
+      "Please lodge your complaint in writing.",
+      "Please lodge your praise in writing."
+    ]
+  },
+  {
+    "id": 11294,
+    "serial": "TRANS-0424",
+    "topicSerial": 424,
+    "topic": "Translation",
+    "question": "Translate into English: আমি গতকাল থেকে অসুস্থ।",
+    "options": [
+      "I am ill from yesterday.",
+      "I have been ill since yesterday.",
+      "I was ill since yesterday.",
+      "I have been ill for yesterday."
+    ]
+  },
+  {
+    "id": 11295,
+    "serial": "TRANS-0425",
+    "topicSerial": 425,
+    "topic": "Translation",
+    "question": "Translate into English: সে তিন ঘণ্টা ধরে পড়ছে।",
+    "options": [
+      "He has been reading for three hours.",
+      "He has been reading since three hours.",
+      "He is reading for three hours.",
+      "He read for three hours."
+    ]
+  },
+  {
+    "id": 11296,
+    "serial": "TRANS-0426",
+    "topicSerial": 426,
+    "topic": "Translation",
+    "question": "Translate into English: চিঠিটি গতকাল লেখা হয়েছিল।",
+    "options": [
+      "The letter is written yesterday.",
+      "The letter was writing yesterday.",
+      "The letter has been written yesterday.",
+      "The letter was written yesterday."
+    ]
+  },
+  {
+    "id": 11297,
+    "serial": "TRANS-0427",
+    "topicSerial": 427,
+    "topic": "Translation",
+    "question": "Translate into English: কাজটি আগামীকাল শেষ করা হবে।",
+    "options": [
+      "The work will finish tomorrow.",
+      "The work is finished tomorrow.",
+      "The work will be finished tomorrow.",
+      "The work will be finishing tomorrow."
+    ]
+  },
+  {
+    "id": 11298,
+    "serial": "TRANS-0428",
+    "topicSerial": 428,
+    "topic": "Translation",
+    "question": "Translate into English: তুমি যদি এখন রওনা হও, তাহলে ট্রেনটি ধরতে পারবে।",
+    "options": [
+      "If you started now, you would catch the train.",
+      "If you start now, you will catch the train.",
+      "If you start now, you would have caught the train.",
+      "If you had started now, you will catch the train."
+    ]
+  },
+  {
+    "id": 11299,
+    "serial": "TRANS-0429",
+    "topicSerial": 429,
+    "topic": "Translation",
+    "question": "Translate into English: তিনি জিজ্ঞেস করলেন আমি কোথায় থাকি।",
+    "options": [
+      "He asked where I lived.",
+      "He asked where do I live.",
+      "He asked where I live.",
+      "He asked that where I lived."
+    ]
+  },
+  {
+    "id": 11300,
+    "serial": "TRANS-0430",
+    "topicSerial": 430,
+    "topic": "Translation",
+    "question": "Translate into English: আমি তাকে গত সপ্তাহে চিঠি লিখেছিলাম।",
+    "options": [
+      "I have written him a letter last week.",
+      "I write him a letter last week.",
+      "I had written him a letter last week.",
+      "I wrote him a letter last week."
+    ]
+  },
+  {
+    "id": 11301,
+    "serial": "TRANS-0431",
+    "topicSerial": 431,
+    "topic": "Translation",
+    "question": "Translate into English: বইটি টেবিলের ওপর আছে।",
+    "options": [
+      "The book is under the table.",
+      "The book is in the table.",
+      "The book is on the table.",
+      "The book is over the table."
+    ]
+  },
+  {
+    "id": 11302,
+    "serial": "TRANS-0432",
+    "topicSerial": 432,
+    "topic": "Translation",
+    "question": "Translate into English: তার কথায় কান দিও না।",
+    "options": [
+      "Do not listen to his ears.",
+      "Do not pay any attention to what he says.",
+      "Do not hear what he says.",
+      "Pay attention to what he says."
+    ]
+  },
+  {
+    "id": 11303,
+    "serial": "TRANS-0433",
+    "topicSerial": 433,
+    "topic": "Translation",
+    "question": "Translate into English: ইট মারলে পাটকেলটি খেতে হয়।",
+    "options": [
+      "Tit for tat.",
+      "If you throw a brick, you will get a stone.",
+      "A brick for a brick.",
+      "Throwing bricks is dangerous."
+    ]
+  },
+  {
+    "id": 11304,
+    "serial": "TRANS-0434",
+    "topicSerial": 434,
+    "topic": "Translation",
+    "question": "Translate into English: সে টাকার কুমির।",
+    "options": [
+      "He is a crocodile of money.",
+      "He has a lot of crocodiles.",
+      "He is a money lender.",
+      "He is rolling in money."
+    ]
+  },
+  {
+    "id": 11305,
+    "serial": "TRANS-0435",
+    "topicSerial": 435,
+    "topic": "Translation",
+    "question": "Translate into English: অল্প শোকে কাতর, অধিক শোকে পাথর।",
+    "options": [
+      "Small sorrows speak, great ones are silent.",
+      "Great sorrow makes a man cry loudly.",
+      "Little sorrow makes a man silent.",
+      "Sorrow always makes a man weep."
+    ]
+  },
+  {
+    "id": 11306,
+    "serial": "TRANS-0436",
+    "topicSerial": 436,
+    "topic": "Translation",
+    "question": "Translate into English: পরীক্ষার হলে মোবাইল ফোন নিষিদ্ধ।",
+    "options": [
+      "Mobile phones are allowed in the examination hall.",
+      "Mobile phones are prohibited in the examination hall.",
+      "Mobile phones are prohibited in the classroom.",
+      "Mobile phones are prohibited in the examination hall yesterday."
+    ]
+  },
+  {
+    "id": 11307,
+    "serial": "TRANS-0437",
+    "topicSerial": 437,
+    "topic": "Translation",
+    "question": "Translate into English: আমি ঢাকায় পাঁচ বছর ধরে বাস করছি।",
+    "options": [
+      "I have been living in Dhaka for five years.",
+      "I am living in Dhaka since five years.",
+      "I have lived in Dhaka since five years.",
+      "I live in Dhaka for five years."
+    ]
+  },
+  {
+    "id": 11308,
+    "serial": "TRANS-0438",
+    "topicSerial": 438,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Time and tide wait for none.",
+    "options": [
+      "সময় ও স্রোত সবার জন্য অপেক্ষা করে।",
+      "সময় কারো জন্য অপেক্ষা করে না।",
+      "সময় ও স্রোত কারো জন্য অপেক্ষা করেছিল।",
+      "সময় ও স্রোত কারো জন্য অপেক্ষা করে না।"
+    ]
+  },
+  {
+    "id": 11309,
+    "serial": "TRANS-0439",
+    "topicSerial": 439,
+    "topic": "Translation",
+    "question": "Translate into Bengali: If I had a lot of money, I would travel the world.",
+    "options": [
+      "আমার অনেক টাকা আছে, আমি বিশ্ব ভ্রমণ করব।",
+      "আমার যদি অনেক টাকা থাকত, আমি বিশ্ব ভ্রমণ করেছি।",
+      "আমার অনেক টাকা থাকলে আমি বিশ্ব ভ্রমণ করি।",
+      "আমার যদি অনেক টাকা থাকত, আমি বিশ্ব ভ্রমণ করতাম।"
+    ]
+  },
+  {
+    "id": 11310,
+    "serial": "TRANS-0440",
+    "topicSerial": 440,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Prevention is better than cure.",
+    "options": [
+      "চিকিৎসার চেয়ে প্রতিরোধ ভালো নয়।",
+      "প্রতিকারের চেয়ে প্রতিরোধ উত্তম।",
+      "প্রতিরোধের চেয়ে প্রতিকার উত্তম।",
+      "প্রতিকারের চেয়ে প্রতিরোধ খারাপ।"
+    ]
+  },
+  {
+    "id": 11311,
+    "serial": "TRANS-0441",
+    "topicSerial": 441,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Do not judge a book by its cover.",
+    "options": [
+      "মলাট দেখে বই বিচার করো না।",
+      "বইয়ের মলাট দেখে বই কিনো।",
+      "বই দেখে মলাট বিচার করো না।",
+      "বইয়ের ভেতরটা কখনো দেখো না।"
+    ]
+  },
+  {
+    "id": 11312,
+    "serial": "TRANS-0442",
+    "topicSerial": 442,
+    "topic": "Translation",
+    "question": "Translate into Bengali: The work had been finished before he came.",
+    "options": [
+      "সে আসার আগেই কাজটি শেষ করা হয়েছিল।",
+      "সে আসার পর কাজটি শেষ করা হয়েছিল।",
+      "সে আসার আগেই কাজটি শেষ করা হচ্ছে।",
+      "সে আসার আগেই কাজটি শেষ করেছিল।"
+    ]
+  },
+  {
+    "id": 11313,
+    "serial": "TRANS-0443",
+    "topicSerial": 443,
+    "topic": "Translation",
+    "question": "Translate into Bengali: He is as busy as a bee.",
+    "options": [
+      "সে মৌমাছির মতো অলস।",
+      "সে পিঁপড়ার মতো ব্যস্ত।",
+      "সে মৌমাছির মতো ব্যস্ত।",
+      "সে মৌমাছির মতো ধীর।"
+    ]
+  },
+  {
+    "id": 11314,
+    "serial": "TRANS-0444",
+    "topicSerial": 444,
+    "topic": "Translation",
+    "question": "Translate into Bengali: The meeting was postponed till Monday.",
+    "options": [
+      "সভাটি সোমবারে অনুষ্ঠিত হয়েছে।",
+      "সভাটি সোমবার পর্যন্ত চলবে।",
+      "সভাটি সোমবার পর্যন্ত স্থগিত করা হয়েছে।",
+      "সভাটি সোমবারে বাতিল করা হয়েছে।"
+    ]
+  },
+  {
+    "id": 11315,
+    "serial": "TRANS-0445",
+    "topicSerial": 445,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Man is mortal.",
+    "options": [
+      "মানুষ মরণশীল।",
+      "মানুষ অমর।",
+      "মানুষ মরণশীল নয়।",
+      "প্রাণী মরণশীল।"
+    ]
+  },
+  {
+    "id": 11316,
+    "serial": "TRANS-0446",
+    "topicSerial": 446,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Slow and steady wins the race.",
+    "options": [
+      "দ্রুতগতিতে চললেই জয় হয়।",
+      "ধীরগতিতে চললে পরাজয় হয়।",
+      "দ্রুত ও অস্থির জয়ী হয়।",
+      "ধীর ও স্থির জয়ী হয়।"
+    ]
+  },
+  {
+    "id": 11317,
+    "serial": "TRANS-0447",
+    "topicSerial": 447,
+    "topic": "Translation",
+    "question": "Translate into Bengali: All that glitters is not gold.",
+    "options": [
+      "যা চকচক করে তাই সোনা।",
+      "চকচক করলেই সোনা হয়।",
+      "চকচক করলেই সোনা হয় না।",
+      "সোনা কখনো চকচক করে না।"
+    ]
+  },
+  {
+    "id": 11318,
+    "serial": "TRANS-0448",
+    "topicSerial": 448,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Necessity is the mother of invention.",
+    "options": [
+      "প্রয়োজনই ধ্বংসের জননী।",
+      "প্রয়োজনই উদ্ভাবনের জননী।",
+      "উদ্ভাবনই প্রয়োজনের জননী।",
+      "প্রয়োজন উদ্ভাবনের শত্রু।"
+    ]
+  },
+  {
+    "id": 11319,
+    "serial": "TRANS-0449",
+    "topicSerial": 449,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Please give me a glass of water.",
+    "options": [
+      "দয়া করে আমাকে এক গ্লাস পানি দিন।",
+      "দয়া করে আমাকে এক গ্লাস দুধ দিন।",
+      "দয়া করে আমাকে দুই গ্লাস পানি দিন।",
+      "দয়া করে আমাকে এক গ্লাস পানি নিন।"
+    ]
+  },
+  {
+    "id": 11320,
+    "serial": "TRANS-0450",
+    "topicSerial": 450,
+    "topic": "Translation",
+    "question": "Translate into English: অতি সন্ন্যাসীতে গাজন নষ্ট।",
+    "options": [
+      "Too many cooks spoil the broth.",
+      "Many hands make light work.",
+      "Too many monks destroy the festival.",
+      "One cook spoils the broth alone."
+    ]
+  },
+  {
+    "id": 11321,
+    "serial": "TRANS-0451",
+    "topicSerial": 451,
+    "topic": "Translation",
+    "question": "Translate into English: আদার ব্যাপারী জাহাজের খবর নেয়।",
+    "options": [
+      "A ginger seller knows about ships.",
+      "The cobbler should stick to his last.",
+      "A merchant should know everything.",
+      "A sailor knows about ginger."
+    ]
+  },
+  {
+    "id": 11322,
+    "serial": "TRANS-0452",
+    "topicSerial": 452,
+    "topic": "Translation",
+    "question": "Translate into English: ঢাল নেই তলোয়ার নেই নিধিরাম সর্দার।",
+    "options": [
+      "A leader with a shield and a sword.",
+      "A leader without any power or followers.",
+      "A poor man can never become a leader.",
+      "A soldier always carries a shield and a sword."
+    ]
+  },
+  {
+    "id": 11323,
+    "serial": "TRANS-0453",
+    "topicSerial": 453,
+    "topic": "Translation",
+    "question": "Translate into English: ভাত ছিটালে কাকের অভাব হয় না।",
+    "options": [
+      "Crows never eat rice that is scattered.",
+      "If you eat rice, crows will come to you.",
+      "Rice is the favourite food of crows.",
+      "If you scatter rice, there will be no lack of crows."
+    ]
+  },
+  {
+    "id": 11324,
+    "serial": "TRANS-0454",
+    "topicSerial": 454,
+    "topic": "Translation",
+    "question": "Translate into English: অল্প বিদ্যা ভয়ঙ্করী।",
+    "options": [
+      "A little learning is a dangerous thing",
+      "Knowledge is power",
+      "Learning is a lifelong process",
+      "Ignorance is bliss"
+    ]
+  },
+  {
+    "id": 11325,
+    "serial": "TRANS-0455",
+    "topicSerial": 455,
+    "topic": "Translation",
+    "question": "Translate into English: সময় ও স্রোত কারো জন্য অপেক্ষা করে না।",
+    "options": [
+      "Time flies like an arrow",
+      "Time and tide wait for none",
+      "Time is money",
+      "Lost time is never found again"
+    ]
+  },
+  {
+    "id": 11326,
+    "serial": "TRANS-0456",
+    "topicSerial": 456,
+    "topic": "Translation",
+    "question": "Translate into English: মেঘে মেঘে অনেক জল গড়িয়েছে।",
+    "options": [
+      "The clouds have gathered much water",
+      "It has rained a lot since then",
+      "Much water has flowed under the bridge",
+      "The river is full of water now"
+    ]
+  },
+  {
+    "id": 11327,
+    "serial": "TRANS-0457",
+    "topicSerial": 457,
+    "topic": "Translation",
+    "question": "Translate into English: অতি ভক্তি চোরের লক্ষণ।",
+    "options": [
+      "Honesty is the best policy",
+      "Flattery is the food of fools",
+      "A thief thinks everyone steals",
+      "Too much courtesy, too much craft"
+    ]
+  },
+  {
+    "id": 11328,
+    "serial": "TRANS-0458",
+    "topicSerial": 458,
+    "topic": "Translation",
+    "question": "Translate into English: কাঁটা দিয়ে কাঁটা তোলা।",
+    "options": [
+      "One nail drives out another",
+      "A thorn in the flesh",
+      "To nip in the bud",
+      "To add insult to injury"
+    ]
+  },
+  {
+    "id": 11329,
+    "serial": "TRANS-0459",
+    "topicSerial": 459,
+    "topic": "Translation",
+    "question": "Translate into English: বানরের গলায় মুক্তার হার।",
+    "options": [
+      "To cast pearls before a monkey",
+      "To cast pearls before swine",
+      "A jewel in a swine's snout",
+      "To throw good money after bad"
+    ]
+  },
+  {
+    "id": 11330,
+    "serial": "TRANS-0460",
+    "topicSerial": 460,
+    "topic": "Translation",
+    "question": "Translate into English: আকাশকুসুম।",
+    "options": [
+      "A bolt from the blue",
+      "A blessing in disguise",
+      "A castle in the air",
+      "A fish out of water"
+    ]
+  },
+  {
+    "id": 11331,
+    "serial": "TRANS-0461",
+    "topicSerial": 461,
+    "topic": "Translation",
+    "question": "Translate into English: নিজের চরকায় তেল দাও।",
+    "options": [
+      "Mind your manners",
+      "Take care of your own health",
+      "Grease your own palm",
+      "Mind your own business"
+    ]
+  },
+  {
+    "id": 11332,
+    "serial": "TRANS-0462",
+    "topicSerial": 462,
+    "topic": "Translation",
+    "question": "Translate into English: চোখে ধুলো দেওয়া।",
+    "options": [
+      "To throw dust in one's eyes",
+      "To shut one's eyes to the truth",
+      "To see through rose-coloured glasses",
+      "To keep an eye on someone"
+    ]
+  },
+  {
+    "id": 11333,
+    "serial": "TRANS-0463",
+    "topicSerial": 463,
+    "topic": "Translation",
+    "question": "Translate into English: দুধের মাছি।",
+    "options": [
+      "A fly in the milk",
+      "A fair-weather friend",
+      "A friend in need",
+      "A bosom friend"
+    ]
+  },
+  {
+    "id": 11334,
+    "serial": "TRANS-0464",
+    "topicSerial": 464,
+    "topic": "Translation",
+    "question": "Translate into English: কাটা ঘায়ে নুনের ছিটা।",
+    "options": [
+      "To pour oil on troubled waters",
+      "To heal an old wound",
+      "To rub salt into the wound",
+      "To cry over spilt milk"
+    ]
+  },
+  {
+    "id": 11335,
+    "serial": "TRANS-0465",
+    "topicSerial": 465,
+    "topic": "Translation",
+    "question": "Translate into English: মাছের মায়ের পুত্রশোক।",
+    "options": [
+      "A mother's grief for her son",
+      "Tears of a fish",
+      "A wolf in sheep's clothing",
+      "Crocodile tears"
+    ]
+  },
+  {
+    "id": 11336,
+    "serial": "TRANS-0466",
+    "topicSerial": 466,
+    "topic": "Translation",
+    "question": "Translate into English: শাক দিয়ে মাছ ঢাকা।",
+    "options": [
+      "To hide the truth",
+      "To cover fish with greens",
+      "To beat about the bush",
+      "To spill the beans"
+    ]
+  },
+  {
+    "id": 11337,
+    "serial": "TRANS-0467",
+    "topicSerial": 467,
+    "topic": "Translation",
+    "question": "Translate into English: পায়ে পা দিয়ে ঝগড়া করা।",
+    "options": [
+      "To bury the hatchet",
+      "To pick a quarrel",
+      "To fight tooth and nail",
+      "To step on one's toes"
+    ]
+  },
+  {
+    "id": 11338,
+    "serial": "TRANS-0468",
+    "topicSerial": 468,
+    "topic": "Translation",
+    "question": "Translate into English: আমি ভোরে ঘুম থেকে উঠি।",
+    "options": [
+      "I got up early in the morning",
+      "I am getting up early in the morning",
+      "I get up early in the morning",
+      "I get up at early morning"
+    ]
+  },
+  {
+    "id": 11339,
+    "serial": "TRANS-0469",
+    "topicSerial": 469,
+    "topic": "Translation",
+    "question": "Translate into English: সে প্রতিদিন স্কুলে যায়।",
+    "options": [
+      "He go to school every day",
+      "He is going to school every day",
+      "He went to school every day",
+      "He goes to school every day"
+    ]
+  },
+  {
+    "id": 11340,
+    "serial": "TRANS-0470",
+    "topicSerial": 470,
+    "topic": "Translation",
+    "question": "Translate into English: আমাকে এক গ্লাস পানি দাও।",
+    "options": [
+      "Give me a glass of water",
+      "Give me a glass water",
+      "Give me water of a glass",
+      "Give me a glass of waters"
+    ]
+  },
+  {
+    "id": 11341,
+    "serial": "TRANS-0471",
+    "topicSerial": 471,
+    "topic": "Translation",
+    "question": "Translate into English: আজ বৃষ্টি হচ্ছে।",
+    "options": [
+      "It is rain today",
+      "It is raining today",
+      "It has raining today",
+      "It was raining today"
+    ]
+  },
+  {
+    "id": 11342,
+    "serial": "TRANS-0472",
+    "topicSerial": 472,
+    "topic": "Translation",
+    "question": "Translate into English: সে গতকাল ঢাকা গিয়েছিল।",
+    "options": [
+      "He has gone to Dhaka yesterday",
+      "He had gone to Dhaka yesterday",
+      "He went to Dhaka yesterday",
+      "He goes to Dhaka yesterday"
+    ]
+  },
+  {
+    "id": 11343,
+    "serial": "TRANS-0473",
+    "topicSerial": 473,
+    "topic": "Translation",
+    "question": "Translate into English: আমার মাথা ব্যথা করছে।",
+    "options": [
+      "My head is paining",
+      "I have headache",
+      "I have a head pain",
+      "I have a headache"
+    ]
+  },
+  {
+    "id": 11344,
+    "serial": "TRANS-0474",
+    "topicSerial": 474,
+    "topic": "Translation",
+    "question": "Translate into English: সে তিন বছর ধরে এখানে থাকছে।",
+    "options": [
+      "He has been living here for three years",
+      "He is living here since three years",
+      "He has lived here since three years",
+      "He lives here for three years"
+    ]
+  },
+  {
+    "id": 11345,
+    "serial": "TRANS-0475",
+    "topicSerial": 475,
+    "topic": "Translation",
+    "question": "Translate into English: আবেদনপত্রের সঙ্গে দুই কপি ছবি জমা দিতে হবে।",
+    "options": [
+      "Two copies of photographs should be taken with the application form.",
+      "One copy of photograph must be submitted with the application form.",
+      "Two copies of photographs must be submitted with the application form.",
+      "Two copies of photographs must be returned with the application form."
+    ]
+  },
+  {
+    "id": 11346,
+    "serial": "TRANS-0476",
+    "topicSerial": 476,
+    "topic": "Translation",
+    "question": "Translate into English: আপনার আবেদনটি বিবেচনা করা হচ্ছে।",
+    "options": [
+      "Your application is under discussion",
+      "Your application is in consideration",
+      "Your application is under consideration",
+      "Your application is being under consideration"
+    ]
+  },
+  {
+    "id": 11347,
+    "serial": "TRANS-0477",
+    "topicSerial": 477,
+    "topic": "Translation",
+    "question": "Translate into English: তুমি যদি সময়মতো আসতে, তাহলে আমরা একসঙ্গে যেতে পারতাম।",
+    "options": [
+      "If you come in time, we can go together.",
+      "If you had come in time, we could have gone together.",
+      "If you came in time, we could go together.",
+      "If you had come in time, we can go together."
+    ]
+  },
+  {
+    "id": 11348,
+    "serial": "TRANS-0478",
+    "topicSerial": 478,
+    "topic": "Translation",
+    "question": "Translate into English: এই আদেশ অবিলম্বে কার্যকর হবে।",
+    "options": [
+      "This order will take effect immediately",
+      "This order will take affect immediately",
+      "This order will take effect immediate",
+      "This order will be effected immediately"
+    ]
+  },
+  {
+    "id": 11349,
+    "serial": "TRANS-0479",
+    "topicSerial": 479,
+    "topic": "Translation",
+    "question": "Translate into English: পরীক্ষার ফলাফল আগামী সপ্তাহে প্রকাশিত হবে।",
+    "options": [
+      "The result of the examination will be published in next week",
+      "The results of the examination will be published next week",
+      "The results of the examination will publish next week",
+      "The examination results will be publish next week"
+    ]
+  },
+  {
+    "id": 11350,
+    "serial": "TRANS-0480",
+    "topicSerial": 480,
+    "topic": "Translation",
+    "question": "Translate into English: সকলকে যথাসময়ে উপস্থিত থাকার জন্য অনুরোধ করা হচ্ছে।",
+    "options": [
+      "All are requested to be presented in time",
+      "All are being requested to present in time",
+      "All are requested to be present in time",
+      "Everyone is requested to present in time"
+    ]
+  },
+  {
+    "id": 11351,
+    "serial": "TRANS-0481",
+    "topicSerial": 481,
+    "topic": "Translation",
+    "question": "Translate into English: আমি তাকে চিনি।",
+    "options": [
+      "I am knowing him",
+      "I have known him",
+      "I knew him",
+      "I know him"
+    ]
+  },
+  {
+    "id": 11352,
+    "serial": "TRANS-0482",
+    "topicSerial": 482,
+    "topic": "Translation",
+    "question": "Translate into English: চিঠিটি লেখা হচ্ছে।",
+    "options": [
+      "The letter is being written",
+      "The letter is writing",
+      "The letter is being writing",
+      "The letter has been written"
+    ]
+  },
+  {
+    "id": 11353,
+    "serial": "TRANS-0483",
+    "topicSerial": 483,
+    "topic": "Translation",
+    "question": "Translate into English: কাজটি করা হয়েছে।",
+    "options": [
+      "The work is done",
+      "The work has been done",
+      "The work has done",
+      "The work is being done"
+    ]
+  },
+  {
+    "id": 11354,
+    "serial": "TRANS-0484",
+    "topicSerial": 484,
+    "topic": "Translation",
+    "question": "Translate into English: যদি আমার টাকা থাকত, আমি গাড়ি কিনতাম।",
+    "options": [
+      "If I have money, I will buy a car",
+      "If I had money, I will buy a car",
+      "If I had money, I would buy a car",
+      "If I had money, I would have bought a car"
+    ]
+  },
+  {
+    "id": 11355,
+    "serial": "TRANS-0485",
+    "topicSerial": 485,
+    "topic": "Translation",
+    "question": "Translate into English: যদি তুমি আগে আসতে, তুমি তাকে দেখতে পেতে।",
+    "options": [
+      "If you came earlier, you would meet him",
+      "If you had come earlier, you will meet him",
+      "If you come earlier, you would have met him",
+      "If you had come earlier, you would have met him"
+    ]
+  },
+  {
+    "id": 11356,
+    "serial": "TRANS-0486",
+    "topicSerial": 486,
+    "topic": "Translation",
+    "question": "Translate into English: সে বলল যে সে ক্লান্ত।",
+    "options": [
+      "He said that he was tired",
+      "He said that he is tired",
+      "He told that he was tired",
+      "He said that he had been tired"
+    ]
+  },
+  {
+    "id": 11357,
+    "serial": "TRANS-0487",
+    "topicSerial": 487,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Honesty is the best policy.",
+    "options": [
+      "সৎ মানুষই সেরা নীতি",
+      "সততাই সর্বোৎকৃষ্ট নীতি",
+      "সততাই সেরা সম্পদ",
+      "সত্য বলাই সর্বোৎকৃষ্ট নীতি"
+    ]
+  },
+  {
+    "id": 11358,
+    "serial": "TRANS-0488",
+    "topicSerial": 488,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Strike while the iron is hot.",
+    "options": [
+      "লোহা ঠান্ডা হলে আঘাত করো।",
+      "লোহা গরম থাকতেই আঘাত করো।",
+      "লোহা গরম হলে হাত দিও না।",
+      "গরম লোহা দিয়ে আঘাত করো।"
+    ]
+  },
+  {
+    "id": 11359,
+    "serial": "TRANS-0489",
+    "topicSerial": 489,
+    "topic": "Translation",
+    "question": "Translate into Bengali: He is a man of his word.",
+    "options": [
+      "সে অনেক কথা বলে।",
+      "সে কথা বলতে ভালোবাসে।",
+      "সে কথায় পটু।",
+      "সে কথার মানুষ।"
+    ]
+  },
+  {
+    "id": 11360,
+    "serial": "TRANS-0490",
+    "topicSerial": 490,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Knowledge is power.",
+    "options": [
+      "জ্ঞানই শক্তি",
+      "জ্ঞানই আলো",
+      "শক্তিই জ্ঞান",
+      "জ্ঞান অর্জনই শক্তি"
+    ]
+  },
+  {
+    "id": 11361,
+    "serial": "TRANS-0491",
+    "topicSerial": 491,
+    "topic": "Translation",
+    "question": "Translate into Bengali: He asked me if I was ill.",
+    "options": [
+      "সে আমাকে বলল আমি অসুস্থ।",
+      "সে আমাকে জিজ্ঞেস করল আমি অসুস্থ কি না।",
+      "সে আমাকে জিজ্ঞেস করল আমি সুস্থ কি না।",
+      "সে আমাকে জিজ্ঞেস করল তুমি অসুস্থ কি না।"
+    ]
+  },
+  {
+    "id": 11362,
+    "serial": "TRANS-0492",
+    "topicSerial": 492,
+    "topic": "Translation",
+    "question": "Translate into Bengali: A friend in need is a friend indeed.",
+    "options": [
+      "বন্ধু মানেই বিপদের সঙ্গী",
+      "প্রয়োজনে বন্ধু চেনা যায়",
+      "বিপদের বন্ধুই প্রকৃত বন্ধু",
+      "বন্ধুত্বই সবচেয়ে বড় সম্পদ"
+    ]
+  },
+  {
+    "id": 11363,
+    "serial": "TRANS-0493",
+    "topicSerial": 493,
+    "topic": "Translation",
+    "question": "Translate into Bengali: The train is running late.",
+    "options": [
+      "ট্রেনটি দেরি করে ছেড়েছে",
+      "ট্রেনটি ধীরে চলছে",
+      "ট্রেনটি থেমে আছে",
+      "ট্রেনটি দেরিতে চলছে"
+    ]
+  },
+  {
+    "id": 11364,
+    "serial": "TRANS-0494",
+    "topicSerial": 494,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Do not put off till tomorrow what you can do today.",
+    "options": [
+      "আজকের কাজ কালকের জন্য ফেলে রেখো না",
+      "কালকের কাজ আজ করো",
+      "আজ যা পারো কাল করো",
+      "আজকের কাজ আজই শেষ করো"
+    ]
+  },
+  {
+    "id": 11365,
+    "serial": "TRANS-0495",
+    "topicSerial": 495,
+    "topic": "Translation",
+    "question": "Translate into Bengali: He is fond of fishing.",
+    "options": [
+      "সে মাছ ধরায় দক্ষ",
+      "সে মাছ ধরতে ভালোবাসে",
+      "সে মাছ ধরতে পছন্দ করে না",
+      "সে মাছ খেতে ভালোবাসে"
+    ]
+  },
+  {
+    "id": 11366,
+    "serial": "TRANS-0496",
+    "topicSerial": 496,
+    "topic": "Translation",
+    "question": "Translate into Bengali: The patient had died before the doctor came.",
+    "options": [
+      "ডাক্তার আসার পর রোগীটি মারা গেল",
+      "ডাক্তার আসার আগেই রোগীটি মারা গেছে",
+      "ডাক্তার আসার আগেই রোগীটি মারা গিয়েছিল",
+      "রোগীটি মারা যাওয়ার পর ডাক্তার এলেন"
+    ]
+  },
+  {
+    "id": 11367,
+    "serial": "TRANS-0497",
+    "topicSerial": 497,
+    "topic": "Translation",
+    "question": "Translate into Bengali: He said that he would come.",
+    "options": [
+      "সে বলল যে সে এসেছে",
+      "সে বলল যে সে আসছে",
+      "সে বলল যে সে আসবে না",
+      "সে বলল যে সে আসবে"
+    ]
+  },
+  {
+    "id": 11368,
+    "serial": "TRANS-0498",
+    "topicSerial": 498,
+    "topic": "Translation",
+    "question": "Translate into Bengali: If it rains, we shall not go out.",
+    "options": [
+      "যদি বৃষ্টি হয়, আমরা বাইরে যাব না",
+      "যদি বৃষ্টি হয়, আমরা বাইরে যাব",
+      "যদি বৃষ্টি হয়েছিল, আমরা বাইরে যেতাম না",
+      "বৃষ্টি হলে আমরা বাইরে যাব"
+    ]
+  },
+  {
+    "id": 11369,
+    "serial": "TRANS-0499",
+    "topicSerial": 499,
+    "topic": "Translation",
+    "question": "Translate into Bengali: The book was written by him.",
+    "options": [
+      "বইটি সে লিখেছিল",
+      "বইটি তার দ্বারা লেখা হয়েছিল",
+      "বইটি তার লেখা হচ্ছে",
+      "বইটি সে লিখছে"
+    ]
+  },
+  {
+    "id": 11370,
+    "serial": "TRANS-0500",
+    "topicSerial": 500,
+    "topic": "Translation",
+    "question": "Translate into English: পরীক্ষার্থীদের নিজ নিজ আসনে বসতে বলা হলো।",
+    "options": [
+      "The candidates were asked to take their seats.",
+      "The candidates were asked to stand up.",
+      "The candidates were asked to leave the hall.",
+      "The candidates were told to change their seats."
+    ]
+  },
+  {
+    "id": 11371,
+    "serial": "TRANS-0501",
+    "topicSerial": 501,
+    "topic": "Translation",
+    "question": "Translate into English: চোরের মনে পুলিশ পুলিশ।",
+    "options": [
+      "Every thief loves the police.",
+      "A thief never fears the police.",
+      "The police catch every thief.",
+      "A guilty conscience needs no accuser."
+    ]
+  },
+  {
+    "id": 11372,
+    "serial": "TRANS-0502",
+    "topicSerial": 502,
+    "topic": "Translation",
+    "question": "Translate into English: অতি চালাকের গলায় দড়ি।",
+    "options": [
+      "Too much cunning ends in ruin.",
+      "Cunning always wins.",
+      "A clever man never fails.",
+      "Too much wisdom is dangerous."
+    ]
+  },
+  {
+    "id": 11373,
+    "serial": "TRANS-0503",
+    "topicSerial": 503,
+    "topic": "Translation",
+    "question": "Translate into English: আয় বুঝে ব্যয় করো।",
+    "options": [
+      "Cut your cloth according to your coat.",
+      "Cut your coat according to your cloth.",
+      "Spend your coat according to your cloth.",
+      "Cut your coat without your cloth."
+    ]
+  },
+  {
+    "id": 11374,
+    "serial": "TRANS-0504",
+    "topicSerial": 504,
+    "topic": "Translation",
+    "question": "Translate into English: নুন আনতে পান্তা ফুরায়।",
+    "options": [
+      "He brings salt but his rice runs out.",
+      "He earns a lot of money every month.",
+      "He can hardly make both ends meet.",
+      "He has enough to eat and to drink."
+    ]
+  },
+  {
+    "id": 11375,
+    "serial": "TRANS-0505",
+    "topicSerial": 505,
+    "topic": "Translation",
+    "question": "Translate into English: ইচ্ছা থাকলেই উপায় হয়।",
+    "options": [
+      "Where there is a will, there is a way.",
+      "Where there is a way, there is a will.",
+      "Where there is a will, there is no way.",
+      "When there is a will, there is a wall."
+    ]
+  },
+  {
+    "id": 11376,
+    "serial": "TRANS-0506",
+    "topicSerial": 506,
+    "topic": "Translation",
+    "question": "Translate into English: ধীর ও অবিচল লোকই শেষ পর্যন্ত জয়ী হয়।",
+    "options": [
+      "Slow and steady loses the race.",
+      "Fast and steady wins the race.",
+      "Slow and steady wins the race.",
+      "Slow but unsteady wins the race."
+    ]
+  },
+  {
+    "id": 11377,
+    "serial": "TRANS-0507",
+    "topicSerial": 507,
+    "topic": "Translation",
+    "question": "Translate into English: হাতের লক্ষ্মী পায়ে ঠেলা।",
+    "options": [
+      "To welcome good fortune with open arms.",
+      "To kick the goddess of fortune.",
+      "To spurn one's own good fortune.",
+      "To hold good fortune in one's hands."
+    ]
+  },
+  {
+    "id": 11378,
+    "serial": "TRANS-0508",
+    "topicSerial": 508,
+    "topic": "Translation",
+    "question": "Translate into English: অভ্যাসই মানুষকে নিখুঁত করে।",
+    "options": [
+      "Reading makes perfect.",
+      "Practice makes a man imperfect.",
+      "Practice destroys perfection.",
+      "Practice makes perfect."
+    ]
+  },
+  {
+    "id": 11379,
+    "serial": "TRANS-0509",
+    "topicSerial": 509,
+    "topic": "Translation",
+    "question": "Translate into English: খালি কলসি বাজে বেশি।",
+    "options": [
+      "Empty vessels sound little.",
+      "Empty vessels sound much.",
+      "Full vessels sound much.",
+      "Empty vessels make no sound."
+    ]
+  },
+  {
+    "id": 11380,
+    "serial": "TRANS-0510",
+    "topicSerial": 510,
+    "topic": "Translation",
+    "question": "Translate into English: সে আমার কথায় কান দিল না।",
+    "options": [
+      "He turned a deaf ear to me.",
+      "He lent a deaf ear to me.",
+      "He paid attention to my words.",
+      "He listened to me carefully."
+    ]
+  },
+  {
+    "id": 11381,
+    "serial": "TRANS-0511",
+    "topicSerial": 511,
+    "topic": "Translation",
+    "question": "Translate into English: সে হাড়ভাঙা পরিশ্রম করে।",
+    "options": [
+      "He breaks his bones at work.",
+      "He works by breaking bones.",
+      "He works extremely hard.",
+      "He breaks bones to work."
+    ]
+  },
+  {
+    "id": 11382,
+    "serial": "TRANS-0512",
+    "topicSerial": 512,
+    "topic": "Translation",
+    "question": "Translate into English: সরকার বেকার যুবকদের জন্য প্রশিক্ষণের ব্যবস্থা করেছে।",
+    "options": [
+      "The government has arranged jobs for all unemployed youths.",
+      "The government has arranged training for unemployed youths.",
+      "The government has stopped training for unemployed youths.",
+      "The government has arranged training for employed youths."
+    ]
+  },
+  {
+    "id": 11383,
+    "serial": "TRANS-0513",
+    "topicSerial": 513,
+    "topic": "Translation",
+    "question": "Translate into English: সে আমাকে চোখে চোখে রাখে।",
+    "options": [
+      "He keeps me in his eyes.",
+      "He keeps an eye on me.",
+      "He looks at me eye to eye.",
+      "He closes his eyes to me."
+    ]
+  },
+  {
+    "id": 11384,
+    "serial": "TRANS-0514",
+    "topicSerial": 514,
+    "topic": "Translation",
+    "question": "Translate into English: কথায় নয়, কাজে প্রমাণ করো।",
+    "options": [
+      "Words speak louder than actions.",
+      "Actions speak softer than words.",
+      "Actions speak louder than words.",
+      "Words speak louder than deeds."
+    ]
+  },
+  {
+    "id": 11385,
+    "serial": "TRANS-0515",
+    "topicSerial": 515,
+    "topic": "Translation",
+    "question": "Translate into English: সে রেগে আগুন হয়ে গেল।",
+    "options": [
+      "He turned into fire in anger.",
+      "He caught fire in anger.",
+      "He was angry like fire.",
+      "He flew into a rage."
+    ]
+  },
+  {
+    "id": 11386,
+    "serial": "TRANS-0516",
+    "topicSerial": 516,
+    "topic": "Translation",
+    "question": "Translate into English: আমি তাকে গতকাল ফোন করেছিলাম, কিন্তু সে ধরেনি।",
+    "options": [
+      "I phoned him yesterday, and he answered at once.",
+      "I will phone him tomorrow, but he will not answer.",
+      "I phoned him tomorrow, but he did not answer.",
+      "I phoned him yesterday, but he did not answer."
+    ]
+  },
+  {
+    "id": 11387,
+    "serial": "TRANS-0517",
+    "topicSerial": 517,
+    "topic": "Translation",
+    "question": "Translate into English: ঝিকে মেরে বউকে শেখানো।",
+    "options": [
+      "To punish one person to warn another.",
+      "To beat the wife to teach the maid.",
+      "To teach the wife by praising the maid.",
+      "To beat both the maid and the wife."
+    ]
+  },
+  {
+    "id": 11388,
+    "serial": "TRANS-0518",
+    "topicSerial": 518,
+    "topic": "Translation",
+    "question": "Translate into English: যে সয়, সে রয়।",
+    "options": [
+      "He who suffers, dies.",
+      "He who endures, remains.",
+      "He who runs away, lives.",
+      "He who fights, wins."
+    ]
+  },
+  {
+    "id": 11389,
+    "serial": "TRANS-0519",
+    "topicSerial": 519,
+    "topic": "Translation",
+    "question": "Translate into English: তুমি কি আমার সঙ্গে আসবে?",
+    "options": [
+      "Do you come with me?",
+      "Will you come with me?",
+      "Did you come with me?",
+      "Have you come with me?"
+    ]
+  },
+  {
+    "id": 11390,
+    "serial": "TRANS-0520",
+    "topicSerial": 520,
+    "topic": "Translation",
+    "question": "Translate into English: বৃষ্টি হচ্ছে, তাই ছাতা নিয়ে যাও।",
+    "options": [
+      "It rains, so take an umbrella.",
+      "It rained, so take an umbrella.",
+      "It is raining, so take an umbrella.",
+      "It will rain, so take an umbrella."
+    ]
+  },
+  {
+    "id": 11391,
+    "serial": "TRANS-0521",
+    "topicSerial": 521,
+    "topic": "Translation",
+    "question": "Translate into English: আমি গতকাল একটি নতুন বই কিনেছি।",
+    "options": [
+      "I bought a new book yesterday.",
+      "I have bought a new book yesterday.",
+      "I will buy a new book yesterday.",
+      "I buy a new book yesterday."
+    ]
+  },
+  {
+    "id": 11392,
+    "serial": "TRANS-0522",
+    "topicSerial": 522,
+    "topic": "Translation",
+    "question": "Translate into English: সে এখন ঘুমাচ্ছে, তাকে ডেকো না।",
+    "options": [
+      "He sleeps now, do not wake him up.",
+      "He slept now, do not wake him up.",
+      "He has slept now, do not wake him up.",
+      "He is sleeping now, do not wake him up."
+    ]
+  },
+  {
+    "id": 11393,
+    "serial": "TRANS-0523",
+    "topicSerial": 523,
+    "topic": "Translation",
+    "question": "Translate into English: দয়া করে আমাকে এক গ্লাস পানি দাও।",
+    "options": [
+      "Please give me a bottle of water.",
+      "Please give me a glass of water.",
+      "Please give him a glass of water.",
+      "Please take a glass of water from me."
+    ]
+  },
+  {
+    "id": 11394,
+    "serial": "TRANS-0524",
+    "topicSerial": 524,
+    "topic": "Translation",
+    "question": "Translate into English: আপনার আবেদনটি বিবেচনাধীন রয়েছে।",
+    "options": [
+      "Your application is under construction.",
+      "Your application has been rejected.",
+      "Your application is under consideration.",
+      "Your application is under discussion."
+    ]
+  },
+  {
+    "id": 11395,
+    "serial": "TRANS-0525",
+    "topicSerial": 525,
+    "topic": "Translation",
+    "question": "Translate into English: পরীক্ষার ফল আগামী সপ্তাহে প্রকাশিত হবে।",
+    "options": [
+      "The examination result will be published last week.",
+      "The examination result has been published next week.",
+      "The examination result is published next week.",
+      "The examination result will be published next week."
+    ]
+  },
+  {
+    "id": 11396,
+    "serial": "TRANS-0526",
+    "topicSerial": 526,
+    "topic": "Translation",
+    "question": "Translate into English: কর্তৃপক্ষ সিদ্ধান্তটি অনুমোদন করেছে।",
+    "options": [
+      "The authority has approved the decision.",
+      "The authority will approve the decision.",
+      "The authority is approving the decision.",
+      "The authority has rejected the decision."
+    ]
+  },
+  {
+    "id": 11397,
+    "serial": "TRANS-0527",
+    "topicSerial": 527,
+    "topic": "Translation",
+    "question": "Translate into English: আমি যখন পড়ছিলাম, তখন বিদ্যুৎ চলে গেল।",
+    "options": [
+      "While I was reading, the power went out.",
+      "While I read, the power goes out.",
+      "When I was reading, the power will go out.",
+      "While I am reading, the power went out."
+    ]
+  },
+  {
+    "id": 11398,
+    "serial": "TRANS-0528",
+    "topicSerial": 528,
+    "topic": "Translation",
+    "question": "Translate into English: সে বলল যে সে আগামীকাল আসবে না।",
+    "options": [
+      "He said that he will not come tomorrow.",
+      "He said that he would not come yesterday.",
+      "He said that he would not come the next day.",
+      "He said that he did not come the next day."
+    ]
+  },
+  {
+    "id": 11399,
+    "serial": "TRANS-0529",
+    "topicSerial": 529,
+    "topic": "Translation",
+    "question": "Translate into English: সরকার দরিদ্রদের জন্য নতুন প্রকল্প চালু করেছে।",
+    "options": [
+      "The government has closed a new project for the poor.",
+      "The government will launch a new project for the poor.",
+      "The government has launched a new project for the rich.",
+      "The government has launched a new project for the poor."
+    ]
+  },
+  {
+    "id": 11400,
+    "serial": "TRANS-0530",
+    "topicSerial": 530,
+    "topic": "Translation",
+    "question": "Translate into English: আমি যখন ঢাকায় পৌঁছলাম, তখন বৃষ্টি হচ্ছিল।",
+    "options": [
+      "When I reached Dhaka, it was raining.",
+      "When I reached Dhaka, it rained.",
+      "When I reach Dhaka, it was raining.",
+      "When I will reach Dhaka, it was raining."
+    ]
+  },
+  {
+    "id": 11401,
+    "serial": "TRANS-0531",
+    "topicSerial": 531,
+    "topic": "Translation",
+    "question": "Translate into English: সে বলল যে সে আসবে।",
+    "options": [
+      "He said that he will come.",
+      "He said that he would come.",
+      "He said that he comes.",
+      "He said that he has come."
+    ]
+  },
+  {
+    "id": 11402,
+    "serial": "TRANS-0532",
+    "topicSerial": 532,
+    "topic": "Translation",
+    "question": "Translate into English: যদি আমি ধনী হতাম, আমি গরিবদের সাহায্য করতাম।",
+    "options": [
+      "If I was rich, I will help the poor.",
+      "If I am rich, I would help the poor.",
+      "If I were rich, I would help the poor.",
+      "If I were rich, I will help the poor."
+    ]
+  },
+  {
+    "id": 11403,
+    "serial": "TRANS-0533",
+    "topicSerial": 533,
+    "topic": "Translation",
+    "question": "Translate into English: বইটি আমার দ্বারা পড়া হয়েছিল।",
+    "options": [
+      "The book is read by me.",
+      "The book has been read by me.",
+      "I read the book.",
+      "The book was read by me."
+    ]
+  },
+  {
+    "id": 11404,
+    "serial": "TRANS-0534",
+    "topicSerial": 534,
+    "topic": "Translation",
+    "question": "Translate into English: সে দুই ঘণ্টা ধরে পড়ছে।",
+    "options": [
+      "He has read for two hours.",
+      "He has been reading for two hours.",
+      "He is reading for two hours.",
+      "He reads for two hours."
+    ]
+  },
+  {
+    "id": 11405,
+    "serial": "TRANS-0535",
+    "topicSerial": 535,
+    "topic": "Translation",
+    "question": "Translate into English: যতক্ষণ না তুমি কঠোর পরিশ্রম করবে, তুমি সফল হবে না।",
+    "options": [
+      "You will not succeed unless you work hard.",
+      "You will not succeed if you work hard.",
+      "You will succeed unless you work hard.",
+      "You will not succeed unless you do not work hard."
+    ]
+  },
+  {
+    "id": 11406,
+    "serial": "TRANS-0536",
+    "topicSerial": 536,
+    "topic": "Translation",
+    "question": "Translate into English: কাজটি শেষ করার পর সে বাড়ি গেল।",
+    "options": [
+      "After finishing the work, he goes home.",
+      "After finished the work, he went home.",
+      "After finishing the work, he went home.",
+      "Before finishing the work, he went home."
+    ]
+  },
+  {
+    "id": 11407,
+    "serial": "TRANS-0537",
+    "topicSerial": 537,
+    "topic": "Translation",
+    "question": "Translate into Bengali: God helps those who help themselves.",
+    "options": [
+      "আল্লাহ তাদের সাহায্য করেন যারা অলস থাকে।",
+      "আল্লাহ সবাইকে সাহায্য করেন।",
+      "আল্লাহ তাদেরই সাহায্য করেন যারা নিজেদের সাহায্য করে।",
+      "আল্লাহ তাদের সাহায্য করেন যারা অন্যের সাহায্য চায়।"
+    ]
+  },
+  {
+    "id": 11408,
+    "serial": "TRANS-0538",
+    "topicSerial": 538,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Out of sight, out of mind.",
+    "options": [
+      "চোখের আড়াল মানেই মনের আড়াল।",
+      "চোখের সামনে থাকলেই মনে থাকে।",
+      "মনের আড়াল মানেই চোখের আড়াল।",
+      "চোখের আড়াল হলে চোখে ব্যথা হয়।"
+    ]
+  },
+  {
+    "id": 11409,
+    "serial": "TRANS-0539",
+    "topicSerial": 539,
+    "topic": "Translation",
+    "question": "Translate into Bengali: United we stand, divided we fall.",
+    "options": [
+      "ঐক্যবদ্ধ থাকলে আমরা পড়ে যাই, বিভক্ত হলে টিকে থাকি।",
+      "আমরা সবাই একসঙ্গে দাঁড়াই।",
+      "বিভক্ত থাকলে আমরা শক্তিশালী হই।",
+      "ঐক্যবদ্ধ থাকলে আমরা টিকে থাকি, বিভক্ত হলে পতন হয়।"
+    ]
+  },
+  {
+    "id": 11410,
+    "serial": "TRANS-0540",
+    "topicSerial": 540,
+    "topic": "Translation",
+    "question": "Translate into Bengali: A drowning man catches at a straw.",
+    "options": [
+      "ডুবন্ত মানুষ সাঁতার কাটে।",
+      "ডুবন্ত মানুষ খড়কুটো আঁকড়ে ধরে।",
+      "ডুবন্ত মানুষ খড়কুটো ছেড়ে দেয়।",
+      "ভাসমান মানুষ খড়কুটো আঁকড়ে ধরে।"
+    ]
+  },
+  {
+    "id": 11411,
+    "serial": "TRANS-0541",
+    "topicSerial": 541,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Don't count your chickens before they hatch.",
+    "options": [
+      "ডিম ফোটার আগেই বাচ্চা গুনো না।",
+      "ডিম ফোটার পর বাচ্চা গুনতে হয়।",
+      "মুরগির বাচ্চা গোনার আগে ডিম গোনো।",
+      "মুরগি গোনার আগে ডিম কিনো না।"
+    ]
+  },
+  {
+    "id": 11412,
+    "serial": "TRANS-0542",
+    "topicSerial": 542,
+    "topic": "Translation",
+    "question": "Translate into Bengali: The early bird catches the worm.",
+    "options": [
+      "ভোরের পাখি পোকা খায়।",
+      "যে ভোরে ওঠে, সে-ই সফল হয়।",
+      "দেরিতে ওঠা পাখি পোকা ধরে।",
+      "পাখি ভোরে উঠে গান গায়।"
+    ]
+  },
+  {
+    "id": 11413,
+    "serial": "TRANS-0543",
+    "topicSerial": 543,
+    "topic": "Translation",
+    "question": "Translate into Bengali: Man proposes, God disposes.",
+    "options": [
+      "মানুষ যা ভাবে ঈশ্বর তাই করেন।",
+      "মানুষের ভাবনাই ঈশ্বরের ইচ্ছা।",
+      "মানুষ ভাবে এক, বিধাতা করেন আরেক।",
+      "ঈশ্বর মানুষের প্রস্তাব মেনে চলেন।"
+    ]
+  },
+  {
+    "id": 11414,
+    "serial": "TRANS-0544",
+    "topicSerial": 544,
+    "topic": "Translation",
+    "question": "Translate into Bengali: The sun rises in the east.",
+    "options": [
+      "সূর্য পশ্চিম দিকে ওঠে।",
+      "সূর্য পূর্ব দিকে অস্ত যায়।",
+      "চাঁদ পূর্ব দিকে ওঠে।",
+      "সূর্য পূর্ব দিকে ওঠে।"
+    ]
+  },
+  {
+    "id": 11415,
+    "serial": "TRANS-0545",
+    "topicSerial": 545,
+    "topic": "Translation",
+    "question": "Translate into Bengali: She has been suffering from fever for three days.",
+    "options": [
+      "সে তিন দিন জ্বরে ভুগেছিল।",
+      "সে তিন দিন ধরে জ্বরে ভুগবে।",
+      "সে তিন দিন ধরে জ্বরে ভুগছে।",
+      "সে তিন দিন আগে জ্বরে ভুগছে।"
+    ]
+  },
+  {
+    "id": 11416,
+    "serial": "TRANS-0546",
+    "topicSerial": 546,
+    "topic": "Translation",
+    "question": "Translate into Bengali: He turned over a new leaf.",
+    "options": [
+      "সে নতুন পাতা উল্টাল।",
+      "সে নতুন করে জীবন শুরু করল।",
+      "সে গাছের পাতা ছিঁড়ল।",
+      "সে নতুন বই কিনল।"
+    ]
+  },
+  {
+    "id": 11417,
+    "serial": "TRANS-0547",
+    "topicSerial": 547,
+    "topic": "Translation",
+    "question": "Translate into Bengali: I have been living in Dhaka since 2015.",
+    "options": [
+      "আমি ২০১৫ সালে ঢাকায় বাস করতাম।",
+      "আমি ২০১৫ সাল থেকে ঢাকায় বাস করব।",
+      "আমি ২০১৫ সাল থেকে ঢাকায় বাস করছি।",
+      "আমি ২০১৫ সালে ঢাকায় এসেছিলাম।"
+    ]
+  },
+  {
+    "id": 11418,
+    "serial": "TRANS-0548",
+    "topicSerial": 548,
+    "topic": "Translation",
+    "question": "Translate into Bengali: The work was completed by the workers yesterday.",
+    "options": [
+      "কাজটি গতকাল শ্রমিকদের দ্বারা সম্পন্ন হয়েছিল।",
+      "কাজটি গতকাল শ্রমিকরা সম্পন্ন করবে।",
+      "কাজটি আগামীকাল শ্রমিকদের দ্বারা সম্পন্ন হবে।",
+      "শ্রমিকরা গতকাল কাজটি সম্পন্ন করছে।"
     ]
   }
 ]

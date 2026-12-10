@@ -998,8 +998,8 @@ async function getAnswerKey(): Promise<Map<string, AnswerKey>> {
           'utf8',
         ),
       ) as AnswerKey[];
-  if (!Array.isArray(entries) || entries.length !== 11211) {
-    throw new Error('The server answer key must contain exactly 11,211 entries.');
+  if (!Array.isArray(entries) || entries.length !== 11362) {
+    throw new Error('The server answer key must contain exactly 11,362 entries.');
   }
   const keys = new Map<string, AnswerKey>();
   for (const entry of entries) {

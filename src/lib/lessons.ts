@@ -135,7 +135,7 @@ const FULL_LESSONS: Record<string, Omit<LessonTemplate, 'topic' | 'slug' | 'full
     ruleBn:
       'অনুবাদে শুধু শব্দের অর্থ নয়, বাক্যের ভাব ও স্বাভাবিক ইংরেজি গঠন ঠিক রাখতে হয়। বাংলা বাক্যের শব্দ-ক্রম হুবহু ইংরেজিতে বসালে ভুল হয়।',
     ruleEn:
-      'Translation needs the sense and natural English structure, not word-for-word order. Copying Bangla word order into English is usually wrong.',
+      'Translation needs the sense and natural English structure, not word-for-word order. Copying Bangla word order into English is usually wrong. Note: the Bengali source sentences in this topic were reconstructed from the surviving English after the originals were lost in extraction, and 199 new exam-style items were added — so these questions are not all verbatim from the printed book.',
     examples: [
       { sentence: 'সে প্রতিদিন স্কুলে যায়। — He goes to school every day.', bengali: 'Subject + verb + object — স্বাভাবিক ইংরেজি ক্রম।' },
       { sentence: 'আমার একটি কলম আছে। — I have a pen.', bengali: 'বাংলার “আছে” ইংরেজিতে have দিয়ে প্রকাশ হয়।' },

@@ -291,7 +291,7 @@ The `/admin` route family is role-gated. Students who try to access it receive t
 
 ## Learning and question data
 
-- Prepared question data is stored as topic-specific JSON under `data/questions/`, with `data/questions/topics.json` as the topic manifest. The current manifest records 11,211 questions across 59 topics.
+- Prepared question data is stored as topic-specific JSON under `data/questions/`, with `data/questions/topics.json` as the topic manifest. The current manifest records 11,362 questions across 59 topics.
 - `npm run prepare:mcq-data` prepares topic files from the local source file `src/mcq-json/master-english-mcq-full-serial.json`. The source and server answer key are not intended for public/client use.
 - Exam APIs return questions and options before submission; answer-key access and scoring stay on the server. The answer key is read from the ignored local file `src/mcq-json/answer-key-server-full.json` or from the server-only `MASTER_ENGLISH_ANSWER_KEY_PATH` deployment setting.
 - The exam catalog defines supported exam configurations, including duration, question count, marking, and syllabus descriptions.
