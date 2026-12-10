@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import { appendFile, mkdir, readFile, readdir, rename, writeFile } from 'node:fs/promises';
 import { listBlobPathnames, readBlobJson, usesBlobStore, writeBlobJson } from './blob-store.server';
+import { getExplanations } from './explanations.server';
 import path from 'node:path';
 import { getMcqQuestionPools, type McqQuestion } from './mcq-data.server';
 
@@ -38,6 +39,8 @@ export interface McqExamResult {
     correctIndex: number;
     correctAnswer: string;
     answerText: string;
+    /** Plain-language explanation, or null when the row has none (flagged rows). */
+    explanation: string | null;
   }>;
 }
 
@@ -116,6 +119,8 @@ export interface StudentMistake {
   options: string[];
   correctIndex: number;
   answerText: string;
+  /** Plain-language explanation, or null when the row has none (flagged rows). */
+  explanation: string | null;
   selectedIndex: number | null;
   count: number;
   firstSeen: string;
@@ -312,6 +317,9 @@ function recordMistakesForResult(
         options: item.options,
         correctIndex: item.correctIndex,
         answerText: item.answerText,
+        // Stored records carry no explanation; getStudentMistakes attaches
+        // it at read time from the server store.
+        explanation: null,
         selectedIndex: item.selectedIndex,
         count: 1,
         firstSeen: now,
@@ -443,7 +451,14 @@ export async function getStudentStats(userId: string): Promise<StudentStats> {
 
 export async function getStudentMistakes(userId: string): Promise<StudentMistake[]> {
   const mistakes = await readStudentMistakes(userId);
-  return [...mistakes].sort((a, b) => (a.resolved === b.resolved ? b.lastSeen.localeCompare(a.lastSeen) : a.resolved ? 1 : -1));
+  // Attach explanations at read time so mistakes recorded before the
+  // explanations store existed get them too. Stored records are untouched.
+  const explanations = await getExplanations();
+  const withExplanations = mistakes.map((mistake) => ({
+    ...mistake,
+    explanation: explanations.get(mistake.serial) ?? null,
+  }));
+  return [...withExplanations].sort((a, b) => (a.resolved === b.resolved ? b.lastSeen.localeCompare(a.lastSeen) : a.resolved ? 1 : -1));
 }
 
 export async function resolveStudentMistake(userId: string, serial: string): Promise<StudentMistake> {
@@ -459,7 +474,8 @@ export async function resolveStudentMistake(userId: string, serial: string): Pro
       mistakes,
     );
   }
-  return mistake;
+  const explanations = await getExplanations();
+  return { ...mistake, explanation: explanations.get(mistake.serial) ?? null };
 }
 
 /**
@@ -497,6 +513,7 @@ export async function recordExternalAttempt(
   const negativeMarking = typeof input.negativeMarking === 'number' && input.negativeMarking > 0 ? input.negativeMarking : 0;
   const negativeScore = Math.max(0, correct - wrong * negativeMarking);
   const now = new Date().toISOString();
+  const explanations = await getExplanations();
   const result: McqExamResult = {
     attemptId: input.attemptId,
     score: correct,
@@ -522,6 +539,7 @@ export async function recordExternalAttempt(
     results: input.results.map((r) => ({
       ...r,
       correctAnswer: String.fromCharCode(65 + r.correctIndex),
+      explanation: explanations.get(r.serial) ?? null,
     })),
   };
   for (const r of input.results) {
@@ -979,6 +997,7 @@ async function getAnswerKey(): Promise<Map<string, AnswerKey>> {
 
 async function scoreAttempt(attempt: Attempt): Promise<McqExamResult> {
   const answerKey = await getAnswerKey();
+  const explanations = await getExplanations();
   let correct = 0;
   let wrong = 0;
   let unanswered = 0;
@@ -1014,6 +1033,7 @@ async function scoreAttempt(attempt: Attempt): Promise<McqExamResult> {
       correctIndex,
       correctAnswer: key.correctAnswer,
       answerText: key.answerText,
+      explanation: explanations.get(question.serial) ?? null,
     });
   }
 

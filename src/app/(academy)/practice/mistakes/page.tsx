@@ -22,7 +22,7 @@ function mistakeToQuestion(mistake: StudentMistake): Question {
       isCorrect: index === mistake.correctIndex,
     })),
     correctOptionId: `opt-${mistake.correctIndex}`,
-    explanation: `Correct answer: ${mistake.answerText}.`,
+    explanation: mistake.explanation ?? `Correct answer: ${mistake.answerText}.`,
     topicId: mistake.topic.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
     difficulty: 'medium',
     examTypes: [],

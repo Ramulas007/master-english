@@ -36,7 +36,7 @@ const COMPARISON_ROWS = [
   {
     capability: 'Error Feedback',
     traditional: 'Answer letter (A/B/C/D) or brief 1-line note',
-    academy: 'Full distractor diagnostic explaining why each trap is tempting',
+    academy: 'Plain-language explanation for every question with a verified answer',
   },
   {
     capability: 'Mistake Treatment',

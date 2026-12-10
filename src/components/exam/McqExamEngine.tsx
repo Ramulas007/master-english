@@ -58,6 +58,7 @@ interface ExamResult {
     selectedIndex: number | null;
     correctIndex: number;
     answerText: string;
+    explanation: string | null;
   }>;
 }
 
@@ -208,6 +209,12 @@ function McqExamResults({
               <p className="text-sm font-semibold">
                 Printed key: {item.answerText} ({String.fromCharCode(65 + item.correctIndex)})
               </p>
+              {item.explanation && (
+                <p className="text-sm leading-relaxed rounded-xl bg-muted/50 p-3">
+                  <span className="font-semibold">Why: </span>
+                  {item.explanation}
+                </p>
+              )}
               <div className="flex flex-wrap gap-2 pt-1">
                 <Link
                   href={`/learn/${slugifyTopic(item.topic)}`}
