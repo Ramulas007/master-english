@@ -55,8 +55,7 @@ export function McqExamBuilder({
   const [questionOrder, setQuestionOrder] = React.useState<'shuffled' | 'topic'>('shuffled');
   const [shuffleOptions, setShuffleOptions] = React.useState(true);
   // Links from Learn (quick check / topic practice) auto-start in Learn
-  // mode with instant feedback, as the Learn page promises. The builder
-  // on its own still defaults to Exam mode.
+  // mode. The builder on its own still defaults to Exam mode.
   const [mode, setMode] = React.useState<'exam' | 'learn'>(autoStart ? 'learn' : 'exam');
   const [error, setError] = React.useState('');
   const [isStarting, setIsStarting] = React.useState(false);
@@ -174,7 +173,7 @@ export function McqExamBuilder({
             <input type="radio" name="exam-mode" checked={mode === 'learn'} onChange={() => setMode('learn')} className="mt-1 accent-primary" />
             <span>
               <span className="block text-sm font-bold">Learn mode</span>
-              <span className="block text-xs text-muted-foreground">Instant feedback with the rule after each question.</span>
+              <span className="block text-xs text-muted-foreground">Untimed. Review every question after you submit.</span>
             </span>
           </label>
         </div>

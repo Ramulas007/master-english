@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation';
 import { saveMissedWord, recordChallengeDone } from '@/lib/practice-engine';
 import { invalidateStudentStats } from '@/lib/student-stats';
 import { slugifyTopic } from '@/lib/learn-groups';
+import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 
 interface AttemptState {
   total: number;
@@ -354,13 +355,6 @@ export function McqExamResultsPage({ attemptId }: { attemptId: string }) {
 
 const PAGE_SIZE = 30;
 
-interface LearnFeedback {
-  correct: boolean;
-  correctIndex: number;
-  answerText: string;
-  rule: string;
-}
-
 export function McqExamEngine({ attemptId }: { attemptId: string }) {
   const router = useRouter();
   const [attemptState, setAttemptState] = React.useState<AttemptState | null>(null);
@@ -379,7 +373,6 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
   const [eventWarning, setEventWarning] = React.useState('');
   const [confidence, setConfidence] = React.useState<Record<number, 'sure' | 'guess'>>({});
   const [answeredSeconds, setAnsweredSeconds] = React.useState<Record<number, number>>({});
-  const [feedback, setFeedback] = React.useState<Record<number, LearnFeedback>>({});
   const submissionLock = React.useRef(false);
   const pageLoadedAt = React.useRef<number>(0);
   const pendingScrollIndex = React.useRef<number | null>(null);
@@ -583,20 +576,8 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
         ...current,
         [question.index]: current[question.index] ?? Math.max(1, Math.round((Date.now() - pageLoadedAt.current) / 1000)),
       }));
-      // Learn mode: instant feedback with the rule, right under the question.
-      if (attemptState?.mode === 'learn') {
-        try {
-          const checkResponse = await fetch(`/api/exams/${attemptId}/check`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ serial: question.serial, selectedIndex }),
-          });
-          const result = await getPayload<LearnFeedback>(checkResponse);
-          setFeedback((current) => ({ ...current, [question.index]: result }));
-        } catch (checkError) {
-          setError(checkError instanceof Error ? checkError.message : 'Could not check this answer.');
-        }
-      }
+      // No per-answer reveal: answers are only reviewed after submit,
+      // on the results page. Nothing here calls the old /check endpoint.
     } catch (answerError) {
       setError(answerError instanceof Error ? answerError.message : 'Could not save your answer.');
     } finally {
@@ -689,7 +670,7 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
             <p className="text-sm font-bold">
               Master English MCQ Exam{' '}
               <span className="ml-1 rounded-full bg-secondary px-2 py-0.5 text-[11px] font-bold text-muted-foreground">
-                {isLearnMode ? 'Learn mode — instant feedback' : 'Exam mode'}
+                {isLearnMode ? 'Learn mode' : 'Exam mode'}
               </span>
               {attemptState.negativeMarking > 0 && (
                 <span className="ml-1 rounded-full bg-rose-100 px-2 py-0.5 text-[11px] font-bold text-rose-700">
@@ -725,7 +706,6 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
               const qIndex = pageQuestion.index;
               const currentAnswer = answers[qIndex];
               const currentMarked = markedIndexes.includes(qIndex);
-              const itemFeedback = feedback[qIndex];
               // No default: confidence is unset until the student picks
               // one. Defaulting to 'Sure' overstated every answer.
               const questionConfidence = confidence[qIndex];
@@ -755,7 +735,6 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
                   <div className="mt-6 space-y-3">
                     {pageQuestion.options.map((option, optionIndex) => {
                       const isSelected = currentAnswer === optionIndex;
-                      const isCorrectOption = itemFeedback?.correctIndex === optionIndex;
                       return (
                         <button
                           key={`${pageQuestion.serial}-option-${optionIndex}`}
@@ -764,13 +743,9 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
                           onClick={() => void selectOption(pageQuestion, optionIndex)}
                           aria-pressed={isSelected}
                           className={`flex w-full items-center gap-3 rounded-xl border p-4 text-left text-sm transition disabled:opacity-60 ${
-                            itemFeedback && isCorrectOption
-                              ? 'border-emerald-500 bg-emerald-50 font-semibold'
-                              : itemFeedback && isSelected
-                                ? 'border-rose-500 bg-rose-50 font-semibold'
-                                : isSelected
-                                  ? 'border-primary bg-primary/5 font-semibold'
-                                  : 'border-border hover:bg-secondary/50'
+                            isSelected
+                              ? 'border-primary bg-primary/5 font-semibold'
+                              : 'border-border hover:bg-secondary/50'
                           }`}
                         >
                           <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border text-xs font-bold">
@@ -800,12 +775,6 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
                         : 'Not answered yet'}
                     </span>
                   </div>
-                  {itemFeedback && (
-                    <div className={`mt-4 rounded-xl border p-4 text-sm leading-relaxed ${itemFeedback.correct ? 'border-emerald-500/40 bg-emerald-50' : 'border-rose-500/40 bg-rose-50'}`} role="status">
-                      <p className="font-bold">{itemFeedback.correct ? 'Correct.' : `Not quite — the answer is ${itemFeedback.answerText}.`}</p>
-                      <p className="mt-1 text-muted-foreground">{itemFeedback.rule}</p>
-                    </div>
-                  )}
                 </article>
               );
             })
@@ -908,40 +877,38 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
         </aside>
       </main>
 
-      {error && <p role="alert" className="fixed bottom-4 left-4 right-4 z-40 rounded-lg bg-rose-100 p-3 text-sm text-rose-800">{error}</p>}
+      {error && !submitDialogOpen && <p role="alert" className="fixed bottom-4 left-4 right-4 z-[60] rounded-lg bg-rose-100 p-3 text-sm text-rose-800">{error}</p>}
 
-      {submitDialogOpen && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4" role="presentation">
-          <section
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="mcq-submit-title"
-            className="w-full max-w-md rounded-2xl bg-card p-6 shadow-xl"
-          >
-            <h2 id="mcq-submit-title" className="text-lg font-bold">Submit this exam?</h2>
-            <p className="mt-2 text-sm text-muted-foreground">
+      <Dialog open={submitDialogOpen} onOpenChange={setSubmitDialogOpen}>
+        <DialogContent className="sm:max-w-md">
+          <DialogHeader>
+            <DialogTitle>Submit this exam?</DialogTitle>
+            <DialogDescription>
               You answered {answeredCount} of {attemptState.total}; {unansweredCount} unanswered and {markedCount} marked for review.
-            </p>
-            <div className="mt-5 flex justify-end gap-2">
-              <button
-                type="button"
-                onClick={() => setSubmitDialogOpen(false)}
-                className="rounded-lg border border-border px-4 py-2 text-sm font-semibold"
-              >
-                Continue
-              </button>
-              <button
-                type="button"
-                onClick={() => void submitExam()}
-                disabled={submitting}
-                className="rounded-lg bg-primary px-4 py-2 text-sm font-bold text-primary-foreground disabled:opacity-50"
-              >
-                {submitting ? 'Submitting…' : 'Confirm submit'}
-              </button>
-            </div>
-          </section>
-        </div>
-      )}
+            </DialogDescription>
+          </DialogHeader>
+          {error && (
+            <p role="alert" className="rounded-lg bg-rose-100 p-3 text-sm text-rose-800">{error}</p>
+          )}
+          <DialogFooter>
+            <button
+              type="button"
+              onClick={() => setSubmitDialogOpen(false)}
+              className="rounded-lg border border-border px-4 py-2 text-sm font-semibold"
+            >
+              Continue
+            </button>
+            <button
+              type="button"
+              onClick={() => void submitExam()}
+              disabled={submitting}
+              className="rounded-lg bg-primary px-4 py-2 text-sm font-bold text-primary-foreground disabled:opacity-50"
+            >
+              {submitting ? 'Submitting…' : 'Confirm submit'}
+            </button>
+          </DialogFooter>
+        </DialogContent>
+      </Dialog>
     </div>
   );
 }

@@ -31,8 +31,8 @@ function PracticeContent() {
       : LEARN_TOPICS.find((topic) => topic.topic === selectedTopic)?.count ?? 0;
 
   function handleStartPractice() {
-    // Practice runs on the real exam engine in Learn mode (instant
-    // feedback, answers checked server-side), so a practice set is a
+    // Practice runs on the real exam engine in Learn mode (answers
+    // checked server-side, reviewed after submit), so a practice set is a
     // Learn-mode attempt, not a separate mock flow.
     const params = new URLSearchParams({
       topic: selectedTopic,
@@ -52,8 +52,8 @@ function PracticeContent() {
             <span className="text-[#8E8E8E]">Lab</span>
           </h1>
           <p className="text-[14px] text-[#8E8E8E]">
-            Focused sets from the real {LEARN_TOTAL_QUESTIONS.toLocaleString()}-question bank,
-            with instant feedback after each answer.
+            Focused sets from the real {LEARN_TOTAL_QUESTIONS.toLocaleString()}-question bank.
+            Answer first, then review every question after you submit.
           </p>
         </div>
 

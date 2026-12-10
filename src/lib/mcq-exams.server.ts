@@ -3,7 +3,6 @@ import { appendFile, mkdir, readFile, readdir, rename, writeFile } from 'node:fs
 import { listBlobPathnames, readBlobJson, usesBlobStore, writeBlobJson } from './blob-store.server';
 import path from 'node:path';
 import { getMcqQuestionPools, type McqQuestion } from './mcq-data.server';
-import { getLessonTemplate } from './lessons';
 
 export type ExamEventType = 'focus' | 'blur' | 'visibility-hidden' | 'visibility-visible';
 
@@ -717,7 +716,7 @@ export async function startMcqAttempt(input: {
   durationMinutes: number | null;
   questionOrder: 'shuffled' | 'topic';
   shuffleOptions: boolean;
-  /** 'exam' hides answers until submit; 'learn' gives instant feedback per question. */
+  /** 'exam' is timed with negative marking; 'learn' is untimed. Both hide answers until submit. */
   mode?: 'exam' | 'learn';
   /** Negative marks per wrong answer (0, 0.25 for DU, 0.5 for BCS/Bank). */
   negativeMarking?: number;
@@ -926,46 +925,6 @@ export async function getMcqAttemptState(attemptId: string, userId: string) {
     markedIndexes,
     mode: attempt.mode ?? 'exam',
     negativeMarking: attempt.negativeMarking ?? 0,
-  };
-}
-
-/**
- * Learn mode only: check one answer immediately and explain it, without
- * revealing anything in exam mode. The answer key is read server-side;
- * the client only ever receives the result for the one question it asked
- * about, after it has answered it.
- */
-export async function checkMcqAnswer(
-  attemptId: string,
-  userId: string,
-  serial: string,
-  selectedIndex: number,
-): Promise<{ correct: boolean; correctIndex: number; answerText: string; rule: string }> {
-  const attempt = await loadAttempt(attemptId, userId);
-  assertInProgress(attempt);
-  if ((attempt.mode ?? 'exam') !== 'learn') {
-    throw new McqExamError('Instant feedback is only available in Learn mode.', 403);
-  }
-  const question = attempt.questions.find((item) => item.serial === serial);
-  if (!question) throw new McqExamError('Question does not belong to this attempt.', 400);
-  if (!Number.isInteger(selectedIndex) || selectedIndex < 0 || selectedIndex > 3) {
-    throw new McqExamError('selectedIndex must be between 0 and 3.', 400);
-  }
-  const answerKey = await getAnswerKey();
-  const key = answerKey.get(serial);
-  if (!key) throw new Error(`A valid answer key entry is missing for ${serial}.`);
-  const optionOrder = attempt.optionOrderBySerial.get(serial);
-  if (!optionOrder) throw new Error(`Option order is missing for ${serial}.`);
-  const keyIndex = key.correctAnswer.charCodeAt(0) - 65;
-  const correctIndex = optionOrder.indexOf(keyIndex);
-  const lesson = getLessonTemplate(question.topic);
-  return {
-    correct: optionOrder[selectedIndex] === keyIndex,
-    correctIndex,
-    answerText: key.answerText,
-    rule: lesson
-      ? `${lesson.ruleEn} See the ${lesson.topic} lesson in Learn for the full rule, examples and traps.`
-      : `Review the ${question.topic} lesson in Learn.`,
   };
 }
 

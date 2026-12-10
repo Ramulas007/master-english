@@ -246,8 +246,7 @@ export default function LessonPlayerPage() {
           {Math.min(10, topic.totalQuestions)}-question quick check
         </h3>
         <p className="text-sm text-muted-foreground">
-          {Math.min(10, topic.totalQuestions)} questions from the {topic.totalQuestions.toLocaleString()}-question {topic.title} bank, in Learn mode with
-          instant feedback — or in Exam mode, timed.
+          {Math.min(10, topic.totalQuestions)} questions from the {topic.totalQuestions.toLocaleString()}-question {topic.title} bank, in Learn mode, untimed — or in Exam mode, timed. Answers are reviewed after you submit, never during the test.
         </p>
         <div className="flex flex-wrap gap-2">
           <Button asChild className="gap-2 font-bold">
