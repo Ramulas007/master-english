@@ -1,9 +1,8 @@
 // Lesson content for Learn: one template per topic.
 //
-// Full lessons (rule in Bangla, 3 examples, 3 traps) are written for the
-// top 38 topics. Every other topic gets the same template with a generic
-// rule and traps, so all 59 topics have a usable lesson page today and
-// full lessons can be added topic by topic. Examples are teaching
+// Full lessons (rule in Bangla, 3 examples, 3 traps) are written for all
+// 59 topics. Every topic has a full lesson, so no topic falls back to the
+// generic template. Examples are teaching
 // examples written for the lesson; they are not claimed to be verbatim
 // bank questions.
 
@@ -630,6 +629,342 @@ const FULL_LESSONS: Record<string, Omit<LessonTemplate, 'topic' | 'slug' | 'full
       'Suffix দেখে part of speech চিনতে শেখো: -tion/-ment = noun, -ly = adverb (বেশিরভাগ)।',
       'বানান বদলায়: happy → happiness-এ y বদলে i হয়; decide → decision-এ de বদলে si হয়।',
       'Root চিনলে অচেনা শব্দের অর্থও আন্দাজ করা যায় — dict (বলা), port (বহন করা)।',
+    ],
+  },
+  'WH Question & Embedded Question': {
+    ruleBn:
+      'সরাসরি WH প্রশ্নে WH শব্দটি আগে বসে আর auxiliary verb subject-এর আগে আসে: What do you want? Embedded প্রশ্নে (I wonder / Do you know…) আর inversion হয় না — WH শব্দের পর সরাসরি subject + verb বসে: I wonder what you want।',
+    ruleEn:
+      'In a direct WH question the WH word comes first and the auxiliary comes before the subject: What do you want? In an embedded question (after I wonder, Do you know…) there is no inversion — subject + verb follow the WH word: I wonder what you want.',
+    examples: [
+      { sentence: 'Where does he live?', bengali: 'সরাসরি প্রশ্ন — auxiliary (does) subject-এর আগে।' },
+      { sentence: 'Do you know where he lives?', bengali: 'Embedded প্রশ্ন — inversion নেই, lives বসেছে।' },
+      { sentence: 'I wonder what time the exam starts.', bengali: 'What time-এর পর subject + verb, do/does নেই।' },
+    ],
+    traps: [
+      'Embedded প্রশ্নে do/does/did বসিও না — “Do you know where does he live?” ভুল।',
+      'WH শব্দটি subject হলে inversion হয় না: “Who came here?” — এখানে do লাগে না।',
+      'Embedded প্রশ্নে শেষে প্রশ্নচিহ্ন নয়, full stop বসে — কারণ বাক্যটি statement।',
+    ],
+  },
+  'Foreign Phrases': {
+    ruleBn:
+      'বিদেশি phrase (বেশিরভাগ Latin ও French) ইংরেজিতে হুবহু ব্যবহৃত হয় — অর্থ মুখস্থ রাখতে হয়, অনুবাদ করে বোঝা যায় না। যেমন: bona fide (আসল, খাঁটি), vice versa (বিপরীতক্রমে), in toto (সম্পূর্ণভাবে)।',
+    ruleEn:
+      'Foreign phrases, mostly Latin and French, are used in English exactly as they are — learn their meaning by heart. Bona fide means genuine, vice versa means the other way round, in toto means entirely.',
+    examples: [
+      { sentence: 'He is a bona fide student of this college.', bengali: 'Bona fide — আসল, খাঁটি।' },
+      { sentence: 'He helped me, and vice versa.', bengali: 'Vice versa — বিপরীতক্রমেও তাই।' },
+      { sentence: 'The committee accepted the report in toto.', bengali: 'In toto — সম্পূর্ণভাবে।' },
+    ],
+    traps: [
+      'Phrase-টির বানান ঠিক রাখো — bona fide, ad hoc, prima facie, status quo।',
+      'অর্থ না জানলে আক্ষরিক অনুবাদে ভুল হবে — phrase-টাকে একক অর্থ হিসেবে শেখো।',
+      'একই অর্থের দুটি phrase গুলিও না: in toto (সম্পূর্ণ) বনাম in lieu (বদলে)।',
+    ],
+  },
+  'Identification of Clause': {
+    ruleBn:
+      'Clause চিনতে হলে দেখো: এতে subject আর finite verb আছে কি না, আর বাক্যে এর কাজ কী। Principal clause একা দাঁড়াতে পারে; subordinate clause পারে না — noun clause (that/what), adjective clause (who/which/that) ও adverb clause (when/because/if) — কাজ দেখে নাম দাও।',
+    ruleEn:
+      'To identify a clause, check for a subject and a finite verb, then its job in the sentence. A principal clause stands alone; a subordinate clause cannot. Name it by its job: noun clause (that, what), adjective clause (who, which, that) or adverb clause (when, because, if).',
+    examples: [
+      { sentence: 'I know that he is honest. (that he is honest — noun clause, object)', bengali: 'Verb-এর object হলে noun clause।' },
+      { sentence: 'This is the boy who won the prize. (who won the prize — adjective clause)', bengali: 'Noun-কে বর্ণনা করলে adjective clause।' },
+      { sentence: 'He came when I called him. (when I called him — adverb clause of time)', bengali: 'সময় বোঝালে adverb clause।' },
+    ],
+    traps: [
+      'That-যুক্ত অংশ সবসময় noun clause নয় — noun-কে বর্ণনা করলে adjective clause।',
+      'Clause-এ finite verb থাকতেই হবে — শুধু phrase থাকলে clause নয়।',
+      'Adverb clause-এর ধরন দেখো: when (সময়), because (কারণ), if (শর্ত) — আলাদা নাম।',
+    ],
+  },
+  'Suffix & Prefix, Affix': {
+    ruleBn:
+      'Affix মানে শব্দের আগে (prefix) বা পরে (suffix) যোগ হওয়া অংশ। Prefix অর্থ বদলায়: un- (না), re- (আবার), dis- (বিপরীত), pre- (আগে)। Suffix part of speech বদলায়: -ness/-tion (noun), -ful/-ous (adjective), -ly (adverb), -ify/-ize (verb)।',
+    ruleEn:
+      'An affix is added before (prefix) or after (suffix) a word. Prefixes change meaning: un- (not), re- (again), dis- (opposite), pre- (before). Suffixes change the part of speech: -ness/-tion (noun), -ful/-ous (adjective), -ly (adverb), -ify/-ize (verb).',
+    examples: [
+      { sentence: 'Un- + happy = unhappy; re- + write = rewrite.', bengali: 'Prefix অর্থ বদলায়।' },
+      { sentence: 'Kind + -ness = kindness (noun); care + -ful = careful (adjective).', bengali: 'Suffix part of speech বদলায়।' },
+      { sentence: 'Beauty → beautify (-ify = verb); active → actively (-ly = adverb).', bengali: 'Suffix দেখে part of speech চেনা যায়।' },
+    ],
+    traps: [
+      'Prefix আর suffix গুলিও না — prefix আগে, suffix পরে।',
+      'সব -ly শব্দই adverb নয় — friendly, lovely হলো adjective।',
+      'বানান বদলায়: happy → happiness-এ y বদলে i হয়; create → creation-এ e বাদ যায়।',
+    ],
+  },
+  'Affirmative & Negative Agreement': {
+    ruleBn:
+      'কারও কথায় সায় দিতে হলে so/neither দিয়ে agreement বোঝানো হয়। Affirmative: So do I / So am I (আমিও তাই)। Negative: Neither do I / Nor am I (আমিও না)। Auxiliary verb আগের বাক্যের tense অনুযায়ী বসে — do, does, did, am, is, are, was, can, will।',
+    ruleEn:
+      'To agree with what someone said, use so/neither. Affirmative: So do I / So am I (I too). Negative: Neither do I / Nor am I (I do not either). The auxiliary follows the tense of the first sentence — do, does, did, am, is, are, was, can, will.',
+    examples: [
+      { sentence: '“I like tea.” — “So do I.”', bengali: 'Affirmative agreement — so + auxiliary + subject।' },
+      { sentence: '“I don’t like coffee.” — “Neither do I.”', bengali: 'Negative agreement — neither + auxiliary + subject।' },
+      { sentence: '“He is happy.” — “So am I.”', bengali: 'Be-verb থাকলে am/is/are দিয়েই agreement।' },
+    ],
+    traps: [
+      'Negative-এ neither/nor বসে, so নয় — “Neither do I”, “So do I” নয়।',
+      'Auxiliary ভুল হলে পুরো উত্তর ভুল: does-এর উত্তরে do নয়, does।',
+      'Too/either দিয়ে agreement হয় না এখানে — so/neither-ই পরীক্ষার ধরন।',
+    ],
+  },
+  Adjective: {
+    ruleBn:
+      'Adjective noun বা pronoun-এর দোষ, গুণ, সংখ্যা ও পরিমাণ বোঝায় এবং সাধারণত noun-এর আগে বসে: a good boy, three books, much water। Adjective-এর তিনটি degree আছে: positive (good), comparative (better), superlative (best)। Attributive (noun-এর আগে) ও predicative (be-verb-এর পর) — দুই জায়গাতেই বসে।',
+    ruleEn:
+      'An adjective describes a noun or pronoun — its quality, number or quantity — and usually sits before the noun: a good boy, three books, much water. Adjectives have three degrees: positive (good), comparative (better), superlative (best), and sit both before the noun and after a be-verb.',
+    examples: [
+      { sentence: 'She is a brilliant student.', bengali: 'Brilliant — noun-এর আগে, attributive।' },
+      { sentence: 'The weather is pleasant today.', bengali: 'Pleasant — be-verb-এর পর, predicative।' },
+      { sentence: 'This is the most interesting book I have read.', bengali: 'Superlative — the + most interesting।' },
+    ],
+    traps: [
+      'Adjective-এর পর noun না থাকলে সেটা predicative — “The boy is good” এ good adjective-ই, adverb নয়।',
+      'Comparative-এ than, superlative-এ the বসে — “more better” ভুল।',
+      'কিছু adjective শুধু predicative: afraid, asleep, awake — “an afraid boy” হয় না।',
+    ],
+  },
+  'Identification of Phrase': {
+    ruleBn:
+      'Phrase হলো শব্দগুচ্ছ — এতে subject আর finite verb থাকে না, তাই একা বাক্য হতে পারে না। কাজ দেখে নাম দাও: noun phrase (the tall boy), adjective phrase (full of hope), adverb phrase (in a hurry), prepositional phrase (on the table), participial phrase (walking in the garden)।',
+    ruleEn:
+      'A phrase is a group of words with no subject and finite verb, so it cannot stand alone as a sentence. Name it by its job: noun phrase (the tall boy), adjective phrase (full of hope), adverb phrase (in a hurry), prepositional phrase (on the table), participial phrase (walking in the garden).',
+    examples: [
+      { sentence: 'The man in black is my uncle. (in black — prepositional phrase)', bengali: 'Preposition দিয়ে শুরু হলে prepositional phrase।' },
+      { sentence: 'To swim is a good exercise. (to swim — noun phrase, subject)', bengali: 'Subject-এর কাজ করলে noun phrase।' },
+      { sentence: 'He ran in a hurry. (in a hurry — adverb phrase)', bengali: 'Verb-কে বর্ণনা করলে adverb phrase।' },
+    ],
+    traps: [
+      'Phrase-এ finite verb থাকে না — verb থাকলেই clause হয়ে যায়।',
+      'শুধু preposition দেখে prepositional phrase বলো না — কাজ দেখো, সেটা adjective-এর কাজও করতে পারে।',
+      'Infinitive (to + verb) আর gerund (verb + -ing) — দুটোই phrase হতে পারে, নাম আলাদা।',
+    ],
+  },
+  Adverb: {
+    ruleBn:
+      'Adverb verb, adjective বা অন্য adverb-কে বর্ণনা করে — কীভাবে, কখন, কোথায়, কতটা। বেশিরভাগ adverb adjective + -ly দিয়ে তৈরি (quick → quickly), তবে fast, well, hard, late-এর মতো ব্যতিক্রম আছে। Adverb বাক্যে verb-এর আগে, পরে বা বাক্যের শুরুতে বসতে পারে।',
+    ruleEn:
+      'An adverb describes a verb, an adjective or another adverb — how, when, where, how much. Most adverbs are adjective + -ly (quick → quickly), with exceptions like fast, well, hard and late. An adverb can sit before or after the verb, or at the start of the sentence.',
+    examples: [
+      { sentence: 'She sings beautifully.', bengali: 'Beautifully — কীভাবে গায়, verb-কে বর্ণনা করে।' },
+      { sentence: 'He arrived yesterday.', bengali: 'Yesterday — কখন, adverb of time।' },
+      { sentence: 'This is very good.', bengali: 'Very — good (adjective)-কে বর্ণনা করে।' },
+    ],
+    traps: [
+      'Ly থাকলেই adverb নয় — friendly, lovely, lonely হলো adjective।',
+      'Good (adjective) বনাম well (adverb): “He speaks well”, “He is good” — গুলিও না।',
+      'Hard (adverb) বনাম hardly (প্রায় না): “He works hard” আর “He hardly works” — অর্থ সম্পূর্ণ উল্টো।',
+    ],
+  },
+  'Parallelism & Structure Agreement': {
+    ruleBn:
+      'Parallelism মানে একই ধরনের শব্দ বা গঠন একইভাবে লেখা: and/or/but-এর দুই পাশে একই রূপ থাকতে হয়। “I like reading, swimming and jogging” ঠিক; “reading, swimming and to jog” ভুল — কারণ to jog বাকি দুটোর সঙ্গে মেলে না। Correlative pair (either–or, neither–nor, not only–but also)-এও parallelism লাগে।',
+    ruleEn:
+      'Parallelism means matching forms on both sides of and, or or but. “I like reading, swimming and jogging” is right; “reading, swimming and to jog” is wrong, because to jog does not match the other two. Correlative pairs (either–or, neither–nor, not only–but also) need parallelism too.',
+    examples: [
+      { sentence: 'She is smart, honest and hardworking.', bengali: 'তিনটি adjective — একই রূপ।' },
+      { sentence: 'He likes to read, to write and to speak English.', bengali: 'তিনটি infinitive — একই রূপ।' },
+      { sentence: 'Not only did he come, but he also brought gifts.', bengali: 'Not only–but also-তে দুই পাশে একই গঠন।' },
+    ],
+    traps: [
+      'And-এর দুই পাশে রূপ মিলিয়ে দেখো — noun + noun, verb + verb, -ing + -ing।',
+      'Not only–but also-তে but also-এর পরের অংশও প্রথম অংশের মতো হতে হয়।',
+      'তুলনায় (than) দুই পাশের গঠনও সমান রাখো — “reading is better than to play” ভুল।',
+    ],
+  },
+  'Present Subjunctive': {
+    ruleBn:
+      'Subjunctive-এ ইচ্ছা, প্রস্তাব, দাবি বা সুপারিশ বোঝাতে verb-এর base form বসে — subject যাই হোক, verb-এ -s যোগ হয় না। It is essential that he go (not goes), I suggest that she study (not studies)। that-এর পরের clause-এই নিয়মটি চলে।',
+    ruleEn:
+      'The present subjunctive expresses a wish, proposal, demand or recommendation with the base form of the verb — no -s, whatever the subject. It is essential that he go (not goes); I suggest that she study (not studies). The rule applies in the that-clause.',
+    examples: [
+      { sentence: 'It is important that he attend the meeting.', bengali: 'Attend — base form, attends নয়।' },
+      { sentence: 'The teacher demanded that the students be quiet.', bengali: 'Be — base form, are নয়।' },
+      { sentence: 'I propose that we leave early.', bengali: 'Leave — base form, subject we হলেও।' },
+    ],
+    traps: [
+      'Third person singular-এও -s বসে না — “that he goes” ভুল, “that he go” ঠিক।',
+      'Subjunctive শুধু that-clause-এ চলে — মূল বাক্যের verb-এ নয়।',
+      'Demand, suggest, propose, insist, essential, important — এই শব্দগুলো দেখলেই subjunctive ভাবো।',
+    ],
+  },
+  'Identifying the missing word in a sentence': {
+    ruleBn:
+      'এখানে বাক্যে একটি শব্দ বাদ পড়েছে — কোন শব্দটি বসালে বাক্যটি সম্পূর্ণ ও শুদ্ধ হয়, সেটা খুঁজতে হয়। বাক্যের গঠন দেখো: subject, verb, object, article, preposition — কোন জায়গাটি ফাঁকা, সেটাই বলে দেয় কোন ধরনের শব্দ দরকার।',
+    ruleEn:
+      'A word is missing from the sentence — find the word that makes it complete and correct. Look at the structure: subject, verb, object, article, preposition. The empty slot tells you what kind of word is needed.',
+    examples: [
+      { sentence: 'He is ___ honest man. → an', bengali: 'Honest-এর আগে an দরকার — vowel sound।' },
+      { sentence: 'She goes to school ___ bus. → by', bengali: 'যানবাহনে by বসে — by bus।' },
+      { sentence: 'The book is ___ the table. → on', bengali: 'উপরে থাকলে on — স্থান বোঝায়।' },
+    ],
+    traps: [
+      'শুধু অর্থ দেখো না — গঠনও দেখো: article, preposition না auxiliary — কোনটি ফাঁকা?',
+      'দুটি অপশনই অর্থে বসতে পারে — বাক্যের বাকি অংশ (যেমন bus-এর আগে by) সিদ্ধান্ত দেয়।',
+      'বাক্যটি জোরে পড়ে দেখো — কানেই ধরা পড়ে কোথায় শব্দটি নেই।',
+    ],
+  },
+  'Inversion of Verb': {
+    ruleBn:
+      'Inversion মানে স্বাভাবিক word order (subject + verb) উল্টে যাওয়া: auxiliary verb subject-এর আগে বসে। Negative adverb দিয়ে বাক্য শুরু হলে (Never, Hardly, Seldom, Not only, No sooner) inversion হয়: Never have I seen such a sight। প্রশ্নেও inversion হয়, তবে সেটা আলাদা নিয়ম।',
+    ruleEn:
+      'Inversion means reversing the normal order (subject + verb) so the auxiliary comes before the subject. It happens when a sentence starts with a negative adverb (Never, Hardly, Seldom, Not only, No sooner): Never have I seen such a sight. Questions invert too, but that is a separate rule.',
+    examples: [
+      { sentence: 'Never have I seen such a beautiful place.', bengali: 'Never দিয়ে শুরু — have subject-এর আগে।' },
+      { sentence: 'Hardly had he left when it started raining.', bengali: 'Hardly দিয়ে শুরু — had আগে, had-এর পর past participle।' },
+      { sentence: 'Not only did he come, but he also stayed.', bengali: 'Not only দিয়ে শুরু — did আগে।' },
+    ],
+    traps: [
+      'Negative adverb বাক্যের মাঝে থাকলে inversion হয় না — শুরুতে থাকলেই হয়।',
+      'No sooner-এর পর had + past participle, আর than দিয়ে দ্বিতীয় অংশ: No sooner had he left than it rained।',
+      'Seldom, rarely, scarcely, barely — এগুলো দিয়েও inversion হয়, শুধু never দিয়ে নয়।',
+    ],
+  },
+  'Latin Adjectives': {
+    ruleBn:
+      'Latin adjective হলো Latin থেকে আসা বিশেষণ, যেগুলোর comparative ও superlative ইংরেজি নিয়মে (-er/-est) হয় না। যেমন: senior, junior, superior, inferior, prior, anterior — এদের পর than নয়, to বসে: senior to me (not senior than me)।',
+    ruleEn:
+      'Latin adjectives come from Latin and do not take English comparatives (-er/-est). Senior, junior, superior, inferior, prior and anterior take to, not than: senior to me, not senior than me.',
+    examples: [
+      { sentence: 'He is senior to me.', bengali: 'Senior-এর পর to — than নয়।' },
+      { sentence: 'This is superior to that one.', bengali: 'Superior-এর পরও to।' },
+      { sentence: 'He joined the office prior to me.', bengali: 'Prior-এর পরও to।' },
+    ],
+    traps: [
+      'Latin adjective-এর পর than বসিও না — to-ই সঠিক।',
+      'More superior / most senior — এমন double comparative ভুল, শব্দটিতেই comparative অর্থ আছে।',
+      'তালিকাটি মুখস্থ রাখো: senior, junior, superior, inferior, prior, anterior, posterior।',
+    ],
+  },
+  'Identification of Tense': {
+    ruleBn:
+      'Tense চিনতে হলে verb-এর রূপ আর সময়সূচক শব্দ (yesterday, now, every day, since, already) দেখো। Present simple: go/goes; present continuous: is going; present perfect: has gone; past simple: went; past perfect: had gone; future: will go। সময়ের শব্দটিই tense বলে দেয়।',
+    ruleEn:
+      'To identify the tense, look at the verb form and the time words (yesterday, now, every day, since, already). Present simple: go/goes; present continuous: is going; present perfect: has gone; past simple: went; past perfect: had gone; future: will go. The time word gives the tense away.',
+    examples: [
+      { sentence: 'She has finished the work. (present perfect — has + past participle)', bengali: 'Has + past participle — present perfect।' },
+      { sentence: 'They were playing when I arrived. (past continuous)', bengali: 'Was/were + -ing — past continuous।' },
+      { sentence: 'He will come tomorrow. (future simple)', bengali: 'Will + verb — future।' },
+    ],
+    traps: [
+      'Have/has + past participle মানেই present perfect — had + past participle হলে past perfect।',
+      'সময়ের শব্দ দেখো: yesterday/ago মানেই past, since/for মানেই perfect।',
+      'Be + -ing মানেই continuous — tense ঠিক করতে be-verb-এর রূপ দেখো (is/was/will be)।',
+    ],
+  },
+  'Sequence of Tense': {
+    ruleBn:
+      'Sequence of tense মানে principal clause-এর tense অনুযায়ী subordinate clause-এর tense ঠিক রাখা। Principal clause past হলে subordinate clause-ও past-এ যায়: He said that he was ill (not is ill)। Principal clause present/future হলে subordinate clause যেকোনো tense-এ থাকতে পারে।',
+    ruleEn:
+      'Sequence of tense means matching the subordinate clause to the principal clause. If the principal clause is past, the subordinate clause shifts to past: He said that he was ill (not is ill). If the principal clause is present or future, the subordinate clause may be in any tense.',
+    examples: [
+      { sentence: 'He said that he was busy.', bengali: 'Said (past) — তাই was, is নয়।' },
+      { sentence: 'I know that he is honest.', bengali: 'Know (present) — তাই is থাকতে পারে।' },
+      { sentence: 'She will tell you that she has finished.', bengali: 'Will tell (future) — তাই has finished থাকতে পারে।' },
+    ],
+    traps: [
+      'Principal clause past হলে subordinate-এ present বসিও না — was/were/had-এ নাও।',
+      'Universal truth-এর tense বদলায় না: He said that the sun rises in the east।',
+      'Reported speech-এর নিয়ম আর sequence of tense — একই নীতি, আলাদা নাম নয়।',
+    ],
+  },
+  'Dangling Modifier': {
+    ruleBn:
+      'Dangling modifier মানে বাক্যের শুরুর -ing/-ed অংশটির সঙ্গে বাক্যের subject-এর মিল নেই — modifier-টি যাকে বোঝাচ্ছে, সে subject-এ নেই। “Walking in the garden, a snake bit me” ভুল — কারণ সাপটি হাঁটছিল না, আমিই হাঁটছিলাম। সঠিক: “Walking in the garden, I saw a snake.”',
+    ruleEn:
+      'A dangling modifier is an opening -ing/-ed phrase whose subject does not match the sentence subject. “Walking in the garden, a snake bit me” is wrong — the snake was not walking, I was. Correct: “Walking in the garden, I saw a snake.”',
+    examples: [
+      { sentence: 'Walking in the garden, I saw a snake.', bengali: 'Walking-এর subject I — বাক্যের subject-ও I, মিল আছে।' },
+      { sentence: 'Being tired, he went to bed early.', bengali: 'Being tired-এর subject he — মিল আছে।' },
+      { sentence: 'To pass the exam, you must study hard.', bengali: 'To pass-এর subject you — মিল আছে।' },
+    ],
+    traps: [
+      'শুরুর -ing অংশটির subject খুঁজো — সেটাই বাক্যের subject হতে হবে।',
+      '“Walking in the garden, a snake bit me” — এখানে subject বদলে গেছে, তাই ভুল।',
+      'Modifier-টি বাক্যের শেষে বসালেও একই নিয়ম — subject-এর সঙ্গে মিল থাকতে হবে।',
+    ],
+  },
+  Redundancy: {
+    ruleBn:
+      'Redundancy মানে একই অর্থ দুবার বলা — অপ্রয়োজনীয় শব্দ বাদ দিতে হয়। যেমন: return back (return-এই ফেরা বোঝায়), repeat again (repeat-এই আবার বোঝায়), free gift (gift মানেই বিনামূল্যে)। পরীক্ষায় অপ্রয়োজনীয় শব্দটিকে চিহ্নিত করতে হয়।',
+    ruleEn:
+      'Redundancy means saying the same meaning twice — drop the unnecessary word. Return back (return already means go back), repeat again (repeat already means again), free gift (a gift is already free). Exams ask you to spot the unnecessary word.',
+    examples: [
+      { sentence: 'Please return the book. (not “return back”)', bengali: 'Return-এই ফেরা বোঝায় — back অপ্রয়োজনীয়।' },
+      { sentence: 'He repeated the question. (not “repeated again”)', bengali: 'Repeat-এই আবার বোঝায়।' },
+      { sentence: 'This is a gift for you. (not “a free gift”)', bengali: 'Gift মানেই বিনামূল্যে।' },
+    ],
+    traps: [
+      'দুটি শব্দের অর্থ এক হলে একটিই রাখো — দুটোই রাখলে redundancy।',
+      'সাধারণ ভুলগুলো মুখস্থ রাখো: return back, repeat again, free gift, advance planning, past history।',
+      'Emphasis-এর জন্য পুনরাবৃত্তি আর redundancy এক নয় — পরীক্ষায় অপ্রয়োজনীয় শব্দটিই ভুল।',
+    ],
+  },
+  'Tag Question': {
+    ruleBn:
+      'Tag question মানে বাক্যের শেষে ছোট প্রশ্ন: isn’t it?, don’t you?, will he? নিয়ম: মূল বাক্য affirmative হলে tag negative, মূল বাক্য negative হলে tag affirmative। Tag-এ মূল বাক্যের auxiliary verb আর subject-এর pronoun বসে: “He is a student, isn’t he?”',
+    ruleEn:
+      'A tag question is the short question at the end of a sentence: isn’t it?, don’t you?, will he? If the main sentence is affirmative, the tag is negative; if the main sentence is negative, the tag is affirmative. The tag uses the main sentence’s auxiliary verb and the subject’s pronoun: “He is a student, isn’t he?”',
+    examples: [
+      { sentence: 'You like tea, don’t you?', bengali: 'Affirmative বাক্য — tag negative।' },
+      { sentence: 'She doesn’t know him, does she?', bengali: 'Negative বাক্য — tag affirmative।' },
+      { sentence: 'Let’s go out, shall we?', bengali: 'Let’s-এর tag সবসময় shall we।' },
+    ],
+    traps: [
+      'Tag-এ auxiliary ভুল হলে উত্তর ভুল — is-এর tag isn’t, does-এর tag doesn’t।',
+      'Imperative-এর tag will you: “Open the door, will you?”',
+      'I am-এর tag aren’t I — “I am right, aren’t I?” — amn’t I হয় না।',
+    ],
+  },
+  'Pinpoint error': {
+    ruleBn:
+      'Pinpoint error-এ বাক্যের একটি অংশে ভুল আছে — কোন অংশটি ভুল, সেটা খুঁজে বের করতে হয়। ভুলটি হতে পারে subject-verb agreement, tense, article, preposition, spelling বা word order-এ। বাক্যটি অংশে অংশে ভাগ করে প্রতিটি অংশের নিয়ম মিলিয়ে দেখো।',
+    ruleEn:
+      'In a pinpoint-error question, one part of the sentence is wrong — find which part. The error may be in subject-verb agreement, tense, article, preposition, spelling or word order. Split the sentence into parts and check each part against its rule.',
+    examples: [
+      { sentence: 'Neither of the boys have come. → has (neither-এর পর singular verb)', bengali: 'ভুলটি verb-এ — has হবে।' },
+      { sentence: 'He is good in English. → at (good at, in নয়)', bengali: 'ভুলটি preposition-এ — at হবে।' },
+      { sentence: 'The informations are wrong. → information (uncountable, plural নয়)', bengali: 'ভুলটি noun-এ — information-এর plural হয় না।' },
+    ],
+    traps: [
+      'প্রথমে subject-verb agreement আর tense দেখো — বেশিরভাগ ভুল এখানেই।',
+      'Underlined অংশটিই ভুল নয় — ভুলটি অন্য অংশেও থাকতে পারে, পুরো বাক্য পড়ো।',
+      'যে অংশটি অদ্ভুত লাগে, সেটাই ভুল — কানকে বিশ্বাস করো, তারপর নিয়ম মেলাও।',
+    ],
+  },
+  Interjection: {
+    ruleBn:
+      'Interjection হলো হঠাৎ অনুভূতি প্রকাশের শব্দ: Alas! (দুঃখ), Hurrah! (আনন্দ), Oh! (বিস্ময়), Bravo! (প্রশংসা), Hush! (চুপ)। Interjection-এর পর exclamation mark (!) বসে এবং বাক্যের বাকি অংশের সঙ্গে এর কোনো grammatical সম্পর্ক থাকে না।',
+    ruleEn:
+      'An interjection is a word that expresses a sudden feeling: Alas! (sorrow), Hurrah! (joy), Oh! (surprise), Bravo! (praise), Hush! (silence). It takes an exclamation mark (!) and has no grammatical link to the rest of the sentence.',
+    examples: [
+      { sentence: 'Alas! He is dead.', bengali: 'Alas — দুঃখ প্রকাশ করে।' },
+      { sentence: 'Hurrah! We have won the match.', bengali: 'Hurrah — আনন্দ প্রকাশ করে।' },
+      { sentence: 'Bravo! You have done well.', bengali: 'Bravo — প্রশংসা প্রকাশ করে।' },
+    ],
+    traps: [
+      'অনুভূতি দেখে interjection চেনো — Alas (দুঃখ) বনাম Hurrah (আনন্দ) গুলিও না।',
+      'Interjection-এর পর ! বসে — full stop নয়।',
+      'Interjection বাক্যের subject, verb কিছুই নয় — এটি আলাদা part of speech।',
+    ],
+  },
+  'Parts of Speech': {
+    ruleBn:
+      'Parts of speech মানে শব্দের আটটি শ্রেণি: noun, pronoun, adjective, verb, adverb, preposition, conjunction, interjection। প্রতিটি শব্দের কাজ দেখে তার শ্রেণি ঠিক হয় — নাম, কাজ, বর্ণনা, সম্পর্ক না জোড়া — এটাই পরিচয়। একই শব্দ জায়গা বদলে ভিন্ন part of speech হতে পারে।',
+    ruleEn:
+      'The parts of speech are the eight word classes: noun, pronoun, adjective, verb, adverb, preposition, conjunction, interjection. A word’s class is decided by its job — naming, acting, describing, relating or joining. The same word can be a different part of speech in a different place.',
+    examples: [
+      { sentence: 'Water (noun) is essential. / Water (verb) the plants.', bengali: 'একই শব্দ — কাজ বদলে শ্রেণি বদলায়।' },
+      { sentence: 'He runs fast. (fast — adverb) / He is a fast runner. (fast — adjective)', bengali: 'জায়গা দেখে শ্রেণি চেনো।' },
+      { sentence: 'And, but, or — conjunction; on, in, at — preposition.', bengali: 'শ্রেণির তালিকাটি মুখস্থ রাখো।' },
+    ],
+    traps: [
+      'শব্দের অর্থ নয়, বাক্যে তার কাজ দেখো — এটাই part of speech চেনার নিয়ম।',
+      'আটটি শ্রেণির নাম ও কাজ মুখস্থ রাখো — পরীক্ষায় যেকোনো একটি আসতে পারে।',
+      'Ly থাকলেই adverb নয়, আর -ing থাকলেই verb নয় — জায়গা দেখো।',
     ],
   },
 };
