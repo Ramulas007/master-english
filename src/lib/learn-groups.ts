@@ -1,11 +1,11 @@
 // Learn grouping for the Master English question bank.
 //
-// The bank holds 59 topics and 11,362 exam-ready questions (cleaned set;
+// The bank holds 59 topics and 11,361 exam-ready questions (cleaned set;
 // see data/questions/topics.json). Learn previously showed only the 6
 // hand-written topics in mock-data. These groups are the single source of
 // truth for the Learn index: 7 subjects, topics inside, sorted by exam
 // weight (question count) rather than alphabetically. Counts below are the
-// cleaned counts from topics.json and sum to exactly 11,362. No answer
+// cleaned counts from topics.json and sum to exactly 11,361. No answer
 // keys live in this file or anywhere client-side.
 
 export type ExamTrack = 'du' | 'bcs' | 'bank';
@@ -86,7 +86,7 @@ export const LEARN_SUBJECTS: LearnSubject[] = [
     topics: [
       topic('Right Form of Verb', 1099, 'ক্রিয়ার সঠিক রূপ', 'The single biggest topic in the book: tense, subject agreement and verb form in context.', ['du', 'bcs', 'bank'], true),
       topic('Subject-Verb Agreement', 318, 'সাবজেক্ট-ভার্ব একর্ড', 'Neither, either, each, one of, collective nouns and agreement traps.', ['du', 'bcs', 'bank'], true),
-      topic('Voice', 291, 'ভয়েস', 'Active to passive and back, across every tense.', ['du', 'bcs', 'bank']),
+      topic('Voice', 290, 'ভয়েস', 'Active to passive and back, across every tense.', ['du', 'bcs', 'bank']),
       topic('Narration/Speech', 201, 'উক্তি পরিবর্তন', 'Direct to indirect speech: tense shift, pronouns and time words.', ['du', 'bcs']),
       topic('Conditional Sentence', 172, 'শর্তসূচক বাক্য', 'Zero, first, second and third conditionals, plus inversions.', ['du', 'bcs', 'bank']),
       topic('Sequence of Tense', 28, 'টেন্সের ধারাবাহিকতা', 'Keeping tenses consistent in complex and reported sentences.', ['du', 'bcs']),

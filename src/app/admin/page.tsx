@@ -93,7 +93,7 @@ export default function AdminDashboardPage() {
             <span className="font-mono text-[11px] uppercase text-[#8E8E8E]">Question Bank</span>
             <HelpCircle className="h-4 w-4 text-[#007AFF]" />
           </div>
-          <p className="text-[32px] font-semibold tracking-[-0.03em] text-[#181818] leading-tight">11,362</p>
+          <p className="text-[32px] font-semibold tracking-[-0.03em] text-[#181818] leading-tight">11,361</p>
           <span className="inline-block text-[12px] text-[#8E8E8E]">Across 59 topics</span>
         </div>
 

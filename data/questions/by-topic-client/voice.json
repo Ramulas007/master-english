@@ -2652,19 +2652,6 @@
     ]
   },
   {
-    "id": 4682,
-    "serial": "VOICE-0205",
-    "topicSerial": 205,
-    "topic": "Voice",
-    "question": "‘Never tell a lie.’ বাক্যটির Passive form হবে-",
-    "options": [
-      "Let not a lie ever be told",
-      "Let a lie never be told",
-      "Let a lie not ever be told",
-      "Let never be told a lie"
-    ]
-  },
-  {
     "id": 4683,
     "serial": "VOICE-0206",
     "topicSerial": 206,

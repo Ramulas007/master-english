@@ -1,8 +1,8 @@
 {
  "sourceTotal": 11219,
- "baseTotal": 11362,
+ "baseTotal": 11361,
  "auditExcludedSerials": [],
- "total": 11362,
+ "total": 11361,
  "topics": [
   {
    "topic": "Adjective",
@@ -406,7 +406,7 @@
   },
   {
    "topic": "Voice",
-   "count": 291,
+   "count": 290,
    "files": [
     "by-topic-client/voice.json"
    ]

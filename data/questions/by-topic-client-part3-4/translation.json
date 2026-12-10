@@ -124,7 +124,7 @@
     "question": "Translate into English: ছেলেটি কাঁদতে কাঁদতে আমার কাছে এলো।",
     "options": [
       "The boy came to me crying",
-      "The boy came near me crying. (",
+      "The boy came near me crying.",
       "The boy came to me in crying",
       "The boy came to me by crying"
     ]
@@ -150,7 +150,7 @@
     "question": "Translate into English: আমরা বিষয়টি নিয়ে আলোচনা করব।",
     "options": [
       "We shall discuss to the matter",
-      "We shall discuss about the matter. I t",
+      "We shall discuss about the matter.",
       "We shall discuss on the matter",
       "We shall discuss the matter"
     ]
@@ -163,9 +163,9 @@
     "question": "Translate into English: আমি তাকে নিয়ে হাসিনি।",
     "options": [
       "I did not laugh at him",
-      "I did not laugh with him. aT",
+      "I did not laugh with him.",
       "I did not laugh in him",
-      "I did not laugh upon him. - k i"
+      "I did not laugh upon him."
     ]
   },
   {
@@ -176,9 +176,9 @@
     "question": "Translate into English: আমি তাকে নাচতে দেখেছি।",
     "options": [
       "I saw her danced",
-      "I saw her to dance. : i",
+      "I saw her to dance.",
       "I saw her to dancing",
-      "I saw her dance. ; iL"
+      "I saw her dance."
     ]
   },
   {
@@ -189,9 +189,9 @@
     "question": "Translate into English: তারা আসতে অস্বীকার করল।",
     "options": [
       "They refused to come",
-      "They denied to come Be i i",
+      "They denied to come",
       "They did not agreed to come",
-      "They were not willful to come i"
+      "They were not willful to come"
     ]
   },
   {
@@ -216,8 +216,8 @@
     "options": [
       "The price of essential goods is rising leaps and bounds",
       "The price of essential goods is rising by leaps and bounds",
-      "The price of essential goods is rising by lips and bounds. «",
-      "The price of essential goods is rising lips and bounds. . ts"
+      "The price of essential goods is rising by lips and bounds.",
+      "The price of essential goods is rising lips and bounds."
     ]
   },
   {
@@ -227,7 +227,7 @@
     "topic": "Translation",
     "question": "Translate into English: তিনি ইংরেজির একজন পণ্ডিত অধ্যাপক।",
     "options": [
-      "He is an erudite professor of English. +",
+      "He is an erudite professor of English.",
       "He is a professor with outstanding knowledge in English",
       "He is at home in English",
       "He is a professor of English with vast understanding"
@@ -243,7 +243,7 @@
       "Have you gone to Cox’s Bazar?",
       "Have you ever gone Cox’s Bazar?",
       "Have you ever been to Cox’s Bazar?",
-      "Did you ever go to Cox’s Bazar? ~"
+      "Did you ever go to Cox’s Bazar?"
     ]
   },
   {
@@ -277,7 +277,7 @@
     "serial": "TRANS-0024",
     "topicSerial": 24,
     "topic": "Translation",
-    "question": "‘The flower is about to bloom’-translate it into Bengali. .",
+    "question": "‘The flower is about to bloom’-translate it into Bengali.",
     "options": [
       "ফুলটি ফুটেছে",
       "ফুলটি আগামীকাল ফুটবে",
@@ -488,8 +488,8 @@
     "question": "Translate into English: রাজনীতিতে তার কোনো ব্যক্তিগত স্বার্থ নেই।",
     "options": [
       "He has no political axe to grind",
-      "He has no political will to move on. \"",
-      "He has no political idol to folllow",
+      "He has no political will to move on.",
+      "He has no political idol to follow",
       "He has no strong political stand to speak up"
     ]
   },
@@ -513,7 +513,7 @@
     "topic": "Translation",
     "question": "Translate into English: বাঁচো এবং বাঁচতে দাও।",
     "options": [
-      "Live and lettolive",
+      "Live and let to live",
       "Live and let live",
       "Live and give to live",
       "Live and give live"
@@ -619,8 +619,8 @@
     "options": [
       "If I would have the wings of a bird!",
       "Had I the wings of bird!",
-      "J wish that I would have the wings ofabird!",
-      "IfIcould fly likeabird!"
+      "I wish that I would have the wings of a bird!",
+      "If I could fly like a bird!"
     ]
   },
   {
@@ -747,7 +747,7 @@
     "topic": "Translation",
     "question": "Translate into English: গল্পটি পড়তে আনন্দদায়ক।",
     "options": [
-      "Reading of thie story is pleasant",
+      "Reading of the story is pleasant",
       "The story is pleasant for reading",
       "The story is pleasant to read",
       "The story is pleasant to be read"
@@ -1049,7 +1049,7 @@
       "The rain came down with torrents",
       "The rain came down in torrents",
       "The rain come down of torrents",
-      "The rain come down intorrents"
+      "The rain come down in torrents"
     ]
   },
   {
@@ -1150,7 +1150,7 @@
     "topic": "Translation",
     "question": "Translate into English: তুমি কি গতকাল তোমার মাথার চুল কামিয়েছিলে?",
     "options": [
-      "Have you shaved your hair off yesterday? !",
+      "Have you shaved your hair off yesterday?",
       "Did you shave your hair off yesterday?",
       "Did you have shaved your hair off yesterday?",
       "Have you cut your hair yesterday?"
@@ -1216,7 +1216,7 @@
     "question": "Translate into English: শিশুটি কাঁদতে কাঁদতে আমার কাছে এলো।",
     "options": [
       "The child comes to me run",
-      "The child came to me running. \\",
+      "The child came to me running.",
       "The child came to me crying",
       "The child came to me to cry"
     ]
@@ -1244,7 +1244,7 @@
       "Check the beast in you",
       "Catch the animal in you",
       "Suppress the beats",
-      "Beat beastiality"
+      "Beat bestiality"
     ]
   },
   {
@@ -1294,9 +1294,9 @@
     "question": "Translate into English: কুকুর থেকে সাবধান!",
     "options": [
       "Beware of dogs!",
-      "Beware from dogs! '",
+      "Beware from dogs!",
       "Aware of the dogs!",
-      "Beware the dogs! ‘ | ‘The boot on the other leg.’"
+      "Beware the dogs!"
     ]
   },
   {
@@ -1309,7 +1309,7 @@
       "Do not believe in listening",
       "Do not believe in hearing",
       "Do not believe in hearken",
-      "Do not believe in hearsay ~~"
+      "Do not believe in hearsay"
     ]
   },
   {
@@ -1332,8 +1332,8 @@
     "topic": "Translation",
     "question": "Translate into English: তার মজার গল্প শুনে ছেলেরা হাসতে হাসতে প্রায় গড়াগড়ি খাচ্ছিল।",
     "options": [
-      "Listening to his comedy the boys rolled and laughed. es",
-      "Listening to his funny story, the boys rolling laughed. wet",
+      "Listening to his comedy the boys rolled and laughed.",
+      "Listening to his funny story, the boys rolling laughed.",
       "Listening to his comic story, the boys were almost rolling with laughter",
       "The boys heard the story and rolled and laughed"
     ]
@@ -1436,10 +1436,10 @@
     "topic": "Translation",
     "question": "Translate into English: বাগ্মী হিসেবে বঙ্গবন্ধু ছিলেন অতুলনীয়।",
     "options": [
-      "Asa lecturer Bangbondhu was second to none",
-      "As a speaker Bangbondhu was second to none",
-      "As an orator Bangbondhu was second to none",
-      "As a narrator Bangbondhu was second to none"
+      "As a lecturer Bangabandhu was second to none",
+      "As a speaker Bangabandhu was second to none",
+      "As an orator Bangabandhu was second to none",
+      "As a narrator Bangabandhu was second to none"
     ]
   },
   {
@@ -1491,7 +1491,7 @@
       "I am travelling the way of the world for thousand years",
       "I have been travelling the way of the world for years",
       "I have been travelling the way of the world for thousand years",
-      "I travell the world for thousand years"
+      "I travel the world for thousand years"
     ]
   },
   {
@@ -1541,7 +1541,7 @@
     "question": "Translate into English: তাকে কোনো কারণ ছাড়াই চাকরি থেকে বরখাস্ত করা হয়েছিল।",
     "options": [
       "He was dismissed reasonably",
-      "He was dismissed without any rhyme and reason fi",
+      "He was dismissed without any rhyme and reason",
       "He was dismissed unreasonably",
       "Without reason he sacked"
     ]
@@ -2037,7 +2037,7 @@
       "A tree shed it’s leaves in autumn",
       "A tree sheds its leaves in autumn",
       "A tree shed its leaves in autumn",
-      "A tree shedding its leaves in autumn '"
+      "A tree shedding its leaves in autumn"
     ]
   },
   {
@@ -2086,9 +2086,9 @@
     "topic": "Translation",
     "question": "Translate into English: তার সঙ্গে আমার সুসম্পর্ক নেই।",
     "options": [
-      "Lam not in good terms with him",
+      "I am not in good terms with him",
       "I am not on good terms with him",
-      "Lam not in good relationship with him",
+      "I am not in good relationship with him",
       "There exists no good relationship"
     ]
   },
@@ -2167,7 +2167,7 @@
       "He drank water instead of eating rice",
       "He drank water without rice",
       "He drank water without having rice",
-      "He drank water with rice ae"
+      "He drank water with rice"
     ]
   },
   {
@@ -2243,7 +2243,7 @@
     "question": "Translate into English: তুমি বরং তাকে এখানে পাঠিয়ে দাও।",
     "options": [
       "You send him here",
-      "You had better send him here. ‘",
+      "You had better send him here.",
       "You should send him here",
       "You rather send him here"
     ]
@@ -2283,7 +2283,7 @@
     "options": [
       "When has it been raining?",
       "Since when has it been raining?",
-      "How ong has it been raining?",
+      "How long has it been raining?",
       "From when has it been raining?"
     ]
   },
@@ -2360,7 +2360,7 @@
     "question": "Translate into English: তোমার বাবা কে?",
     "options": [
       "What is your father?",
-      "Who is your father? id",
+      "Who is your father?",
       "Whose son you are?",
       "Who are your father?"
     ]
@@ -2450,7 +2450,7 @@
     "topic": "Translation",
     "question": "Translate into English: আমি ধনসম্পদের লোভ করি না।",
     "options": [
-      "Tam not in need of wealth",
+      "I am not in need of wealth",
       "I do not hanker after wealth",
       "I do not unlimited wealth",
       "I am not interested about wealth"
@@ -2490,7 +2490,7 @@
     "question": "Translate into English: ট্রেনটি ছাড়ার মুখে।",
     "options": [
       "The train is about to start",
-      "The train is almost started (C)",
+      "The train is almost started",
       "The train is nearly to start",
       "The train is at the point of start"
     ]
@@ -2515,8 +2515,8 @@
     "topic": "Translation",
     "question": "Translate into English: আমি তোমাকে খাওয়াব।",
     "options": [
-      "I shall cat you",
-      "I shall feed you feed-aneatett",
+      "I shall eat you",
+      "I shall feed you",
       "I shall be eating you",
       "I shall give you a party"
     ]
@@ -2630,7 +2630,7 @@
     "serial": "TRANS-0239",
     "topicSerial": 239,
     "topic": "Translation",
-    "question": "It is raining cats and dogs. {",
+    "question": "It is raining cats and dogs.",
     "options": [
       "মুষলধারে বৃষ্টি হচ্ছে",
       "বিড়াল ও কুকুর পড়ছে",
@@ -2643,7 +2643,7 @@
     "serial": "TRANS-0240",
     "topicSerial": 240,
     "topic": "Translation",
-    "question": "He killed himself. -",
+    "question": "He killed himself.",
     "options": [
       "সে আত্মহত্যা করল",
       "সে নিজেকে আহত করল",
@@ -2672,7 +2672,7 @@
     "question": "Translate into English: কোনো মানুষ একা বাঁচতে পারে না।",
     "options": [
       "No man can live alone",
-      "None can live alone, _attafirar reatit Pree",
+      "None can live alone",
       "No one can live alone",
       "Nobody can live alone"
     ]
@@ -2752,7 +2752,7 @@
       "People call him fool",
       "People call him foolish",
       "People call him a fool",
-      "People call him for fool. ‘"
+      "People call him for fool."
     ]
   },
   {
@@ -3150,7 +3150,7 @@
     "serial": "TRANS-0285",
     "topicSerial": 285,
     "topic": "Translation",
-    "question": "| Were the birds chirping? |",
+    "question": "Were the birds chirping?",
     "options": [
       "পাখিরা কি উড়ছিল?",
       "পাখিরা কি ঘুমাচ্ছিল?",
@@ -3204,8 +3204,8 @@
     "topic": "Translation",
     "question": "Translate into English: বাংলাদেশ দিন দিন সমৃদ্ধ হোক।",
     "options": [
-      "Bangladesh is prospering day by day. oN",
-      "Bangladesh is developing day by day. ss",
+      "Bangladesh is prospering day by day.",
+      "Bangladesh is developing day by day.",
       "May Bangladesh succeed day by day",
       "May Bangladesh prosper day by day"
     ]
@@ -3374,8 +3374,8 @@
     "question": "Translate into English: তুমি তার মানিব্যাগটি কীভাবে জোগাড় করলে?",
     "options": [
       "How did you come across his purse?",
-      "How did you come to his purse? if",
-      "How did you come round his pursc?",
+      "How did you come to his purse?",
+      "How did you come round his purse?",
       "How did you come by his purse?"
     ]
   },
@@ -3451,9 +3451,9 @@
     "topic": "Translation",
     "question": "Translate into English: ধূমপান একটি বিপজ্জনক অভ্যাস।",
     "options": [
-      "Smoking is an injurious ; P Sprite anslation. of ' a . practice",
-      "Smokers are dangerous habit... ‘",
-      "Smoking is a dangerous habit. ay a",
+      "Smoking is an injurious practice",
+      "Smokers are dangerous habit...",
+      "Smoking is a dangerous habit.",
       "Smoking is a furious habit"
     ]
   },
@@ -3480,7 +3480,7 @@
       "My pen is better than you",
       "My pen is better from yours",
       "My pen is better than yours",
-      "My penis better than your’s"
+      "My pen is better than your’s"
     ]
   },
   {
@@ -3491,7 +3491,7 @@
     "question": "Translate into English: লোকটিকে গতকাল হত্যা করা হয়েছিল।",
     "options": [
       "The man Killed yesterday",
-      "The man was killed yesterday. . {",
+      "The man was killed yesterday.",
       "The man has been killed yesterday",
       "The man had been killed yesterday"
     ]
@@ -3556,7 +3556,7 @@
     "question": "Translate into English: তোমার বরং জায়গাটি ছেড়ে যাওয়া ভালো।",
     "options": [
       "You should leave the place",
-      "You had better leave the place. -»",
+      "You had better leave the place.",
       "You should have left the place",
       "You leave the place"
     ]
@@ -3622,7 +3622,7 @@
     "options": [
       "The train reached Dhaka to time",
       "The train reached at Dhaka at time",
-      "The tain reached at Dhaka to time",
+      "The train reached at Dhaka to time",
       "The train had reached Dhaka in time"
     ]
   },
@@ -3633,9 +3633,9 @@
     "topic": "Translation",
     "question": "Translate into English: সমস্যাটি উপযুক্তভাবে সমাধান করা হয়েছে।",
     "options": [
-      "The problem is solved as per direction. r al",
-      "The problem is finished properly. . i",
-      "The problem has been solved ina befitting manner",
+      "The problem is solved as per direction.",
+      "The problem is finished properly.",
+      "The problem has been solved in a befitting manner",
       "The problem is solved in a proper way"
     ]
   },
@@ -3646,10 +3646,10 @@
     "topic": "Translation",
     "question": "Translate into English: শুমন কথাগুলো শোনার পর অনেকক্ষণ ভাবল।",
     "options": [
-      "Shumon is thinking for a long time after hearing the word. '",
-      "Shumon throught about the words after a while. : iI",
-      "Shumon thought for a long time after the words were spoken. ‘ i",
-      "Shumon thought for a long time after hearing the words.. \\"
+      "Shumon is thinking for a long time after hearing the word.",
+      "Shumon thought about the words after a while.",
+      "Shumon thought for a long time after the words were spoken.",
+      "Shumon thought for a long time after hearing the words."
     ]
   },
   {
@@ -3763,9 +3763,9 @@
     "topic": "Translation",
     "question": "Translate into English: খাদ্য নিরাপত্তার জন্য কৃষি শিক্ষা এড়ানো যায় না।",
     "options": [
-      "The agricultural education is inevitable for food securit",
-      "Agricultural education is essential for food scurity. *",
-      "Education of agriculture is essential for food scurity",
+      "The agricultural education is inevitable for food security",
+      "Agricultural education is essential for food security.",
+      "Education of agriculture is essential for food security",
       "The agriculture education is unavoidable for food security"
     ]
   },
@@ -3844,7 +3844,7 @@
       "He takes medicine on alternate days",
       "He has to take medicine on alternate days",
       "He has to take medicine on week days",
-      "BothA&B"
+      "Both A & B"
     ]
   },
   {
@@ -3855,7 +3855,7 @@
     "question": "Translate into English: বই আমাদের শ্রেষ্ঠ সমাজের সঙ্গে পরিচয় করিয়ে দেয়।",
     "options": [
       "Book introduce to the best society",
-      "Books introduce to the best society. she",
+      "Books introduce to the best society.",
       "The books introduce to the best society",
       "Books introduce us to the best society"
     ]
@@ -3867,7 +3867,7 @@
     "topic": "Translation",
     "question": "Translate into English: সব অশান্তির মূলে তুমিই আছো।",
     "options": [
-      "It is you who are at the root of all mischiefs. is",
+      "It is you who are at the root of all mischiefs.",
       "You are at the root of all mischiefs",
       "It is you who is at the root of all mischiefs",
       "It is you who are at the root of all mischief"
