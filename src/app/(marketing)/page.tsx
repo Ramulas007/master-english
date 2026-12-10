@@ -21,6 +21,7 @@ import {
   AlertTriangle,
 } from 'lucide-react';
 import { EXAM_CATALOG } from '@/lib/exam-catalog';
+import { LEARN_TOPICS, LEARN_SUBJECTS, LEARN_TOTAL_QUESTIONS } from '@/lib/learn-groups';
 
 const EXAM_ICONS = [
   GraduationCap,
@@ -141,26 +142,71 @@ export default function MarketingHomePage() {
             />
 
             <div className="relative rounded-t-[24px] border border-b-0 border-white bg-[#181818]/[0.07] p-3 pb-0 backdrop-blur-[10px]">
-              <div className="relative rounded-t-[16px] overflow-hidden bg-white shadow-sm">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/previews/dashboard.png"
-                  alt="Master English Adaptive Student Dashboard"
-                  className="w-full h-auto block select-none"
-                />
-                {/* Smooth bottom fade into white canvas */}
-                <div
-                  className="pointer-events-none absolute inset-x-0 bottom-0 h-28 sm:h-40 bg-gradient-to-t from-white via-white/80 to-transparent"
-                  aria-hidden="true"
-                />
+              <div className="relative rounded-t-[16px] overflow-hidden bg-white shadow-sm text-left">
+                {/* Live bank-data widget: real counts + one real bank question.
+                    No screenshot exists of a real student's dashboard, so the
+                    hero shows live data from the question bank instead of a
+                    faked dashboard image. */}
+                <div className="p-5 sm:p-7 space-y-5">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="px-2.5 py-1 rounded-full bg-[#BBF451] text-[#181818] text-[11px] font-semibold">
+                      Live bank data
+                    </span>
+                    <span className="font-mono text-[11px] text-[#8E8E8E]">
+                      Real counts — not a student&apos;s dashboard
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-3 gap-2 text-center">
+                    <div className="rounded-[12px] bg-[#F5F5F5] px-2 py-3">
+                      <p className="text-[20px] sm:text-[24px] font-semibold tracking-[-0.02em] text-[#181818]">
+                        {LEARN_TOTAL_QUESTIONS.toLocaleString()}
+                      </p>
+                      <p className="text-[11px] text-[#8E8E8E]">questions</p>
+                    </div>
+                    <div className="rounded-[12px] bg-[#F5F5F5] px-2 py-3">
+                      <p className="text-[20px] sm:text-[24px] font-semibold tracking-[-0.02em] text-[#181818]">
+                        {LEARN_TOPICS.length}
+                      </p>
+                      <p className="text-[11px] text-[#8E8E8E]">topics</p>
+                    </div>
+                    <div className="rounded-[12px] bg-[#F5F5F5] px-2 py-3">
+                      <p className="text-[20px] sm:text-[24px] font-semibold tracking-[-0.02em] text-[#181818]">
+                        {LEARN_SUBJECTS.length}
+                      </p>
+                      <p className="text-[11px] text-[#8E8E8E]">subjects</p>
+                    </div>
+                  </div>
+
+                  <div className="rounded-[16px] border border-[#E0E0E0] p-4 space-y-3">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="font-mono text-[11px] text-[#8E8E8E]">SYN-0218 · Synonym</span>
+                      <span className="px-2 py-0.5 rounded-full bg-[#F5F5F5] text-[11px] font-semibold text-[#181818]">
+                        Real question
+                      </span>
+                    </div>
+                    <p className="text-[15px] sm:text-[16px] font-semibold leading-snug text-[#181818]">
+                      What is the synonym of the word &lsquo;defraud&rsquo;?
+                    </p>
+                    <div className="grid grid-cols-2 gap-2 text-[13px]">
+                      <div className="px-3 py-2 rounded-[10px] bg-[#F5F5F5] text-[#8E8E8E]">A. Defray</div>
+                      <div className="px-3 py-2 rounded-[10px] bg-[#181818] text-white font-semibold flex items-center justify-between">
+                        <span>B. Cheat</span>
+                        <Check className="h-3.5 w-3.5 text-[#BBF451]" />
+                      </div>
+                      <div className="px-3 py-2 rounded-[10px] bg-[#F5F5F5] text-[#8E8E8E]">C. Debunk</div>
+                      <div className="px-3 py-2 rounded-[10px] bg-[#F5F5F5] text-[#8E8E8E]">D. Fraudulently</div>
+                    </div>
+                    <p className="text-[13px] leading-relaxed text-[#181818]/80">
+                      <span className="font-semibold text-[#181818]">Why: </span>
+                      &lsquo;Cheat&rsquo;. To defraud someone is to trick them to get money — to cheat them. &lsquo;Defray&rsquo; means to pay costs, and &lsquo;Debunk&rsquo; means to show something is false.
+                    </p>
+                  </div>
+                </div>
               </div>
-              <div
-                className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-white to-transparent"
-                aria-hidden="true"
-              />
             </div>
             <p className="relative z-10 pt-3 text-center text-[12px] text-[#8E8E8E]">
-              Sample dashboard preview — the numbers shown are an illustration, not a real student&apos;s results.
+              Live data from the question bank — a real question (SYN-0218) with its explanation. Nothing here is a student&apos;s result.
             </p>
           </div>
         </div>
@@ -191,7 +237,7 @@ export default function MarketingHomePage() {
                   id: 'du-kha',
                   logo: '/logos/du.png',
                   badge: 'ADMISSION',
-                  title: 'Dhaka University (KHA Unit)',
+                  title: 'DU KHA Unit',
                   desc: 'Grammar (Subject-Verb, Prepositions, Voice, Narration), Textual Vocabulary, and Reading Comprehension.',
                   meta: '25 mins · 25 Qs · -0.25 penalty',
                   cta: 'Prepare for DU',
@@ -610,72 +656,67 @@ export default function MarketingHomePage() {
               </div>
 
               <div className="rounded-[16px] bg-[#007AFF] p-8 sm:p-12 min-h-[400px] lg:min-h-[520px] flex items-center justify-center overflow-hidden">
-                {/* Graphic 4: Readiness widgets (sample illustration) */}
+                {/* Graphic 4: How readiness is calculated — no invented student stats.
+                    The gauge shows "no score yet" because readiness only appears
+                    after 10 answered questions; the bars are the real 70/30 weights. */}
                 <div className="w-full max-w-[420px] space-y-3">
-                  <span className="inline-block px-2.5 py-1 rounded-full bg-white/15 text-white text-[11px] font-semibold">
-                    Sample illustration
-                  </span>
-                  {/* Top Widget: Radial Readiness Gauge */}
+                  {/* Top Widget: Readiness gauge, empty state */}
                   <div className="rounded-[18px] bg-white p-5 flex items-center justify-between gap-4 shadow-lg">
                     <div className="space-y-1">
                       <span className="inline-block px-2.5 py-0.5 rounded-full bg-[#BBF451] text-[#181818] text-[11px] font-semibold">
                         DU KHA Unit
                       </span>
                       <p className="text-[17px] font-semibold text-[#181818]">Cutoff Readiness</p>
-                      <p className="text-[12px] text-[#8E8E8E]">Accuracy from your submitted attempts</p>
+                      <p className="text-[12px] text-[#8E8E8E]">Appears after 10 answered questions</p>
                     </div>
                     <div className="relative h-16 w-16 shrink-0 flex items-center justify-center">
                       <svg className="h-16 w-16 -rotate-90" viewBox="0 0 64 64" aria-hidden="true">
                         <circle cx="32" cy="32" r="26" fill="none" stroke="#F5F5F5" strokeWidth="6" />
-                        <circle
-                          cx="32"
-                          cy="32"
-                          r="26"
-                          fill="none"
-                          stroke="#181818"
-                          strokeWidth="6"
-                          strokeLinecap="round"
-                          strokeDasharray="163.36"
-                          strokeDashoffset="36"
-                        />
                       </svg>
-                      <span className="absolute text-[15px] font-semibold text-[#181818]">78%</span>
+                      <span className="absolute text-[15px] font-semibold text-[#181818]">—</span>
                     </div>
                   </div>
 
-                  {/* Middle Widget: Topic Mini Bar Chart */}
+                  {/* Middle Widget: The readiness formula */}
                   <div className="rounded-[18px] bg-white p-5 space-y-3 shadow-lg">
                     <div className="flex items-center justify-between text-[12px]">
-                      <span className="font-semibold text-[#181818]">Topics at a glance</span>
-                      <span className="font-mono text-[#8E8E8E]">SAMPLE</span>
+                      <span className="font-semibold text-[#181818]">How it is calculated</span>
+                      <span className="font-mono text-[#8E8E8E]">70 / 30</span>
                     </div>
-                    <div className="grid grid-cols-5 gap-2 items-end h-20 pt-2">
-                      {[
-                        { label: 'Know', h: '74%', color: 'bg-[#181818]' },
-                        { label: 'Mem', h: '68%', color: 'bg-[#181818]' },
-                        { label: 'Pace', h: '86%', color: 'bg-[#BBF451]' },
-                        { label: 'Acc', h: '78%', color: 'bg-[#007AFF]' },
-                        { label: 'Risk', h: '64%', color: 'bg-[#181818]' },
-                      ].map((bar) => (
-                        <div key={bar.label} className="flex flex-col items-center gap-1.5 h-full justify-end">
-                          <div className="w-full h-14 bg-[#F5F5F5] rounded-[8px] flex items-end overflow-hidden">
-                            <div className={`w-full rounded-[8px] ${bar.color}`} style={{ height: bar.h }} />
-                          </div>
-                          <span className="font-mono text-[10px] text-[#8E8E8E]">{bar.label}</span>
+                    <div className="space-y-2.5">
+                      <div>
+                        <div className="flex justify-between text-[12px]">
+                          <span className="font-semibold text-[#181818]">Accuracy</span>
+                          <span className="font-mono text-[#8E8E8E]">70%</span>
                         </div>
-                      ))}
+                        <div className="mt-1 h-2 w-full rounded-full bg-[#F5F5F5] overflow-hidden">
+                          <div className="h-full w-[70%] rounded-full bg-[#007AFF]" />
+                        </div>
+                      </div>
+                      <div>
+                        <div className="flex justify-between text-[12px]">
+                          <span className="font-semibold text-[#181818]">Topic coverage</span>
+                          <span className="font-mono text-[#8E8E8E]">30%</span>
+                        </div>
+                        <div className="mt-1 h-2 w-full rounded-full bg-[#F5F5F5] overflow-hidden">
+                          <div className="h-full w-[30%] rounded-full bg-[#BBF451]" />
+                        </div>
+                      </div>
                     </div>
+                    <p className="text-[12px] text-[#8E8E8E]">
+                      Weights, not a student&apos;s score — your numbers fill in once you start.
+                    </p>
                   </div>
 
                   {/* Bottom Pill Widget */}
                   <div className="grid grid-cols-2 gap-3">
                     <div className="rounded-[14px] bg-[#181818] text-white px-4 py-3 flex items-center justify-between">
-                      <span className="text-[12px] text-[#8E8E8E]">Streak</span>
-                      <span className="text-[14px] font-semibold text-[#BBF451]">7 Days</span>
+                      <span className="text-[12px] text-[#8E8E8E]">First score</span>
+                      <span className="text-[14px] font-semibold text-[#BBF451]">10 questions</span>
                     </div>
                     <div className="rounded-[14px] bg-[#BBF451] text-[#181818] px-4 py-3 flex items-center justify-between">
-                      <span className="text-[12px] text-[#181818]/75">XP</span>
-                      <span className="text-[14px] font-semibold">2,480 XP</span>
+                      <span className="text-[12px] text-[#181818]/75">In the bank</span>
+                      <span className="text-[14px] font-semibold">59 topics</span>
                     </div>
                   </div>
                 </div>

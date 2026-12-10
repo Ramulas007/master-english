@@ -205,18 +205,51 @@ export function getVocabDeck(): VocabCardState[] {
   return readJson<VocabCardState[]>(VOCAB_DECK_KEY, []);
 }
 
-export function saveVocabCard(card: VocabCardState): void {
+export function saveVocabCard(card: VocabCardState): boolean {
   const deck = getVocabDeck();
-  if (deck.some((item) => item.word.toLowerCase() === card.word.toLowerCase())) return;
+  if (deck.some((item) => item.word.toLowerCase() === card.word.toLowerCase())) return false;
   deck.push(card);
   writeJson(VOCAB_DECK_KEY, deck);
+  return true;
 }
 
-/** Auto-save a word missed in a mock into the flashcard deck. */
-export function saveMissedWord(word: string): void {
-  if (!word.trim()) return;
+/**
+ * A deck card must be a real word or short phrase. Missed mock answers are
+ * saved verbatim as cards, and for idiom questions the answer text can be a
+ * garbled OCR fragment ("negligible difference AVA HET") — that is not a
+ * word and must never become a flashcard. Rules: 1–3 words, letters/spaces/
+ * hyphens/apostrophes only, every word at least 2 letters, and no all-caps
+ * fragment (OCR junk such as AVA / HET). Judgement call — see the Phase 5
+ * change log.
+ */
+export function isValidVocabWord(word: string): boolean {
+  const text = word.trim();
+  if (text.length < 2 || text.length > 40) return false;
+  if (!/^[A-Za-z][A-Za-z'’\- ]*$/.test(text)) return false;
+  const words = text.split(/\s+/);
+  if (words.length < 1 || words.length > 3) return false;
+  return words.every((w) => {
+    const letters = w.replace(/['’\-]/g, '');
+    if (letters.length < 2) return false;
+    if (/^[A-Z]{2,}$/.test(letters)) return false;
+    return true;
+  });
+}
+
+/** Auto-save a word missed in a mock into the flashcard deck. Returns false when the text is not a real word and was not saved. */
+export function saveMissedWord(word: string): boolean {
+  if (!isValidVocabWord(word)) return false;
   const today = new Date();
-  saveVocabCard({ word: word.trim(), rung: 0, dueDate: localDateKey(today), source: 'mock-mistake' });
+  return saveVocabCard({ word: word.trim(), rung: 0, dueDate: localDateKey(today), source: 'mock-mistake' });
+}
+
+/** Drop cards that fail the real-word check (legacy garbage saved before the filter existed). Returns how many were removed. */
+export function pruneVocabDeck(): number {
+  const deck = getVocabDeck();
+  const kept = deck.filter((card) => isValidVocabWord(card.word));
+  if (kept.length === deck.length) return 0;
+  writeJson(VOCAB_DECK_KEY, kept);
+  return deck.length - kept.length;
 }
 
 export function getDueVocabCards(): VocabCardState[] {

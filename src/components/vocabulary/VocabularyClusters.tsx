@@ -11,6 +11,8 @@ import {
   getVocabDeck,
   saveVocabCard,
   advanceVocabCard,
+  isValidVocabWord,
+  pruneVocabDeck,
   localDateKey,
   SRS_LADDER_DAYS,
   type VocabCardState,
@@ -72,11 +74,19 @@ export function VocabularyClusters() {
   const [picked, setPicked] = React.useState<string | null>(null);
   const [score, setScore] = React.useState({ correct: 0, total: 0 });
   // Deck state is read lazily at first render; every mutation re-reads it.
-  const [deck, setDeck] = React.useState<VocabCardState[]>(() => getVocabDeck());
+  // The lazy read also prunes once: cards saved before the real-word filter
+  // existed (garbled mock-mistake text such as "negligible difference AVA HET")
+  // are dropped from storage before the deck is shown.
+  const [deck, setDeck] = React.useState<VocabCardState[]>(() => {
+    pruneVocabDeck();
+    return getVocabDeck();
+  });
   const [savedNote, setSavedNote] = React.useState('');
 
   const cluster = VOCABULARY_CLUSTERS.find((c) => c.id === clusterId) ?? VOCABULARY_CLUSTERS[0];
-  const dueCards = deck.filter((card) => card.dueDate <= localDateKey(new Date()));
+  // The deck can only hold real words now, but filter at display too so a
+  // card saved by an older build can never render as a flashcard.
+  const dueCards = deck.filter((card) => isValidVocabWord(card.word) && card.dueDate <= localDateKey(new Date()));
   const newWords = ALL_CLUSTER_WORDS.filter(
     (w) => !deck.some((card) => card.word.toLowerCase() === w.word.toLowerCase()),
   ).slice(0, 5);

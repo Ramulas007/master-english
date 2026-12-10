@@ -92,14 +92,22 @@ function McqExamResults({
   const missedSerials = missed.map((item) => item.serial);
   const vocabTopics = ['Synonym', 'Antonym', 'Substitution/Single Word', 'Vocabulary', 'Idioms & Phrases', 'Group Verbs/Phrasal verbs/Verbal Idioms'];
 
-  // Auto-save words missed in a mock into the vocabulary deck.
+  // Auto-save words missed in a mock into the vocabulary deck. Only words
+  // that pass the real-word check are saved, and the per-question "saved"
+  // note below is shown only for those — garbled answer text is skipped
+  // silently instead of becoming a flashcard.
   const savedForAttempt = React.useRef<string | null>(null);
+  const [savedVocabSerials, setSavedVocabSerials] = React.useState<Set<string>>(new Set());
   React.useEffect(() => {
     if (savedForAttempt.current === result.attemptId) return;
     savedForAttempt.current = result.attemptId;
+    const saved = new Set<string>();
     for (const item of missed) {
-      if (vocabTopics.includes(item.topic)) saveMissedWord(item.answerText);
+      if (vocabTopics.includes(item.topic) && saveMissedWord(item.answerText)) {
+        saved.add(item.serial);
+      }
     }
+    setSavedVocabSerials(saved);
   }, [result.attemptId]); // eslint-disable-line react-hooks/exhaustive-deps
 
   async function retestMistakes() {
@@ -228,7 +236,7 @@ function McqExamResults({
                 >
                   Try a similar question
                 </Link>
-                {vocabTopics.includes(item.topic) && item.selectedIndex !== item.correctIndex && (
+                {vocabTopics.includes(item.topic) && item.selectedIndex !== item.correctIndex && savedVocabSerials.has(item.serial) && (
                   <span className="rounded-lg bg-amber-100 px-3 py-2 text-xs font-semibold text-amber-800">
                     &ldquo;{item.answerText}&rdquo; saved to your vocabulary deck
                   </span>

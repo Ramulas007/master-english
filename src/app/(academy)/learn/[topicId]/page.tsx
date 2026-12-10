@@ -155,7 +155,7 @@ export default function LessonPlayerPage() {
         )}
         {!authoredLesson && template && !template.full && (
           <p role="status" className="rounded-lg border border-amber-500/20 bg-amber-500/10 p-3 text-xs font-medium text-amber-800 dark:text-amber-300">
-            A full lesson for this topic is being prepared. Start with this overview and the 10-question quick check below.
+            A full lesson for this topic is being prepared. Start with this overview and the {Math.min(10, topic.totalQuestions)}-question quick check below.
           </p>
         )}
         {grouped && (

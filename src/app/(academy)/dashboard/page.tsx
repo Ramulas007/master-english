@@ -218,7 +218,7 @@ Demo mode — every number on this page is counted from your real attempts only.
               <p className="text-[14px] text-white/75 flex items-center gap-1.5">
                 <Compass className="h-4 w-4 text-[#BBF451] shrink-0" />
                 <span>
-                  Aiming for <strong className="text-white font-semibold">{primaryExam.name}</strong>
+                  Aiming for <strong className="text-white font-semibold">{primaryExam.shortName}</strong>
                 </span>
               </p>
             ) : (

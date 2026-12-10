@@ -155,7 +155,7 @@ export default function AboutPage() {
                 Built from 11,055 exam questions
               </h2>
               <p className="text-[15px] text-white/75 leading-relaxed">
-                Our bank holds 11,055 exam questions across 59 topics, drawn from the MASTER English book. Answers are checked server-side, and every mistake you make is saved to your notebook.
+                Our bank holds 11,055 exam questions across 59 topics. Most are drawn from the MASTER English book. Where the printed pages were unreadable, items were rebuilt from the surviving text or written new to match the exam pattern — including the Translation section, rebuilt and completed to 500 questions after the book&apos;s pages proved unusable. Answers are checked server-side, and every mistake you make is saved to your notebook.
               </p>
             </div>
 

@@ -68,7 +68,7 @@ export default function ExamsIndexPage() {
               University Admission
             </h2>
             <p className="text-[14px] text-[#8E8E8E] leading-relaxed">
-              Dhaka University (KHA Unit), RU, CU, and GST entrance English syllabus.
+              DU KHA Unit, RU, CU, and GST entrance English syllabus.
             </p>
             <div className="flex gap-3 text-[12px] font-mono text-[#8E8E8E] pt-1">
               <span>{TRACK_STATS.du.topics} Topics</span>
