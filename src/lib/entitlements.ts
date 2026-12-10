@@ -39,10 +39,10 @@ export const HUMAN_PLAN_FEATURES: Record<string, { title: string; features: stri
     features: [
       'Complete Grammar & Textual Syllabus',
       'Unlimited Adaptive Practice Library',
-      '5-State Mistake Recovery Engine',
-      'Ebbinghaus Spaced Vocabulary Flashcards',
-      '5 Full-Length Competitive Mock Tests',
-      '3-Tiered Bengali Pedagogical Explanations',
+      'Mistake Notebook with re-tests',
+      'Spaced Vocabulary Review Deck',
+      'Timed model tests with negative marking',
+      'Bilingual rule explanations',
     ],
   },
   pro: {
@@ -50,10 +50,10 @@ export const HUMAN_PLAN_FEATURES: Record<string, { title: string; features: stri
     features: [
       'Everything in Academy Tier',
       'Unlimited Full-Length Mock Exams with Negative Marking',
-      '5-Pillar Multidimensional Exam Readiness Vector',
-      'Priority Adaptive Study Queue with Explainability',
-      'Negative-Marking Risk & Expected Value Diagnostics',
-      'Cohort Percentile & Response Pace Benchmarks',
+      'Readiness from your real results',
+      'Priority study queue from your real mistakes',
+      'Per-topic accuracy breakdown',
+      'Per-question time tracking',
     ],
   },
 };

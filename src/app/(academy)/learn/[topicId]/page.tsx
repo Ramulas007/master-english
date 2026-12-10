@@ -17,8 +17,21 @@ export default function LessonPlayerPage() {
   const params = useParams();
   const topicId = params.topicId as string;
 
-  const legacyTopic = TOPICS.find((t) => t.slug === topicId || t.id === topicId);
-  const grouped = legacyTopic ? null : getLearnTopic(topicId);
+  // Grouped bank topics (all 59, with full lessons in lessons.ts) win over
+  // the 6 legacy hand-written topics in mock-data. The legacy slugs only
+  // survive as aliases: /learn/prepositions and /learn/sentence-correction
+  // used to show one-line stubs, while the same material has a full lesson
+  // under its grouped slug. Unknown slugs still fall back to the legacy
+  // topic so old links do not 404.
+  const LEGACY_TOPIC_ALIASES: Record<string, string> = {
+    prepositions: 'appropriate-prepositions',
+    'voice-change': 'voice',
+    'synonyms-antonyms': 'synonym',
+    'sentence-correction': 'correction',
+    tense: 'sequence-of-tense',
+  };
+  const grouped = getLearnTopic(topicId) ?? getLearnTopic(LEGACY_TOPIC_ALIASES[topicId] ?? '');
+  const legacyTopic = grouped ? undefined : TOPICS.find((t) => t.slug === topicId || t.id === topicId);
   // A grouped topic (one of the 59 bank topics) behaves like a legacy
   // topic for this page, with its lesson from lessons.ts.
   const topic = legacyTopic ?? (grouped ? {
@@ -121,7 +134,7 @@ export default function LessonPlayerPage() {
         </Button>
 
         <Button size="sm" variant="outline" asChild className="gap-1.5 font-bold">
-          <Link href={`/exams/mcq/create?topic=${encodeURIComponent(topic.title)}&count=10&autostart=1`}>
+          <Link href={`/exams/mcq/create?topic=${encodeURIComponent(topic.title)}&count=${Math.min(10, topic.totalQuestions)}&autostart=1`}>
             <Dumbbell className="h-3.5 w-3.5" />
             <span>Practice Topic</span>
           </Link>
@@ -190,7 +203,7 @@ export default function LessonPlayerPage() {
                     <div className="space-y-2">
                       {section.examples.map((ex, i) => (
                         <div key={i} className="p-3 rounded-xl bg-card border border-border/70 text-xs sm:text-sm">
-                          <p className="font-semibold text-foreground">&ldquo;{ex.sentence}&rdquo;</p>
+                          <p className="font-semibold text-foreground">{ex.sentence}</p>
                           {ex.bengali && (
                             <p className="text-xs text-muted-foreground font-serif mt-1">
                               {ex.bengali}
@@ -226,19 +239,20 @@ export default function LessonPlayerPage() {
         })}
       </div>
 
-      {/* 10-question quick check from the real bank */}
+      {/* Quick check from the real bank — capped at the bank size, so a
+          5-question topic offers 5 questions, not 10. */}
       <Card className="p-5 sm:p-6 border-border space-y-3 bg-card">
         <h3 className="text-sm font-bold uppercase tracking-wider text-foreground">
-          10-question quick check
+          {Math.min(10, topic.totalQuestions)}-question quick check
         </h3>
         <p className="text-sm text-muted-foreground">
-          Ten questions from the {topic.totalQuestions.toLocaleString()}-question {topic.title} bank, in Learn mode with
+          {Math.min(10, topic.totalQuestions)} questions from the {topic.totalQuestions.toLocaleString()}-question {topic.title} bank, in Learn mode with
           instant feedback — or in Exam mode, timed.
         </p>
         <div className="flex flex-wrap gap-2">
           <Button asChild className="gap-2 font-bold">
-            <Link href={`/exams/mcq/create?topic=${encodeURIComponent(topic.title)}&count=10&autostart=1`}>
-              <span>Start 10-question check</span>
+            <Link href={`/exams/mcq/create?topic=${encodeURIComponent(topic.title)}&count=${Math.min(10, topic.totalQuestions)}&autostart=1`}>
+              <span>Start {Math.min(10, topic.totalQuestions)}-question check</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
           </Button>
@@ -252,7 +266,7 @@ export default function LessonPlayerPage() {
         </Button>
 
         <Button asChild className="gap-2 font-bold">
-          <Link href={`/exams/mcq/create?topic=${encodeURIComponent(topic.title)}&count=10&autostart=1`}>
+          <Link href={`/exams/mcq/create?topic=${encodeURIComponent(topic.title)}&count=${Math.min(10, topic.totalQuestions)}&autostart=1`}>
             <span>Start Topic Practice</span>
             <ArrowRight className="h-4 w-4" />
           </Link>

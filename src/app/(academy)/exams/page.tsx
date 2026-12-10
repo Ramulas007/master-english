@@ -59,7 +59,7 @@ export default function ExamsIndexPage() {
               University Admission
             </h2>
             <p className="text-[14px] text-[#8E8E8E] leading-relaxed">
-              Dhaka University (Unit A/B/C), RU, CU, and GST entrance English syllabus.
+              Dhaka University (KHA Unit), RU, CU, and GST entrance English syllabus.
             </p>
             <div className="flex gap-3 text-[12px] font-mono text-[#8E8E8E] pt-1">
               <span>{TRACK_STATS.du.topics} Topics</span>
@@ -136,7 +136,7 @@ export default function ExamsIndexPage() {
             <span className="px-2.5 py-0.5 rounded-full bg-[#BBF451] text-[#181818] text-[11px] font-semibold">
               11,211 Questions
             </span>
-            <span className="text-[12px] text-[#8E8E8E]">No negative marking</span>
+            <span className="text-[12px] text-[#8E8E8E]">Custom exams: no negative marking · One-tap mocks &amp; model tests use the track penalty</span>
           </div>
           <h2 className="text-[20px] font-semibold tracking-[-0.02em]">
             Build a custom topic-based MCQ exam
@@ -156,10 +156,10 @@ export default function ExamsIndexPage() {
       <div className="rounded-[20px] bg-white p-6 space-y-4">
         <div className="space-y-0.5">
           <h2 className="text-[18px] font-semibold text-[#181818]">
-            Full-Length Model Tests
+            Model Tests
           </h2>
           <p className="text-[13px] text-[#8E8E8E]">
-            Timed simulations with automated negative-mark scoring
+            Timed 9-question simulations with automated negative-mark scoring
           </p>
         </div>
 

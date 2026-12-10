@@ -34,7 +34,7 @@ export default function PrivacyPolicyPage() {
         <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm">
           <li>To compute continuous concept mastery, psychometric ability parameters, and personalized spaced-repetition schedules.</li>
           <li>To maintain secure authentication sessions and protect against unauthorized access.</li>
-          <li>To provide cohort benchmarks and diagnostic reports to the student.</li>
+          <li>To show the student their own results, readiness, and mistakes from their submitted attempts.</li>
           <li>We <strong>never</strong> sell, monetize, or lease your personal contact details to third-party marketing entities or coaching vendors.</li>
         </ul>
 

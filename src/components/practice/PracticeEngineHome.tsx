@@ -3,8 +3,9 @@
 import * as React from 'react';
 import Link from 'next/link';
 import { Flame, ArrowRight, Target, RotateCcw, FileText, Zap } from 'lucide-react';
-import { getWeakestTopic, getWeakestScore, getChallengeState, localDateKey, type ChallengeState } from '@/lib/practice-engine';
-import { getExamAttempts } from '@/lib/store';
+import { localDateKey } from '@/lib/practice-engine';
+import { LEARN_TOPICS } from '@/lib/learn-groups';
+import type { StudentStats } from '@/lib/student-stats';
 
 /**
  * Practice Engine home: the daily loop.
@@ -12,21 +13,35 @@ import { getExamAttempts } from '@/lib/store';
  * sharing one per-topic mastery score. Shown on the Academy dashboard.
  */
 export function PracticeEngineHome({
-  mastery,
+  stats,
   mistakesCount,
 }: {
-  mastery: Record<string, number>;
+  stats: StudentStats;
   mistakesCount: number;
 }) {
-  // Client-only state, read lazily at first render like the rest of the
-  // Academy pages (the dashboard only renders this after hydration).
-  const [challenge] = React.useState<ChallengeState>(() => getChallengeState());
+  // Everything here comes from the student's real submitted attempts
+  // (server stats). The daily challenge is only "done" when a challenge
+  // attempt was actually submitted today; the next mock is only "taken"
+  // when a mock was actually submitted. Nothing is seeded.
   const [todayKey] = React.useState(() => localDateKey(new Date()));
-  const [lastMockAt] = React.useState<string | null>(() => getExamAttempts()[0]?.completedAt ?? null);
-  const challengeDone = challenge.lastDoneDate === todayKey;
+  const challenge = stats.challenge;
+  const challengeDone = challenge.doneToday;
+  const lastMockAt = stats.latestMock?.submittedAt ?? null;
 
-  const weakest = getWeakestTopic(mastery);
-  const weakestScore = getWeakestScore(mastery);
+  // Weakest topic: lowest accuracy among topics with at least 3 answers.
+  const weakestEntry = React.useMemo(() => {
+    const entries = Object.entries(stats.perTopic)
+      .filter(([, split]) => split.answered >= 3)
+      .map(([topic, split]) => ({
+        topic: LEARN_TOPICS.find((item) => item.topic === topic),
+        score: Math.round((split.correct / Math.max(1, split.answered)) * 100),
+      }))
+      .filter((item): item is { topic: (typeof LEARN_TOPICS)[number]; score: number } => !!item.topic)
+      .sort((a, b) => a.score - b.score);
+    return entries[0] ?? null;
+  }, [stats.perTopic]);
+  const weakest = weakestEntry?.topic ?? null;
+  const weakestScore = weakestEntry?.score ?? null;
   const nextMockDue = React.useMemo(() => {
     if (!lastMockAt) return 'Due now — no mock taken yet';
     const lastDate = localDateKey(new Date(lastMockAt));
@@ -83,7 +98,9 @@ export function PracticeEngineHome({
           </div>
           <p className="text-[18px] font-semibold leading-snug">{weakest?.topic ?? 'Right Form of Verb'}</p>
           <p className="text-[13px] text-[#8E8E8E]">
-            {weakestScore === null ? 'No mastery recorded yet — start here.' : `${weakestScore}% mastery · ${weakest?.count.toLocaleString() ?? ''} questions in the bank`}
+            {weakestScore === null
+              ? 'No practice recorded yet — start with the largest topic.'
+              : `${weakestScore}% accuracy · ${weakest?.count.toLocaleString() ?? ''} questions in the bank`}
           </p>
           <Link
             href={weakest ? `/exams/mcq/create?topic=${encodeURIComponent(weakest.topic)}` : '/exams/mcq/create'}
@@ -102,7 +119,7 @@ export function PracticeEngineHome({
             {challengeDone ? 'Done for today — well done' : '10 mixed questions · 10 minutes'}
           </p>
           <p className="text-[13px] text-[#8E8E8E]">
-            {challenge.totalDone} challenges completed · streak {challenge.streakDays} day{challenge.streakDays === 1 ? '' : 's'}
+            {challenge.totalDone} {challenge.totalDone === 1 ? 'challenge' : 'challenges'} completed · streak {challenge.streakDays} {challenge.streakDays === 1 ? 'day' : 'days'}
           </p>
           <Link
             href="/exams/mcq/create?preset=challenge"

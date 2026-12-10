@@ -605,13 +605,13 @@ export const MOCK_EXAMS: Exam[] = [
     id: 'exam-admission-01',
     title: 'University Admission English Model Test',
     category: 'admission',
-    subcategory: 'Dhaka University Unit A/B Standard',
+    subcategory: 'Dhaka University KHA Unit Standard',
     durationMinutes: 15,
-    totalMarks: 20,
-    passMarks: 12,
+    totalMarks: 9,
+    passMarks: 6,
     negativeMarkPerWrong: 0.25,
-    description: 'Comprehensive 20-question diagnostic exam calibrated for DU, RU, and GST competitive entrance standards.',
-    questionCount: 8,
+    description: '9-question diagnostic exam calibrated for DU, RU, and GST competitive entrance standards.',
+    questionCount: 9,
     questions: QUESTIONS
   },
   {
@@ -620,11 +620,11 @@ export const MOCK_EXAMS: Exam[] = [
     category: 'job',
     subcategory: '46th & 47th BCS Preliminary',
     durationMinutes: 12,
-    totalMarks: 20,
-    passMarks: 11,
+    totalMarks: 9,
+    passMarks: 5,
     negativeMarkPerWrong: 0.5,
     description: 'Focuses on grammatical precision, identification of errors, appropriate prepositions, and high-frequency idioms.',
-    questionCount: 8,
+    questionCount: 9,
     questions: QUESTIONS
   },
   {
@@ -633,11 +633,11 @@ export const MOCK_EXAMS: Exam[] = [
     category: 'bank',
     subcategory: 'Senior Officer & Assistant Director',
     durationMinutes: 10,
-    totalMarks: 20,
-    passMarks: 13,
+    totalMarks: 9,
+    passMarks: 6,
     negativeMarkPerWrong: 0.25,
     description: 'High difficulty speed test featuring advanced sentence structure, vocabulary nuances, and pinpointing grammatical errors.',
-    questionCount: 8,
+    questionCount: 9,
     questions: QUESTIONS
   }
 ];

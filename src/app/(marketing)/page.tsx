@@ -41,17 +41,17 @@ const COMPARISON_ROWS = [
   {
     capability: 'Mistake Treatment',
     traditional: 'None; student must remember to re-read books',
-    academy: '5-state recovery quarantine with isomorphic re-testing',
+    academy: 'Mistake Notebook: every miss saved and re-tested until correct',
   },
   {
     capability: 'Curriculum Sequence',
     traditional: 'Linear chapter lists without dependency checks',
-    academy: 'Dynamic prerequisite graph preventing unearned gaps',
+    academy: '59 topics organised into 7 subjects, in exam-weight order',
   },
   {
     capability: 'Negative Marking Prep',
     traditional: 'Ignored or manually calculated with a pen',
-    academy: 'Strict automated deduction calibrated to actual exam policy',
+    academy: 'Automated deduction using each track\u2019s penalty (DU \u22120.25, BCS/Bank \u22120.50)',
   },
   {
     capability: 'Vocabulary System',
@@ -74,7 +74,7 @@ export default function MarketingHomePage() {
 
           {/* Subtitle */}
           <p className="mt-6 text-[18px] sm:text-[22px] leading-[1.4] tracking-[-0.01em] text-[#181818]/80 max-w-[660px] mx-auto font-normal">
-            Prerequisite concept graphs, 5-state mistake recovery, and negative-marked mocks for Dhaka University, BCS, and Bank exams.
+            59 topics, a mistake notebook that tracks what you actually got wrong, and negative-marked mocks for Dhaka University, BCS, and Bank exams.
           </p>
 
           {/* 2-Button CTA Row */}
@@ -95,7 +95,7 @@ export default function MarketingHomePage() {
 
           {/* Talkee Social Proof Stars + Overlapping Lime-Ringed Exam Badges */}
           <div className="mt-10 flex flex-col items-center gap-3">
-            <div className="flex items-center gap-1" aria-label="5 out of 5">
+            <div className="flex items-center gap-1" aria-hidden="true">
               {[...Array(5)].map((_, i) => (
                 <Star
                   key={i}
@@ -104,7 +104,7 @@ export default function MarketingHomePage() {
               ))}
             </div>
             <p className="text-[14px] text-[#8E8E8E] leading-[1.4] max-w-[280px]">
-              Calibrated for Bangladesh&apos;s toughest competitive exams — and counting
+              Built for Bangladesh&apos;s toughest competitive exams
             </p>
             <div className="flex items-center justify-center pt-1">
               {[
@@ -159,6 +159,9 @@ export default function MarketingHomePage() {
                 aria-hidden="true"
               />
             </div>
+            <p className="relative z-10 pt-3 text-center text-[12px] text-[#8E8E8E]">
+              Sample dashboard preview — the numbers shown are an illustration, not a real student&apos;s results.
+            </p>
           </div>
         </div>
       </section>
@@ -176,7 +179,7 @@ export default function MarketingHomePage() {
               <span className="block text-[#8E8E8E]">exam track for your goals</span>
             </h2>
             <p className="text-[18px] sm:text-[20px] text-[#8E8E8E] max-w-[600px] mx-auto leading-[1.4] tracking-[-0.01em]">
-              Each exam track features accurate question allocations, time constraints, and negative penalty formulas calibrated to recent actual exam patterns.
+              Each exam track uses that exam&apos;s time limit, question count, and negative-marking rule.
             </p>
           </div>
 
@@ -188,7 +191,7 @@ export default function MarketingHomePage() {
                   id: 'du-kha',
                   logo: '/logos/du.png',
                   badge: 'ADMISSION',
-                  title: 'Dhaka University (KA & KHA)',
+                  title: 'Dhaka University (KHA Unit)',
                   desc: 'Grammar (Subject-Verb, Prepositions, Voice, Narration), Textual Vocabulary, and Reading Comprehension.',
                   meta: '25 mins · 25 Qs · -0.25 penalty',
                   cta: 'Prepare for DU',
@@ -304,11 +307,11 @@ export default function MarketingHomePage() {
                 <div className="flex items-center gap-2.5 text-[#181818]">
                   <Layers className="h-5 w-5" />
                   <h3 className="text-[22px] sm:text-[24px] font-semibold tracking-[-0.02em]">
-                    Map your prerequisite graph
+                    Work through 59 topics in order
                   </h3>
                 </div>
                 <p className="text-[16px] leading-[1.5] text-[#181818]/80">
-                  Start with 59 grammar topics organized into strict dependency paths — zero fragmented, out-of-context rules.
+                  Start with 59 topics organised into 7 subjects — grammar, vocabulary, prepositions, literature and more — in exam-weight order, with nothing fragmented or out of context.
                 </p>
               </div>
 
@@ -321,7 +324,7 @@ export default function MarketingHomePage() {
                   </h3>
                 </div>
                 <p className="text-[16px] leading-[1.5] text-[#181818]/85">
-                  Missed questions enter our 5-state Finite State Machine: Identified → Diagnostic → Isomorphic Re-test → Spaced Gate → Mastered.
+                  Every question you miss in a submitted attempt is saved to your Mistake Notebook — review the rule, answer it correctly, and it leaves your list.
                 </p>
               </div>
 
@@ -347,7 +350,7 @@ export default function MarketingHomePage() {
                   </h3>
                 </div>
                 <p className="text-[16px] leading-[1.5] text-white/80">
-                  Track Concept Mastery Depth, Memory Stability, Exam-Hall Pace, and Negative Marking Risk against real target cutoff percentiles.
+                  Your readiness is your accuracy across the topics you have actually practised, plus your latest mock — shown once you have answered at least 10 questions. Nothing is invented before that.
                 </p>
               </div>
             </div>
@@ -366,7 +369,7 @@ export default function MarketingHomePage() {
               <span className="text-[#181818]">Why Master English</span>{' '}<span className="text-[#8E8E8E]">stands out</span>
             </h2>
             <p className="text-[18px] sm:text-[20px] text-[#8E8E8E] max-w-[620px] mx-auto leading-[1.4] tracking-[-0.01em]">
-              Built on proven cognitive &amp; psychometric principles tailored specifically for Bangladeshi admission and job exams.
+              Built around real exam practice: 59 topics, timed mocks with negative marking, and a mistake notebook that tracks what you actually got wrong.
             </p>
           </div>
 
@@ -382,17 +385,20 @@ export default function MarketingHomePage() {
                 </span>
                 <div className="relative z-10 max-w-[440px] space-y-3">
                   <h3 className="text-[28px] sm:text-[32px] font-semibold tracking-[-0.02em] leading-[1.2] text-[#181818]">
-                    Prerequisite Concept Graph (DAG)
+                    59 topics, organised by subject
                   </h3>
                   <p className="text-[17px] leading-[1.5] text-[#8E8E8E]">
-                    Subject-Verb Agreement cannot be mastered without understanding Prepositional Phrases and Gerund subjects first. Our curriculum organizes 59 topics into strict dependency paths.
+                    Our curriculum organises 59 topics into 7 subjects, so you can work through them in exam-weight order — or jump straight to your weakest topic.
                   </p>
                 </div>
               </div>
 
               <div className="rounded-[16px] bg-[#007AFF] p-8 sm:p-12 min-h-[400px] lg:min-h-[520px] flex items-center justify-center overflow-hidden">
-                {/* Graphic 1: Visual Concept Prerequisite DAG Graph */}
+                {/* Graphic 1: Topic map illustration (sample numbers) */}
                 <div className="w-full max-w-[440px] flex flex-col items-center">
+                  <span className="mb-3 self-start px-2.5 py-1 rounded-full bg-white/15 text-white text-[11px] font-semibold">
+                    Sample illustration
+                  </span>
                   <div className="grid grid-cols-2 gap-3 w-full">
                     <div className="rounded-[16px] bg-white p-4 space-y-2 shadow-lg">
                       <div className="flex items-center justify-between">
@@ -463,10 +469,10 @@ export default function MarketingHomePage() {
                 </span>
                 <div className="relative z-10 max-w-[440px] space-y-3">
                   <h3 className="text-[28px] sm:text-[32px] font-semibold tracking-[-0.02em] leading-[1.2] text-[#181818]">
-                    5-State Mistake Recovery &amp; Mocks
+                    Mistake Recovery &amp; Mocks
                   </h3>
                   <p className="text-[17px] leading-[1.5] text-[#8E8E8E]">
-                    Reading an explanation is never enough. Every missed question in timed negative-marked mocks is quarantined and verified with fresh isomorphic questions.
+                    Reading an explanation is never enough. Every question you miss in a timed mock is saved to your Mistake Notebook — review the rule, answer it correctly, and it leaves your list.
                   </p>
                 </div>
               </div>
@@ -495,19 +501,17 @@ export default function MarketingHomePage() {
                     </div>
                   </div>
 
-                  {/* Bottom Card: 5-State Quarantine Pipeline */}
+                  {/* Bottom Card: 3-Step Mistake Recovery */}
                   <div className="rounded-[18px] bg-[#181818] text-white p-5 space-y-3 shadow-xl ml-4">
                     <div className="flex items-center justify-between">
-                      <span className="text-[13px] font-semibold text-white">5-State Mistake FSM</span>
-                      <span className="font-mono text-[11px] text-[#BBF451]">STAGE 3 / 5</span>
+                      <span className="text-[13px] font-semibold text-white">Mistake Recovery</span>
+                      <span className="font-mono text-[11px] text-[#BBF451]">STEP 2 / 3</span>
                     </div>
-                    <div className="grid grid-cols-5 gap-1.5">
+                    <div className="grid grid-cols-3 gap-1.5">
                       {[
-                        { label: 'Found', state: 'done' },
-                        { label: 'Rule', state: 'done' },
+                        { label: 'Review', state: 'done' },
                         { label: 'Re-test', state: 'active' },
-                        { label: 'Gate', state: 'idle' },
-                        { label: 'Master', state: 'idle' },
+                        { label: 'Clear', state: 'idle' },
                       ].map((s) => (
                         <div
                           key={s.label}
@@ -586,7 +590,7 @@ export default function MarketingHomePage() {
               </div>
             </div>
 
-            {/* Feature Row 4: Watermark 4 + Blue Radial & 5-Pillar Readiness Graphic */}
+            {/* Feature Row 4: Watermark 4 + Blue Radial & Readiness Graphic */}
             <div className="sticky top-[96px] z-40 grid grid-cols-1 lg:grid-cols-2 gap-4">
               <div className="relative overflow-hidden rounded-[16px] bg-white p-10 sm:p-14 min-h-[380px] lg:min-h-[520px] flex flex-col items-center justify-center text-center">
                 <span
@@ -597,17 +601,20 @@ export default function MarketingHomePage() {
                 </span>
                 <div className="relative z-10 max-w-[440px] space-y-3">
                   <h3 className="text-[28px] sm:text-[32px] font-semibold tracking-[-0.02em] leading-[1.2] text-[#181818]">
-                    Multi-dimensional Exam Readiness
+                    Exam readiness from your real results
                   </h3>
                   <p className="text-[17px] leading-[1.5] text-[#8E8E8E]">
-                    Track your readiness across 5 independent factors: Knowledge Depth, Memory Retention, Timed Speed, Accuracy, and Negative Marking Risk Control.
+                    Your readiness is your accuracy across the topics you have actually practised, plus your latest mock result — shown once you have answered at least 10 questions. No score is invented before that.
                   </p>
                 </div>
               </div>
 
               <div className="rounded-[16px] bg-[#007AFF] p-8 sm:p-12 min-h-[400px] lg:min-h-[520px] flex items-center justify-center overflow-hidden">
-                {/* Graphic 4: Talkee-Style Floating Readiness Widgets + SVG Radial Ring + 5-Pillar Bars */}
+                {/* Graphic 4: Readiness widgets (sample illustration) */}
                 <div className="w-full max-w-[420px] space-y-3">
+                  <span className="inline-block px-2.5 py-1 rounded-full bg-white/15 text-white text-[11px] font-semibold">
+                    Sample illustration
+                  </span>
                   {/* Top Widget: Radial Readiness Gauge */}
                   <div className="rounded-[18px] bg-white p-5 flex items-center justify-between gap-4 shadow-lg">
                     <div className="space-y-1">
@@ -615,7 +622,7 @@ export default function MarketingHomePage() {
                         DU KHA Unit
                       </span>
                       <p className="text-[17px] font-semibold text-[#181818]">Cutoff Readiness</p>
-                      <p className="text-[12px] text-[#8E8E8E]">5-factor psychometric index</p>
+                      <p className="text-[12px] text-[#8E8E8E]">Accuracy from your submitted attempts</p>
                     </div>
                     <div className="relative h-16 w-16 shrink-0 flex items-center justify-center">
                       <svg className="h-16 w-16 -rotate-90" viewBox="0 0 64 64" aria-hidden="true">
@@ -636,11 +643,11 @@ export default function MarketingHomePage() {
                     </div>
                   </div>
 
-                  {/* Middle Widget: 5-Pillar Mini Bar Chart */}
+                  {/* Middle Widget: Topic Mini Bar Chart */}
                   <div className="rounded-[18px] bg-white p-5 space-y-3 shadow-lg">
                     <div className="flex items-center justify-between text-[12px]">
-                      <span className="font-semibold text-[#181818]">5-Pillar Vector</span>
-                      <span className="font-mono text-[#8E8E8E]">LIVE</span>
+                      <span className="font-semibold text-[#181818]">Topics at a glance</span>
+                      <span className="font-mono text-[#8E8E8E]">SAMPLE</span>
                     </div>
                     <div className="grid grid-cols-5 gap-2 items-end h-20 pt-2">
                       {[
@@ -819,11 +826,11 @@ export default function MarketingHomePage() {
                     </li>
                     <li className="flex items-center gap-2.5">
                       <Check className="h-4 w-4 text-[#181818] shrink-0" />
-                      <span>Uncapped 5-State Mistake Recovery FSM</span>
+                      <span>Mistake Notebook with re-tests</span>
                     </li>
                     <li className="flex items-center gap-2.5">
                       <Check className="h-4 w-4 text-[#181818] shrink-0" />
-                      <span>Full Psychometric Readiness &amp; Percentile Predictor</span>
+                      <span>Readiness from your real results</span>
                     </li>
                   </ul>
                 </div>

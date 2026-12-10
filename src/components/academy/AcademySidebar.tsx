@@ -25,6 +25,8 @@ import { SearchModal } from './SearchModal';
 import { isLiveExamRoute } from '@/lib/exam-routes';
 import { getStoredProfile } from '@/lib/store';
 import { getAuthenticatedUser, logoutUser } from '@/lib/auth';
+import { getExamConfig } from '@/lib/exam-catalog';
+import { useStudentStats } from '@/lib/student-stats';
 import { useHasHydrated } from '@/lib/use-hydrated';
 
 const NAV_LINKS = [
@@ -46,6 +48,9 @@ export function AcademySidebar() {
   const [loggingOut, setLoggingOut] = React.useState(false);
   const [profile] = React.useState(getStoredProfile);
   const [user] = React.useState(getAuthenticatedUser);
+  // Streak and XP are the server stats — the same numbers as Dashboard
+  // and Progress — not the old seeded profile values.
+  const { stats } = useStudentStats();
   const [avatarUrl, setAvatarUrl] = React.useState<string | null>(null);
 
   React.useEffect(() => {
@@ -77,9 +82,9 @@ export function AcademySidebar() {
   const displayName = isHydrated ? user?.name || profile.name : 'Student';
   const displayInitial = displayName?.[0] || 'S';
   const targetShort = isHydrated
-    ? profile.goal?.targetExam?.split(' ')[0] === 'DU'
-      ? 'DU KHA Unit'
-      : profile.goal?.targetExam || profile.targetExam
+    ? user?.primaryExamGoalId
+      ? getExamConfig(user.primaryExamGoalId).shortName
+      : 'Set exam goal'
     : 'Exam Track';
 
   const handleLogout = async () => {
@@ -111,7 +116,7 @@ export function AcademySidebar() {
           </button>
           <div className="flex items-center gap-1 h-9 px-2.5 rounded-[12px] bg-[#BBF451] text-[#181818] text-xs font-semibold">
             <Flame className="h-3.5 w-3.5" />
-            <span>{isHydrated ? profile.streakDays : 0}d</span>
+            <span>{isHydrated ? stats.streakDays : 0}d</span>
           </div>
           <Link
             href="/profile"
@@ -210,13 +215,13 @@ export function AcademySidebar() {
             <div className="flex items-center gap-1.5 px-2.5 py-2 rounded-[12px] bg-[#F5F5F5]">
               <Flame className="h-3.5 w-3.5 text-[#181818] fill-[#BBF451] shrink-0" />
               <span className="text-[12px] font-semibold text-[#181818]">
-                {isHydrated ? profile.streakDays : 0}d streak
+                {isHydrated ? stats.streakDays : 0}d streak
               </span>
             </div>
             <div className="flex items-center gap-1.5 px-2.5 py-2 rounded-[12px] bg-[#F5F5F5]">
               <Zap className="h-3.5 w-3.5 text-[#007AFF] fill-[#007AFF] shrink-0" />
               <span className="text-[12px] font-semibold text-[#181818] truncate">
-                {isHydrated ? profile.xp.toLocaleString() : '0'} XP
+                {isHydrated ? stats.xp.toLocaleString() : '0'} XP
               </span>
             </div>
           </div>

@@ -51,7 +51,7 @@ export default function AboutPage() {
                 {
                   num: '02',
                   title: 'The Mistake Blindspot',
-                  desc: 'Students check answers at the back of a book and move on. Without scheduled re-testing with isomorphic variations, the same misconception repeats in the exam hall.',
+                  desc: 'Students check answers at the back of a book and move on. Without re-testing the questions they missed, the same misconception repeats in the exam hall.',
                 },
                 {
                   num: '03',
@@ -101,10 +101,10 @@ export default function AboutPage() {
                 <BrainCircuit className="h-5 w-5" />
               </div>
               <h3 className="text-[22px] font-semibold tracking-[-0.02em] text-[#181818]">
-                1. Prerequisite Concept Graph (DAG)
+                1. Topics Organised by Subject
               </h3>
               <p className="text-[15px] text-[#8E8E8E] leading-relaxed">
-                Every grammar rule and vocabulary cluster is mapped within a strict Directed Acyclic Graph. We diagnose foundational weaknesses before exposing students to complex traps.
+                Every grammar rule and vocabulary cluster is organised into 7 subjects across 59 topics, so you can work in exam-weight order or jump straight to your weakest topic.
               </p>
             </div>
 
@@ -113,10 +113,10 @@ export default function AboutPage() {
                 <RotateCcw className="h-5 w-5" />
               </div>
               <h3 className="text-[22px] font-semibold tracking-[-0.02em]">
-                2. 5-State Mistake Recovery FSM
+                2. Mistake Notebook with Re-tests
               </h3>
               <p className="text-[15px] text-[#181818]/80 leading-relaxed">
-                Every error is quarantined into a 5-state lifecycle requiring cause confirmation, an isomorphic re-test, and a 48-hour spaced retrieval gate.
+                Every error you make in a submitted attempt is saved to your Mistake Notebook. Review the rule, answer it correctly, and it leaves your list.
               </p>
             </div>
 
@@ -125,10 +125,10 @@ export default function AboutPage() {
                 <Target className="h-5 w-5" />
               </div>
               <h3 className="text-[22px] font-semibold tracking-[-0.02em]">
-                3. Bilingual Diagnostic Explanations
+                3. Bilingual Rule Explanations
               </h3>
               <p className="text-[15px] text-white/85 leading-relaxed">
-                Explanations break down why each distractor was tempting and provide crisp Bengali syntactic contrasts for subtle structural patterns.
+                Rules are explained in English and Bengali with exam examples, so the reason behind the right answer is clear.
               </p>
             </div>
 
@@ -140,7 +140,7 @@ export default function AboutPage() {
                 4. Exact Negative Penalty Simulation
               </h3>
               <p className="text-[15px] text-white/75 leading-relaxed">
-                Every mock test strictly implements Dhaka University (-0.25), BCS (-0.50), or Bank (-0.50) penalties, training disciplined, risk-aware decision making.
+                One-tap mocks and model tests apply the track&apos;s penalty — DU (-0.25), BCS (-0.50), Bank (-0.50). Custom topic exams carry no negative marking.
               </p>
             </div>
           </div>
@@ -152,10 +152,10 @@ export default function AboutPage() {
                 Academic Integrity
               </span>
               <h2 className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.02em] leading-tight">
-                Reviewed against competitive papers from 2010 to present
+                Built from 11,211 exam questions
               </h2>
               <p className="text-[15px] text-white/75 leading-relaxed">
-                Every question in our item bank is tagged with primary concept IDs, difficulty tiers, and comprehensive bilingual distractor explanations.
+                Our bank holds 11,211 exam questions across 59 topics, drawn from the MASTER English book. Answers are checked server-side, and every mistake you make is saved to your notebook.
               </p>
             </div>
 

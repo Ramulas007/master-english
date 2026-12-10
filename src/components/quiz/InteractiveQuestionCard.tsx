@@ -8,12 +8,11 @@ import {
   Bookmark,
   BookmarkCheck,
   ArrowRight,
-  Gauge,
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { Question, ConfidenceLevel, StudentConfirmedReason } from '@/lib/types';
 import { cn } from '@/lib/utils';
-import { recordCalibratedAnswer, confirmStudentErrorReason } from '@/lib/store';
+
 import { RuleExplanationModal } from './RuleExplanationModal';
 
 interface InteractiveQuestionCardProps {
@@ -38,18 +37,15 @@ export function InteractiveQuestionCard({
   const [selectedOptionId, setSelectedOptionId] = React.useState<string | null>(
     initialAnswer?.selectedOptionId || null
   );
-  const [confidence, setConfidence] = React.useState<ConfidenceLevel>('sure');
+  // Confidence starts unset everywhere — nothing is pre-selected.
+  // The student must pick Sure, 50/50 or Guess before checking.
+  const [confidence, setConfidence] = React.useState<ConfidenceLevel | null>(null);
   const [isAnswerChecked, setIsAnswerChecked] = React.useState(!!initialAnswer);
   const [isSaved, setIsSaved] = React.useState(false);
   const [showBengali, setShowBengali] = React.useState(false);
   const [ruleModalOpen, setRuleModalOpen] = React.useState(false);
   const [activeTierTab, setActiveTierTab] = React.useState<'simple' | 'shortcut' | 'advanced'>('simple');
   const [confirmedReason, setConfirmedReason] = React.useState<StudentConfirmedReason | null>(null);
-  const [calibrationResult, setCalibrationResult] = React.useState<{
-    xpGained: number;
-    stabilityMultiplier: number;
-    recoveryStage: string;
-  } | null>(null);
 
   const [prevQuestionId, setPrevQuestionId] = React.useState(question.id);
   if (prevQuestionId !== question.id) {
@@ -57,14 +53,13 @@ export function InteractiveQuestionCard({
     setSelectedOptionId(initialAnswer?.selectedOptionId || null);
     setIsAnswerChecked(!!initialAnswer);
     setShowBengali(false);
-    setCalibrationResult(null);
+    setConfidence(null);
     setActiveTierTab('simple');
     setConfirmedReason(null);
   }
 
   const handleConfirmReason = (reason: StudentConfirmedReason) => {
     setConfirmedReason(reason);
-    confirmStudentErrorReason(question.id, reason);
   };
 
   const isCorrect = selectedOptionId === question.correctOptionId;
@@ -75,17 +70,13 @@ export function InteractiveQuestionCard({
   };
 
   const handleCheckAnswer = () => {
-    if (!selectedOptionId || isAnswerChecked) return;
+    if (!selectedOptionId || !confidence || isAnswerChecked) return;
 
     setIsAnswerChecked(true);
-
-    const result = recordCalibratedAnswer({
-      questionId: question.id,
-      selectedOptionId,
-      isCorrect,
-      confidence,
-    });
-    setCalibrationResult(result);
+    // No local XP or mastery is recorded here: XP is earned only from
+    // real submitted attempts (server stats), so a single practice
+    // check cannot inflate the dashboard. The parent decides what a
+    // correct answer means (for real mistakes: clear the record).
     onAnswered?.({ questionId: question.id, selectedOptionId, isCorrect });
 
     if (isCorrect) {
@@ -124,12 +115,6 @@ export function InteractiveQuestionCard({
             {question.difficulty}
           </span>
 
-          {question.psychometrics && (
-            <span className="hidden sm:inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#F5F5F5] font-mono text-[11px] text-[#8E8E8E]">
-              <Gauge className="h-3 w-3 text-[#007AFF]" />
-              {question.psychometrics.cohortAccuracy}% Cohort Acc
-            </span>
-          )}
         </div>
 
         <div className="flex items-center gap-2">
@@ -232,7 +217,7 @@ export function InteractiveQuestionCard({
       {!isAnswerChecked && (
         <div className="pt-4 border-t border-[#E0E0E0]/70 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="flex flex-wrap items-center gap-3">
-            <span className="text-[12px] font-semibold text-[#8E8E8E]">Confidence:</span>
+            <span className="text-[12px] font-semibold text-[#8E8E8E]">Confidence:{!confidence ? ' choose how sure you are' : ''}</span>
             <div className="inline-flex items-center gap-1 p-1 rounded-[12px] bg-[#F5F5F5]">
               {[
                 { id: 'sure', label: 'Sure (100%)' },
@@ -259,7 +244,7 @@ export function InteractiveQuestionCard({
           <button
             type="button"
             onClick={handleCheckAnswer}
-            disabled={!selectedOptionId}
+            disabled={!selectedOptionId || !confidence}
             className="h-[46px] px-7 rounded-[14px] bg-[#007AFF] hover:bg-[#0061D6] disabled:opacity-40 text-white text-[14px] font-semibold transition-colors cursor-pointer"
           >
             Check Answer
@@ -274,16 +259,9 @@ export function InteractiveQuestionCard({
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               {isCorrect ? (
-                <>
-                  <span className="px-3 py-1 rounded-full bg-[#BBF451] text-[#181818] text-[12px] font-semibold">
-                    Correct Answer
-                  </span>
-                  {calibrationResult && (
-                    <span className="px-2.5 py-1 rounded-full bg-[#181818] text-[#BBF451] font-mono text-[11px] font-semibold">
-                      +{calibrationResult.xpGained} XP
-                    </span>
-                  )}
-                </>
+                <span className="px-3 py-1 rounded-full bg-[#BBF451] text-[#181818] text-[12px] font-semibold">
+                  Correct Answer
+                </span>
               ) : (
                 <span className="px-3 py-1 rounded-full bg-rose-100 text-rose-700 text-[12px] font-semibold">
                   Not quite right

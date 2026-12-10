@@ -2,49 +2,53 @@
 
 import * as React from 'react';
 import { Trophy, Flame, Target, CheckCircle2, Calendar } from 'lucide-react';
-import { getStoredMastery, getStoredProfile, getStudyActivity, isDemoStudent } from '@/lib/store';
-import { StudentProfile } from '@/lib/types';
-import { TOPICS } from '@/lib/mock-data';
+import { getAuthenticatedUser } from '@/lib/auth';
+import { getExamConfig } from '@/lib/exam-catalog';
+import { LEARN_SUBJECTS } from '@/lib/learn-groups';
+import { useStudentStats } from '@/lib/student-stats';
 import { useHasHydrated } from '@/lib/use-hydrated';
 
 export default function ProgressPage() {
   const isHydrated = useHasHydrated();
-  const [profile] = React.useState<StudentProfile>(getStoredProfile);
-  const [mastery] = React.useState<Record<string, number>>(getStoredMastery);
-  const [weeklyActivity] = React.useState(getStudyActivity);
-  const demoAccount = isDemoStudent();
+  const [user] = React.useState(getAuthenticatedUser);
+  // Every number here is computed from this student's real submitted
+  // attempts. Nothing is seeded: with no attempts, solved is 0, the
+  // activity chart is empty and no achievement shows as earned.
+  const { stats } = useStudentStats();
+  const weeklyActivity = stats.activity;
   const maxDailyQuestions = Math.max(1, ...weeklyActivity.map((item) => item.questions));
+  const goalName = user?.primaryExamGoalId ? getExamConfig(user.primaryExamGoalId).shortName : 'DU KHA Unit';
 
-  const masteryByCategory = ['grammar', 'vocabulary', 'sentence', 'reading']
-    .map((category) => {
-      const topics = TOPICS.filter((topic) => topic.category === category && mastery[topic.id] !== undefined);
-      if (topics.length === 0) return null;
-      const score = Math.round(topics.reduce((sum, topic) => sum + mastery[topic.id], 0) / topics.length);
-      return {
-        category,
-        score,
-        label: category === 'sentence' ? 'Sentence & Usage' : category[0].toUpperCase() + category.slice(1),
-      };
-    })
-    .filter((item): item is NonNullable<typeof item> => item !== null);
+  // Mastery by subject, from real per-topic accuracy in submitted attempts.
+  const masteryByCategory = LEARN_SUBJECTS.map((subject) => {
+    const answered = subject.topics
+      .map((topic) => stats.perTopic[topic.topic])
+      .filter((split): split is NonNullable<typeof split> => !!split && split.answered > 0);
+    if (answered.length === 0) return null;
+    const correct = answered.reduce((sum, split) => sum + split.correct, 0);
+    const total = answered.reduce((sum, split) => sum + split.answered, 0);
+    return { category: subject.id, score: Math.round((correct / Math.max(1, total)) * 100), label: subject.title };
+  }).filter((item): item is NonNullable<typeof item> => item !== null);
 
+  // All achievements are shown, earned or not — an achievement is only
+  // "earned" when the real count behind it has actually been reached.
   const achievements = [
     {
       title: '10 Questions Answered',
       desc: 'Answer ten practice questions.',
-      earned: profile.totalQuestionsPracticed >= 10,
+      earned: stats.answered >= 10,
     },
     {
       title: '7-Day Study Streak',
       desc: 'Practice on seven consecutive days.',
-      earned: profile.streakDays >= 7,
+      earned: stats.streakDays >= 7,
     },
     {
       title: '100 Questions Answered',
       desc: 'Answer one hundred practice questions.',
-      earned: profile.totalQuestionsPracticed >= 100,
+      earned: stats.answered >= 100,
     },
-  ].filter((item) => item.earned);
+  ];
 
   if (!isHydrated) {
     return (
@@ -63,34 +67,25 @@ export default function ProgressPage() {
           <span className="text-[#8E8E8E]">Progress</span>
         </h1>
         <p className="text-[14px] text-[#8E8E8E]">
-          Practice totals and domain mastery for {profile.targetExam}.
+          Practice totals and topic accuracy for {goalName} — counted from your submitted attempts only.
         </p>
       </div>
-
-      {demoAccount && (
-        <div className="rounded-[14px] bg-white px-4 py-3 text-[13px] text-[#8E8E8E] flex items-center gap-2">
-          <span className="px-2 py-0.5 rounded-full bg-[#BBF451] text-[#181818] text-[11px] font-semibold shrink-0">
-            Demo
-          </span>
-          <span>Profile totals and starting mastery include sample values.</span>
-        </div>
-      )}
 
       {/* 4-Card Hero Stats Bento */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
         <div className="rounded-[20px] bg-[#181818] text-white p-6 space-y-1">
           <span className="font-mono text-[11px] uppercase text-[#8E8E8E]">Overall Mastery</span>
           <p className="text-[36px] font-semibold tracking-[-0.03em] text-[#BBF451] leading-tight">
-            {profile.totalQuestionsPracticed > 0 ? `${profile.overallMastery}%` : '—'}
+            {stats.readiness ? `${stats.readiness.overall}%` : '—'}
           </p>
-          <p className="text-[12px] text-white/65">Based on practice sets</p>
+          <p className="text-[12px] text-white/65">{stats.readiness ? 'Accuracy across submitted attempts' : 'Answer 10 questions to measure it'}</p>
         </div>
 
         <div className="rounded-[20px] bg-[#BBF451] text-[#181818] p-6 space-y-1">
           <span className="font-mono text-[11px] uppercase text-[#181818]/70">Study Streak</span>
           <p className="text-[36px] font-semibold tracking-[-0.03em] leading-tight flex items-center gap-1.5">
             <Flame className="h-7 w-7" />
-            <span>{profile.streakDays}d</span>
+            <span>{stats.streakDays}d</span>
           </p>
           <p className="text-[12px] text-[#181818]/75">Consecutive days</p>
         </div>
@@ -98,17 +93,17 @@ export default function ProgressPage() {
         <div className="rounded-[20px] bg-white p-6 space-y-1">
           <span className="font-mono text-[11px] uppercase text-[#8E8E8E]">Questions Solved</span>
           <p className="text-[36px] font-semibold tracking-[-0.03em] text-[#181818] leading-tight">
-            {profile.totalQuestionsPracticed}
+            {stats.answered}
           </p>
-          <p className="text-[12px] text-[#8E8E8E]">Recorded on account</p>
+          <p className="text-[12px] text-[#8E8E8E]">{stats.correct} correct · {stats.wrong} wrong · {stats.mocksTaken} {stats.mocksTaken === 1 ? 'mock' : 'mocks'} taken</p>
         </div>
 
         <div className="rounded-[20px] bg-[#007AFF] text-white p-6 space-y-1">
           <span className="font-mono text-[11px] uppercase text-white/75">Student Level</span>
           <p className="text-[36px] font-semibold tracking-[-0.03em] leading-tight">
-            Lvl {profile.level}
+            Lvl {stats.level}
           </p>
-          <p className="text-[12px] text-white/80">{profile.xp.toLocaleString()} XP earned</p>
+          <p className="text-[12px] text-white/80">{stats.xp.toLocaleString()} XP earned · 10 XP per correct answer</p>
         </div>
       </div>
 
@@ -203,28 +198,29 @@ export default function ProgressPage() {
           <h2 className="text-[17px] font-semibold text-[#181818]">Earned Achievements</h2>
         </div>
 
-        {achievements.length === 0 ? (
-          <p className="text-[14px] text-[#8E8E8E]">
-            No achievements earned yet. Keep practicing to unlock your first milestone.
-          </p>
-        ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            {achievements.map((item) => (
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          {achievements.map((item) => (
+            <div
+              key={item.title}
+              className="rounded-[16px] bg-[#F5F5F5] p-4 flex items-start gap-3"
+            >
               <div
-                key={item.title}
-                className="rounded-[16px] bg-[#F5F5F5] p-4 flex items-start gap-3"
+                className={`h-8 w-8 rounded-full flex items-center justify-center shrink-0 ${
+                  item.earned ? 'bg-[#BBF451] text-[#181818]' : 'bg-white text-[#8E8E8E]'
+                }`}
               >
-                <div className="h-8 w-8 rounded-full bg-[#BBF451] text-[#181818] flex items-center justify-center shrink-0">
-                  <CheckCircle2 className="h-4 w-4" />
-                </div>
-                <div>
-                  <p className="text-[14px] font-semibold text-[#181818]">{item.title}</p>
-                  <p className="text-[12px] text-[#8E8E8E] mt-0.5">{item.desc}</p>
-                </div>
+                <CheckCircle2 className="h-4 w-4" />
               </div>
-            ))}
-          </div>
-        )}
+              <div>
+                <p className="text-[14px] font-semibold text-[#181818]">{item.title}</p>
+                <p className="text-[12px] text-[#8E8E8E] mt-0.5">{item.desc}</p>
+                <p className={item.earned ? 'text-[11px] font-semibold mt-1 text-emerald-600' : 'text-[11px] font-semibold mt-1 text-[#8E8E8E]'}>
+                  {item.earned ? 'Earned' : 'Not yet earned'}
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
     </div>
   );

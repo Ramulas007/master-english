@@ -16,8 +16,9 @@ import { BrandLogo } from '@/components/BrandLogo';
 import { Badge } from '@/components/ui/badge';
 import { GoalIndicator } from './GoalIndicator';
 import { SearchModal } from './SearchModal';
-import { getStoredProfile, isDemoStudent } from '@/lib/store';
+import { getStoredProfile } from '@/lib/store';
 import { getAuthenticatedUser, logoutUser } from '@/lib/auth';
+import { useStudentStats } from '@/lib/student-stats';
 import { isLiveExamRoute } from '@/lib/exam-routes';
 import { useHasHydrated } from '@/lib/use-hydrated';
 
@@ -29,7 +30,7 @@ export function AcademyHeader() {
   const [logoutError, setLogoutError] = React.useState<string | null>(null);
   const [profile] = React.useState(getStoredProfile);
   const [user] = React.useState(getAuthenticatedUser);
-  const demoAccount = isDemoStudent();
+  const { stats } = useStudentStats();
 
   React.useEffect(() => {
     const handleShortcut = (event: KeyboardEvent) => {
@@ -91,21 +92,21 @@ export function AcademyHeader() {
             {/* Daily Streak Flame */}
             <div
               className="flex items-center gap-1.5 h-9 px-2.5 rounded-lg border border-amber-500/20 bg-amber-500/10 text-amber-600 dark:text-amber-400 text-xs font-bold"
-              title={demoAccount ? 'Sample streak value in the demo account' : `${profile.streakDays} day practice streak`}
-              aria-label={demoAccount ? 'Sample practice streak value' : `${profile.streakDays} day practice streak`}
+              title={`${stats.streakDays} day practice streak`}
+              aria-label={`${stats.streakDays} day practice streak`}
             >
               <Flame className="h-4 w-4 fill-amber-500" />
-              <span className="hidden xs:inline">{profile.streakDays}d</span>
+              <span className="hidden xs:inline">{stats.streakDays}d</span>
             </div>
 
             {/* Total XP Points */}
             <div
               className="hidden sm:flex items-center gap-1.5 h-9 px-2.5 rounded-lg border border-blue-500/20 bg-blue-500/10 text-blue-600 dark:text-blue-400 text-xs font-bold"
-              title={demoAccount ? 'Sample XP value in the demo account' : `${profile.xp.toLocaleString()} XP earned`}
-              aria-label={demoAccount ? 'Sample XP value' : `${profile.xp.toLocaleString()} XP earned`}
+              title={`${stats.xp.toLocaleString()} XP earned`}
+              aria-label={`${stats.xp.toLocaleString()} XP earned`}
             >
               <Zap className="h-4 w-4 fill-blue-500" />
-              <span>{profile.xp.toLocaleString()} XP</span>
+              <span>{stats.xp.toLocaleString()} XP</span>
             </div>
 
             {/* User Profile Dropdown Menu */}

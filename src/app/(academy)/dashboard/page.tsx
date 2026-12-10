@@ -17,16 +17,16 @@ import {
   ChevronUp,
 } from 'lucide-react';
 import {
-  getStoredMastery,
   getStoredProfile,
-  getStoredMistakes,
-  getPriorityStudyQueue,
   isDemoStudent,
-  PriorityQueueItem,
+  type PriorityQueueItem,
 } from '@/lib/store';
+import { getExamConfig } from '@/lib/exam-catalog';
+import { LEARN_TOPICS } from '@/lib/learn-groups';
+import { useStudentStats, fetchStudentMistakes, type StudentMistake } from '@/lib/student-stats';
 import { getAuthenticatedUser } from '@/lib/auth';
 import { StudentProfile } from '@/lib/types';
-import { MOCK_EXAMS, TOPICS } from '@/lib/mock-data';
+import { MOCK_EXAMS } from '@/lib/mock-data';
 import { PracticeEngineHome } from '@/components/practice/PracticeEngineHome';
 import { useHasHydrated } from '@/lib/use-hydrated';
 
@@ -34,28 +34,67 @@ export default function DashboardPage() {
   const isHydrated = useHasHydrated();
   const [profile] = React.useState<StudentProfile>(getStoredProfile);
   const [user] = React.useState(getAuthenticatedUser);
-  const [priorityQueue] = React.useState<PriorityQueueItem[]>(getPriorityStudyQueue);
-  const [mastery] = React.useState<Record<string, number>>(getStoredMastery);
   const demoAccount = isDemoStudent();
   const [expandedWhy, setExpandedWhy] = React.useState<Record<string, boolean>>({});
-  const [unresolvedMistakesCount] = React.useState<number>(() => {
-    const mistakes = getStoredMistakes();
-    return Object.values(mistakes).filter((item) => !item.resolved).length;
-  });
+  // Every number on this page comes from the student's real submitted
+  // attempts (server-side stats). Nothing here is seeded sample data.
+  const { stats } = useStudentStats();
+  const [realMistakes, setRealMistakes] = React.useState<StudentMistake[]>([]);
+  React.useEffect(() => {
+    let cancelled = false;
+    fetchStudentMistakes()
+      .then((mistakes) => {
+        if (!cancelled) setRealMistakes(mistakes.filter((m) => !m.resolved));
+      })
+      .catch(() => undefined);
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+  const unresolvedMistakesCount = realMistakes.length;
 
-  const goal = profile.goal;
-  const readiness = goal?.readiness;
-  const examDate = goal?.examDate ? new Date(goal.examDate) : null;
+  // One goal name everywhere: the exam the account actually chose
+  // (DU KHA Unit for the demo student). The exam date is the one the
+  // student set during onboarding — the demo account has none set, so
+  // it shows "Not set" here and on every other page, never an invented
+  // Dec 14, 2026.
+  const primaryExam = user?.primaryExamGoalId ? getExamConfig(user.primaryExamGoalId) : null;
+  const goalFullName = primaryExam?.name ?? 'DU KHA Unit';
+  const examDate = user?.targetExamDate ? new Date(`${user.targetExamDate}T00:00:00`) : null;
+  const readiness = stats.readiness;
   const firstName = (user?.name || profile.name || 'Student').split(' ')[0];
 
-  const weakTopics = Object.entries(mastery)
-    .map(([topicId, score]) => ({
-      topic: TOPICS.find((item) => item.id === topicId),
-      score,
+  // Focus areas = real weakest topics, from submitted attempts only.
+  // A topic needs at least 3 answered questions before it can be called weak.
+  const weakTopics = Object.entries(stats.perTopic)
+    .filter(([, split]) => split.answered >= 3)
+    .map(([topicName, split]) => ({
+      topic: LEARN_TOPICS.find((item) => item.topic === topicName),
+      score: Math.round((split.correct / Math.max(1, split.answered)) * 100),
     }))
-    .filter((item): item is { topic: (typeof TOPICS)[number]; score: number } => !!item.topic)
+    .filter((item): item is { topic: (typeof LEARN_TOPICS)[number]; score: number } => !!item.topic)
     .sort((left, right) => left.score - right.score)
     .slice(0, 3);
+
+  // Priority queue = the student's own unresolved mistakes, newest first.
+  // No invented triggers, no "DU past paper Q14".
+  const priorityQueue: PriorityQueueItem[] = realMistakes.slice(0, 3).map((mistake) => ({
+    id: `queue-mistake-${mistake.serial}`,
+    type: 'misconception',
+    title: `Review ${mistake.topic}`,
+    subtitle: `Missed ${mistake.count} ${mistake.count === 1 ? 'time' : 'times'} — ${mistake.question.slice(0, 80)}${mistake.question.length > 80 ? '…' : ''}`,
+    reason: 'This question is still in your mistake-recovery list.',
+    href: '/practice/mistakes',
+    badge: 'Mistake review',
+    badgeVariant: 'warning',
+    estMinutes: 4,
+    whyAmISeeingThis: {
+      triggerEvent: `You answered "${mistake.question.slice(0, 60)}${mistake.question.length > 60 ? '…' : ''}" incorrectly.`,
+      stabilityMetric: 'No retention score is calculated for this item.',
+      examWeight: `Topic: ${mistake.topic}.`,
+      modelVersion: 'recorded-from-your-submitted-attempts',
+    },
+  }));
 
   if (!isHydrated) {
     return (
@@ -69,32 +108,26 @@ export default function DashboardPage() {
     setExpandedWhy((prev) => ({ ...prev, [itemId]: !prev[itemId] }));
   };
 
+  // Readiness is only measured from real answers: accuracy across
+  // submitted attempts, and how much of the 59-topic bank has been tried.
+  // Speed, retention and risk-control pillars are not measured, so they
+  // are not shown as numbers.
   const pillars = readiness
     ? [
         {
-          label: 'Knowledge',
-          value: readiness.knowledgeDepth || readiness.knowledgeCoverage,
-          sub: `${readiness.syllabusCoverage ?? 0}% Syllabus`,
-        },
-        {
-          label: 'Retention',
-          value: readiness.memoryRetention,
-          sub: 'Memory Stability',
-        },
-        {
-          label: 'Speed',
-          value: readiness.speedPacing,
-          sub: 'Timed Pace',
-        },
-        {
           label: 'Accuracy',
-          value: readiness.accuracyRate,
-          sub: 'Hit Rate',
+          value: readiness.accuracy,
+          sub: `${stats.correct} correct of ${stats.answered} answered`,
         },
         {
-          label: 'Risk Control',
-          value: readiness.riskControl,
-          sub: 'Neg. Filter',
+          label: 'Topics tried',
+          value: Math.round((readiness.topicsAttempted / readiness.topicsTotal) * 100),
+          sub: `${readiness.topicsAttempted} of ${readiness.topicsTotal} topics`,
+        },
+        {
+          label: 'Questions answered',
+          value: stats.answered,
+          sub: `${stats.correct} correct · ${stats.wrong} wrong`,
         },
       ]
     : [];
@@ -110,7 +143,7 @@ export default function DashboardPage() {
           </h1>
           {demoAccount ? (
             <p className="text-[13px] text-[#8E8E8E]">
-              Demo mode active — readiness metrics &amp; suggestions include sample study data.
+Demo mode — every number on this page is counted from your real attempts only.
             </p>
           ) : (
             <p className="text-[14px] text-[#8E8E8E]">
@@ -136,40 +169,38 @@ export default function DashboardPage() {
       </div>
 
       {/* Practice Engine: daily loop — diagnose, drill, mock, fix */}
-      <PracticeEngineHome mastery={mastery} mistakesCount={unresolvedMistakesCount} />
+      <PracticeEngineHome stats={stats} mistakesCount={unresolvedMistakesCount} />
 
       {/* 1. HERO BENTO ROW: Dark Target Goal Card + Lime Readiness Score Card */}
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-4">
-        {/* Left: Dark #181818 Target Goal & 5-Pillar Readiness */}
+        {/* Left: Dark #181818 Target Goal & Readiness Pillars (real attempts only) */}
         <div className="xl:col-span-8 rounded-[20px] bg-[#181818] text-white p-6 sm:p-7 flex flex-col justify-between gap-6">
           <div className="space-y-3">
             <div className="flex items-center justify-between gap-3 flex-wrap">
               <span className="inline-block px-3 py-1 rounded-full bg-[#BBF451] text-[#181818] text-[12px] font-semibold">
                 Target Exam Goal
               </span>
-              {goal && (
-                <span className="inline-flex items-center gap-1.5 text-[13px] text-[#8E8E8E] font-medium">
-                  <Calendar className="h-3.5 w-3.5 text-[#BBF451]" />
-                  {examDate && !Number.isNaN(examDate.getTime())
-                    ? `Target: ${examDate.toLocaleDateString(undefined, {
-                        month: 'short',
-                        day: 'numeric',
-                        year: 'numeric',
-                      })}`
-                    : 'Target date unavailable'}
-                </span>
-              )}
+              <span className="inline-flex items-center gap-1.5 text-[13px] text-[#8E8E8E] font-medium">
+                <Calendar className="h-3.5 w-3.5 text-[#BBF451]" />
+                {examDate && !Number.isNaN(examDate.getTime())
+                  ? `Target: ${examDate.toLocaleDateString(undefined, {
+                      month: 'short',
+                      day: 'numeric',
+                      year: 'numeric',
+                    })}`
+                  : 'Exam date: Not set'}
+              </span>
             </div>
 
             <h2 className="text-[24px] sm:text-[30px] font-semibold tracking-[-0.02em] leading-snug text-white">
-              {goal?.targetExam || profile.targetExam}
+              {goalFullName}
             </h2>
 
-            {goal?.dreamInstitution ? (
+            {profile.goal?.dreamInstitution ? (
               <p className="text-[14px] text-white/75 flex items-center gap-1.5">
                 <Compass className="h-4 w-4 text-[#BBF451] shrink-0" />
                 <span>
-                  Aiming for <strong className="text-white font-semibold">{goal.dreamInstitution}</strong>
+                  Aiming for <strong className="text-white font-semibold">{profile.goal.dreamInstitution}</strong>
                 </span>
               </p>
             ) : (
@@ -179,20 +210,15 @@ export default function DashboardPage() {
             )}
           </div>
 
-          {/* 5-Pillar Readiness Tiles */}
+          {/* Readiness Tiles (accuracy, topics tried, questions answered) */}
           {pillars.length > 0 && (
             <div className="space-y-2.5">
               <span className="text-[11px] font-mono uppercase tracking-wider text-[#8E8E8E] block">
-                5-Pillar Exam Readiness Profile
+                Exam Readiness — from your submitted attempts
               </span>
-              <div className="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
-                {pillars.map((pillar, idx) => (
-                  <div
-                    key={pillar.label}
-                    className={`rounded-[14px] bg-white/[0.07] p-3 ${
-                      idx === pillars.length - 1 ? 'col-span-2 sm:col-span-1' : ''
-                    }`}
-                  >
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+                {pillars.map((pillar) => (
+                  <div key={pillar.label} className="rounded-[14px] bg-white/[0.07] p-3">
                     <span className="text-[11px] font-medium text-[#8E8E8E] block">
                       {pillar.label}
                     </span>
@@ -213,7 +239,7 @@ export default function DashboardPage() {
         <div className="xl:col-span-4 rounded-[20px] bg-[#BBF451] text-[#181818] p-6 sm:p-7 flex flex-col justify-between gap-6">
           <div className="flex items-center justify-between">
             <span className="inline-block px-3 py-1 rounded-full bg-[#181818]/10 text-[#181818] text-[12px] font-semibold">
-              {demoAccount ? 'Sample Readiness' : 'Overall Readiness'}
+              Overall Readiness
             </span>
             <span className="font-mono text-[12px] text-[#181818]/70">INDEX</span>
           </div>
@@ -221,23 +247,23 @@ export default function DashboardPage() {
           {readiness ? (
             <div className="space-y-3">
               <div className="text-[56px] sm:text-[64px] font-semibold tracking-[-0.03em] leading-none text-[#181818]">
-                {readiness.overallReadiness}%
+                {readiness.overall}%
               </div>
               <div className="h-2.5 w-full rounded-full bg-[#181818]/15 overflow-hidden">
                 <div
                   className="h-full rounded-full bg-[#181818] transition-all duration-500"
-                  style={{ width: `${Math.min(100, Math.max(0, readiness.overallReadiness))}%` }}
+                  style={{ width: `${Math.min(100, Math.max(0, readiness.overall))}%` }}
                 />
               </div>
               <p className="text-[13px] text-[#181818]/75 leading-snug">
-                Composite estimate across mastery, memory stability, speed, and negative-mark risk.
+                Your accuracy across {stats.answered} answered questions in submitted attempts.
               </p>
             </div>
           ) : (
             <div className="space-y-2">
-              <div className="text-[28px] font-semibold text-[#181818]">Not measured</div>
+              <div className="text-[28px] font-semibold text-[#181818]">Not measured yet</div>
               <p className="text-[13px] text-[#181818]/75">
-                Complete practice sets to build your readiness history.
+                Answer 10 questions in submitted attempts to measure readiness. Nothing is shown here until then.
               </p>
             </div>
           )}
@@ -260,7 +286,7 @@ export default function DashboardPage() {
           </div>
           <div>
             <p className="text-[22px] font-semibold tracking-[-0.02em] text-[#181818] leading-tight">
-              {profile.streakDays} Days
+              {stats.streakDays} Days
             </p>
             <p className="text-[13px] text-[#8E8E8E]">Daily Study Streak</p>
           </div>
@@ -272,9 +298,9 @@ export default function DashboardPage() {
           </div>
           <div>
             <p className="text-[22px] font-semibold tracking-[-0.02em] text-[#181818] leading-tight">
-              {profile.xp.toLocaleString()} XP
+              {stats.xp.toLocaleString()} XP
             </p>
-            <p className="text-[13px] text-[#8E8E8E]">Total Earned Points</p>
+            <p className="text-[13px] text-[#8E8E8E]">Total Earned Points · 10 XP per correct answer</p>
           </div>
         </div>
 
@@ -313,10 +339,10 @@ export default function DashboardPage() {
               </span>
               <div>
                 <h3 className="text-[17px] font-semibold tracking-[-0.01em] text-[#181818]">
-                  {demoAccount ? 'Sample Priority Suggestions' : 'Recommended Next Steps'}
+Recommended Next Steps
                 </h3>
                 <p className="text-[12px] text-[#8E8E8E]">
-                  {demoAccount ? 'Adaptive engine queue examples' : 'Ordered by mistake urgency & decay'}
+Your unresolved mistakes, newest first
                 </p>
               </div>
             </div>
@@ -467,20 +493,20 @@ export default function DashboardPage() {
             {weakTopics.length > 0 ? (
               weakTopics.map(({ topic, score }) => (
                 <div
-                  key={topic.id}
+                  key={topic.slug}
                   className="rounded-[14px] bg-[#F5F5F5] p-4 space-y-2.5"
                 >
                   <div className="flex items-start justify-between gap-2">
                     <div>
                       <p className="text-[14px] font-semibold text-[#181818] leading-snug">
-                        {topic.title}
+                        {topic.topic}
                       </p>
                       <p className="text-[12px] text-[#8E8E8E] mt-0.5">
                         {score}% practice mastery
                       </p>
                     </div>
                     <Link
-                      href={`/practice?topic=${topic.id}`}
+                      href={`/practice?topic=${encodeURIComponent(topic.topic)}`}
                       className="px-3 py-1.5 rounded-[10px] bg-white hover:bg-[#181818] hover:text-white text-[#181818] text-[12px] font-semibold transition-colors shrink-0"
                     >
                       Practice
@@ -515,7 +541,7 @@ export default function DashboardPage() {
                 Model Tests &amp; Past Year Papers
               </h3>
               <p className="text-[12px] text-[#8E8E8E]">
-                Timed simulations calibrated with real negative marking
+                Timed model tests with negative-mark scoring
               </p>
             </div>
           </div>

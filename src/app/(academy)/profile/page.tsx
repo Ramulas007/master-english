@@ -13,9 +13,10 @@ import {
   Camera,
   Trash2,
 } from 'lucide-react';
-import { getStoredProfile, isDemoStudent } from '@/lib/store';
+import { getStoredProfile } from '@/lib/store';
 import { getAuthenticatedUser, logoutUser } from '@/lib/auth';
 import { getExamConfig } from '@/lib/exam-catalog';
+import { useStudentStats } from '@/lib/student-stats';
 import { getHumanPlanFeatures } from '@/lib/entitlements';
 import { useHasHydrated } from '@/lib/use-hydrated';
 
@@ -34,11 +35,12 @@ export default function ProfilePage() {
   const isHydrated = useHasHydrated();
   const [profile] = React.useState(getStoredProfile);
   const [user] = React.useState(getAuthenticatedUser);
+  // Level and XP are the server stats, not the old seeded profile values.
+  const { stats } = useStudentStats();
   const [avatarUrl, setAvatarUrl] = React.useState<string | null>(readStoredAvatar);
   const [uploadError, setUploadError] = React.useState<string | null>(null);
   const [logoutError, setLogoutError] = React.useState<string | null>(null);
   const fileInputRef = React.useRef<HTMLInputElement | null>(null);
-  const demoAccount = isDemoStudent();
 
   const primaryExam = React.useMemo(() => {
     if (user?.primaryExamGoalId) {
@@ -147,15 +149,6 @@ export default function ProfilePage() {
         </button>
       </div>
 
-      {demoAccount && (
-        <div className="rounded-[14px] bg-white px-4 py-3 text-[13px] text-[#8E8E8E] flex items-center gap-2">
-          <span className="px-2 py-0.5 rounded-full bg-[#BBF451] text-[#181818] text-[11px] font-semibold shrink-0">
-            Demo
-          </span>
-          <span>Profile totals and starting learning records include sample values.</span>
-        </div>
-      )}
-
       {logoutError && (
         <p role="alert" className="rounded-[14px] bg-rose-50 border border-rose-200 p-3.5 text-[13px] text-rose-700 font-medium">
           {logoutError}
@@ -258,7 +251,7 @@ export default function ProfilePage() {
               <div className="flex items-center justify-between">
                 <span className="text-[#8E8E8E]">Level</span>
                 <span className="font-medium text-white">
-                  Level {profile.level} ({profile.xp} XP)
+                  Level {stats.level} ({stats.xp.toLocaleString()} XP)
                 </span>
               </div>
             </div>
@@ -283,9 +276,12 @@ export default function ProfilePage() {
                 <div className="flex items-center gap-2">
                   <Target className="h-4 w-4 text-[#007AFF] shrink-0" />
                   <p className="text-[14px] font-semibold text-[#181818] leading-snug">
-                    {primaryExam?.name || 'No target exam selected'}
+                    {primaryExam?.shortName || 'No target exam selected'}
                   </p>
                 </div>
+                <p className="pl-6 text-[12px] text-[#8E8E8E]">
+                  {primaryExam?.name ?? ''}
+                </p>
                 <p className="pl-6 text-[12px] text-[#8E8E8E]">
                   {user?.targetExamDate ? `Target: ${user.targetExamDate}` : 'No target date set'}
                   {user?.dailyStudyMinutes ? ` · ${user.dailyStudyMinutes}m/day` : ''}

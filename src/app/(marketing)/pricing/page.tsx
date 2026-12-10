@@ -18,10 +18,10 @@ const FEATURE_MATRIX = [
   { name: 'Daily Practice Limit', free: '10 questions/day', monthly: 'Unlimited', season: 'Unlimited' },
   { name: 'Full Mock Exams', free: '1 per track', monthly: 'Unlimited', season: 'Unlimited' },
   { name: 'Negative Marking Simulation', free: 'Standard (-0.25)', monthly: 'Exact by Track', season: 'Exact by Track' },
-  { name: '5-State Mistake Recovery', free: 'Max 15 items', monthly: 'Unlimited Deck', season: 'Unlimited Deck' },
-  { name: 'Isomorphic Re-test Questions', free: 'Limited', monthly: 'Full Access', season: 'Full Access' },
-  { name: 'Bilingual Trap Breakdown', free: 'Basic', monthly: 'Comprehensive', season: 'Comprehensive' },
-  { name: 'Multi-Factor Exam Readiness', free: 'Basic %', monthly: 'Deep Analysis', season: 'Deep Analysis' },
+  { name: 'Mistake Notebook', free: 'Max 15 items', monthly: 'Unlimited Deck', season: 'Unlimited Deck' },
+  { name: 'Mistake Re-tests', free: 'Limited', monthly: 'Full Access', season: 'Full Access' },
+  { name: 'Bilingual Rule Explanations', free: 'Basic', monthly: 'Comprehensive', season: 'Comprehensive' },
+  { name: 'Exam Readiness (from your results)', free: 'Basic %', monthly: 'Deep Analysis', season: 'Deep Analysis' },
   { name: 'High-Yield Vocabulary Sets', free: 'Core 100 Words', monthly: 'All 1,200+ Words', season: 'All 1,200+ Words' },
   { name: 'Priority Doubt Assistance', free: false, monthly: true, season: true },
 ];
@@ -53,6 +53,13 @@ export default function PricingPage() {
   const [successMessage, setSuccessMessage] = React.useState<string | null>(null);
   const [errorMessage, setErrorMessage] = React.useState<string | null>(null);
   const [openFaq, setOpenFaq] = React.useState<number | null>(0);
+
+  // The Season Pass maps to the 'academy' plan and Monthly to 'pro'. When
+  // the signed-in account already holds the selected plan, the button says
+  // so and does nothing — the old code always offered "Activate Demo Pass"
+  // and left "Current Active Tier" on the Free card after activation.
+  const selectedPlanId = billingCycle === 'season' ? 'academy' : 'pro';
+  const isCurrentPlan = user?.subscriptionPlan === selectedPlanId;
 
   const handleSimulateUpgrade = async (plan: 'premium_monthly' | 'premium_season') => {
     if (!user) {
@@ -180,7 +187,7 @@ export default function PricingPage() {
               href={user ? '/dashboard' : '/signup'}
               className="inline-flex items-center justify-center h-[52px] w-full rounded-[16px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-[15px] font-semibold transition-colors"
             >
-              {user ? 'Current Active Tier' : 'Start Free'}
+              {user ? (user.subscriptionPlan === 'free' ? 'Current Active Tier' : 'Included in your pass') : 'Start Free'}
             </Link>
           </div>
 
@@ -212,8 +219,8 @@ export default function PricingPage() {
                   'All 59 topics & 11,211-question MCQ bank',
                   'Unlimited Practice Questions (Zero Daily Limits)',
                   'Unlimited Mock Exams with Negative Marking',
-                  'Uncapped 5-State Mistake Recovery FSM',
-                  'Multi-Factor Exam Readiness & Percentile Predictor',
+                  'Mistake Notebook with re-tests',
+                  'Readiness from your real results',
                 ].map((f) => (
                   <li key={f} className="flex items-center gap-2.5">
                     <Check className="h-4 w-4 text-[#181818] shrink-0" />
@@ -230,10 +237,10 @@ export default function PricingPage() {
                   billingCycle === 'season' ? 'premium_season' : 'premium_monthly'
                 )
               }
-              disabled={isProcessing}
+              disabled={isProcessing || isCurrentPlan}
               className="inline-flex items-center justify-center h-[52px] w-full rounded-[16px] bg-[#181818] hover:bg-[#2A2A2A] disabled:opacity-60 text-white text-[15px] font-semibold transition-colors cursor-pointer"
             >
-              {isProcessing ? 'Activating...' : user ? 'Activate Demo Pass' : 'Get Full Access'}
+              {isProcessing ? 'Activating...' : !user ? 'Get Full Access' : isCurrentPlan ? 'Current Plan' : 'Activate Demo Pass'}
             </button>
           </div>
 

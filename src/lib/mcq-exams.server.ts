@@ -64,6 +64,419 @@ interface AnswerKey {
   answerText: string;
 }
 
+// ---------------------------------------------------------------------------
+// Student stats: computed ONLY from this user's real submitted attempts.
+// ---------------------------------------------------------------------------
+// Every attempt is recorded in a per-user index (one small Blob object per
+// user) when it is created and updated when it is submitted. Dashboard,
+// Progress, Study Plan, sidebar and header all read the same stats, so a
+// student who solves 10 questions sees exactly 10 — never an invented
+// 184 solved / 2,480 XP / 71% readiness. A user with no submitted attempt
+// has zeros and no readiness figure at all. Attempts submitted before this
+// index existed are deliberately NOT backfilled: they were never indexed,
+// so the index is the single source of truth from here on.
+//
+// XP rule (stated in the UI wherever XP appears): 10 XP per correct answer
+// in a submitted attempt, plus 20 XP per mistake resolved. Level is
+// floor(XP / 700) + 1. Streak is consecutive days with at least one
+// submitted attempt, ending today or yesterday.
+export type AttemptLabel = 'diagnostic' | 'challenge' | 'mock' | 'practice' | 'learn' | 'model-test';
+
+export interface StudentAttemptIndexEntry {
+  attemptId: string;
+  startedAt: string;
+  submittedAt: string | null;
+  label: AttemptLabel;
+  mode: 'exam' | 'learn';
+  topics: string[];
+  total: number;
+  correct: number;
+  wrong: number;
+  unanswered: number;
+  percentage: number;
+  negativeScore: number;
+  perTopic: Record<string, { correct: number; total: number }>;
+}
+
+export interface StudentMistake {
+  serial: string;
+  topic: string;
+  question: string;
+  options: string[];
+  correctIndex: number;
+  answerText: string;
+  selectedIndex: number | null;
+  count: number;
+  firstSeen: string;
+  lastSeen: string;
+  resolved: boolean;
+  xpAwarded: boolean;
+  attemptId: string;
+}
+
+export interface StudentStats {
+  answered: number;
+  correct: number;
+  wrong: number;
+  unanswered: number;
+  totalQuestions: number;
+  submittedAttempts: number;
+  mocksTaken: number;
+  xp: number;
+  level: number;
+  streakDays: number;
+  perTopic: Record<string, { correct: number; total: number; answered: number }>;
+  activity: Array<{ date: string; questions: number; correct: number }>;
+  readiness: { overall: number; accuracy: number; topicsAttempted: number; topicsTotal: number } | null;
+  latestMock: {
+    attemptId: string;
+    correct: number;
+    total: number;
+    percentage: number;
+    submittedAt: string;
+    topics: string[];
+  } | null;
+  challenge: { doneToday: boolean; totalDone: number; streakDays: number };
+  mistakesCount: number;
+}
+
+const XP_PER_CORRECT = 10;
+const XP_PER_RESOLVED_MISTAKE = 20;
+
+function studentFileKey(userId: string): string {
+  return userId.replace(/[^A-Za-z0-9_-]/g, '_');
+}
+
+function attemptIndexBlobPath(userId: string): string {
+  return `mcq-attempts/index/${studentFileKey(userId)}.json`;
+}
+
+function mistakesBlobPath(userId: string): string {
+  return `student-mistakes/${studentFileKey(userId)}.json`;
+}
+
+async function readStudentJson<T>(blobPath: string, filePath: string): Promise<T | null> {
+  try {
+    if (usesBlobStore()) return await readBlobJson<T>(blobPath);
+    return JSON.parse(await readFile(filePath, 'utf8')) as T;
+  } catch (error) {
+    if (isNodeError(error, 'ENOENT')) return null;
+    if (error instanceof Error && /not found/i.test(error.message)) return null;
+    throw error;
+  }
+}
+
+async function writeStudentJson(blobPath: string, filePath: string, value: unknown): Promise<void> {
+  const write = attemptsWriteQueue.catch(() => undefined).then(async () => {
+    if (usesBlobStore()) {
+      await writeBlobJson(blobPath, value);
+      return;
+    }
+    await mkdir(path.dirname(filePath), { recursive: true });
+    const temporaryPath = `${filePath}.${randomUUID()}.tmp`;
+    await writeFile(temporaryPath, JSON.stringify(value), { encoding: 'utf8', mode: 0o600 });
+    await rename(temporaryPath, filePath);
+  });
+  attemptsWriteQueue = write;
+  await write;
+}
+
+async function readAttemptIndex(userId: string): Promise<StudentAttemptIndexEntry[]> {
+  const entries = await readStudentJson<StudentAttemptIndexEntry[]>(
+    attemptIndexBlobPath(userId),
+    path.join(attemptsDirectory, 'index', `${studentFileKey(userId)}.json`),
+  );
+  return Array.isArray(entries) ? entries : [];
+}
+
+async function readStudentMistakes(userId: string): Promise<StudentMistake[]> {
+  const mistakes = await readStudentJson<StudentMistake[]>(
+    mistakesBlobPath(userId),
+    path.join(process.cwd(), 'data', 'student-mistakes', `${studentFileKey(userId)}.json`),
+  );
+  return Array.isArray(mistakes) ? mistakes : [];
+}
+
+function dateKey(iso: string): string {
+  return iso.slice(0, 10);
+}
+
+function streakFromDates(dates: Set<string>): number {
+  const today = new Date();
+  const cursor = new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate()));
+  // A streak is live if there was activity today or yesterday.
+  if (!dates.has(cursor.toISOString().slice(0, 10))) cursor.setUTCDate(cursor.getUTCDate() - 1);
+  let streak = 0;
+  while (dates.has(cursor.toISOString().slice(0, 10))) {
+    streak += 1;
+    cursor.setUTCDate(cursor.getUTCDate() - 1);
+  }
+  return streak;
+}
+
+function recordMistakesForResult(
+  mistakes: StudentMistake[],
+  result: McqExamResult,
+): StudentMistake[] {
+  const now = new Date().toISOString();
+  for (const item of result.results) {
+    if (item.selectedIndex === null || item.selectedIndex === item.correctIndex) continue;
+    const existing = mistakes.find((m) => m.serial === item.serial);
+    if (existing) {
+      existing.count += 1;
+      existing.lastSeen = now;
+      existing.selectedIndex = item.selectedIndex;
+      existing.attemptId = result.attemptId;
+      existing.resolved = false;
+      existing.xpAwarded = false;
+    } else {
+      mistakes.push({
+        serial: item.serial,
+        topic: item.topic,
+        question: item.question,
+        options: item.options,
+        correctIndex: item.correctIndex,
+        answerText: item.answerText,
+        selectedIndex: item.selectedIndex,
+        count: 1,
+        firstSeen: now,
+        lastSeen: now,
+        resolved: false,
+        xpAwarded: false,
+        attemptId: result.attemptId,
+      });
+    }
+  }
+  return mistakes;
+}
+
+async function upsertIndexEntry(userId: string, entry: StudentAttemptIndexEntry): Promise<void> {
+  const entries = await readAttemptIndex(userId);
+  const existing = entries.findIndex((item) => item.attemptId === entry.attemptId);
+  if (existing >= 0) entries[existing] = { ...entries[existing], ...entry };
+  else entries.push(entry);
+  await writeStudentJson(
+    attemptIndexBlobPath(userId),
+    path.join(attemptsDirectory, 'index', `${studentFileKey(userId)}.json`),
+    entries,
+  );
+}
+
+export async function getStudentStats(userId: string): Promise<StudentStats> {
+  const entries = await readAttemptIndex(userId);
+  const mistakes = await readStudentMistakes(userId);
+  const submitted = entries.filter((entry) => entry.submittedAt !== null);
+  let answered = 0;
+  let correct = 0;
+  let wrong = 0;
+  let unanswered = 0;
+  let totalQuestions = 0;
+  const perTopic: StudentStats['perTopic'] = {};
+  const activityByDate = new Map<string, { questions: number; correct: number }>();
+  const submittedDates = new Set<string>();
+  const challengeDates = new Set<string>();
+  let challengeTotal = 0;
+  let mocksTaken = 0;
+  let latestMock: StudentStats['latestMock'] = null;
+
+  for (const entry of submitted) {
+    const entryAnswered = entry.correct + entry.wrong;
+    answered += entryAnswered;
+    correct += entry.correct;
+    wrong += entry.wrong;
+    unanswered += entry.unanswered;
+    totalQuestions += entry.total;
+    submittedDates.add(dateKey(entry.submittedAt as string));
+    const day = activityByDate.get(dateKey(entry.submittedAt as string)) ?? { questions: 0, correct: 0 };
+    day.questions += entryAnswered;
+    day.correct += entry.correct;
+    activityByDate.set(dateKey(entry.submittedAt as string), day);
+    if (entry.mode === 'exam') {
+      mocksTaken += 1;
+      if (!latestMock || (entry.submittedAt as string) > latestMock.submittedAt) {
+        latestMock = {
+          attemptId: entry.attemptId,
+          correct: entry.correct,
+          total: entry.total,
+          percentage: entry.percentage,
+          submittedAt: entry.submittedAt as string,
+          topics: entry.topics,
+        };
+      }
+    }
+    if (entry.label === 'challenge') {
+      challengeTotal += 1;
+      challengeDates.add(dateKey(entry.submittedAt as string));
+    }
+  }
+  // Per-topic accuracy is stored on each index entry at submit time,
+  // so the numbers are exact and no attempt blob has to be re-read here.
+  for (const entry of submitted) {
+    for (const [topic, split] of Object.entries(entry.perTopic ?? {})) {
+      const current = perTopic[topic] ?? { correct: 0, total: 0, answered: 0 };
+      current.correct += split.correct;
+      current.total += split.total;
+      current.answered += split.total;
+      perTopic[topic] = current;
+    }
+  }
+
+  const resolvedMistakes = mistakes.filter((m) => m.resolved && m.xpAwarded);
+  const xp = correct * XP_PER_CORRECT + resolvedMistakes.length * XP_PER_RESOLVED_MISTAKE;
+  const today = new Date();
+  const activity: StudentStats['activity'] = [];
+  for (let offset = 6; offset >= 0; offset -= 1) {
+    const day = new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate() - offset));
+    const key = day.toISOString().slice(0, 10);
+    const found = activityByDate.get(key);
+    activity.push({ date: key, questions: found?.questions ?? 0, correct: found?.correct ?? 0 });
+  }
+  const todayKey = new Date().toISOString().slice(0, 10);
+  return {
+    answered,
+    correct,
+    wrong,
+    unanswered,
+    totalQuestions,
+    submittedAttempts: submitted.length,
+    mocksTaken,
+    xp,
+    level: Math.floor(xp / 700) + 1,
+    streakDays: streakFromDates(submittedDates),
+    perTopic,
+    activity,
+    readiness:
+      answered >= 10
+        ? {
+            overall: Math.round((correct / answered) * 100),
+            accuracy: Math.round((correct / answered) * 100),
+            topicsAttempted: Object.keys(perTopic).length,
+            topicsTotal: 59,
+          }
+        : null,
+    latestMock,
+    challenge: {
+      doneToday: challengeDates.has(todayKey),
+      totalDone: challengeTotal,
+      streakDays: streakFromDates(challengeDates),
+    },
+    mistakesCount: mistakes.filter((m) => !m.resolved).length,
+  };
+}
+
+export async function getStudentMistakes(userId: string): Promise<StudentMistake[]> {
+  const mistakes = await readStudentMistakes(userId);
+  return [...mistakes].sort((a, b) => (a.resolved === b.resolved ? b.lastSeen.localeCompare(a.lastSeen) : a.resolved ? 1 : -1));
+}
+
+export async function resolveStudentMistake(userId: string, serial: string): Promise<StudentMistake> {
+  const mistakes = await readStudentMistakes(userId);
+  const mistake = mistakes.find((m) => m.serial === serial);
+  if (!mistake) throw new McqExamError('That mistake is not in your list.', 404);
+  if (!mistake.resolved) {
+    mistake.resolved = true;
+    mistake.xpAwarded = true;
+    await writeStudentJson(
+      mistakesBlobPath(userId),
+      path.join(process.cwd(), 'data', 'student-mistakes', `${studentFileKey(userId)}.json`),
+      mistakes,
+    );
+  }
+  return mistake;
+}
+
+/**
+ * Record a submitted attempt that was NOT created by the MCQ engine
+ * (the old 9-question model tests in ExamEngine). The summary and the
+ * wrong answers go into the same per-user index and mistake store, so
+ * the dashboard counts them exactly once, like any other attempt.
+ */
+export async function recordExternalAttempt(
+  userId: string,
+  input: {
+    attemptId: string;
+    label: AttemptLabel;
+    topics: string[];
+    total: number;
+    /** Negative marking per wrong answer for this attempt (model tests). */
+    negativeMarking?: number;
+    results: Array<{
+      serial: string;
+      topic: string;
+      question: string;
+      options: string[];
+      selectedIndex: number | null;
+      correctIndex: number;
+      answerText: string;
+    }>;
+  },
+): Promise<StudentStats> {
+  if (!input.attemptId || !Array.isArray(input.results) || input.results.length === 0) {
+    throw new McqExamError('A recorded attempt needs at least one question result.', 400);
+  }
+  const correct = input.results.filter((r) => r.selectedIndex !== null && r.selectedIndex === r.correctIndex).length;
+  const wrong = input.results.filter((r) => r.selectedIndex !== null && r.selectedIndex !== r.correctIndex).length;
+  const unanswered = input.results.filter((r) => r.selectedIndex === null).length;
+  const negativeMarking = typeof input.negativeMarking === 'number' && input.negativeMarking > 0 ? input.negativeMarking : 0;
+  const negativeScore = Math.max(0, correct - wrong * negativeMarking);
+  const now = new Date().toISOString();
+  const result: McqExamResult = {
+    attemptId: input.attemptId,
+    score: correct,
+    negativeScore,
+    negativeMarking,
+    mode: 'exam',
+    correct,
+    wrong,
+    unanswered,
+    total: input.results.length,
+    percentage: Math.round((correct / input.results.length) * 100),
+    timeTakenSeconds: 0,
+    settings: {
+      topics: input.topics,
+      count: input.results.length,
+      durationMinutes: null,
+      questionOrder: 'topic',
+      shuffleOptions: false,
+      mode: 'exam',
+      negativeMarking,
+    },
+    perTopic: {},
+    results: input.results.map((r) => ({
+      ...r,
+      correctAnswer: String.fromCharCode(65 + r.correctIndex),
+    })),
+  };
+  for (const r of input.results) {
+    const split = result.perTopic[r.topic] ?? { correct: 0, total: 0 };
+    split.total += 1;
+    if (r.selectedIndex !== null && r.selectedIndex === r.correctIndex) split.correct += 1;
+    result.perTopic[r.topic] = split;
+  }
+  await upsertIndexEntry(userId, {
+    attemptId: input.attemptId,
+    startedAt: now,
+    submittedAt: now,
+    label: input.label,
+    mode: 'exam',
+    topics: input.topics,
+    total: input.results.length,
+    correct,
+    wrong,
+    unanswered,
+    percentage: result.percentage,
+    negativeScore,
+    perTopic: result.perTopic,
+  });
+  const mistakes = recordMistakesForResult(await readStudentMistakes(userId), result);
+  await writeStudentJson(
+    mistakesBlobPath(userId),
+    path.join(process.cwd(), 'data', 'student-mistakes', `${studentFileKey(userId)}.json`),
+    mistakes,
+  );
+  return getStudentStats(userId);
+}
+
 export class McqExamError extends Error {
   constructor(
     message: string,
@@ -232,6 +645,8 @@ export async function startMcqAttempt(input: {
   negativeMarking?: number;
   /** Optional serials for a mistake re-test: only these questions are used. */
   serials?: string[];
+  /** What kind of attempt this is, for the student's own stats (challenge / diagnostic / mock / learn). */
+  label?: AttemptLabel;
 }): Promise<{ attemptId: string; total: number; durationMinutes: number | null; startedAt: string }> {
   if (!Array.isArray(input.topics) || input.topics.length === 0 || input.topics.some((topic) => typeof topic !== 'string')) {
     throw new McqExamError('Select at least one valid topic.', 400);
@@ -335,6 +750,26 @@ export async function startMcqAttempt(input: {
     submitted: null,
   };
   await saveAttempt(attempt);
+  // Record the attempt in the student's own index so Dashboard/Progress
+  // can count it even before it is submitted (submittedAt stays null
+  // until submit fills in the score).
+  const label: AttemptLabel =
+    input.label ?? (mode === 'learn' ? 'learn' : 'mock');
+  await upsertIndexEntry(input.userId, {
+    attemptId: id,
+    startedAt: new Date(startedAt).toISOString(),
+    submittedAt: null,
+    label,
+    mode,
+    topics: [...input.topics],
+    total: selectedQuestions.length,
+    correct: 0,
+    wrong: 0,
+    unanswered: selectedQuestions.length,
+    percentage: 0,
+    negativeScore: 0,
+    perTopic: {},
+  });
 
   return {
     attemptId: id,
@@ -579,6 +1014,33 @@ export async function submitMcqAttempt(attemptId: string, userId: string): Promi
   if (attempt.submitted) throw new McqExamError('This attempt has already been submitted.', 409);
   attempt.submitted = result;
   await saveAttempt(attempt);
+  // Update the student's index with the real score, and record every
+  // wrong answer as a mistake — this is what Dashboard, Progress and
+  // the Mistakes page now read. If the index entry is missing (attempt
+  // started before the index existed), create it from the result.
+  const entries = await readAttemptIndex(userId);
+  const entry = entries.find((item) => item.attemptId === attemptId);
+  await upsertIndexEntry(userId, {
+    attemptId,
+    startedAt: entry?.startedAt ?? new Date(attempt.startedAt).toISOString(),
+    submittedAt: new Date().toISOString(),
+    label: entry?.label ?? (attempt.mode === 'learn' ? 'learn' : 'mock'),
+    mode: attempt.mode ?? 'exam',
+    topics: attempt.settings.topics,
+    total: result.total,
+    correct: result.correct,
+    wrong: result.wrong,
+    unanswered: result.unanswered,
+    percentage: result.percentage,
+    negativeScore: result.negativeScore,
+    perTopic: result.perTopic,
+  });
+  const mistakes = recordMistakesForResult(await readStudentMistakes(userId), result);
+  await writeStudentJson(
+    mistakesBlobPath(userId),
+    path.join(process.cwd(), 'data', 'student-mistakes', `${studentFileKey(userId)}.json`),
+    mistakes,
+  );
   return result;
 }
 

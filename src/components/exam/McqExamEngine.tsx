@@ -4,6 +4,7 @@ import * as React from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { saveMissedWord, recordChallengeDone } from '@/lib/practice-engine';
+import { invalidateStudentStats } from '@/lib/student-stats';
 import { slugifyTopic } from '@/lib/learn-groups';
 
 interface AttemptState {
@@ -399,6 +400,10 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
     try {
       const response = await fetch(`/api/exams/${attemptId}/submit`, { method: 'POST' });
       await getPayload<ExamResult>(response);
+      // The server has recorded this attempt in the per-user index; drop the
+      // cached stats so the dashboard, sidebar, header and Progress show
+      // the new counts on the next render instead of stale numbers.
+      invalidateStudentStats();
       // A completed 10-question set counts as the daily challenge.
       if (attemptState?.total === 10) {
         recordChallengeDone();

@@ -26,32 +26,39 @@ const STORAGE_KEYS = {
   PRACTICE_SESSION: 'english_practice_session',
 };
 
+// The demo account starts with ZERO real activity. There is no invented
+// 184 solved, 2,480 XP, 7-day streak, 71% readiness or Dec 14, 2026 exam
+// date: the server user record has no exam date set, and readiness is
+// only computed from real submitted attempts (see lib/student-stats.ts).
+// Any numbers shown on Dashboard / Progress / sidebar come from there.
 const DEFAULT_PROFILE: StudentProfile = {
   name: 'Rahim Ahmed',
-  targetExam: 'University Admission (DU Unit A/B)',
+  targetExam: 'DU KHA Unit',
   dreamInstitution: 'Dhaka University',
-  streakDays: 7,
-  xp: 2480,
-  level: 4,
-  overallMastery: 68,
-  totalQuestionsPracticed: 184,
-  totalExamsTaken: 6,
+  streakDays: 0,
+  xp: 0,
+  level: 1,
+  overallMastery: 0,
+  totalQuestionsPracticed: 0,
+  totalExamsTaken: 0,
   goal: {
-    targetExam: 'DU "KA" & "KHA" Unit Admission 2026',
-    examDate: '2026-12-14T09:00:00.000Z',
-    daysRemaining: 74,
+    targetExam: 'DU KHA Unit',
+    // No exam date set and no readiness measured yet: honest zeroes, not
+    // an invented Dec 14, 2026 date or 71% readiness.
+    examDate: '',
+    daysRemaining: 0,
     targetScore: 24,
-    readinessPercentage: 71,
     dreamInstitution: 'Dhaka University (Arts & Social Science)',
+    readinessPercentage: 0,
     readiness: {
-      syllabusCoverage: 82,
-      knowledgeDepth: 74,
-      knowledgeCoverage: 74,
-      memoryRetention: 68,
-      speedPacing: 81,
-      accuracyRate: 76,
-      riskControl: 61,
-      overallReadiness: 71,
+      syllabusCoverage: 0,
+      knowledgeDepth: 0,
+      knowledgeCoverage: 0,
+      memoryRetention: 0,
+      speedPacing: 0,
+      accuracyRate: 0,
+      riskControl: 0,
+      overallReadiness: 0,
     },
   },
 };
@@ -116,59 +123,15 @@ function writeState<T>(key: string, value: T): void {
   }
 }
 
-const DEFAULT_MASTERY: Record<string, number> = {
-  'subject-verb-agreement': 78,
-  'prepositions': 42,
-  'tense': 85,
-  'voice-change': 71,
-  'synonyms-antonyms': 52,
-  'sentence-correction': 64,
-};
+// No sample mastery: a topic only has a mastery score after the
+// student has actually answered questions in it.
+const DEFAULT_MASTERY: Record<string, number> = {};
 
-const DEFAULT_MISTAKES: Record<string, { count: number; lastFailedAt: string; resolved: boolean }> = {
-  'q-101': { count: 2, lastFailedAt: new Date(Date.now() - 3600000 * 24).toISOString(), resolved: false },
-  'q-103': { count: 1, lastFailedAt: new Date(Date.now() - 3600000 * 48).toISOString(), resolved: false },
-  'q-105': { count: 3, lastFailedAt: new Date().toISOString(), resolved: false },
-};
+// No sample mistakes: the recovery list starts empty and only fills
+// with questions this student really missed (server-side, on submit).
+const DEFAULT_MISTAKES: Record<string, { count: number; lastFailedAt: string; resolved: boolean }> = {};
 
-const DEFAULT_CALIBRATED_MISTAKES: Record<string, MistakeRecord> = {
-  'q-101': {
-    questionId: 'q-101',
-    conceptId: 'concept-sva-distributive',
-    topicId: 'subject-verb-agreement',
-    count: 2,
-    lastFailedAt: new Date(Date.now() - 3600000 * 24).toISOString(),
-    resolved: false,
-    confidence: 'sure',
-    errorType: 'conceptual',
-    stage: 'stage1_triggered',
-    nextReviewDate: new Date(Date.now() + 3600000 * 12).toISOString(),
-  },
-  'q-103': {
-    questionId: 'q-103',
-    conceptId: 'concept-prep-competence',
-    topicId: 'prepositions',
-    count: 1,
-    lastFailedAt: new Date(Date.now() - 3600000 * 48).toISOString(),
-    resolved: false,
-    confidence: 'fifty_fifty',
-    errorType: 'vocabulary',
-    stage: 'stage2_reviewed',
-    nextReviewDate: new Date(Date.now() + 3600000 * 24).toISOString(),
-  },
-  'q-105': {
-    questionId: 'q-105',
-    conceptId: 'concept-sentence-correlative',
-    topicId: 'sentence-correction',
-    count: 3,
-    lastFailedAt: new Date().toISOString(),
-    resolved: false,
-    confidence: 'guess',
-    errorType: 'careless',
-    stage: 'stage1_triggered',
-    nextReviewDate: new Date(Date.now() + 3600000 * 6).toISOString(),
-  },
-};
+const DEFAULT_CALIBRATED_MISTAKES: Record<string, MistakeRecord> = {};
 
 export function getStoredProfile(): StudentProfile {
   const user = typeof window === 'undefined' ? null : getAuthenticatedUser();
@@ -465,101 +428,40 @@ export interface PriorityQueueItem {
 }
 
 export function getPriorityStudyQueue(): PriorityQueueItem[] {
+  // Only real, unresolved mistakes this student actually made — recorded
+  // on submit. No invented triggers, no "DU past paper Q14", no
+  // Ebbinghaus decay percentages, no discrimination scores. With no
+  // mistakes there is no queue at all (the dashboard shows its empty
+  // state instead).
   const calibrated = getCalibratedMistakes();
   const unresolved = Object.values(calibrated).filter((m) => !m.resolved);
-
   const items: PriorityQueueItem[] = [];
-
-  if (getCurrentUserId() !== DEMO_STUDENT_ID) {
-    unresolved.slice(0, 3).forEach((mistake) => {
-      const topic = TOPICS.find((item) => item.id === mistake.topicId);
-      items.push({
-        id: `queue-mistake-${mistake.questionId}`,
-        type: 'misconception',
-        title: `Review ${topic?.title || 'a missed question'}`,
-        subtitle: `${mistake.count} previous ${mistake.count === 1 ? 'mistake' : 'mistakes'} recorded`,
-        reason: 'This question is still in your mistake-recovery list.',
-        href: '/practice/mistakes',
-        badge: 'Mistake review',
-        badgeVariant: 'warning',
-        estMinutes: 4,
-        whyAmISeeingThis: {
-          triggerEvent: `Question ${mistake.questionId} was answered incorrectly.`,
-          stabilityMetric: 'No retention score is calculated for this item.',
-          examWeight: topic ? `Topic: ${topic.title}.` : 'Topic weight is not available.',
-          modelVersion: 'local-study-records',
-        },
-      });
-    });
-    return items;
-  }
-
-  // 1. Misconception recovery (highest priority)
-  const urgentMisconception = unresolved.find((m) => m.confidence === 'sure');
-  if (urgentMisconception) {
+  unresolved.slice(0, 3).forEach((mistake) => {
+    const topic = TOPICS.find((item) => item.id === mistake.topicId);
     items.push({
-      id: 'queue-misconception',
+      id: `queue-mistake-${mistake.questionId}`,
       type: 'misconception',
-      title: 'Misconception Recovery: Subject-Verb Agreement',
-      subtitle: 'Neither of + Plural Noun (Failed yesterday with high confidence)',
-      reason: 'Calibration Alert: High confidence on incorrect answer signals a deep cognitive trap.',
+      title: `Review ${topic?.title || 'a missed question'}`,
+      subtitle: `${mistake.count} previous ${mistake.count === 1 ? 'mistake' : 'mistakes'} recorded`,
+      reason: 'This question is still in your mistake-recovery list.',
       href: '/practice/mistakes',
-      badge: 'Urgent Recovery',
-      badgeVariant: 'destructive',
+      badge: 'Mistake review',
+      badgeVariant: 'warning',
       estMinutes: 4,
       whyAmISeeingThis: {
-        triggerEvent: 'Answered "Neither of the boys were" with 100% confidence on DU past paper Q14.',
-        stabilityMetric: 'Cognitive stability collapsed to 0.25 (misconception penalty).',
-        examWeight: 'Subject-Verb Agreement accounts for 12–15% of DU Unit A/B English marks.',
-        modelVersion: 'adaptive-engine-v2.1',
+        triggerEvent: `Question ${mistake.questionId} was answered incorrectly.`,
+        stabilityMetric: 'No retention score is calculated for this item.',
+        examWeight: topic ? `Topic: ${topic.title}.` : 'Topic weight is not available.',
+        modelVersion: 'recorded-from-your-submitted-attempts',
       },
     });
-  }
-
-  // 2. Spaced memory retention decay (Ebbinghaus < 70%)
-  items.push({
-    id: 'queue-spaced',
-    type: 'spaced_decay',
-    title: 'Spaced Memory Retrieval: Appropriate Prepositions',
-    subtitle: 'Proficient in, Weak in, & Adjective Collocations',
-    reason: 'Retention threshold reached (61% estimated retrievability). Re-test now prevents forgetting.',
-    href: '/practice?topic=prepositions',
-    badge: 'Spaced Retrieval',
-    badgeVariant: 'warning',
-    estMinutes: 6,
-    whyAmISeeingThis: {
-      triggerEvent: 'Last reviewed 4 days ago. Ebbinghaus exponential decay threshold dropped to 61%.',
-      stabilityMetric: 'Target retrievability for exam week is > 85%. Reviewing today resets stability to 9 days.',
-      examWeight: 'Fixed Prepositions account for 4–6 questions in DU & BCS Preliminary.',
-      modelVersion: 'adaptive-engine-v2.1',
-    },
   });
-
-  // 3. Exam Milestone Challenge
-  items.push({
-    id: 'queue-milestone',
-    type: 'milestone',
-    title: 'Target Exam Simulation: DU Quick-Fire Drill',
-    subtitle: '10 High-Discrimination Questions (a > 1.5)',
-    reason: 'Strengthens test pacing and negative marking discipline.',
-    href: '/practice?mode=speed',
-    badge: 'Exam Drill',
-    badgeVariant: 'default',
-    estMinutes: 8,
-    whyAmISeeingThis: {
-      triggerEvent: 'Speed index at 62/100; pace benchmark is 34s/question vs 45s target.',
-      stabilityMetric: 'Timed conditions train risk-control and negative marking discipline.',
-      examWeight: 'Direct simulation for 2026 DU Admission Exam.',
-      modelVersion: 'adaptive-engine-v2.1',
-    },
-  });
-
   return items;
 }
 
 
 export function getSavedWordIds(): string[] {
-  const fallback = getCurrentUserId() === DEMO_STUDENT_ID ? ['vocab-1', 'vocab-4'] : [];
+  const fallback: string[] = []; // No sample saved words.
   return readState(STORAGE_KEYS.SAVED_WORDS, fallback);
 }
 

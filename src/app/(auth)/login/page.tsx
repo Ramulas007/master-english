@@ -115,7 +115,7 @@ function LoginFormContent() {
                 <span className="mt-0.5 h-5 w-5 rounded-full bg-[#BBF451] text-[#181818] flex items-center justify-center shrink-0">
                   <Check className="h-3.5 w-3.5 stroke-[2.5]" />
                 </span>
-                <span>Instant access to your 5-State Mistake Notebook</span>
+                <span>Instant access to your Mistake Notebook</span>
               </li>
             </ul>
           </div>

@@ -3,30 +3,91 @@
 import * as React from 'react';
 import Link from 'next/link';
 import { RotateCcw, CheckCircle, ArrowRight } from 'lucide-react';
-import { getMistakeQuestions, getCalibratedMistakes, isDemoStudent } from '@/lib/store';
-import { Question, MistakeRecord } from '@/lib/types';
+import { fetchStudentMistakes, resolveStudentMistake, type StudentMistake } from '@/lib/student-stats';
+import { Question } from '@/lib/types';
 import { InteractiveQuestionCard } from '@/components/quiz/InteractiveQuestionCard';
 import { useHasHydrated } from '@/lib/use-hydrated';
 
+// Mistakes are recorded server-side when an attempt is submitted —
+// every wrong answer in a submitted attempt lands here, and only those.
+// There are no sample mistakes: with no real mistakes, this page is empty.
+function mistakeToQuestion(mistake: StudentMistake): Question {
+  return {
+    id: mistake.serial,
+    stem: mistake.question,
+    options: mistake.options.map((text, index) => ({
+      id: `opt-${index}`,
+      label: String.fromCharCode(65 + index) as 'A' | 'B' | 'C' | 'D',
+      text,
+      isCorrect: index === mistake.correctIndex,
+    })),
+    correctOptionId: `opt-${mistake.correctIndex}`,
+    explanation: `Correct answer: ${mistake.answerText}.`,
+    topicId: mistake.topic.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+    difficulty: 'medium',
+    examTypes: [],
+    tags: [],
+  };
+}
+
 export default function MistakesPracticePage() {
   const isHydrated = useHasHydrated();
-  const [mistakesData, setMistakesData] = React.useState<Question[]>(getMistakeQuestions);
-  const [calibratedMistakes, setCalibratedMistakes] = React.useState<Record<string, MistakeRecord>>(
-    getCalibratedMistakes
-  );
+  const [mistakes, setMistakes] = React.useState<StudentMistake[]>([]);
+  const [loading, setLoading] = React.useState(true);
+  const [loadError, setLoadError] = React.useState<string | null>(null);
   const [isPracticing, setIsPracticing] = React.useState(false);
   const [currentIndex, setCurrentIndex] = React.useState(0);
-  const demoAccount = isDemoStudent();
+  const [practiceList, setPracticeList] = React.useState<StudentMistake[]>([]);
+
+  const refresh = React.useCallback(async () => {
+    try {
+      // Fetch first, then set state — no synchronous setState on invocation,
+      // so calling refresh() from an effect does not set state in the effect.
+      const data = await fetchStudentMistakes();
+      setMistakes(data);
+      setLoadError(null);
+    } catch (error) {
+      setLoadError(error instanceof Error ? error.message : 'Could not load your mistakes.');
+    } finally {
+      setLoading(false);
+    }
+  }, []);
+
+  React.useEffect(() => {
+    // Fetch in a promise callback so state is only set after the fetch
+    // resolves, not in the effect body.
+    let cancelled = false;
+    fetchStudentMistakes()
+      .then((data) => {
+        if (!cancelled) {
+          setMistakes(data);
+          setLoadError(null);
+        }
+      })
+      .catch((error: unknown) => {
+        if (!cancelled) {
+          setLoadError(error instanceof Error ? error.message : 'Could not load your mistakes.');
+        }
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const unresolved = mistakes.filter((m) => !m.resolved);
+  const resolvedCount = mistakes.length - unresolved.length;
 
   const groupedMistakes = React.useMemo(() => {
-    const groups: Record<string, Question[]> = {};
-    mistakesData.forEach((q) => {
-      const t = q.topicId;
-      if (!groups[t]) groups[t] = [];
-      groups[t].push(q);
+    const groups: Record<string, StudentMistake[]> = {};
+    unresolved.forEach((m) => {
+      if (!groups[m.topic]) groups[m.topic] = [];
+      groups[m.topic].push(m);
     });
     return groups;
-  }, [mistakesData]);
+  }, [unresolved]);
 
   if (!isHydrated) {
     return (
@@ -37,24 +98,36 @@ export default function MistakesPracticePage() {
   }
 
   const handleStartAll = () => {
-    if (mistakesData.length === 0) return;
+    if (unresolved.length === 0) return;
+    setPracticeList(unresolved);
     setCurrentIndex(0);
     setIsPracticing(true);
   };
 
   const handleNext = () => {
-    if (currentIndex < mistakesData.length - 1) {
+    if (currentIndex < practiceList.length - 1) {
       setCurrentIndex((prev) => prev + 1);
     } else {
       setIsPracticing(false);
-      setMistakesData(getMistakeQuestions());
-      setCalibratedMistakes(getCalibratedMistakes());
+      void refresh();
     }
   };
 
-  if (isPracticing && mistakesData.length > 0) {
-    const currentQ = mistakesData[currentIndex];
-    const progress = Math.round(((currentIndex + 1) / mistakesData.length) * 100);
+  // Answering a real mistake correctly clears that real record
+  // server-side (+20 XP, counted in the same stats as the dashboard).
+  const handleAnswered = async (result: { questionId: string; isCorrect: boolean }) => {
+    if (!result.isCorrect) return;
+    try {
+      await resolveStudentMistake(result.questionId);
+    } catch (error) {
+      console.error('Unable to clear that mistake.', error);
+    }
+  };
+
+  if (isPracticing && practiceList.length > 0) {
+    const currentMistake = practiceList[currentIndex];
+    const currentQ = mistakeToQuestion(currentMistake);
+    const progress = Math.round(((currentIndex + 1) / practiceList.length) * 100);
 
     return (
       <div className="w-full px-4 sm:px-6 py-5 sm:py-6 space-y-5">
@@ -65,17 +138,20 @@ export default function MistakesPracticePage() {
             </span>
             <div>
               <span className="font-mono text-[11px] uppercase tracking-wider text-[#8E8E8E]">
-                4-Stage Error Recovery
+                Mistake review
               </span>
               <h2 className="text-[17px] font-semibold text-[#181818]">
-                Question {currentIndex + 1} of {mistakesData.length}
+                Question {currentIndex + 1} of {practiceList.length}
               </h2>
             </div>
           </div>
 
           <button
             type="button"
-            onClick={() => setIsPracticing(false)}
+            onClick={() => {
+              setIsPracticing(false);
+              void refresh();
+            }}
             className="px-4 py-2 rounded-[12px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[13px] font-semibold text-[#181818] cursor-pointer"
           >
             End Review
@@ -93,8 +169,9 @@ export default function MistakesPracticePage() {
           key={currentQ.id}
           question={currentQ}
           questionNumber={currentIndex + 1}
-          totalQuestions={mistakesData.length}
+          totalQuestions={practiceList.length}
           onNext={handleNext}
+          onAnswered={handleAnswered}
           showNextButton={true}
         />
       </div>
@@ -108,69 +185,63 @@ export default function MistakesPracticePage() {
         <div className="space-y-1">
           <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-tight">
             <span className="text-[#181818]">Mistake </span>
-            <span className="text-[#8E8E8E]">Recovery Engine</span>
+            <span className="text-[#8E8E8E]">Recovery</span>
           </h1>
           <p className="text-[14px] text-[#8E8E8E]">
-            Every missed question enters a 4-stage pedagogical verification lifecycle until genuine mastery.
+            Questions you missed in submitted attempts. Answer one correctly and it leaves your list.
           </p>
         </div>
 
-        {mistakesData.length > 0 && (
+        {unresolved.length > 0 && (
           <button
             type="button"
             onClick={handleStartAll}
             className="inline-flex items-center gap-2 h-[44px] px-5 rounded-[14px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-[14px] font-semibold transition-colors cursor-pointer w-fit"
           >
             <RotateCcw className="h-4 w-4" />
-            <span>Practice All ({mistakesData.length})</span>
+            <span>Practice All ({unresolved.length})</span>
           </button>
         )}
       </div>
 
-      {demoAccount && (
-        <div className="rounded-[14px] bg-white px-4 py-3 text-[13px] text-[#8E8E8E] flex items-center gap-2">
-          <span className="px-2 py-0.5 rounded-full bg-[#BBF451] text-[#181818] text-[11px] font-semibold shrink-0">
-            Demo
-          </span>
-          <span>The starting recovery ledger contains sample mistakes.</span>
-        </div>
+      {loadError && (
+        <p role="alert" className="rounded-[14px] bg-rose-50 border border-rose-200 p-3.5 text-[13px] text-rose-700 font-medium">
+          {loadError}
+        </p>
       )}
 
-      {/* 4-Stage Recovery Protocol (Talkee 4-Color Strip) */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+      {/* How recovery works — 3 real steps, not a 4-stage lifecycle */}
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
         <div className="rounded-[16px] bg-white p-5 space-y-1">
-          <span className="font-mono text-[11px] text-[#8E8E8E]">STAGE 01</span>
-          <p className="text-[17px] font-semibold text-[#181818]">Misconception</p>
-          <p className="text-[13px] text-[#8E8E8E]">Distractor trap identified</p>
+          <span className="font-mono text-[11px] text-[#8E8E8E]">STEP 1</span>
+          <p className="text-[17px] font-semibold text-[#181818]">Review the rule</p>
+          <p className="text-[13px] text-[#8E8E8E]">Read why the correct answer is correct.</p>
         </div>
         <div className="rounded-[16px] bg-[#BBF451] p-5 space-y-1 text-[#181818]">
-          <span className="font-mono text-[11px] text-[#181818]/70">STAGE 02</span>
-          <p className="text-[17px] font-semibold">Pedagogy</p>
-          <p className="text-[13px] text-[#181818]/80">3-tier bilingual rule walk</p>
-        </div>
-        <div className="rounded-[16px] bg-[#007AFF] p-5 space-y-1 text-white">
-          <span className="font-mono text-[11px] text-white/75">STAGE 03</span>
-          <p className="text-[17px] font-semibold">Isomorphic</p>
-          <p className="text-[13px] text-white/85">Fresh variation re-test</p>
+          <span className="font-mono text-[11px] text-[#181818]/70">STEP 2</span>
+          <p className="text-[17px] font-semibold">Answer it correctly</p>
+          <p className="text-[13px] text-[#181818]/80">Re-test the same question — +20 XP when you get it right.</p>
         </div>
         <div className="rounded-[16px] bg-[#181818] p-5 space-y-1 text-white">
-          <span className="font-mono text-[11px] text-[#BBF451]">STAGE 04</span>
-          <p className="text-[17px] font-semibold">Spaced Gate</p>
-          <p className="text-[13px] text-white/75">Long-term retention verified</p>
+          <span className="font-mono text-[11px] text-[#BBF451]">STEP 3</span>
+          <p className="text-[17px] font-semibold">It leaves your list</p>
+          <p className="text-[13px] text-white/75">Cleared mistakes stay cleared unless you miss the question again.</p>
         </div>
       </div>
 
-      {mistakesData.length === 0 ? (
+      {loading ? (
+        <div className="rounded-[24px] bg-white p-10 text-center text-[14px] text-[#8E8E8E]">
+          Loading your mistakes...
+        </div>
+      ) : unresolved.length === 0 ? (
         <div className="rounded-[24px] bg-white p-10 text-center space-y-3">
           <div className="h-12 w-12 rounded-[14px] bg-[#BBF451] text-[#181818] flex items-center justify-center mx-auto">
             <CheckCircle className="h-6 w-6" />
           </div>
-          <h3 className="text-[20px] font-semibold text-[#181818]">
-            {demoAccount ? 'Zero Unresolved Mistakes' : 'No missed questions yet'}
-          </h3>
+          <h3 className="text-[20px] font-semibold text-[#181818]">No missed questions yet</h3>
           <p className="text-[14px] text-[#8E8E8E] max-w-md mx-auto">
-            {demoAccount
-              ? 'You have cleared the sample recovery items. New mistakes from practice will appear here.'
+            {resolvedCount > 0
+              ? `You have cleared ${resolvedCount} ${resolvedCount === 1 ? 'mistake' : 'mistakes'}. Questions you miss in submitted attempts will appear here.`
               : 'Questions you miss during practice will appear here so you can review them.'}
           </p>
           <div className="pt-2">
@@ -190,71 +261,54 @@ export default function MistakesPracticePage() {
             <div className="flex items-center justify-between">
               <div>
                 <span className="font-mono text-[11px] uppercase tracking-wider text-[#8E8E8E]">
-                  Active Recovery Ledger
+                  Your mistakes
                 </span>
                 <h3 className="text-[18px] font-semibold text-[#181818]">
-                  {mistakesData.length} items undergoing remediation
+                  {unresolved.length} {unresolved.length === 1 ? 'item' : 'items'} to review
                 </h3>
               </div>
             </div>
 
             <div className="space-y-3">
-              {mistakesData.map((q) => {
-                const meta = calibratedMistakes[q.id];
-                const errorType = meta?.errorType || 'conceptual';
-                const stage = meta?.stage || 'stage1_triggered';
-
-                return (
-                  <div
-                    key={q.id}
-                    className="rounded-[16px] bg-[#F5F5F5] p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
-                  >
-                    <div className="space-y-1.5 flex-1 min-w-0">
-                      <div className="flex items-center gap-2 flex-wrap">
-                        <span
-                          className={`px-2.5 py-0.5 rounded-full text-[11px] font-semibold uppercase ${
-                            errorType === 'conceptual'
-                              ? 'bg-rose-100 text-rose-700'
-                              : errorType === 'vocabulary'
-                              ? 'bg-[#BBF451] text-[#181818]'
-                              : 'bg-white text-[#181818]'
-                          }`}
-                        >
-                          {errorType === 'conceptual' ? 'Misconception' : errorType}
+              {unresolved.map((mistake) => (
+                <div
+                  key={mistake.serial}
+                  className="rounded-[16px] bg-[#F5F5F5] p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+                >
+                  <div className="space-y-1.5 flex-1 min-w-0">
+                    <div className="flex items-center gap-2 flex-wrap">
+                      <span className="px-2.5 py-0.5 rounded-full bg-white text-[11px] font-mono text-[#8E8E8E]">
+                        {mistake.serial}
+                      </span>
+                      {mistake.count > 1 && (
+                        <span className="text-[11px] font-semibold text-rose-600">
+                          Missed {mistake.count}×
                         </span>
-                        <span className="px-2.5 py-0.5 rounded-full bg-white text-[11px] font-mono text-[#8E8E8E] capitalize">
-                          {stage.replace('_', ' ')}
-                        </span>
-                        {meta && meta.count > 1 && (
-                          <span className="text-[11px] font-semibold text-rose-600">
-                            Failed {meta.count}×
-                          </span>
-                        )}
-                      </div>
-
-                      <p className="text-[15px] font-semibold text-[#181818] line-clamp-2">
-                        {q.stem}
-                      </p>
-                      <p className="text-[12px] text-[#8E8E8E]">
-                        Topic: <span className="capitalize text-[#181818] font-medium">{q.topicId.replace('-', ' ')}</span>
-                        {q.provenanceDetails && ` · ${q.provenanceDetails.exam}`}
-                      </p>
+                      )}
                     </div>
 
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setMistakesData([q]);
-                        setCurrentIndex(0);
-                        setIsPracticing(true);
-                      }}
-                      className="h-[40px] px-4 rounded-[12px] bg-[#181818] hover:bg-[#007AFF] text-white text-[13px] font-semibold transition-colors shrink-0 cursor-pointer self-start sm:self-center"
-                    >
-                      Remediate
-                    </button>
+                    <p className="text-[15px] font-semibold text-[#181818] line-clamp-2">
+                      {mistake.question}
+                    </p>
+                    <p className="text-[12px] text-[#8E8E8E]">
+                      Topic: <span className="text-[#181818] font-medium">{mistake.topic}</span>
+                      {' · '}Correct answer: {mistake.answerText}
+                    </p>
                   </div>
-                );
-              })}
+
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setPracticeList([mistake]);
+                      setCurrentIndex(0);
+                      setIsPracticing(true);
+                    }}
+                    className="h-[40px] px-4 rounded-[12px] bg-[#181818] hover:bg-[#007AFF] text-white text-[13px] font-semibold transition-colors shrink-0 cursor-pointer self-start sm:self-center"
+                  >
+                    Remediate
+                  </button>
+                </div>
+              ))}
             </div>
           </div>
 
@@ -263,14 +317,12 @@ export default function MistakesPracticePage() {
             <h3 className="text-[17px] font-semibold text-[#181818]">By Topic</h3>
 
             <div className="space-y-3">
-              {Object.entries(groupedMistakes).map(([topicId, questions]) => {
-                const percentage = Math.round((questions.length / mistakesData.length) * 100);
+              {Object.entries(groupedMistakes).map(([topic, questions]) => {
+                const percentage = Math.round((questions.length / unresolved.length) * 100);
                 return (
-                  <div key={topicId} className="rounded-[14px] bg-[#F5F5F5] p-4 space-y-2.5">
+                  <div key={topic} className="rounded-[14px] bg-[#F5F5F5] p-4 space-y-2.5">
                     <div className="flex items-center justify-between gap-2">
-                      <span className="text-[14px] font-semibold text-[#181818] capitalize">
-                        {topicId.replace('-', ' ')}
-                      </span>
+                      <span className="text-[14px] font-semibold text-[#181818]">{topic}</span>
                       <span className="text-[12px] font-semibold text-rose-600">
                         {questions.length} Qs
                       </span>
@@ -284,7 +336,7 @@ export default function MistakesPracticePage() {
                     <button
                       type="button"
                       onClick={() => {
-                        setMistakesData(questions);
+                        setPracticeList(questions);
                         setCurrentIndex(0);
                         setIsPracticing(true);
                       }}

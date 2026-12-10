@@ -19,6 +19,10 @@ export async function POST(request: Request) {
       mode: body.mode === undefined ? 'exam' : body.mode as 'exam' | 'learn',
       negativeMarking: body.negativeMarking === undefined ? 0 : body.negativeMarking as number,
       serials: body.serials === undefined ? undefined : body.serials as string[],
+      label:
+        body.label === 'diagnostic' || body.label === 'challenge' || body.label === 'mock' || body.label === 'learn' || body.label === 'practice'
+          ? (body.label as 'diagnostic' | 'challenge' | 'mock' | 'learn' | 'practice')
+          : undefined,
     });
     return NextResponse.json(started, { headers: { 'Cache-Control': 'no-store' } });
   } catch (error) {

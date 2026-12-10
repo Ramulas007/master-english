@@ -105,6 +105,7 @@ export function McqExamBuilder({
           shuffleOptions,
           mode,
           negativeMarking: 0,
+          label: preset ?? (mode === 'learn' ? 'learn' : 'mock'),
         }),
       });
       const payload = await response.json();

@@ -7,7 +7,7 @@ import { Exam, ExamAttempt } from '@/lib/types';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription, DialogFooter } from '@/components/ui/dialog';
 import { BrandLogo } from '@/components/BrandLogo';
 import { cn } from '@/lib/utils';
-import { recordExamAttempt, recordQuestionMistake, addXP } from '@/lib/store';
+import { invalidateStudentStats } from '@/lib/student-stats';
 import { ExamResultSummary } from './ExamResultSummary';
 
 interface ExamEngineProps {
@@ -22,6 +22,9 @@ export function ExamEngine({ exam }: ExamEngineProps) {
   const [isCompleted, setIsCompleted] = React.useState(false);
   const [attemptResult, setAttemptResult] = React.useState<ExamAttempt | null>(null);
   const [submitDialogOpen, setSubmitDialogOpen] = React.useState(false);
+  // Guard the server record call: the timer and the button can both fire a
+  // submit for the same attempt id. A retake gets a fresh id, so it records.
+  const recordedAttemptIdRef = React.useRef<string | null>(null);
 
   const questions = exam.questions;
   const currentQuestion = questions[currentIndex];
@@ -51,7 +54,6 @@ export function ExamEngine({ exam }: ExamEngineProps) {
           topicStats[topic].correct += 1;
         } else {
           incorrect += 1;
-          recordQuestionMistake(q.id);
         }
       }
     });
@@ -64,8 +66,9 @@ export function ExamEngine({ exam }: ExamEngineProps) {
     const netScore = Math.max(0, correct - incorrect * exam.negativeMarkPerWrong);
     const accuracy = questions.length > 0 ? Math.round((correct / questions.length) * 100) : 0;
 
+    const attemptId = `attempt-${Date.now()}`;
     const attempt: ExamAttempt = {
-      id: `attempt-${Date.now()}`,
+      id: attemptId,
       examId: exam.id,
       examTitle: exam.title,
       completedAt: new Date().toISOString(),
@@ -77,13 +80,49 @@ export function ExamEngine({ exam }: ExamEngineProps) {
       incorrectCount: incorrect,
       unansweredCount: questions.length - (correct + incorrect),
       accuracyPercentage: accuracy,
-      percentileRank: Math.min(96, Math.max(45, Math.round(accuracy * 0.9 + 12))),
       topicBreakdown: topicStats,
     };
 
-    recordExamAttempt(attempt);
-    addXP(Math.round(netScore * 10) + 20);
     setAttemptResult(attempt);
+
+    // Record this model test in the same server stats as MCQ attempts, so
+    // the dashboard, Progress and Mistakes count it exactly once. The old
+    // localStorage calls (recordExamAttempt / addXP) wrote numbers nothing
+    // reads anymore, and local XP would disagree with the server totals.
+    if (recordedAttemptIdRef.current !== attemptId) {
+      recordedAttemptIdRef.current = attemptId;
+      const results = questions.map((q) => {
+        const selectedId = answers[q.id];
+        const selectedIndex = selectedId ? q.options.findIndex((o) => o.id === selectedId) : -1;
+        const correctOption = q.options.find((o) => o.id === q.correctOptionId);
+        return {
+          serial: q.id,
+          topic: q.topicId,
+          question: q.stem,
+          options: q.options.map((o) => o.text),
+          selectedIndex: selectedIndex >= 0 ? selectedIndex : null,
+          correctIndex: Math.max(0, q.options.findIndex((o) => o.id === q.correctOptionId)),
+          answerText: correctOption ? correctOption.text : '',
+        };
+      });
+      void fetch('/api/student/attempts/record', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          attemptId,
+          topics: [...new Set(questions.map((q) => q.topicId))],
+          total: questions.length,
+          negativeMarking: exam.negativeMarkPerWrong,
+          results,
+        }),
+      })
+        .then((response) => {
+          if (response.ok) invalidateStudentStats();
+        })
+        .catch(() => {
+          // Stats refresh on the next navigation; the attempt itself is scored locally above.
+        });
+    }
   }, [answers, exam, questions, secondsRemaining]);
 
   const formatTimer = (seconds: number) => {

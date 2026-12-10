@@ -244,7 +244,8 @@ export interface ExamAttempt {
   incorrectCount: number;
   unansweredCount: number;
   accuracyPercentage: number;
-  percentileRank: number;
+  /** No percentile is computed: there is no cohort to rank against yet. */
+  percentileRank?: number;
   topicBreakdown: Record<string, { total: number; correct: number; percentage: number }>;
   cohortTotalAttempts?: number;
   avgResponseTimeSeconds?: number;

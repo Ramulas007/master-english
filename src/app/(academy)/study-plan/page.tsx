@@ -3,17 +3,17 @@
 import * as React from 'react';
 import Link from 'next/link';
 import { Calendar, Target, Clock, ArrowRight, BookOpen } from 'lucide-react';
-import { getStoredMastery, isDemoStudent } from '@/lib/store';
 import { getAuthenticatedUser } from '@/lib/auth';
 import { getExamConfig } from '@/lib/exam-catalog';
-import { TOPICS } from '@/lib/mock-data';
+import { LEARN_TOPICS } from '@/lib/learn-groups';
+import { useStudentStats } from '@/lib/student-stats';
 import { useHasHydrated } from '@/lib/use-hydrated';
 
 export default function StudyPlanPage() {
   const isHydrated = useHasHydrated();
   const [user] = React.useState(getAuthenticatedUser);
-  const [mastery] = React.useState<Record<string, number>>(getStoredMastery);
-  const demoAccount = isDemoStudent();
+  // Focus topics and practiced counts come from real submitted attempts.
+  const { stats } = useStudentStats();
 
   const primaryExam = React.useMemo(() => {
     if (user?.primaryExamGoalId) {
@@ -24,16 +24,30 @@ export default function StudyPlanPage() {
 
   const formattedTargetDate = user?.targetExamDate || null;
   const dailyMinutes = user?.dailyStudyMinutes;
-  const practicedTopicCount = Object.keys(mastery).length;
-  const focusTopics = [...TOPICS]
-    .sort((left, right) => {
-      const leftScore = mastery[left.id];
-      const rightScore = mastery[right.id];
-      if (leftScore === undefined && rightScore !== undefined) return -1;
-      if (leftScore !== undefined && rightScore === undefined) return 1;
-      return (leftScore ?? 0) - (rightScore ?? 0);
-    })
-    .slice(0, 5);
+  // Topics with at least one answered question in a submitted attempt.
+  const practicedTopicCount = Object.keys(stats.perTopic).length;
+  // Focus list = real weakest topics first (lowest accuracy, at least
+  // 3 answers), then unpracticed topics labelled as such — never a
+  // made-up mastery score.
+  const focusTopics = (() => {
+    const answered = LEARN_TOPICS.filter((topic) => (stats.perTopic[topic.topic]?.answered ?? 0) > 0)
+      .map((topic) => ({
+        topic,
+        score: Math.round(
+          ((stats.perTopic[topic.topic]?.correct ?? 0) / Math.max(1, stats.perTopic[topic.topic]?.answered ?? 1)) * 100,
+        ),
+      }))
+      .sort((a, b) => a.score - b.score);
+    const unpracticed = LEARN_TOPICS.filter((topic) => !(stats.perTopic[topic.topic]?.answered ?? 0))
+      .map((topic) => ({ topic, score: undefined as number | undefined }));
+    return [...answered, ...unpracticed].slice(0, 5).map((item) => ({
+      ...item.topic,
+      score: item.score,
+    }));
+  })();
+  const daysUntilExam = user?.targetExamDate
+    ? Math.max(0, Math.ceil((new Date(`${user.targetExamDate}T00:00:00`).getTime() - new Date().setHours(0, 0, 0, 0)) / 86_400_000))
+    : null;
 
   if (!isHydrated) {
     return (
@@ -55,8 +69,7 @@ export default function StudyPlanPage() {
           <p className="text-[14px] text-[#8E8E8E]">
             {primaryExam ? (
               <>
-                Focused on <strong className="text-[#181818]">{primaryExam.name}</strong>{' '}
-                {demoAccount ? '(demo sample values).' : 'and your recorded practice.'}
+                Focused on <strong className="text-[#181818]">{primaryExam.shortName}</strong> and your recorded practice.
               </>
             ) : (
               'Choose a target exam in your profile to personalize your study plan.'
@@ -104,7 +117,9 @@ export default function StudyPlanPage() {
               {formattedTargetDate || 'Not set'}
             </p>
             <p className="text-[12px] text-[#8E8E8E]">
-              {user?.targetExamDate ? 'Saved during onboarding' : 'Add during onboarding'}
+              {user?.targetExamDate
+                ? `Saved during onboarding · ${daysUntilExam} ${daysUntilExam === 1 ? 'day' : 'days'} left`
+                : 'Add during onboarding — no date is shown until you set one'}
             </p>
           </div>
         </div>
@@ -118,7 +133,7 @@ export default function StudyPlanPage() {
               Topics Practiced
             </span>
             <p className="text-[22px] font-semibold text-[#181818] leading-tight">
-              {practicedTopicCount} / {TOPICS.length}
+              {practicedTopicCount} / {LEARN_TOPICS.length}
             </p>
             <p className="text-[12px] text-[#181818]/75">With recorded practice</p>
           </div>
@@ -135,6 +150,9 @@ export default function StudyPlanPage() {
             <h2 className="text-[17px] font-semibold text-[#181818]">
               Daily Study Commitment
             </h2>
+            {daysUntilExam === null && (
+              <span className="text-[12px] text-[#8E8E8E]">No exam date set, so this plan has no end date yet.</span>
+            )}
           </div>
           <span className="px-3 py-1 rounded-full bg-[#F5F5F5] text-[12px] font-semibold text-[#181818]">
             {dailyMinutes ? `${dailyMinutes} mins / day` : 'Flexible pace'}
@@ -192,23 +210,23 @@ export default function StudyPlanPage() {
 
         <div className="space-y-3">
           {focusTopics.map((topic, index) => {
-            const score = mastery[topic.id];
+            const score = topic.score;
             return (
               <div
-                key={topic.id}
+                key={topic.slug}
                 className="rounded-[16px] bg-[#F5F5F5] p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-[#EFEFEF] transition-colors"
               >
                 <div className="space-y-1.5 flex-1">
                   <div className="flex items-center gap-2">
                     <span className="font-mono text-[12px] text-[#8E8E8E]">0{index + 1}</span>
                     <span className="px-2.5 py-0.5 rounded-full bg-white text-[11px] font-semibold uppercase text-[#181818]">
-                      {topic.category}
+                      {topic.count.toLocaleString()} questions in bank
                     </span>
                     <span className="text-[12px] text-[#8E8E8E]">
                       {score === undefined ? 'Not practiced yet' : `${score}% mastery`}
                     </span>
                   </div>
-                  <h3 className="text-[16px] font-semibold text-[#181818]">{topic.title}</h3>
+                  <h3 className="text-[16px] font-semibold text-[#181818]">{topic.topic}</h3>
                   <p className="text-[13px] text-[#8E8E8E]">{topic.description}</p>
                 </div>
 

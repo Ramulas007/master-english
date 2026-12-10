@@ -35,8 +35,7 @@ export function ExamResultSummary({ attempt, onRetake }: ExamResultSummaryProps)
   }, [attempt.timeSpentSeconds]);
 
   const avgSecondsPerQ = Math.round(attempt.timeSpentSeconds / Math.max(1, attempt.totalQuestions));
-  const cohortBenchmarkSeconds = 45;
-  const cohortTotalAttempts = attempt.cohortTotalAttempts || 4218;
+  const accuracy = attempt.totalQuestions > 0 ? Math.round((attempt.correctCount / attempt.totalQuestions) * 100) : 0;
 
   // Find weakest and strongest topics
   const weakestTopicEntry = Object.entries(attempt.topicBreakdown).sort(
@@ -61,10 +60,10 @@ export function ExamResultSummary({ attempt, onRetake }: ExamResultSummaryProps)
         </h1>
         <p className="text-sm font-semibold text-emerald-700 dark:text-emerald-400 flex items-center justify-center gap-1.5">
           <Flame className="h-4 w-4" />
-          Better than {attempt.percentileRank}% of test takers
+          {attempt.correctCount} of {attempt.totalQuestions} correct ({accuracy}%)
         </p>
         <p className="text-xs text-muted-foreground mt-1">
-          Based on {cohortTotalAttempts.toLocaleString()} verified student attempts under official negative marking
+          Your score on this test only — there is no cohort comparison yet.
         </p>
       </Card>
 
@@ -92,11 +91,12 @@ export function ExamResultSummary({ attempt, onRetake }: ExamResultSummaryProps)
         </Card>
       </div>
 
-      {/* Learning-Science Diagnostics (Speed & Error Taxonomy) */}
+      {/* Pace & errors — only what this attempt actually measured. There is
+          no cohort to compare against and no automatic error taxonomy. */}
       <Card className="p-4 sm:p-5 border-border bg-card">
         <h3 className="text-xs font-bold uppercase tracking-wider text-muted-foreground mb-3 flex items-center gap-1.5">
           <Target className="h-4 w-4 text-primary" />
-          Exam Hall Behavioral Diagnostics
+          Your Pace &amp; Errors On This Test
         </h3>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -107,26 +107,23 @@ export function ExamResultSummary({ attempt, onRetake }: ExamResultSummaryProps)
               </span>
               <p className="text-base font-extrabold text-foreground">{avgSecondsPerQ}s / question</p>
               <p className="text-[11px] text-muted-foreground">
-                {avgSecondsPerQ <= cohortBenchmarkSeconds ? '✓ Faster than' : '! Slower than'} cohort avg ({cohortBenchmarkSeconds}s)
+                {formattedTime} across {attempt.totalQuestions} questions
               </p>
-            </div>
-            <div className="h-9 w-9 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold text-xs">
-              {Math.round((cohortBenchmarkSeconds / Math.max(1, avgSecondsPerQ)) * 100)}%
             </div>
           </div>
 
           <div className="p-3 rounded-xl bg-secondary/50 border border-border flex items-center justify-between">
             <div className="space-y-0.5">
               <span className="text-[11px] font-bold text-muted-foreground uppercase flex items-center gap-1">
-                <Zap className="h-3 w-3 text-amber-500" /> Error Taxonomy
+                <Zap className="h-3 w-3 text-amber-500" /> Wrong Answers
               </span>
               <p className="text-sm font-bold text-foreground">
                 {attempt.incorrectCount === 0
                   ? 'No Errors Recorded'
-                  : `${Math.ceil(attempt.incorrectCount * 0.6)} Conceptual • ${Math.floor(attempt.incorrectCount * 0.4)} Careless`}
+                  : `${attempt.incorrectCount} wrong · ${attempt.unansweredCount} unanswered`}
               </p>
               <p className="text-[11px] text-muted-foreground">
-                {attempt.incorrectCount > 0 ? 'Sent to 4-stage recovery queue' : 'Clean sheet!'}
+                {attempt.incorrectCount > 0 ? 'Saved to your Mistake Notebook' : 'Clean sheet!'}
               </p>
             </div>
           </div>
