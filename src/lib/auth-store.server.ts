@@ -300,6 +300,44 @@ export async function getOrCreateDemoUser(role: 'student' | 'admin'): Promise<Us
   });
 }
 
+/**
+ * In-page profile edit (name and exam date, from /profile): the only
+ * fields a student can change without redoing onboarding. A date of
+ * null clears the saved date. Nothing else on the account is touched
+ * — email, plan, exam goal and onboarding status are not editable here.
+ */
+export async function updateStudentProfile(
+  userId: string,
+  data: { name?: string; targetExamDate?: string | null },
+): Promise<UserAccount> {
+  if (data.name !== undefined) {
+    const name = data.name.trim();
+    if (name.length < 2 || name.length > 100) {
+      throw new AuthError('Enter a name between 2 and 100 characters.', 400);
+    }
+  }
+  if (data.targetExamDate !== undefined && data.targetExamDate !== null) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(data.targetExamDate)) {
+      throw new AuthError('Enter a valid target date.', 400);
+    }
+    const parsed = new Date(`${data.targetExamDate}T00:00:00Z`);
+    if (Number.isNaN(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== data.targetExamDate) {
+      throw new AuthError('Enter a valid target date.', 400);
+    }
+  }
+
+  return updateStore((store) => {
+    const account = store.users.find(({ user }) => user.id === userId);
+    if (!account || account.user.role !== 'student') throw new AuthError('Student account not found.', 404);
+    if (data.name !== undefined) account.user.name = data.name.trim();
+    if (data.targetExamDate !== undefined) {
+      account.user.targetExamDate = data.targetExamDate ?? undefined;
+    }
+    account.user.updatedAt = new Date().toISOString();
+    return publicUser(account);
+  });
+}
+
 export async function completeOnboarding(
   userId: string,
   data: {

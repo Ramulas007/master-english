@@ -187,3 +187,53 @@ export function getLearnTopic(slug: string): { subject: LearnSubject; topic: Lea
 export function getLearnTopicByName(name: string): LearnTopic | null {
   return LEARN_TOPICS.find((item) => item.topic === name) ?? null;
 }
+
+/**
+ * Model-test question topic ids (src/lib/mock-data.ts) are short slugs,
+ * not bank topic names: 'prepositions', 'synonyms-antonyms', 'tense',
+ * 'voice-change', 'sentence-correction'. Left as-is they become orphan
+ * keys in stats.perTopic — they never match a LEARN_TOPICS entry, so the
+ * dashboard's Focus Areas and the Study Plan never show them, while
+ * topicsAttempted still counts them. Map each one to the bank topic its
+ * questions actually test (judged from the question stems):
+ * 'prepositions' is "proficient ___ Mathematics" (a fixed combination) →
+ * Appropriate Prepositions; 'synonyms-antonyms' is "synonym of
+ * BENEVOLENT" → Synonym; 'tense' is "Had I known … I ___ her" (a
+ * type-3 conditional) → Conditional Sentence; 'voice-change' is a
+ * passive-voice question → Voice; 'sentence-correction' is a
+ * scarcely/when correction → Correction. 'subject-verb-agreement'
+ * already matches a bank slug. Anything not in this map is returned
+ * unchanged, so unknown future ids stay visible instead of vanishing.
+ */
+export const MODEL_TEST_TOPIC_MAP: Record<string, string> = {
+  'subject-verb-agreement': 'Subject-Verb Agreement',
+  prepositions: 'Appropriate Prepositions',
+  'synonyms-antonyms': 'Synonym',
+  tense: 'Conditional Sentence',
+  'voice-change': 'Voice',
+  'sentence-correction': 'Correction',
+};
+
+/** A perTopic key (bank topic name or model-test slug) → bank topic name. */
+export function normalizeBankTopic(key: string): string {
+  if (LEARN_TOPICS.some((item) => item.topic === key)) return key;
+  return MODEL_TEST_TOPIC_MAP[key] ?? key;
+}
+
+/**
+ * Display name for a topic key that may be a bank topic name, a bank
+ * slug, or a model-test slug. Bank names pass through; slugs resolve
+ * through the topic list or the model-test map; anything else is
+ * title-cased ("subject-verb-agreement" → "Subject Verb Agreement")
+ * instead of being shown lowercase with hyphens.
+ */
+export function displayTopicName(key: string): string {
+  if (LEARN_TOPICS.some((item) => item.topic === key)) return key;
+  const bySlug = getLearnTopic(key);
+  if (bySlug) return bySlug.topic.topic;
+  const mapped = normalizeBankTopic(key);
+  if (mapped !== key) return mapped;
+  return key
+    .replace(/-/g, ' ')
+    .replace(/\b\w/g, (char) => char.toUpperCase());
+}

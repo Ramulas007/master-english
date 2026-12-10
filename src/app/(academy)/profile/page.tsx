@@ -14,7 +14,7 @@ import {
   Trash2,
 } from 'lucide-react';
 import { getStoredProfile } from '@/lib/store';
-import { getAuthenticatedUser, logoutUser } from '@/lib/auth';
+import { getAuthenticatedUser, logoutUser, updateStudentProfile } from '@/lib/auth';
 import { getExamConfig } from '@/lib/exam-catalog';
 import { useStudentStats } from '@/lib/student-stats';
 import { getHumanPlanFeatures } from '@/lib/entitlements';
@@ -34,12 +34,67 @@ function readStoredAvatar(): string | null {
 export default function ProfilePage() {
   const isHydrated = useHasHydrated();
   const [profile] = React.useState(getStoredProfile);
-  const [user] = React.useState(getAuthenticatedUser);
+  const [user, setUser] = React.useState(getAuthenticatedUser);
   // Level and XP are the server stats, not the old seeded profile values.
   const { stats } = useStudentStats();
   const [avatarUrl, setAvatarUrl] = React.useState<string | null>(readStoredAvatar);
   const [uploadError, setUploadError] = React.useState<string | null>(null);
   const [logoutError, setLogoutError] = React.useState<string | null>(null);
+  // In-page name + exam-date edit: the saved values prefill both fields,
+  // and saving writes them to the account (PATCH /api/auth/profile) —
+  // the old "Change" link was the only way to edit the date, and it
+  // reopened all of onboarding without prefilling anything.
+  const [editName, setEditName] = React.useState(user?.name ?? '');
+  const [editDate, setEditDate] = React.useState(user?.targetExamDate ?? '');
+  const [savingProfile, setSavingProfile] = React.useState(false);
+  const [profileError, setProfileError] = React.useState<string | null>(null);
+  const [profileSaved, setProfileSaved] = React.useState(false);
+
+  const handleDateInput = (value: string) => {
+    // Typeable date: digits only, dashes auto-inserted (YYYY-MM-DD).
+    // A native date picker forced clicking month segments; this field
+    // accepts a typed date like any other text field.
+    const digits = value.replace(/\D/g, '').slice(0, 8);
+    const parts = [digits.slice(0, 4), digits.slice(4, 6), digits.slice(6, 8)].filter(Boolean);
+    setEditDate(parts.join('-'));
+    setProfileSaved(false);
+  };
+
+  const handleSaveProfile = async () => {
+    setProfileError(null);
+    setProfileSaved(false);
+    const name = editName.trim();
+    if (name.length < 2 || name.length > 100) {
+      setProfileError('Enter a name between 2 and 100 characters.');
+      return;
+    }
+    const date = editDate.trim();
+    if (date !== '') {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) {
+        setProfileError('Enter the exam date as YYYY-MM-DD, or leave it blank to clear it.');
+        return;
+      }
+      const parsed = new Date(`${date}T00:00:00Z`);
+      if (Number.isNaN(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== date) {
+        setProfileError('That date does not exist — check the month and day.');
+        return;
+      }
+    }
+    setSavingProfile(true);
+    try {
+      const updated = await updateStudentProfile({
+        name,
+        targetExamDate: date === '' ? null : date,
+      });
+      if (!updated) throw new Error('The profile could not be saved.');
+      setUser(updated);
+      setProfileSaved(true);
+    } catch (error) {
+      setProfileError(error instanceof Error ? error.message : 'Could not save your profile.');
+    } finally {
+      setSavingProfile(false);
+    }
+  };
   const fileInputRef = React.useRef<HTMLInputElement | null>(null);
 
   const primaryExam = React.useMemo(() => {
@@ -254,6 +309,19 @@ export default function ProfilePage() {
                   Level {stats.level} ({stats.xp.toLocaleString()} XP)
                 </span>
               </div>
+              <div className="flex items-center justify-between">
+                <span className="text-[#8E8E8E]">Joined</span>
+                <span className="font-medium text-white">
+                  {user?.createdAt
+                    ? new Date(user.createdAt).toLocaleDateString(undefined, {
+                        timeZone: 'UTC',
+                        month: 'short',
+                        day: 'numeric',
+                        year: 'numeric',
+                      })
+                    : '—'}
+                </span>
+              </div>
             </div>
           </div>
 
@@ -296,6 +364,73 @@ export default function ProfilePage() {
               <span>View Study Plan</span>
               <ExternalLink className="h-3.5 w-3.5" />
             </Link>
+          </div>
+
+          {/* Edit name & exam date, in place (no onboarding round-trip) */}
+          <div className="rounded-[20px] bg-white p-6 space-y-4">
+            <div className="space-y-1">
+              <span className="font-mono text-[11px] uppercase text-[#8E8E8E] block">
+                Edit Name &amp; Exam Date
+              </span>
+              <p className="text-[12px] text-[#8E8E8E]">
+                Saved to your account right here. To change the target exam itself, use Change above.
+              </p>
+            </div>
+
+            <div className="space-y-1.5">
+              <label htmlFor="profile-name" className="block text-[13px] font-semibold text-[#181818]">
+                Your name
+              </label>
+              <input
+                id="profile-name"
+                type="text"
+                value={editName}
+                onChange={(event) => {
+                  setEditName(event.target.value);
+                  setProfileSaved(false);
+                }}
+                maxLength={100}
+                className="w-full h-[44px] px-4 rounded-[12px] bg-[#F5F5F5] border border-transparent focus:border-[#007AFF] focus:bg-white text-[15px] text-[#181818] outline-none transition-colors"
+              />
+            </div>
+
+            <div className="space-y-1.5">
+              <label htmlFor="profile-exam-date" className="block text-[13px] font-semibold text-[#181818]">
+                Target exam date
+              </label>
+              <input
+                id="profile-exam-date"
+                type="text"
+                inputMode="numeric"
+                placeholder="YYYY-MM-DD"
+                value={editDate}
+                onChange={(event) => handleDateInput(event.target.value)}
+                className="w-full h-[44px] px-4 rounded-[12px] bg-[#F5F5F5] border border-transparent focus:border-[#007AFF] focus:bg-white text-[15px] text-[#181818] placeholder:text-[#8E8E8E] outline-none transition-colors"
+              />
+              <p className="text-[12px] text-[#8E8E8E]">
+                Type the date as year-month-day. Leave it blank to clear the saved date.
+              </p>
+            </div>
+
+            {profileError && (
+              <p role="alert" className="rounded-[12px] bg-rose-50 border border-rose-200 p-3 text-[13px] text-rose-700 font-medium">
+                {profileError}
+              </p>
+            )}
+            {profileSaved && (
+              <p role="status" className="rounded-[12px] bg-emerald-50 border border-emerald-200 p-3 text-[13px] text-emerald-700 font-medium">
+                Saved — your name and exam date are updated.
+              </p>
+            )}
+
+            <button
+              type="button"
+              onClick={handleSaveProfile}
+              disabled={savingProfile}
+              className="inline-flex items-center justify-center h-[42px] w-full rounded-[12px] bg-[#181818] hover:bg-[#007AFF] disabled:opacity-60 text-white text-[13px] font-semibold transition-colors cursor-pointer"
+            >
+              {savingProfile ? 'Saving…' : 'Save name & exam date'}
+            </button>
           </div>
         </div>
 

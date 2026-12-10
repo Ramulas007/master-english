@@ -159,8 +159,8 @@ function LoginFormContent() {
               )}
             </div>
 
-            <p className="text-[11px] font-mono text-white/55 leading-relaxed">
-              student@masterenglish.com / password123
+            <p className="text-[11px] text-white/55 leading-relaxed">
+              Try the full academy with sample progress — no account needed.
             </p>
           </div>
         </div>
@@ -210,7 +210,7 @@ function LoginFormContent() {
                 <input
                   id="login-identifier"
                   type="text"
-                  placeholder="student@masterenglish.com"
+                  placeholder="you@example.com"
                   value={identifier}
                   onChange={(e) => setIdentifier(e.target.value)}
                   required

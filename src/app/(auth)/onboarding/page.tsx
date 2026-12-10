@@ -56,22 +56,38 @@ function OnboardingContent() {
   const [step, setStep] = React.useState<1 | 2 | 3>(() => (
     initialDraft.draft?.step === 2 || initialDraft.draft?.step === 3 ? initialDraft.draft.step : 1
   ));
+  // Every field prefills from the account's saved values when there is
+  // no draft: the old code started from defaults every time, so
+  // "Change" on the profile page reopened all of onboarding with an
+  // empty date even for a student who had already set one.
   const [selectedExamId, setSelectedExamId] = React.useState(
     EXAM_CATALOG.some((exam) => exam.id === initialDraft.draft?.selectedExamId)
       ? initialDraft.draft!.selectedExamId!
       : EXAM_CATALOG.some((exam) => exam.id === initialExamParam)
       ? initialExamParam!
+      : EXAM_CATALOG.some((exam) => exam.id === user?.primaryExamGoalId)
+      ? user!.primaryExamGoalId!
       : 'du_admission_kha'
   );
   const [dailyMinutes, setDailyMinutes] = React.useState(
-    [15, 30, 45, 60].includes(initialDraft.draft?.dailyMinutes || 0) ? initialDraft.draft!.dailyMinutes! : 30
+    [15, 30, 45, 60].includes(initialDraft.draft?.dailyMinutes || 0)
+      ? initialDraft.draft!.dailyMinutes!
+      : [15, 30, 45, 60].includes(user?.dailyStudyMinutes || 0)
+      ? user!.dailyStudyMinutes!
+      : 30
   );
   const [targetDate, setTargetDate] = React.useState(
-    /^\d{4}-\d{2}-\d{2}$/.test(initialDraft.draft?.targetDate || '') ? initialDraft.draft!.targetDate! : ''
+    /^\d{4}-\d{2}-\d{2}$/.test(initialDraft.draft?.targetDate || '')
+      ? initialDraft.draft!.targetDate!
+      : /^\d{4}-\d{2}-\d{2}$/.test(user?.targetExamDate || '')
+      ? user!.targetExamDate!
+      : ''
   );
   const [grammarLevel, setGrammarLevel] = React.useState<'beginner' | 'intermediate' | 'advanced'>(
     initialDraft.draft?.grammarLevel === 'beginner' || initialDraft.draft?.grammarLevel === 'advanced'
       ? initialDraft.draft.grammarLevel
+      : user?.selfReportedLevel === 'beginner' || user?.selfReportedLevel === 'advanced'
+      ? user.selfReportedLevel
       : 'intermediate'
   );
   const [loading, setLoading] = React.useState(false);
@@ -101,10 +117,28 @@ function OnboardingContent() {
     }
   }, [draftKey, isHydrated, step, selectedExamId, dailyMinutes, targetDate, grammarLevel]);
 
+  const handleTargetDateInput = (value: string) => {
+    // Typeable date: digits only, dashes auto-inserted (YYYY-MM-DD).
+    // The native date picker was not fillable by typing in the
+    // reviewer's browser (month segment had to be clicked first); this
+    // field accepts a typed date like any other text field.
+    const digits = value.replace(/\D/g, '').slice(0, 8);
+    const parts = [digits.slice(0, 4), digits.slice(4, 6), digits.slice(6, 8)].filter(Boolean);
+    setTargetDate(parts.join('-'));
+  };
+
   const handleFinishOnboarding = async () => {
     if (!user) {
       setError('Your session expired. Please sign in again to finish onboarding.');
       return;
+    }
+    // The date is optional, but a half-typed one must not be saved.
+    if (targetDate !== '') {
+      const parsed = new Date(`${targetDate}T00:00:00Z`);
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(targetDate) || Number.isNaN(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== targetDate) {
+        setError('Enter the exam date as YYYY-MM-DD (for example 2026-12-14), or leave it blank.');
+        return;
+      }
     }
     setLoading(true);
     setError(null);
@@ -271,11 +305,16 @@ function OnboardingContent() {
             </label>
             <input
               id="target-exam-date"
-              type="date"
+              type="text"
+              inputMode="numeric"
+              placeholder="YYYY-MM-DD"
               value={targetDate}
-              onChange={(e) => setTargetDate(e.target.value)}
-              className="w-full h-10 px-3 rounded-lg border border-input bg-background text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-primary/20"
+              onChange={(e) => handleTargetDateInput(e.target.value)}
+              className="w-full h-10 px-3 rounded-lg border border-input bg-background text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/20"
             />
+            <p className="text-[11px] text-muted-foreground">
+              Type the date as year-month-day, for example 2026-12-14. Leave it blank if you do not know it yet.
+            </p>
           </div>
 
           <div className="flex gap-2">

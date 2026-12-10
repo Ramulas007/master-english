@@ -15,17 +15,21 @@ import {
   Zap,
   Target,
 } from 'lucide-react';
-import { ExamAttempt } from '@/lib/types';
+import { ExamAttempt, Question } from '@/lib/types';
 import { Button } from '@/components/ui/button';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 import { Progress } from '@/components/ui/progress';
+import { displayTopicName } from '@/lib/learn-groups';
+import { slugifyTopic } from '@/lib/learn-groups';
 
 interface ExamResultSummaryProps {
   attempt: ExamAttempt;
+  /** The questions that were asked, so each one can be reviewed below. */
+  questions: Question[];
   onRetake: () => void;
 }
 
-export function ExamResultSummary({ attempt, onRetake }: ExamResultSummaryProps) {
+export function ExamResultSummary({ attempt, questions, onRetake }: ExamResultSummaryProps) {
   const router = useRouter();
 
   const formattedTime = React.useMemo(() => {
@@ -139,7 +143,7 @@ export function ExamResultSummary({ attempt, onRetake }: ExamResultSummaryProps)
           {Object.entries(attempt.topicBreakdown).map(([topicName, stats]) => (
             <div key={topicName} className="space-y-1.5">
               <div className="flex justify-between text-xs font-semibold">
-                <span className="capitalize text-foreground">{topicName.replace('-', ' ')}</span>
+                <span className="text-foreground">{displayTopicName(topicName)}</span>
                 <span className="text-muted-foreground">
                   {stats.correct}/{stats.total} ({stats.percentage}%)
                 </span>
@@ -170,8 +174,8 @@ export function ExamResultSummary({ attempt, onRetake }: ExamResultSummaryProps)
           {strongestTopicEntry && (
             <div className="p-3 rounded-xl bg-card border border-border">
               <span className="text-[11px] font-bold uppercase text-emerald-600">Strongest Area</span>
-              <p className="text-sm font-bold text-foreground capitalize mt-0.5">
-                ✓ {strongestTopicEntry[0].replace('-', ' ')} ({strongestTopicEntry[1].percentage}%)
+              <p className="text-sm font-bold text-foreground mt-0.5">
+                ✓ {displayTopicName(strongestTopicEntry[0])} ({strongestTopicEntry[1].percentage}%)
               </p>
             </div>
           )}
@@ -179,23 +183,89 @@ export function ExamResultSummary({ attempt, onRetake }: ExamResultSummaryProps)
           {weakestTopicEntry && (
             <div className="p-3 rounded-xl bg-card border border-border">
               <span className="text-[11px] font-bold uppercase text-rose-600">Needs Focus</span>
-              <p className="text-sm font-bold text-foreground capitalize mt-0.5">
-                ! {weakestTopicEntry[0].replace('-', ' ')} ({weakestTopicEntry[1].percentage}%)
+              <p className="text-sm font-bold text-foreground mt-0.5">
+                ! {displayTopicName(weakestTopicEntry[0])} ({weakestTopicEntry[1].percentage}%)
               </p>
             </div>
           )}
         </div>
 
-        {/* Practice Weak Areas CTA */}
+        {/* Practice Weak Areas CTA — the link carries the topic's display
+            name, which is what /practice?topic= matches on. The old link
+            passed the raw topic id ('prepositions'), which matched no
+            topic, so it opened unfiltered practice and the button itself
+            printed the lowercase id. */}
         {weakestTopicEntry && (
           <Button
-            onClick={() => router.push(`/practice?topic=${weakestTopicEntry[0]}`)}
+            onClick={() => router.push(`/practice?topic=${encodeURIComponent(displayTopicName(weakestTopicEntry[0]))}`)}
             className="w-full gap-2 font-bold h-12 text-sm cursor-pointer"
           >
-            <span>Practice Weak Areas: {weakestTopicEntry[0].replace('-', ' ')}</span>
+            <span>Practice Weak Areas: {displayTopicName(weakestTopicEntry[0])}</span>
             <ArrowRight className="h-4 w-4" />
           </Button>
         )}
+      </Card>
+
+      {/* Per-question review — the same pattern as the MCQ results page:
+          every question, your answer, the printed key, and the question's
+          own explanation. Model tests used to show only the breakdown
+          above, so a student could not see which question they missed or
+          why. The explanations here are the model-test questions' own
+          text, not the server explanations store. */}
+      <Card className="p-5 sm:p-6 border-border bg-card">
+        <h3 className="text-sm font-bold text-foreground mb-1">Review every question</h3>
+        <p className="text-xs text-muted-foreground mb-4">
+          Expand a question to review it. Answers come from the printed key and have not been independently verified.
+        </p>
+        <div className="space-y-3">
+          {questions.map((question, index) => {
+            const selectedId = attempt.answers[question.id];
+            const selectedOption = question.options.find((option) => option.id === selectedId);
+            const correctOption = question.options.find((option) => option.id === question.correctOptionId);
+            const isCorrect = selectedId !== undefined && selectedId === question.correctOptionId;
+            return (
+              <details key={question.id} className="rounded-2xl border border-border bg-card">
+                <summary className="flex cursor-pointer flex-wrap items-center justify-between gap-2 p-4">
+                  <span className="text-xs font-semibold text-muted-foreground">
+                    Q{index + 1} · {displayTopicName(question.topicId)}
+                  </span>
+                  <span className={isCorrect ? 'text-xs font-bold text-emerald-600' : 'text-xs font-bold text-rose-600'}>
+                    {selectedId === undefined ? 'Unanswered' : isCorrect ? 'Correct' : 'Incorrect'}
+                  </span>
+                </summary>
+                <div className="space-y-3 border-t border-border p-4">
+                  <p className="font-semibold leading-relaxed text-sm">{question.stem}</p>
+                  <p className="text-sm text-muted-foreground">
+                    Your answer: {selectedOption ? `${selectedOption.label}. ${selectedOption.text}` : 'Unanswered'}
+                  </p>
+                  <p className="text-sm font-semibold">
+                    Printed key: {correctOption ? `${correctOption.label}. ${correctOption.text}` : '—'}
+                  </p>
+                  {question.explanation && (
+                    <p className="text-sm leading-relaxed rounded-xl bg-muted/50 p-3">
+                      <span className="font-semibold">Why: </span>
+                      {question.explanation}
+                    </p>
+                  )}
+                  <div className="flex flex-wrap gap-2 pt-1">
+                    <Link
+                      href={`/learn/${slugifyTopic(displayTopicName(question.topicId))}`}
+                      className="rounded-lg bg-secondary px-3 py-2 text-xs font-bold"
+                    >
+                      Learn the {displayTopicName(question.topicId)} rule
+                    </Link>
+                    <Link
+                      href={`/exams/mcq/create?topic=${encodeURIComponent(displayTopicName(question.topicId))}`}
+                      className="rounded-lg border border-border px-3 py-2 text-xs font-bold"
+                    >
+                      Try a similar question
+                    </Link>
+                  </div>
+                </div>
+              </details>
+            );
+          })}
+        </div>
       </Card>
 
       {/* Navigation Buttons */}

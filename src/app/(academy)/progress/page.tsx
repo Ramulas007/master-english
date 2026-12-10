@@ -85,7 +85,7 @@ export default function ProgressPage() {
           <p className="text-[36px] font-semibold tracking-[-0.03em] text-[#BBF451] leading-tight">
             {stats.readiness ? `${stats.readiness.overall}%` : '—'}
           </p>
-          <p className="text-[12px] text-white/65">{stats.readiness ? 'Accuracy across submitted attempts' : 'Answer 10 questions to measure it'}</p>
+          <p className="text-[12px] text-white/65">{stats.readiness ? '70% accuracy · 30% topic coverage' : 'Answer 10 questions to measure it'}</p>
         </div>
 
         <div className="rounded-[20px] bg-[#BBF451] text-[#181818] p-6 space-y-1">
@@ -110,7 +110,7 @@ export default function ProgressPage() {
           <p className="text-[36px] font-semibold tracking-[-0.03em] leading-tight">
             Lvl {stats.level}
           </p>
-          <p className="text-[12px] text-white/80">{stats.xp.toLocaleString()} XP earned · 10 XP per correct answer</p>
+          <p className="text-[12px] text-white/80">{stats.xpFromAnswers.toLocaleString()} XP from {stats.correct} correct answers · {stats.xpFromMistakes.toLocaleString()} XP from {stats.xpFromMistakes / 20} resolved {stats.xpFromMistakes / 20 === 1 ? 'mistake' : 'mistakes'}</p>
         </div>
       </div>
 

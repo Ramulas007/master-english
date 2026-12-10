@@ -220,6 +220,16 @@ export async function completeStudentOnboarding(data: {
   return result.user;
 }
 
+/** In-page profile edit (name and exam date) — see updateStudentProfile. */
+export async function updateStudentProfile(data: {
+  name?: string;
+  targetExamDate?: string | null;
+}): Promise<UserAccount | null> {
+  const result = await authRequest<AuthResponse>('/api/auth/profile', 'PATCH', data);
+  cacheUser(result.user);
+  return result.user;
+}
+
 export async function processSimulatedPayment(
   plan: SubscriptionPlan,
   provider: 'bKash' | 'Nagad' | 'SSLCommerz',

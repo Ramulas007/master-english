@@ -6,7 +6,7 @@ import { Calendar, Target, Clock, ArrowRight, BookOpen } from 'lucide-react';
 import { getAuthenticatedUser } from '@/lib/auth';
 import { getExamConfig } from '@/lib/exam-catalog';
 import { LEARN_TOPICS } from '@/lib/learn-groups';
-import { useStudentStats } from '@/lib/student-stats';
+import { useStudentStats, getWeakestTopics } from '@/lib/student-stats';
 import { useHasHydrated } from '@/lib/use-hydrated';
 
 export default function StudyPlanPage() {
@@ -27,23 +27,27 @@ export default function StudyPlanPage() {
   // Topics with at least one answered question in a submitted attempt.
   const practicedTopicCount = Object.keys(stats.perTopic).length;
   // Focus list = real weakest topics first (lowest accuracy, at least
-  // 3 answers), then unpracticed topics labelled as such — never a
-  // made-up mastery score.
+  // 3 answers — the same getWeakestTopics definition the dashboard
+  // Focus Areas use, so the two pages can never disagree), then topics
+  // with fewer than 3 answers, labelled as too thin to rank, then
+  // unpracticed topics — never a made-up mastery score.
   const focusTopics = (() => {
-    const answered = LEARN_TOPICS.filter((topic) => (stats.perTopic[topic.topic]?.answered ?? 0) > 0)
-      .map((topic) => ({
-        topic,
-        score: Math.round(
-          ((stats.perTopic[topic.topic]?.correct ?? 0) / Math.max(1, stats.perTopic[topic.topic]?.answered ?? 1)) * 100,
-        ),
-      }))
-      .sort((a, b) => a.score - b.score);
-    const unpracticed = LEARN_TOPICS.filter((topic) => !(stats.perTopic[topic.topic]?.answered ?? 0))
-      .map((topic) => ({ topic, score: undefined as number | undefined }));
-    return [...answered, ...unpracticed].slice(0, 5).map((item) => ({
+    const weakest = getWeakestTopics(stats, 5).map((item) => ({
       ...item.topic,
-      score: item.score,
+      score: item.score as number | undefined,
+      answered: item.answered,
     }));
+    const thin = LEARN_TOPICS.filter((topic) => {
+      const answered = stats.perTopic[topic.topic]?.answered ?? 0;
+      return answered > 0 && answered < 3;
+    }).map((topic) => ({
+      ...topic,
+      score: undefined as number | undefined,
+      answered: stats.perTopic[topic.topic]?.answered ?? 0,
+    }));
+    const unpracticed = LEARN_TOPICS.filter((topic) => !(stats.perTopic[topic.topic]?.answered ?? 0))
+      .map((topic) => ({ ...topic, score: undefined as number | undefined, answered: 0 }));
+    return [...weakest, ...thin, ...unpracticed].slice(0, 5);
   })();
   const daysUntilExam = user?.targetExamDate
     ? Math.max(0, Math.ceil((new Date(`${user.targetExamDate}T00:00:00`).getTime() - new Date().setHours(0, 0, 0, 0)) / 86_400_000))
@@ -223,7 +227,11 @@ export default function StudyPlanPage() {
                       {topic.count.toLocaleString()} questions in bank
                     </span>
                     <span className="text-[12px] text-[#8E8E8E]">
-                      {score === undefined ? 'Not practiced yet' : `${score}% mastery`}
+                      {score === undefined
+                        ? topic.answered > 0
+                          ? `${topic.answered} answered — too few to rank`
+                          : 'Not practiced yet'
+                        : `${score}% mastery · ${topic.answered} answered`}
                     </span>
                   </div>
                   <h3 className="text-[16px] font-semibold text-[#181818]">{topic.topic}</h3>

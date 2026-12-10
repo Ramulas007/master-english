@@ -4,6 +4,7 @@ import { listBlobPathnames, readBlobJson, usesBlobStore, writeBlobJson } from '.
 import { getExplanations } from './explanations.server';
 import path from 'node:path';
 import { getMcqQuestionPools, type McqQuestion } from './mcq-data.server';
+import { normalizeBankTopic } from './learn-groups';
 
 export type ExamEventType = 'focus' | 'blur' | 'visibility-hidden' | 'visibility-visible';
 
@@ -139,6 +140,9 @@ export interface StudentStats {
   submittedAttempts: number;
   mocksTaken: number;
   xp: number;
+  /** XP from correct answers (10 each) and from resolved mistakes (20 each) — the two parts that add up to xp. */
+  xpFromAnswers: number;
+  xpFromMistakes: number;
   level: number;
   streakDays: number;
   perTopic: Record<string, { correct: number; total: number; answered: number }>;
@@ -396,18 +400,26 @@ export async function getStudentStats(userId: string): Promise<StudentStats> {
   }
   // Per-topic accuracy is stored on each index entry at submit time,
   // so the numbers are exact and no attempt blob has to be re-read here.
+  // Keys are normalised to bank topic names: model-test entries store
+  // short slugs ('prepositions', 'tense', …) which would otherwise be
+  // orphan keys that no Focus Areas / Study Plan list ever matches,
+  // while still inflating topicsAttempted. Merging here also repairs
+  // attempts recorded before the normalisation existed.
   for (const entry of submitted) {
     for (const [topic, split] of Object.entries(entry.perTopic ?? {})) {
-      const current = perTopic[topic] ?? { correct: 0, total: 0, answered: 0 };
+      const topicName = normalizeBankTopic(topic);
+      const current = perTopic[topicName] ?? { correct: 0, total: 0, answered: 0 };
       current.correct += split.correct;
       current.total += split.total;
       current.answered += split.total;
-      perTopic[topic] = current;
+      perTopic[topicName] = current;
     }
   }
 
   const resolvedMistakes = mistakes.filter((m) => m.resolved && m.xpAwarded);
-  const xp = correct * XP_PER_CORRECT + resolvedMistakes.length * XP_PER_RESOLVED_MISTAKE;
+  const xpFromAnswers = correct * XP_PER_CORRECT;
+  const xpFromMistakes = resolvedMistakes.length * XP_PER_RESOLVED_MISTAKE;
+  const xp = xpFromAnswers + xpFromMistakes;
   const today = new Date();
   const activity: StudentStats['activity'] = [];
   for (let offset = 6; offset >= 0; offset -= 1) {
@@ -426,14 +438,27 @@ export async function getStudentStats(userId: string): Promise<StudentStats> {
     submittedAttempts: submitted.length,
     mocksTaken,
     xp,
+    xpFromAnswers,
+    xpFromMistakes,
     level: Math.floor(xp / 700) + 1,
     streakDays: streakFromDates(submittedDates),
     perTopic,
     activity,
+    // Readiness is a stated blend, not raw accuracy: 70% accuracy +
+    // 30% topic coverage. A fresh account that answered 10 questions
+    // on one topic at 90% used to read "90% ready", which is not
+    // exam-ready; the same record now reads 70% × 90 + 30% × 2 ≈ 64%.
+    // `accuracy` stays pure accuracy so the two inputs are visible
+    // wherever the number is shown. The blend weights are a judgement
+    // call (see the Phase 4 change log) — the formula is printed on
+    // the dashboard and Progress pages, never hidden.
     readiness:
       answered >= 10
         ? {
-            overall: Math.round((correct / answered) * 100),
+            overall: Math.round(
+              (correct / answered) * 70 +
+                (Object.keys(perTopic).length / 59) * 30,
+            ),
             accuracy: Math.round((correct / answered) * 100),
             topicsAttempted: Object.keys(perTopic).length,
             topicsTotal: 59,
@@ -453,9 +478,12 @@ export async function getStudentMistakes(userId: string): Promise<StudentMistake
   const mistakes = await readStudentMistakes(userId);
   // Attach explanations at read time so mistakes recorded before the
   // explanations store existed get them too. Stored records are untouched.
+  // Topics are normalised to bank names for the same reason as in
+  // getStudentStats (model-test slugs never matched a topic list).
   const explanations = await getExplanations();
   const withExplanations = mistakes.map((mistake) => ({
     ...mistake,
+    topic: normalizeBankTopic(mistake.topic),
     explanation: explanations.get(mistake.serial) ?? null,
   }));
   return [...withExplanations].sort((a, b) => (a.resolved === b.resolved ? b.lastSeen.localeCompare(a.lastSeen) : a.resolved ? 1 : -1));
@@ -514,6 +542,13 @@ export async function recordExternalAttempt(
   const negativeScore = Math.max(0, correct - wrong * negativeMarking);
   const now = new Date().toISOString();
   const explanations = await getExplanations();
+  // Model-test questions carry short topic slugs ('prepositions',
+  // 'tense', …). Normalise them to bank topic names before the result
+  // is built, so the index entry, the per-topic split and every mistake
+  // recorded from this attempt use the same names the dashboard and
+  // Study Plan look up. The input itself is not mutated.
+  const results = input.results.map((r) => ({ ...r, topic: normalizeBankTopic(r.topic) }));
+  const topics = [...new Set(results.map((r) => r.topic))];
   const result: McqExamResult = {
     attemptId: input.attemptId,
     score: correct,
@@ -523,12 +558,12 @@ export async function recordExternalAttempt(
     correct,
     wrong,
     unanswered,
-    total: input.results.length,
-    percentage: Math.round((correct / input.results.length) * 100),
+    total: results.length,
+    percentage: Math.round((correct / results.length) * 100),
     timeTakenSeconds: 0,
     settings: {
-      topics: input.topics,
-      count: input.results.length,
+      topics,
+      count: results.length,
       durationMinutes: null,
       questionOrder: 'topic',
       shuffleOptions: false,
@@ -536,13 +571,13 @@ export async function recordExternalAttempt(
       negativeMarking,
     },
     perTopic: {},
-    results: input.results.map((r) => ({
+    results: results.map((r) => ({
       ...r,
       correctAnswer: String.fromCharCode(65 + r.correctIndex),
       explanation: explanations.get(r.serial) ?? null,
     })),
   };
-  for (const r of input.results) {
+  for (const r of results) {
     const split = result.perTopic[r.topic] ?? { correct: 0, total: 0 };
     split.total += 1;
     if (r.selectedIndex !== null && r.selectedIndex === r.correctIndex) split.correct += 1;
@@ -554,8 +589,8 @@ export async function recordExternalAttempt(
     submittedAt: now,
     label: input.label,
     mode: 'exam',
-    topics: input.topics,
-    total: input.results.length,
+    topics,
+    total: results.length,
     correct,
     wrong,
     unanswered,

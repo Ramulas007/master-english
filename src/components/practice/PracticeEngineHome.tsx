@@ -4,8 +4,7 @@ import * as React from 'react';
 import Link from 'next/link';
 import { Flame, ArrowRight, Target, RotateCcw, FileText, Zap } from 'lucide-react';
 import { localDateKey } from '@/lib/practice-engine';
-import { LEARN_TOPICS } from '@/lib/learn-groups';
-import type { StudentStats } from '@/lib/student-stats';
+import { getWeakestTopics, type StudentStats } from '@/lib/student-stats';
 
 /**
  * Practice Engine home: the daily loop.
@@ -28,28 +27,34 @@ export function PracticeEngineHome({
   const challengeDone = challenge.doneToday;
   const lastMockAt = stats.latestMock?.submittedAt ?? null;
 
-  // Weakest topic: lowest accuracy among topics with at least 3 answers.
-  const weakestEntry = React.useMemo(() => {
-    const entries = Object.entries(stats.perTopic)
-      .filter(([, split]) => split.answered >= 3)
-      .map(([topic, split]) => ({
-        topic: LEARN_TOPICS.find((item) => item.topic === topic),
-        score: Math.round((split.correct / Math.max(1, split.answered)) * 100),
-      }))
-      .filter((item): item is { topic: (typeof LEARN_TOPICS)[number]; score: number } => !!item.topic)
-      .sort((a, b) => a.score - b.score);
-    return entries[0] ?? null;
-  }, [stats.perTopic]);
+  // Weakest topic: lowest accuracy among topics with at least 3
+  // answers — the same definition as the dashboard Focus Areas and
+  // the Study Plan (see getWeakestTopics), so the three can never
+  // disagree about which topic is weakest.
+  const weakestEntry = React.useMemo(() => getWeakestTopics(stats, 1)[0] ?? null, [stats]);
   const weakest = weakestEntry?.topic ?? null;
   const weakestScore = weakestEntry?.score ?? null;
-  const nextMockDue = React.useMemo(() => {
-    if (!lastMockAt) return 'Due now — no mock taken yet';
-    const lastDate = localDateKey(new Date(lastMockAt));
+  // Next mock: computed from the last mock actually submitted. The
+  // practice cadence is one mock every 2 days, and the card now shows
+  // the real due date instead of a static "in 2 days" line: a mock
+  // taken yesterday is due tomorrow, not "in 2 days" forever.
+  const nextMock = React.useMemo(() => {
+    if (!lastMockAt) return { label: 'Due now — no mock taken yet', sub: null as string | null };
+    const lastDate = new Date(lastMockAt);
+    const lastKey = localDateKey(lastDate);
     const daysSince = Math.floor(
-      (new Date(`${todayKey}T00:00:00`).getTime() - new Date(`${lastDate}T00:00:00`).getTime()) / 86_400_000,
+      (new Date(`${todayKey}T00:00:00`).getTime() - new Date(`${lastKey}T00:00:00`).getTime()) / 86_400_000,
     );
-    return daysSince >= 2 ? 'Due today' : 'Next mock in 2 days';
+    const lastLabel = lastDate.toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+    if (daysSince >= 2) return { label: 'Due today', sub: `Last mock ${lastLabel} · one mock every 2 days` };
+    const due = new Date(`${todayKey}T00:00:00`);
+    due.setDate(due.getDate() + (2 - daysSince));
+    return {
+      label: `Due ${due.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' })}`,
+      sub: `Last mock ${lastLabel} · one mock every 2 days`,
+    };
   }, [lastMockAt, todayKey]);
+  const nextMockDue = nextMock.label;
 
   const steps = [
     { n: '1', title: 'Diagnostic', text: '10 questions · 10 minutes' },
@@ -100,7 +105,7 @@ export function PracticeEngineHome({
           <p className="text-[13px] text-[#8E8E8E]">
             {weakestScore === null
               ? 'No practice recorded yet — start with the largest topic.'
-              : `${weakestScore}% accuracy · ${weakest?.count.toLocaleString() ?? ''} questions in the bank`}
+              : `${weakestScore}% accuracy · ${weakestEntry?.answered ?? 0} answered · ${weakest?.count.toLocaleString() ?? ''} questions in the bank`}
           </p>
           <Link
             href={weakest ? `/exams/mcq/create?topic=${encodeURIComponent(weakest.topic)}` : '/exams/mcq/create'}
@@ -135,6 +140,7 @@ export function PracticeEngineHome({
             <span>Next mock</span>
           </div>
           <p className="text-[18px] font-semibold leading-snug">{nextMockDue}</p>
+          {nextMock.sub && <p className="text-[13px] text-[#8E8E8E]">{nextMock.sub}</p>}
           <p className="text-[13px] text-[#8E8E8E] flex items-center gap-1.5">
             <RotateCcw className="h-3.5 w-3.5" />
             {mistakesCount > 0 ? `${mistakesCount} active mistakes waiting for re-test` : 'No active mistakes — take a mock to find them'}

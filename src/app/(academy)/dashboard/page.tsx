@@ -22,8 +22,7 @@ import {
   type PriorityQueueItem,
 } from '@/lib/store';
 import { getExamConfig } from '@/lib/exam-catalog';
-import { LEARN_TOPICS } from '@/lib/learn-groups';
-import { useStudentStats, fetchStudentMistakes, type StudentMistake } from '@/lib/student-stats';
+import { useStudentStats, fetchStudentMistakes, getWeakestTopics, type StudentMistake } from '@/lib/student-stats';
 import { getAuthenticatedUser } from '@/lib/auth';
 import { StudentProfile } from '@/lib/types';
 import { MOCK_EXAMS } from '@/lib/mock-data';
@@ -66,22 +65,16 @@ export default function DashboardPage() {
   // it shows "Not set" here and on every other page, never an invented
   // Dec 14, 2026.
   const primaryExam = user?.primaryExamGoalId ? getExamConfig(user.primaryExamGoalId) : null;
-  const goalFullName = primaryExam?.name ?? 'DU KHA Unit';
+  const goalFullName = primaryExam?.name ?? 'No target exam set';
   const examDate = user?.targetExamDate ? new Date(`${user.targetExamDate}T00:00:00`) : null;
   const readiness = stats.readiness;
   const firstName = (user?.name || profile.name || 'Student').split(' ')[0];
 
   // Focus areas = real weakest topics, from submitted attempts only.
-  // A topic needs at least 3 answered questions before it can be called weak.
-  const weakTopics = Object.entries(stats.perTopic)
-    .filter(([, split]) => split.answered >= 3)
-    .map(([topicName, split]) => ({
-      topic: LEARN_TOPICS.find((item) => item.topic === topicName),
-      score: Math.round((split.correct / Math.max(1, split.answered)) * 100),
-    }))
-    .filter((item): item is { topic: (typeof LEARN_TOPICS)[number]; score: number } => !!item.topic)
-    .sort((left, right) => left.score - right.score)
-    .slice(0, 3);
+  // One shared definition (see getWeakestTopics): lowest accuracy
+  // among topics with at least 3 answers, so this list, the Practice
+  // Engine card and the Study Plan can never disagree.
+  const weakTopics = getWeakestTopics(stats, 3);
 
   // Priority queue = the student's own unresolved mistakes, newest first.
   // No invented triggers, no "DU past paper Q14".
@@ -125,22 +118,28 @@ export default function DashboardPage() {
   // Readiness is only measured from real answers: accuracy across
   // submitted attempts, and how much of the 59-topic bank has been tried.
   // Speed, retention and risk-control pillars are not measured, so they
-  // are not shown as numbers.
+  // are not shown as numbers. Each pillar carries its own unit: the
+  // "Questions answered" count is a plain count, not a percent — the
+  // old render put a "%" after every value, so 186 answered showed as
+  // "186%".
   const pillars = readiness
     ? [
         {
           label: 'Accuracy',
           value: readiness.accuracy,
+          suffix: '%',
           sub: `${stats.correct} correct of ${stats.answered} answered`,
         },
         {
           label: 'Topics tried',
           value: Math.round((readiness.topicsAttempted / readiness.topicsTotal) * 100),
+          suffix: '%',
           sub: `${readiness.topicsAttempted} of ${readiness.topicsTotal} topics`,
         },
         {
           label: 'Questions answered',
           value: stats.answered,
+          suffix: '',
           sub: `${stats.correct} correct · ${stats.wrong} wrong`,
         },
       ]
@@ -210,11 +209,16 @@ Demo mode — every number on this page is counted from your real attempts only.
               {goalFullName}
             </h2>
 
-            {profile.goal?.dreamInstitution ? (
+            {/* The goal line reads the exam the account actually chose
+                (primaryExamGoalId, set in onboarding). It used to read
+                the localStorage profile's dream institution, which
+                onboarding never writes — so a student who had chosen an
+                exam and set a date still saw "Choose a target exam". */}
+            {primaryExam ? (
               <p className="text-[14px] text-white/75 flex items-center gap-1.5">
                 <Compass className="h-4 w-4 text-[#BBF451] shrink-0" />
                 <span>
-                  Aiming for <strong className="text-white font-semibold">{profile.goal.dreamInstitution}</strong>
+                  Aiming for <strong className="text-white font-semibold">{primaryExam.name}</strong>
                 </span>
               </p>
             ) : (
@@ -237,7 +241,8 @@ Demo mode — every number on this page is counted from your real attempts only.
                       {pillar.label}
                     </span>
                     <p className="text-[20px] font-semibold text-white mt-0.5 tracking-tight">
-                      {pillar.value}%
+                      {pillar.value}
+                      {pillar.suffix}
                     </p>
                     <span className="text-[10px] text-[#BBF451]/90 block truncate mt-0.5">
                       {pillar.sub}
@@ -270,7 +275,7 @@ Demo mode — every number on this page is counted from your real attempts only.
                 />
               </div>
               <p className="text-[13px] text-[#181818]/75 leading-snug">
-                Your accuracy across {stats.answered} answered questions in submitted attempts.
+                70% accuracy · 30% topic coverage — {readiness.accuracy}% correct across {stats.answered} answered questions in {readiness.topicsAttempted} of {readiness.topicsTotal} topics.
               </p>
             </div>
           ) : (
@@ -314,7 +319,9 @@ Demo mode — every number on this page is counted from your real attempts only.
             <p className="text-[22px] font-semibold tracking-[-0.02em] text-[#181818] leading-tight">
               {stats.xp.toLocaleString()} XP
             </p>
-            <p className="text-[13px] text-[#8E8E8E]">Total Earned Points · 10 XP per correct answer</p>
+            <p className="text-[13px] text-[#8E8E8E]">
+              {stats.xpFromAnswers.toLocaleString()} XP from {stats.correct} correct answers · {stats.xpFromMistakes.toLocaleString()} XP from {stats.xpFromMistakes / 20} resolved {stats.xpFromMistakes / 20 === 1 ? 'mistake' : 'mistakes'}
+            </p>
           </div>
         </div>
 
@@ -505,7 +512,7 @@ Your unresolved mistakes, newest first
 
           <div className="space-y-3">
             {weakTopics.length > 0 ? (
-              weakTopics.map(({ topic, score }) => (
+              weakTopics.map(({ topic, score, answered }) => (
                 <div
                   key={topic.slug}
                   className="rounded-[14px] bg-[#F5F5F5] p-4 space-y-2.5"
@@ -516,7 +523,7 @@ Your unresolved mistakes, newest first
                         {topic.topic}
                       </p>
                       <p className="text-[12px] text-[#8E8E8E] mt-0.5">
-                        {score}% practice mastery
+                        {score}% practice mastery · {answered} answered
                       </p>
                     </div>
                     <Link

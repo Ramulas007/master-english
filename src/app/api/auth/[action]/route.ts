@@ -7,6 +7,7 @@ import {
   getOrCreateDemoUser,
   getStoredUser,
   processDemoPayment,
+  updateStudentProfile,
 } from '@/lib/auth-store.server';
 import {
   assertSessionSecretConfigured,
@@ -154,10 +155,30 @@ export async function PATCH(
 ) {
   try {
     const { action } = await context.params;
-    if (action !== 'onboarding') return NextResponse.json({ error: 'Not found.' }, { status: 404 });
+    if (action !== 'onboarding' && action !== 'profile') return NextResponse.json({ error: 'Not found.' }, { status: 404 });
     const session = getSessionFromRequest(request);
     if (!session || session.role !== 'student') throw new AuthError('Sign in as a student to continue.', 401);
     const body = await readBody(request);
+    if (action === 'profile') {
+      if (
+        (body.name !== undefined && typeof body.name !== 'string') ||
+        (body.targetExamDate !== undefined && body.targetExamDate !== null && typeof body.targetExamDate !== 'string')
+      ) {
+        throw new AuthError('The profile information is invalid.', 400);
+      }
+      const user = await updateStudentProfile(session.userId, {
+        name: typeof body.name === 'string' ? body.name : undefined,
+        targetExamDate:
+          body.targetExamDate === null
+            ? null
+            : typeof body.targetExamDate === 'string'
+              ? body.targetExamDate
+              : undefined,
+      });
+      const response = NextResponse.json({ user });
+      setSessionCookie(response, user);
+      return response;
+    }
     if (
       typeof body.primaryExamGoalId !== 'string' ||
       (body.targetExamDate !== undefined && typeof body.targetExamDate !== 'string') ||

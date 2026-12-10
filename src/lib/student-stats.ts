@@ -4,6 +4,7 @@ import * as React from 'react';
 import { usePathname } from 'next/navigation';
 import type { StudentMistake, StudentStats } from './mcq-exams.server';
 import { useStudentStatsSeed } from '@/components/academy/StudentStatsProvider';
+import { LEARN_TOPICS, type LearnTopic } from '@/lib/learn-groups';
 
 export type { StudentMistake, StudentStats };
 
@@ -16,6 +17,8 @@ export const EMPTY_STATS: StudentStats = {
   submittedAttempts: 0,
   mocksTaken: 0,
   xp: 0,
+  xpFromAnswers: 0,
+  xpFromMistakes: 0,
   level: 1,
   streakDays: 0,
   perTopic: {},
@@ -25,6 +28,42 @@ export const EMPTY_STATS: StudentStats = {
   challenge: { doneToday: false, totalDone: 0, streakDays: 0 },
   mistakesCount: 0,
 };
+
+/**
+ * The one weakest-topic definition every page uses: lowest accuracy
+ * among topics with at least 3 answered questions in submitted
+ * attempts. Dashboard Focus Areas, the Practice Engine "weakest topic"
+ * card and the Study Plan focus list all call this, so they can never
+ * disagree about which topic is weakest or what its score is. A topic
+ * with 1–2 answers is too thin to call weak — it is listed as
+ * unpracticed on the Study Plan instead. (The old disagreement —
+ * Dashboard showing Preposition 90% while Study Plan showed
+ * Translation 50% — came from Study Plan scoring topics with a single
+ * answer while Dashboard required 3.)
+ */
+export interface WeakestTopic {
+  topic: LearnTopic;
+  /** Accuracy percent across submitted attempts in this topic. */
+  score: number;
+  answered: number;
+}
+
+export function getWeakestTopics(stats: StudentStats, limit = 3): WeakestTopic[] {
+  return Object.entries(stats.perTopic)
+    .filter(([, split]) => split.answered >= 3)
+    .map(([topicName, split]) => {
+      const topic = LEARN_TOPICS.find((item) => item.topic === topicName);
+      if (!topic) return null;
+      return {
+        topic,
+        score: Math.round((split.correct / Math.max(1, split.answered)) * 100),
+        answered: split.answered,
+      };
+    })
+    .filter((item): item is WeakestTopic => item !== null)
+    .sort((left, right) => left.score - right.score)
+    .slice(0, limit);
+}
 
 /** XP is earned only from real submitted attempts: 10 XP per correct answer, +20 XP per mistake resolved. */
 export const XP_RULE = '10 XP per correct answer · +20 XP per mistake resolved';

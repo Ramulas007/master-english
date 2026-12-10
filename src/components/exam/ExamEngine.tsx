@@ -229,6 +229,7 @@ export function ExamEngine({ exam }: ExamEngineProps) {
     return (
       <ExamResultSummary
         attempt={attemptResult}
+        questions={questions}
         onRetake={() => {
           setAnswers({});
           setFlaggedIds([]);
