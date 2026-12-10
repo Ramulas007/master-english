@@ -4,12 +4,12 @@
     "serial": "WHQ-0001",
     "topicSerial": 1,
     "topic": "WH Question & Embedded Question",
-    "question": "Choose the Correct tag question for the sentence. “It has been a long time since you?ve seen him, ---- ?” . :",
+    "question": "Choose the Correct tag question for the sentence. “It has been a long time since you've seen him, ---- ?”",
     "options": [
       "hasn’t it",
-      "isn’ tit",
+      "isn't it",
       "haven’t they",
-      "hasn’the"
+      "hasn't he"
     ]
   },
   {
@@ -69,7 +69,7 @@
     "serial": "WHQ-0006",
     "topicSerial": 6,
     "topic": "WH Question & Embedded Question",
-    "question": "Why — done this? |",
+    "question": "Why — done this?",
     "options": [
       "you have",
       "did you have",
@@ -134,12 +134,12 @@
     "serial": "WHQ-0011",
     "topicSerial": 11,
     "topic": "WH Question & Embedded Question",
-    "question": "| Would you please tell us —",
+    "question": "Would you please tell us —",
     "options": [
       "when the next bus comes",
       "when comes the next bus",
       "when does the next bus come",
-      "when the next bus does come ~~"
+      "when the next bus does come"
     ]
   },
   {
@@ -228,7 +228,7 @@
     "question": "Nobody knows why — postponed until next week.",
     "options": [
       "is the meeting",
-      "was the meeting | '",
+      "was the meeting",
       "did the meeting",
       "the meeting was"
     ]
@@ -279,7 +279,7 @@
     "topic": "WH Question & Embedded Question",
     "question": "Choose the correct sentence.",
     "options": [
-      "Who belongs to the book? ~",
+      "Who belongs to the book?",
       "Whom does the book belong?",
       "To who the book belongs?",
       "Who does the book belong to?"
@@ -355,9 +355,9 @@
     "serial": "WHQ-0028",
     "topicSerial": 28,
     "topic": "WH Question & Embedded Question",
-    "question": "When — here? Faq Area ST FAT AAC ACT?",
+    "question": "When — here?",
     "options": [
-      "BJ have you get",
+      "have you get",
       "did you get",
       "you get",
       "had you get"
@@ -446,12 +446,12 @@
     "serial": "WHQ-0035",
     "topicSerial": 35,
     "topic": "WH Question & Embedded Question",
-    "question": "What (to speak) to her about last night? (‘teatea >I f prenca Sat safer?)",
+    "question": "What (to speak) to her about last night?",
     "options": [
       "What have you spoken to her about last night?",
       "What you spoke to her about last night?",
       "What did you speak to her about last night?",
-      "Had you spoken to her about last night? ‘"
+      "Had you spoken to her about last night?"
     ]
   },
   {
@@ -524,7 +524,7 @@
     "serial": "WHQ-0041",
     "topicSerial": 41,
     "topic": "WH Question & Embedded Question",
-    "question": "Do you know when - = |",
+    "question": "Do you know when —?",
     "options": [
       "the results will publish?",
       "will the results publish?",
@@ -706,7 +706,7 @@
     "serial": "WHQ-0055",
     "topicSerial": 55,
     "topic": "WH Question & Embedded Question",
-    "question": "; He asked me why --——-. «=",
+    "question": "He asked me why —.",
     "options": [
       "I speak",
       "did I speak",
@@ -758,7 +758,7 @@
     "serial": "WHQ-0059",
     "topicSerial": 59,
     "topic": "WH Question & Embedded Question",
-    "question": "Idon’t know-. |",
+    "question": "I don’t know —.",
     "options": [
       "whom he will marry",
       "whom will he marry",
@@ -875,7 +875,7 @@
     "serial": "WHQ-0068",
     "topicSerial": 68,
     "topic": "WH Question & Embedded Question",
-    "question": "Could you tell me =",
+    "question": "Could you tell me —",
     "options": [
       "who has won the prize yesterday?",
       "who did win the prize yesterday?",
@@ -940,7 +940,7 @@
     "serial": "WHQ-0073",
     "topicSerial": 73,
     "topic": "WH Question & Embedded Question",
-    "question": "Choose the correct interrogative form? |",
+    "question": "Choose the correct interrogative form?",
     "options": [
       "When did you passed you HSC?",
       "When did you pass you HSC?",

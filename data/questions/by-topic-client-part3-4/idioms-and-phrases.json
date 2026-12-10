@@ -95,7 +95,7 @@
     "serial": "IDIOM-0008",
     "topicSerial": 8,
     "topic": "Idioms & Phrases",
-    "question": "‘Bad blood? means- |",
+    "question": "‘Bad blood’ means —",
     "options": [
       "impure blood",
       "poisonous",
@@ -325,29 +325,16 @@
     ]
   },
   {
-    "id": 8544,
-    "serial": "IDIOM-0026",
-    "topicSerial": 26,
-    "topic": "Idioms & Phrases",
-    "question": "At the outset Hise we fez",
-    "options": [
-      "ersee",
-      "ics",
-      "aes",
-      "ata >"
-    ]
-  },
-  {
     "id": 8545,
     "serial": "IDIOM-0027",
     "topicSerial": 27,
     "topic": "Idioms & Phrases",
-    "question": "You are not —a good man. *}UacT Vt .",
+    "question": "You are not — a good man.",
     "options": [
       "as well as",
-      "aslongas",
+      "as long as",
       "at once",
-      "atall"
+      "at all"
     ]
   },
   {
@@ -589,11 +576,11 @@
     "serial": "IDIOM-0046",
     "topicSerial": 46,
     "topic": "Idioms & Phrases",
-    "question": "He is —in English. ;",
+    "question": "He is — in English.",
     "options": [
       "in the dark",
       "at home",
-      "linkedto",
+      "linked to",
       "carrying the day"
     ]
   },
@@ -676,19 +663,6 @@
     ]
   },
   {
-    "id": 8571,
-    "serial": "IDIOM-0053",
-    "topicSerial": 53,
-    "topic": "Idioms & Phrases",
-    "question": "‘A bullin a China shop’ qafea qatqatt ---",
-    "options": [
-      "Saat aor A",
-      "Bat orate ats",
-      "aac TERE",
-      "CAT PET"
-    ]
-  },
-  {
     "id": 8572,
     "serial": "IDIOM-0054",
     "topicSerial": 54,
@@ -725,19 +699,6 @@
       "rising",
       "falling",
       "static"
-    ]
-  },
-  {
-    "id": 8575,
-    "serial": "IDIOM-0057",
-    "topicSerial": 57,
-    "topic": "Idioms & Phrases",
-    "question": "Bear market ware",
-    "options": [
-      "Wat sets",
-      "eStats",
-      "reife state",
-      "arate aoaT"
     ]
   },
   {
@@ -836,12 +797,12 @@
     "serial": "IDIOM-0065",
     "topicSerial": 65,
     "topic": "Idioms & Phrases",
-    "question": "it The teacher beat the student —.: ;",
+    "question": "The teacher beat the student —.",
     "options": [
       "one by one",
       "black and white",
-      "black and blue (Fat )",
-      "one after another (cea"
+      "black and blue",
+      "one after another"
     ]
   },
   {
@@ -901,7 +862,7 @@
     "serial": "IDIOM-0070",
     "topicSerial": 70,
     "topic": "Idioms & Phrases",
-    "question": "t} The price of daily necessaries increases by - } The price of rice is increasing by — | P j",
+    "question": "The price of rice is increasing by —",
     "options": [
       "hook or by crook",
       "fits and starts",
@@ -914,7 +875,7 @@
     "serial": "IDIOM-0071",
     "topicSerial": 71,
     "topic": "Idioms & Phrases",
-    "question": "‘Back up’ means- ;",
+    "question": "‘Back up’ means —",
     "options": [
       "stop",
       "support",
@@ -1174,7 +1135,7 @@
     "serial": "IDIOM-0091",
     "topicSerial": 91,
     "topic": "Idioms & Phrases",
-    "question": "‘Bird’s eye view’ means— ;",
+    "question": "‘Bird’s eye view’ means —",
     "options": [
       "a cursory glance",
       "a false story",
@@ -1193,19 +1154,6 @@
       "Wicked man",
       "Big sheep",
       "A sheep of black colour"
-    ]
-  },
-  {
-    "id": 8611,
-    "serial": "IDIOM-0093",
-    "topicSerial": 93,
-    "topic": "Idioms & Phrases",
-    "question": "'Black Sheep' «a wef coat?",
-    "options": [
-      "Set CoBt",
-      "wre stat",
-      "Fea",
-      "arr ora"
     ]
   },
   {
@@ -1291,7 +1239,7 @@
     "serial": "IDIOM-0100",
     "topicSerial": 100,
     "topic": "Idioms & Phrases",
-    "question": "| Robin has a habit of ---- without coming the actual point at once. |",
+    "question": "Robin has a habit of ---- without coming the actual point at once.",
     "options": [
       "sleeping partner",
       "skin and bone",
@@ -1330,7 +1278,7 @@
     "serial": "IDIOM-0103",
     "topicSerial": 103,
     "topic": "Idioms & Phrases",
-    "question": "_ The paternal property is — between the two brothers. \"| :",
+    "question": "The paternal property is — between the two brothers.",
     "options": [
       "up and doing",
       "in blue color",
@@ -1525,12 +1473,12 @@
     "serial": "IDIOM-0118",
     "topicSerial": 118,
     "topic": "Idioms & Phrases",
-    "question": "Choose the correct meaning of the idiom ‘call it a day’ ;",
+    "question": "Choose the correct meaning of the idiom ‘call it a day’",
     "options": [
       "to raise doubts",
       "to stop work since enough has been done",
       "to be unhappy with the weather",
-      "to pay someone a visit Call it a day"
+      "to pay someone a visit"
     ]
   },
   {
@@ -1596,19 +1544,6 @@
       "A novel by Bernard Shaw",
       "Absurd and unlikely story",
       "Cheaps jokes"
-    ]
-  },
-  {
-    "id": 8642,
-    "serial": "IDIOM-0124",
-    "topicSerial": 124,
-    "topic": "Idioms & Phrases",
-    "question": "‘Call a spade a spade’ The correct Bengali translation is-",
-    "options": [
-      "SICT Ba wea COT",
-      "citer seat cot ata",
-      "eat eat",
-      "Ber Stee"
     ]
   },
   {
@@ -1850,7 +1785,7 @@
     "serial": "IDIOM-0143",
     "topicSerial": 143,
     "topic": "Idioms & Phrases",
-    "question": "/ ; A ‘dark horse’ means--., |",
+    "question": "A ‘dark horse’ means —",
     "options": [
       "a horse black in colour",
       "a man who does not talk much but surprises others by his qualities",
@@ -1876,7 +1811,7 @@
     "serial": "IDIOM-0145",
     "topicSerial": 145,
     "topic": "Idioms & Phrases",
-    "question": "Who will vote for a dark horse like him? ;",
+    "question": "Who will vote for a dark horse like him?",
     "options": [
       "strong man",
       "rich man",
@@ -2136,10 +2071,10 @@
     "serial": "IDIOM-0165",
     "topicSerial": 165,
     "topic": "Idioms & Phrases",
-    "question": "‘A foregone conclusion’ means— \"",
+    "question": "‘A foregone conclusion’ means —",
     "options": [
       "an uneasy situation",
-      "false hope ~",
+      "false hope",
       "an anticipated result",
       "quite familiar"
     ]
@@ -2396,7 +2331,7 @@
     "serial": "IDIOM-0185",
     "topicSerial": 185,
     "topic": "Idioms & Phrases",
-    "question": "‘A great deal’ means- ; = |",
+    "question": "‘A great deal’ means —",
     "options": [
       "great things",
       "a lot",
@@ -2435,7 +2370,7 @@
     "serial": "IDIOM-0188",
     "topicSerial": 188,
     "topic": "Idioms & Phrases",
-    "question": "I know nothing about the language; it is all — tome. — |",
+    "question": "I know nothing about the language; it is all — to me.",
     "options": [
       "English",
       "Bengali",
@@ -2506,19 +2441,6 @@
       "speaking not clearly",
       "speaking much",
       "None of them"
-    ]
-  },
-  {
-    "id": 8712,
-    "serial": "IDIOM-0194",
-    "topicSerial": 194,
-    "topic": "Idioms & Phrases",
-    "question": "‘Growing up socially (armies means — |",
-    "options": [
-      "to help other people",
-      "to know how to live together",
-      "to help sisters and brothers",
-      "to live in a society"
     ]
   },
   {
@@ -2643,7 +2565,7 @@
     "serial": "IDIOM-0204",
     "topicSerial": 204,
     "topic": "Idioms & Phrases",
-    "question": "‘Hire a man’ means- ;",
+    "question": "‘Hire a man’ means —",
     "options": [
       "to bring a man",
       "to lend a man",
@@ -2727,19 +2649,6 @@
       "unwilling (A)",
       "weak and feeble",
       "afraid"
-    ]
-  },
-  {
-    "id": 8729,
-    "serial": "IDIOM-0211",
-    "topicSerial": 211,
-    "topic": "Idioms & Phrases",
-    "question": "He is a hard nut to crack. ~",
-    "options": [
-      "Aap A",
-      "ASS IF",
-      "AAS",
-      "ae a TE"
     ]
   },
   {
@@ -3085,25 +2994,12 @@
     "serial": "IDIOM-0238",
     "topicSerial": 238,
     "topic": "Idioms & Phrases",
-    "question": ">Y What is the meaning of ‘be in a fix’? ae i",
+    "question": "What is the meaning of ‘be in a fix’?",
     "options": [
       "in a stagnant situation",
       "in a difficult situation",
       "in some binding",
-      "in hurry f=: 3328. “In a fix” means — i"
-    ]
-  },
-  {
-    "id": 8757,
-    "serial": "IDIOM-0239",
-    "topicSerial": 239,
-    "topic": "Idioms & Phrases",
-    "question": "In order of means —",
-    "options": [
-      "In order to",
-      "According toe",
-      "Discipline",
-      "Punctuality"
+      "in a hurry"
     ]
   },
   {
@@ -3241,7 +3137,7 @@
     "serial": "IDIOM-0250",
     "topicSerial": 250,
     "topic": "Idioms & Phrases",
-    "question": "Keep your nose out of something” means ---- a y",
+    "question": "Keep your nose out of something” means —",
     "options": [
       "to avoid",
       "to interfere",
@@ -3306,7 +3202,7 @@
     "serial": "IDIOM-0255",
     "topicSerial": 255,
     "topic": "Idioms & Phrases",
-    "question": "A) All my — left me. r",
+    "question": "All my — left me.",
     "options": [
       "kith and kin",
       "friends and relative",
@@ -3360,7 +3256,7 @@
     "topic": "Idioms & Phrases",
     "question": "To let the grass grow under one’s feet means:",
     "options": [
-      "to miss the opportunity ~",
+      "to miss the opportunity",
       "To let the things go in their natural way",
       "To be indolent and let other take advantage of one’s indolence",
       "To delay and linger"
@@ -3579,7 +3475,7 @@
     "serial": "IDIOM-0276",
     "topicSerial": 276,
     "topic": "Idioms & Phrases",
-    "question": "‘Maiden speech’ means — cs, (C) (B) (D) (D) arafire ae: Frrtoy, ier UTA-ob, Fags apr cane *RTBITE etres-oelirs ae Pree I (B) (Al) soem ersrr Freem-se, a ;",
+    "question": "‘Maiden speech’ means —",
     "options": [
       "First speech",
       "Last Speech",
@@ -3592,7 +3488,7 @@
     "serial": "IDIOM-0277",
     "topicSerial": 277,
     "topic": "Idioms & Phrases",
-    "question": "Hi His — pleased us all. {",
+    "question": "His — pleased us all.",
     "options": [
       "slow coach",
       "silver spoon",
@@ -3618,7 +3514,7 @@
     "serial": "IDIOM-0279",
     "topicSerial": 279,
     "topic": "Idioms & Phrases",
-    "question": "‘Maiden century’ means — - - |",
+    "question": "‘Maiden century’ means —",
     "options": [
       "First century",
       "Last century",
@@ -3657,7 +3553,7 @@
     "serial": "IDIOM-0282",
     "topicSerial": 282,
     "topic": "Idioms & Phrases",
-    "question": "The meaning of the phrase ‘to make good’ is - _ |",
+    "question": "The meaning of the phrase ‘to make good’ is —",
     "options": [
       "to help others",
       "to do good works",
@@ -3774,7 +3670,7 @@
     "serial": "IDIOM-0291",
     "topicSerial": 291,
     "topic": "Idioms & Phrases",
-    "question": "He does not know how to behave with the people, because he is a numbseull, ~~ Here, numbscull’ means-",
+    "question": "He does not know how to behave with the people, because he is a numbskull. Here, ‘numbskull’ means —",
     "options": [
       "a great idler",
       "an anant fool",
@@ -3813,10 +3709,10 @@
     "serial": "IDIOM-0294",
     "topicSerial": 294,
     "topic": "Idioms & Phrases",
-    "question": "(i ‘Nip in the bud’ means- i",
+    "question": "‘Nip in the bud’ means —",
     "options": [
       "Destroy at the very beginning",
-      "Bed of roses f",
+      "Bed of roses",
       "Beginning",
       "Rare-up"
     ]
@@ -3896,7 +3792,7 @@
       "lateness",
       "too late",
       "delayed",
-      "recently | once for all"
+      "recently"
     ]
   },
   {
@@ -3956,9 +3852,9 @@
     "serial": "IDIOM-0305",
     "topicSerial": 305,
     "topic": "Idioms & Phrases",
-    "question": "“On the eve of? means — ;",
+    "question": "“On the eve of” means —",
     "options": [
-      "before ~~",
+      "before",
       "after",
       "Dark evening",
       "Beautiful evening"
@@ -4065,7 +3961,7 @@
       "to pay a very low price",
       "to pay a very high price",
       "to pay without consent",
-      "to pay a reasonable price | Pay through the nose"
+      "to pay a reasonable price"
     ]
   },
   {
@@ -4099,7 +3995,7 @@
     "serial": "IDIOM-0316",
     "topicSerial": 316,
     "topic": "Idioms & Phrases",
-    "question": "| Don’t —a long face over your failure.",
+    "question": "Don’t — a long face over your failure.",
     "options": [
       "take",
       "make",
@@ -4112,7 +4008,7 @@
     "serial": "IDIOM-0317",
     "topicSerial": 317,
     "topic": "Idioms & Phrases",
-    "question": "| He pulled a long face. Choose the correct meaning.",
+    "question": "He pulled a long face. Choose the correct meaning.",
     "options": [
       "He carried a heavy weight",
       "He became sad",
@@ -4125,12 +4021,12 @@
     "serial": "IDIOM-0318",
     "topicSerial": 318,
     "topic": "Idioms & Phrases",
-    "question": "i To put the cart before the horse",
+    "question": "To put the cart before the horse",
     "options": [
       "to force a person to do something",
-      "to offer a person what he cannot eat {",
+      "to offer a person what he cannot eat",
       "to raise obstacle",
-      "to reverse the natural order of things To put the cart before the horse"
+      "to reverse the natural order of things"
     ]
   },
   {
@@ -4138,9 +4034,9 @@
     "serial": "IDIOM-0319",
     "topicSerial": 319,
     "topic": "Idioms & Phrases",
-    "question": "Do not play — with your parent's hard-earned money. i",
+    "question": "Do not play — with your parent's hard-earned money.",
     "options": [
-      "hide and seck",
+      "hide and seek",
       "by car",
       "ducks and drakes",
       "fast and loose"
@@ -4190,7 +4086,7 @@
     "serial": "IDIOM-0323",
     "topicSerial": 323,
     "topic": "Idioms & Phrases",
-    "question": "| ‘To push somebody to the wall’",
+    "question": "‘To push somebody to the wall’",
     "options": [
       "To defeat him",
       "To heckle him",
@@ -4203,25 +4099,12 @@
     "serial": "IDIOM-0324",
     "topicSerial": 324,
     "topic": "Idioms & Phrases",
-    "question": "~— ‘Pivotal question ’— = i",
+    "question": "‘Pivotal question’ means —",
     "options": [
       "The relevant question",
       "The question which was asked before",
       "A question for future",
       "The most important question"
-    ]
-  },
-  {
-    "id": 8843,
-    "serial": "IDIOM-0325",
-    "topicSerial": 325,
-    "topic": "Idioms & Phrases",
-    "question": "What does the idiom mean?",
-    "options": [
-      "He was always physically aggressive",
-      "He was always trying to strech me",
-      "He was trying to make me stand up",
-      "He was always trying to make me fun"
     ]
   },
   {
@@ -4251,19 +4134,6 @@
     ]
   },
   {
-    "id": 8846,
-    "serial": "IDIOM-0328",
-    "topicSerial": 328,
-    "topic": "Idioms & Phrases",
-    "question": "‘To —",
-    "options": [
-      "remain faithful",
-      "attach on value",
-      "pay careful attention",
-      "serve by words only"
-    ]
-  },
-  {
     "id": 8847,
     "serial": "IDIOM-0329",
     "topicSerial": 329,
@@ -4273,7 +4143,7 @@
       "remain faithful",
       "pay careful attention",
       "show only outward respect",
-      "attach on value - | pay lip service"
+      "attach on value"
     ]
   },
   {
@@ -4381,19 +4251,6 @@
     ]
   },
   {
-    "id": 8856,
-    "serial": "IDIOM-0338",
-    "topicSerial": 338,
-    "topic": "Idioms & Phrases",
-    "question": "Choose the correct English : aT g",
-    "options": [
-      "A palmy day",
-      "Appropriate time g",
-      "Day of joy",
-      "Proper time : - —~"
-    ]
-  },
-  {
     "id": 8857,
     "serial": "IDIOM-0339",
     "topicSerial": 339,
@@ -4403,7 +4260,7 @@
       "to suffer",
       "to succeed",
       "to complete a task",
-      "to pass the blame to someone else | Pass the buck"
+      "to pass the blame to someone else"
     ]
   },
   {
@@ -4589,19 +4446,6 @@
     ]
   },
   {
-    "id": 8873,
-    "serial": "IDIOM-0355",
-    "topicSerial": 355,
-    "topic": "Idioms & Phrases",
-    "question": "The correct Bengali of ‘One must lay by something against the rainy day. aw?",
-    "options": [
-      "Hee ARCA Ty",
-      "frer ora ete SIT | at",
-      "Sida aca aye fet Foe etd) after GAT FAT Fat",
-      "aba fer reer Bae"
-    ]
-  },
-  {
     "id": 8874,
     "serial": "IDIOM-0356",
     "topicSerial": 356,
@@ -4619,7 +4463,7 @@
     "serial": "IDIOM-0357",
     "topicSerial": 357,
     "topic": "Idioms & Phrases",
-    "question": "i! ‘Rank and file’ means — i",
+    "question": "‘Rank and file’ means —",
     "options": [
       "Details",
       "Common men",
@@ -4676,7 +4520,7 @@
       "Anxiety",
       "Worry",
       "Disaster",
-      "obstacle ~"
+      "obstacle"
     ]
   },
   {
@@ -4762,7 +4606,7 @@
     "serial": "IDIOM-0368",
     "topicSerial": 368,
     "topic": "Idioms & Phrases",
-    "question": "The meaning of the idiom ‘Swang song’ is- i",
+    "question": "The meaning of the idiom ‘Swan song’ is —",
     "options": [
       "Sweat tone of swan",
       "Last work of a playwright",
@@ -4996,12 +4840,12 @@
     "serial": "IDIOM-0386",
     "topicSerial": 386,
     "topic": "Idioms & Phrases",
-    "question": "i A snake in the grass- |",
+    "question": "A snake in the grass —",
     "options": [
       "Secret or hidden enemy",
-      "Unforeseen happening M",
+      "Unforeseen happening",
       "Unrecognizable danger",
-      "Unreliable person . A snake in the grass"
+      "Unreliable person"
     ]
   },
   {
@@ -5061,10 +4905,10 @@
     "serial": "IDIOM-0391",
     "topicSerial": 391,
     "topic": "Idioms & Phrases",
-    "question": "_ # The expression “to see red”",
+    "question": "The expression “to see red” means —",
     "options": [
       "to become very angry",
-      "to draw blood ater cary aareh f&",
+      "to draw blood",
       "to be enthusiastic",
       "to be lethargic"
     ]
@@ -5077,7 +4921,7 @@
     "question": "‘six of, one and a half of a dozen of another’ means —-",
     "options": [
       "twelve pieces",
-      "negligible difference AVA HET",
+      "negligible difference",
       "thoroughly",
       "countless"
     ]
@@ -5165,7 +5009,7 @@
     "serial": "IDIOM-0399",
     "topicSerial": 399,
     "topic": "Idioms & Phrases",
-    "question": "ilies The expression ‘take into account’ means- sii i",
+    "question": "The expression ‘take into account’ means —",
     "options": [
       "count numbers",
       "consider",
@@ -5178,12 +5022,12 @@
     "serial": "IDIOM-0400",
     "topicSerial": 400,
     "topic": "Idioms & Phrases",
-    "question": "Bee I never read instruction manual. I learned how to use the computer by trial and —- ) y",
+    "question": "I never read the instruction manual. I learned how to use the computer by trial and —",
     "options": [
       "error",
       "mistake",
       "test",
-      "experiment (B) \\"
+      "experiment"
     ]
   },
   {
@@ -5191,7 +5035,7 @@
     "serial": "IDIOM-0401",
     "topicSerial": 401,
     "topic": "Idioms & Phrases",
-    "question": "| & ‘To be partial of something’ means to—",
+    "question": "‘To be partial to something’ means to —",
     "options": [
       "want half",
       "like it",
@@ -5724,7 +5568,7 @@
     "serial": "IDIOM-0442",
     "topicSerial": 442,
     "topic": "Idioms & Phrases",
-    "question": "The idiom ‘be all ears’ means --- (Fras, gent @",
+    "question": "The idiom ‘be all ears’ means —",
     "options": [
       "listen with great interest and curiosity",
       "become fully aware of something important",
@@ -5763,10 +5607,10 @@
     "serial": "IDIOM-0445",
     "topicSerial": 445,
     "topic": "Idioms & Phrases",
-    "question": "| The meaning of ‘feel at home ?",
+    "question": "The meaning of ‘feel at home’ is —",
     "options": [
       "Calm & Quiet",
-      "Free & Easy TENE CAPOTA",
+      "Free & Easy",
       "Familiar & Known",
       "Proficient & Expert"
     ]
@@ -5815,12 +5659,12 @@
     "serial": "IDIOM-0449",
     "topicSerial": 449,
     "topic": "Idioms & Phrases",
-    "question": "‘A man of letters’ means : ;",
+    "question": "‘A man of letters’ means —",
     "options": [
       "A fool",
       "A stupid person",
       "A wise person",
-      "A cunning person ({@"
+      "A cunning person"
     ]
   },
   {
@@ -5828,7 +5672,7 @@
     "serial": "IDIOM-0450",
     "topicSerial": 450,
     "topic": "Idioms & Phrases",
-    "question": "| A bolt from the blue means : =",
+    "question": "A bolt from the blue means —",
     "options": [
       "A thunderstorm",
       "A sudden unfortunate occurrence",
@@ -5837,29 +5681,16 @@
     ]
   },
   {
-    "id": 8969,
-    "serial": "IDIOM-0451",
-    "topicSerial": 451,
-    "topic": "Idioms & Phrases",
-    "question": "| ‘A bolt from the blue? 75rd atett earn coraib? |",
-    "options": [
-      "TS eet AT",
-      "Frat crea seats",
-      "Ay Act OF We",
-      "CPCS FT"
-    ]
-  },
-  {
     "id": 8970,
     "serial": "IDIOM-0452",
     "topicSerial": 452,
     "topic": "Idioms & Phrases",
-    "question": "When we say 'The two brothers are at daggers drawn' we mean that they are : j : ,",
+    "question": "When we say 'The two brothers are at daggers drawn' we mean that they are —",
     "options": [
       "acquainted",
       "unknown",
       "friendly",
-      "unfriendly | at daggers drawn"
+      "unfriendly"
     ]
   },
   {
@@ -5867,12 +5698,12 @@
     "serial": "IDIOM-0453",
     "topicSerial": 453,
     "topic": "Idioms & Phrases",
-    "question": "| Lam desperate. All I necd really is someone to—",
+    "question": "I am desperate. All I need really is someone to —",
     "options": [
       "take me a hand",
-      "put me a hand APFCT",
+      "put me a hand",
       "give me a hand",
-      "showmeahand | Give/lend (somebody) a hand"
+      "show me a hand"
     ]
   },
   {
@@ -5893,7 +5724,7 @@
     "serial": "IDIOM-0455",
     "topicSerial": 455,
     "topic": "Idioms & Phrases",
-    "question": "ii. What is the meaning of the phrase ‘carry the day’? i",
+    "question": "What is the meaning of the phrase ‘carry the day’?",
     "options": [
       "busy allday",
       "free all day",
@@ -5906,7 +5737,7 @@
     "serial": "IDIOM-0456",
     "topicSerial": 456,
     "topic": "Idioms & Phrases",
-    "question": "iJ The phrase ‘carry the day’ means to — i",
+    "question": "The phrase ‘carry the day’ means to —",
     "options": [
       "pass time",
       "be victorious",
@@ -5958,7 +5789,7 @@
     "serial": "IDIOM-0460",
     "topicSerial": 460,
     "topic": "Idioms & Phrases",
-    "question": "| What is the meaning of the idiom ‘finger the pie’?",
+    "question": "What is the meaning of the idiom ‘finger the pie’?",
     "options": [
       "involve in something",
       "uninterested in something",
@@ -6140,12 +5971,12 @@
     "serial": "IDIOM-0474",
     "topicSerial": 474,
     "topic": "Idioms & Phrases",
-    "question": "‘Come into question’ means- ;",
+    "question": "‘Come into question’ means —",
     "options": [
       "to become a matter for doubt",
-      "to be matter for praise . _ +",
+      "to be a matter for praise",
       "to be a great event",
-      "to become a matter for writing i"
+      "to become a matter for writing"
     ]
   },
   {
@@ -6166,7 +5997,7 @@
     "serial": "IDIOM-0476",
     "topicSerial": 476,
     "topic": "Idioms & Phrases",
-    "question": "We can safely say that the business is now concluded so —. i",
+    "question": "We can safely say that the business is now concluded so —.",
     "options": [
       "that’s him",
       "that’s us",
@@ -6231,7 +6062,7 @@
     "serial": "IDIOM-0481",
     "topicSerial": 481,
     "topic": "Idioms & Phrases",
-    "question": "“Keeping a low profile’ means: ;",
+    "question": "‘Keeping a low profile’ means —",
     "options": [
       "avoiding attention",
       "attracting attention",
@@ -6298,23 +6129,10 @@
     "topic": "Idioms & Phrases",
     "question": "All his hopes were —",
     "options": [
-      "null and void {(@i&) <ifet}",
-      "nipped in the bud (ergta far? art)",
+      "null and void",
+      "nipped in the bud",
       "out of date",
       "now and then"
-    ]
-  },
-  {
-    "id": 9005,
-    "serial": "IDIOM-0487",
-    "topicSerial": 487,
-    "topic": "Idioms & Phrases",
-    "question": "‘Null and void we f¥?",
-    "options": [
-      "afer",
-      "sees",
-      "BA",
-      "are"
     ]
   },
   {
@@ -6665,7 +6483,7 @@
       "helpful person",
       "birds of same nature",
       "persons of same nature",
-      "birds of same color — *"
+      "birds of same color"
     ]
   },
   {
@@ -6699,7 +6517,7 @@
     "serial": "IDIOM-0517",
     "topicSerial": 517,
     "topic": "Idioms & Phrases",
-    "question": "a a My presence to him was like a red-rag to. a —. =",
+    "question": "My presence to him was like a red rag to a —.",
     "options": [
       "horse",
       "bee",
@@ -6790,7 +6608,7 @@
     "serial": "IDIOM-0524",
     "topicSerial": 524,
     "topic": "Idioms & Phrases",
-    "question": "The meaning of the phrase, ‘to smell a rat’? is: ;",
+    "question": "The meaning of the phrase ‘to smell a rat’ is —",
     "options": [
       "To see signs of plague epidemic",
       "To get a bad smell of a dead rat",
@@ -6861,19 +6679,6 @@
       "Pre-intermediate knowledge",
       "Intermediate knowledge",
       "Elementary knowledge"
-    ]
-  },
-  {
-    "id": 9048,
-    "serial": "IDIOM-0530",
-    "topicSerial": 530,
-    "topic": "Idioms & Phrases",
-    "question": "OCs ASAHI Sat Beater —.",
-    "options": [
-      "He was dishonoured",
-      "He was brought to brim",
-      "He was brought to book",
-      "He was punished"
     ]
   },
   {
@@ -6998,10 +6803,10 @@
     "serial": "IDIOM-0540",
     "topicSerial": 540,
     "topic": "Idioms & Phrases",
-    "question": "| ae What is the meaning of the idiom ‘pins and needles’? !",
+    "question": "What is the meaning of the idiom ‘pins and needles’?",
     "options": [
       "Uncomfortable feeling in a part of the body",
-      "Part of a tailor’s sewing kit i",
+      "Part of a tailor’s sewing kit",
       "Uncomfortable wearing new shoes",
       "Part of a electrician’s tool kit"
     ]
@@ -7055,7 +6860,7 @@
       "to us",
       "to light",
       "to board",
-      "to stand ~"
+      "to stand"
     ]
   },
   {
@@ -7076,12 +6881,12 @@
     "serial": "IDIOM-0546",
     "topicSerial": 546,
     "topic": "Idioms & Phrases",
-    "question": "|, He tried to pull my leg, but I saw through the game.",
+    "question": "He tried to pull my leg, but I saw through the game.",
     "options": [
       "befool me in a humorous way",
-      "pull my leg to stretch it j",
+      "pull my leg to stretch it",
       "take hold of my leg",
-      "put his hand on my feet to seek pardon ”"
+      "put his hand on my feet to seek pardon"
     ]
   },
   {
@@ -7157,7 +6962,7 @@
     "question": "‘To build a castle in the air’ means —.",
     "options": [
       "beautiful fort",
-      "real plan (sea *ferat)",
+      "real plan",
       "building full of air",
       "absurd imagination"
     ]
@@ -7237,7 +7042,7 @@
       "in the sky",
       "in the stratosphere",
       "into history",
-      "into the blue ae _ a SS the important documents with him, leaving"
+      "into the blue"
     ]
   },
   {
@@ -7280,19 +7085,6 @@
     ]
   },
   {
-    "id": 9080,
-    "serial": "IDIOM-0562",
-    "topicSerial": 562,
-    "topic": "Idioms & Phrases",
-    "question": "y What is the meaning of ‘hard and fixed’? |",
-    "options": [
-      "arareat",
-      "frerre",
-      "fers",
-      "Bieter"
-    ]
-  },
-  {
     "id": 9081,
     "serial": "IDIOM-0563",
     "topicSerial": 563,
@@ -7323,7 +7115,7 @@
     "serial": "IDIOM-0565",
     "topicSerial": 565,
     "topic": "Idioms & Phrases",
-    "question": "Choose the meaning of the idiom ‘Take the bull by thehorns'. —~—~—+*(",
+    "question": "Choose the meaning of the idiom ‘Take the bull by the horns’.",
     "options": [
       "To challenge the enemy with courage",
       "Force the enemy to submit",
@@ -7336,7 +7128,7 @@
     "serial": "IDIOM-0566",
     "topicSerial": 566,
     "topic": "Idioms & Phrases",
-    "question": "'Once in a blue moon' means— |",
+    "question": "'Once in a blue moon' means —",
     "options": [
       "always",
       "very rarely",
@@ -7362,7 +7154,7 @@
     "serial": "IDIOM-0568",
     "topicSerial": 568,
     "topic": "Idioms & Phrases",
-    "question": "The idiom ‘Let the cat out of the bag’ means — |",
+    "question": "The idiom ‘Let the cat out of the bag’ means —",
     "options": [
       "to help the poor",
       "to solve someone’s problem",
@@ -7471,7 +7263,7 @@
       "variance",
       "variety",
       "variation",
-      "variable r ™ (Or Law)"
+      "variable"
     ]
   },
   {
@@ -7505,7 +7297,7 @@
     "serial": "IDIOM-0579",
     "topicSerial": 579,
     "topic": "Idioms & Phrases",
-    "question": "| The officer asked the security guards to be —. /",
+    "question": "The officer asked the security guards to be —.",
     "options": [
       "on purpose",
       "on the alert",
@@ -7557,11 +7349,11 @@
     "serial": "IDIOM-0583",
     "topicSerial": 583,
     "topic": "Idioms & Phrases",
-    "question": "\\{\\ He looked over the paper —.",
+    "question": "He looked over the paper —.",
     "options": [
       "up and down",
       "hard and fast",
-      "at a glace",
+      "at a glance",
       "out of print"
     ]
   },
@@ -7627,7 +7419,7 @@
       "nip in the bud",
       "in the nick of time",
       "muster strong",
-      "in respect of (@I*I@)"
+      "in respect of"
     ]
   },
   {
@@ -7765,12 +7557,12 @@
     "serial": "IDIOM-0599",
     "topicSerial": 599,
     "topic": "Idioms & Phrases",
-    "question": "They were very — to protect me. —",
+    "question": "They were very — to protect me.",
     "options": [
       "fold up",
       "white sale",
       "heart of gold",
-      "up and doing (*fera, ett)"
+      "up and doing"
     ]
   },
   {
@@ -7797,19 +7589,6 @@
       "Asking something",
       "Not knowing about something",
       "Looking for something"
-    ]
-  },
-  {
-    "id": 9120,
-    "serial": "IDIOM-0602",
-    "topicSerial": 602,
-    "topic": "Idioms & Phrases",
-    "question": "—, enjoyed my time at college.",
-    "options": [
-      "to a disadvantage",
-      "from a disadvantage",
-      "in a disadvantage",
-      "at a disadvantage"
     ]
   },
   {
@@ -7963,9 +7742,9 @@
     "question": "At last England carried the day. The underlined phrase means —",
     "options": [
       "lost",
-      "drew(@)",
+      "drew",
       "leveled",
-      "won i >"
+      "won"
     ]
   },
   {
@@ -8064,7 +7843,7 @@
     "serial": "IDIOM-0622",
     "topicSerial": 622,
     "topic": "Idioms & Phrases",
-    "question": "Iwas — a terrible jam. |",
+    "question": "I was — a terrible jam.",
     "options": [
       "stuck into",
       "stuck in",
@@ -8207,7 +7986,7 @@
     "serial": "IDIOM-0633",
     "topicSerial": 633,
     "topic": "Idioms & Phrases",
-    "question": "| The phrase 'conservative outlook ’ refers to -",
+    "question": "The phrase 'conservative outlook’ refers to —",
     "options": [
       "openness",
       "restrictions",
@@ -8324,7 +8103,7 @@
     "serial": "IDIOM-0642",
     "topicSerial": 642,
     "topic": "Idioms & Phrases",
-    "question": "‘Black and blue (#at %t)’ means-",
+    "question": "‘Black and blue’ means —",
     "options": [
       "sorely",
       "infinity",
@@ -8343,19 +8122,6 @@
       "To reveal a secret",
       "To get exhausted",
       "To fight"
-    ]
-  },
-  {
-    "id": 9162,
-    "serial": "IDIOM-0644",
-    "topicSerial": 644,
-    "topic": "Idioms & Phrases",
-    "question": "‘Bad blood’ x —",
-    "options": [
-      "sara aye",
-      "earara",
-      "wamies",
-      "wieata"
     ]
   },
   {
@@ -8636,7 +8402,7 @@
     "serial": "IDIOM-0666",
     "topicSerial": 666,
     "topic": "Idioms & Phrases",
-    "question": "‘Stay the course’ means- ;",
+    "question": "‘Stay the course’ means —",
     "options": [
       "to stop doing something until it has been complete",
       "to continue doing something until it has been complete",
@@ -8655,19 +8421,6 @@
       "abruptly",
       "enormously",
       "excessively"
-    ]
-  },
-  {
-    "id": 9186,
-    "serial": "IDIOM-0668",
-    "topicSerial": 668,
-    "topic": "Idioms & Phrases",
-    "question": "\"Dilly dally’",
-    "options": [
-      "SAT Fat",
-      "oreregt sat",
-      "SAT cat eat",
-      "corte eat"
     ]
   },
   {
@@ -8805,12 +8558,12 @@
     "serial": "IDIOM-0679",
     "topicSerial": 679,
     "topic": "Idioms & Phrases",
-    "question": "The man was arrested — the murder of his wife. The man was arrested — the murder of his friend.",
+    "question": "The man was arrested — the murder of his wife.",
     "options": [
       "in connection with",
       "in compliance with",
       "with reference to",
-      "with regards to (?#)"
+      "with regards to"
     ]
   },
   {
@@ -8883,7 +8636,7 @@
     "serial": "IDIOM-0685",
     "topicSerial": 685,
     "topic": "Idioms & Phrases",
-    "question": "The students wrote the essay — the instruction of their teacher. |",
+    "question": "The students wrote the essay — the instruction of their teacher.",
     "options": [
       "accordance with",
       "accordingly",
@@ -8896,7 +8649,7 @@
     "serial": "IDIOM-0686",
     "topicSerial": 686,
     "topic": "Idioms & Phrases",
-    "question": "I’m so mad at my friend. He was supposed to return the money he had borrowed | from me but he stood me up. |",
+    "question": "I’m so mad at my friend. He was supposed to return the money he had borrowed from me but he stood me up.",
     "options": [
       "forget",
       "came without the money",
@@ -8927,7 +8680,7 @@
       "top to bottom",
       "heavily",
       "moderately",
-      "roughly <a r > a) incredulous b) deaf (co#) guilty d) hurt"
+      "roughly"
     ]
   },
   {
@@ -9013,7 +8766,7 @@
     "serial": "IDIOM-0695",
     "topicSerial": 695,
     "topic": "Idioms & Phrases",
-    "question": "~ ‘To make a clean breast of ? means — _ a",
+    "question": "‘To make a clean breast of’ means —",
     "options": [
       "To gain prominence",
       "To praise oneself",
@@ -9052,7 +8805,7 @@
     "serial": "IDIOM-0698",
     "topicSerial": 698,
     "topic": "Idioms & Phrases",
-    "question": "Evil correct interpretation of ‘A tree is known by the fruit it bears.’ |",
+    "question": "The correct interpretation of ‘A tree is known by the fruit it bears’ is —",
     "options": [
       "Evil can never be disguised",
       "A person is known by his/her deeds",
@@ -9078,11 +8831,11 @@
     "serial": "IDIOM-0700",
     "topicSerial": 700,
     "topic": "Idioms & Phrases",
-    "question": "A yellow suit with yellow cap puts him over the top. Choose the correct meaning of ‘over the top ’ ==",
+    "question": "A yellow suit with yellow cap puts him over the top. Choose the correct meaning of ‘over the top’ —",
     "options": [
       "Excessive",
       "On the bank",
-      "onthe top",
+      "on the top",
       "Look smart"
     ]
   },
@@ -9117,7 +8870,7 @@
     "serial": "IDIOM-0703",
     "topicSerial": 703,
     "topic": "Idioms & Phrases",
-    "question": "No one knew what to say, but at last I broke the ice. | ‘To break the ice’ means",
+    "question": "No one knew what to say, but at last I broke the ice. ‘To break the ice’ means —",
     "options": [
       "to crack the ice",
       "to start quarreling",
@@ -9156,12 +8909,12 @@
     "serial": "IDIOM-0706",
     "topicSerial": 706,
     "topic": "Idioms & Phrases",
-    "question": "To catch one’s eye _ j",
+    "question": "To catch one’s eye means —",
     "options": [
       "to pay attention",
       "to reconsider",
       "to overlook",
-      "to attract attention d ~~"
+      "to attract attention"
     ]
   }
 ]

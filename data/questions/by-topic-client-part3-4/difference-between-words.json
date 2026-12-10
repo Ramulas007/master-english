@@ -4,7 +4,7 @@
     "serial": "DIFF-0001",
     "topicSerial": 1,
     "topic": "Difference Between Words",
-    "question": "Frequent closures of universities badly — academic progress. |",
+    "question": "Frequent closures of universities badly — academic progress.",
     "options": [
       "affect",
       "effect",
@@ -95,12 +95,12 @@
     "serial": "DIFF-0008",
     "topicSerial": 8,
     "topic": "Difference Between Words",
-    "question": "He was unable to — to the play in my speech. _",
+    "question": "He was unable to — to the play in my speech.",
     "options": [
       "illusion",
       "elision",
       "allusion",
-      "insinuation | insinuation (+ that)"
+      "insinuation"
     ]
   },
   {
@@ -108,12 +108,12 @@
     "serial": "DIFF-0009",
     "topicSerial": 9,
     "topic": "Difference Between Words",
-    "question": "A troupe of — has gone to entertain (water FI) the soldiers.",
+    "question": "A troupe of — has gone to entertain the soldiers.",
     "options": [
       "artists",
       "artistes",
       "artisans",
-      "artificers r ~ ‘T have been to a place (=I have visited a place)"
+      "artificers"
     ]
   },
   {
@@ -121,7 +121,7 @@
     "serial": "DIFF-0010",
     "topicSerial": 10,
     "topic": "Difference Between Words",
-    "question": "Have you ever...... abroad? ; i?",
+    "question": "Have you ever — abroad?",
     "options": [
       "gone",
       "visit",
@@ -147,7 +147,7 @@
     "serial": "DIFF-0012",
     "topicSerial": 12,
     "topic": "Difference Between Words",
-    "question": "| What does the sentence, “I have been to Chittagong” imply? —",
+    "question": "What does the sentence, “I have been to Chittagong” imply? —",
     "options": [
       "I went to Chittagong",
       "I lived in Chittagong",
@@ -173,7 +173,7 @@
     "serial": "DIFF-0014",
     "topicSerial": 14,
     "topic": "Difference Between Words",
-    "question": "Haye you ever —-— Sunderbans? i",
+    "question": "Have you ever — Sunderbans?",
     "options": [
       "looked, on, to",
       "been, to, the",
@@ -368,7 +368,7 @@
     "serial": "DIFF-0029",
     "topicSerial": 29,
     "topic": "Difference Between Words",
-    "question": "The-—condition of our family is bad. |",
+    "question": "The —condition of our family is bad.",
     "options": [
       "economic",
       "economical",
@@ -459,7 +459,7 @@
     "serial": "DIFF-0036",
     "topicSerial": 36,
     "topic": "Difference Between Words",
-    "question": "| Thope he doesn’t — his job. . _",
+    "question": "I hope he doesn’t — his job.",
     "options": [
       "lost",
       "loose (I)",
@@ -472,11 +472,11 @@
     "serial": "DIFF-0037",
     "topicSerial": 37,
     "topic": "Difference Between Words",
-    "question": "‘War How would you — your temper over such a trivial matter. ;",
+    "question": "How would you — your temper over such a trivial matter.",
     "options": [
       "loose",
       "loss",
-      "lose @",
+      "lose",
       "lost"
     ]
   },
@@ -498,12 +498,12 @@
     "serial": "DIFF-0039",
     "topicSerial": 39,
     "topic": "Difference Between Words",
-    "question": "He prefers to wear — clothing when exercising. id",
+    "question": "He prefers to wear — clothing when exercising.",
     "options": [
-      "loose ()",
-      "lose (@%)",
+      "loose",
+      "lose",
       "louse",
-      "losse (Law)"
+      "losse"
     ]
   },
   {
@@ -589,7 +589,7 @@
     "serial": "DIFF-0046",
     "topicSerial": 46,
     "topic": "Difference Between Words",
-    "question": "Be careful, he is a very — man. ;",
+    "question": "Be careful, he is a very — man.",
     "options": [
       "sensible",
       "sensual",
@@ -680,7 +680,7 @@
     "serial": "DIFF-0053",
     "topicSerial": 53,
     "topic": "Difference Between Words",
-    "question": "} Everything is going to be —. Everything was —.",
+    "question": "Everything is going to be —. Everything was —.",
     "options": [
       "alright",
       "allright",
@@ -836,11 +836,11 @@
     "serial": "DIFF-0065",
     "topicSerial": 65,
     "topic": "Difference Between Words",
-    "question": "We always prefer a — place,",
+    "question": "We always prefer a — place.",
     "options": [
       "quite",
       "quit",
-      "quict",
+      "quiet",
       "quet"
     ]
   },
@@ -914,12 +914,12 @@
     "serial": "DIFF-0071",
     "topicSerial": 71,
     "topic": "Difference Between Words",
-    "question": "- # Our school building has a good —. .",
+    "question": "Our school building has a good —.",
     "options": [
       "sight",
       "side",
       "cite",
-      "site i Sitenoun : place, position, location, spot, SIM, sightnoun"
+      "site"
     ]
   },
   {
@@ -927,12 +927,12 @@
     "serial": "DIFF-0072",
     "topicSerial": 72,
     "topic": "Difference Between Words",
-    "question": "i A horse-rider has to adjust the saddle and — before riding. |",
+    "question": "A horse-rider has to adjust the saddle and — before riding.",
     "options": [
       "manes",
-      "reins (@%)",
+      "reins",
       "reigns",
-      "rains !"
+      "rains"
     ]
   },
   {
@@ -985,19 +985,6 @@
       "humane",
       "human",
       "humanish"
-    ]
-  },
-  {
-    "id": 9924,
-    "serial": "DIFF-0077",
-    "topicSerial": 77,
-    "topic": "Difference Between Words",
-    "question": "Charitable agencies have appealed —",
-    "options": [
-      "human",
-      "humane",
-      "humanistic",
-      "humanitarian"
     ]
   },
   {
@@ -1270,20 +1257,7 @@
       "quite, at",
       "quiet, in",
       "quiet, at",
-      "quiet, about r ~"
-    ]
-  },
-  {
-    "id": 9946,
-    "serial": "DIFF-0099",
-    "topicSerial": 99,
-    "topic": "Difference Between Words",
-    "question": "eecaT RareIoT Memey? RaReTS SAAT CHAD?",
-    "options": [
-      "Have you gone to Kuakata?",
-      "Have you ever gone Kuakata?",
-      "Have you been to Kuakata? —_‘",
-      "Did you ever go to Kuakata?"
+      "quiet, about"
     ]
   },
   {

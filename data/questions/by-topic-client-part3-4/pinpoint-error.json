@@ -17,7 +17,7 @@
     "serial": "PIN-0004",
     "topicSerial": 4,
     "topic": "Pinpoint error",
-    "question": "In Bangladesh, there are much holidays throughout the year. |",
+    "question": "In Bangladesh, there are much holidays throughout the year.",
     "options": [
       "There",
       "Much",
@@ -69,25 +69,12 @@
     "serial": "PIN-0009",
     "topicSerial": 9,
     "topic": "Pinpoint error",
-    "question": "? Do you know the student who books were stolen? &",
+    "question": "Do you know the student who books were stolen?",
     "options": [
       "Do",
       "know",
       "who",
       "were"
-    ]
-  },
-  {
-    "id": 7343,
-    "serial": "PIN-0010",
-    "topicSerial": 10,
-    "topic": "Pinpoint error",
-    "question": "The maj news is about violence or scandal.",
-    "options": [
-      "The",
-      "to",
-      "news",
-      "violence"
     ]
   },
   {

@@ -61,7 +61,7 @@
       "Simple sentence",
       "Complex sentence",
       "Compound sentence",
-      "Exclamatory sentence ~ compound"
+      "Exclamatory sentence"
     ]
   },
   {
@@ -225,7 +225,7 @@
     "serial": "SCC-0018",
     "topicSerial": 18,
     "topic": "Simple, Complex, Compound Sentence",
-    "question": "What type of sentence ‘Work or you Will fail? is? |",
+    "question": "What type of sentence is ‘Work or you will fail’?",
     "options": [
       "a complex sentence",
       "a compound sentence",
@@ -563,7 +563,7 @@
     "serial": "SCC-0044",
     "topicSerial": 44,
     "topic": "Simple, Complex, Compound Sentence",
-    "question": "~ Because of illness, he could not attend the meeting. This is a -—- (BBA)",
+    "question": "Because of illness, he could not attend the meeting. This is a —",
     "options": [
       "simple sentence",
       "complex sentence",
@@ -706,7 +706,7 @@
     "serial": "SCC-0055",
     "topicSerial": 55,
     "topic": "Simple, Complex, Compound Sentence",
-    "question": "Move and die. (Simple) |",
+    "question": "Move and die. (Simple)",
     "options": [
       "If you move, you will die",
       "By moving you will die",
@@ -901,25 +901,12 @@
     "serial": "SCC-0070",
     "topicSerial": 70,
     "topic": "Simple, Complex, Compound Sentence",
-    "question": "He died in the village where he was born. The simple form of the complex sentence is - e",
+    "question": "He died in the village where he was born. The simple form of the complex sentence is —",
     "options": [
       "He died in his village",
       "He was born in a village and died in the same village",
       "He died in his native village",
       "He died ina village where his birth took place"
-    ]
-  },
-  {
-    "id": 7089,
-    "serial": "SCC-0071",
-    "topicSerial": 71,
-    "topic": "Simple, Complex, Compound Sentence",
-    "question": "Identify the correct transformation of ‘He m. die a",
-    "options": [
-      "Health and wealth are the same",
-      "ealth is wealth into a complex sentence. bee ‘ a is health which is wealth",
-      "Health is wealthy",
-      "Health is a good wealth"
     ]
   },
   {
@@ -1011,19 +998,6 @@
       "Unless you help him he can do nothing",
       "He can do nothing without your help",
       "He cannot do anything unless you help him"
-    ]
-  },
-  {
-    "id": 7097,
-    "serial": "SCC-0079",
-    "topicSerial": 79,
-    "topic": "Simple, Complex, Compound Sentence",
-    "question": "Choose the correct sentence simple sentence of :",
-    "options": [
-      "This is her knitting needle",
-      "This is the needle the she uses for knitting",
-      "This is the needle for knitting",
-      "This needle can be used for knitting. —<"
     ]
   },
   {
@@ -1170,19 +1144,6 @@
     ]
   },
   {
-    "id": 7109,
-    "serial": "SCC-0091",
-    "topicSerial": 91,
-    "topic": "Simple, Complex, Compound Sentence",
-    "question": "He appeared at the examination but failed. Transform into compelx sentence.",
-    "options": [
-      "Though he appeared at the examination but failed",
-      "He was appeared at the examination but failed",
-      "Having he appeared at the examination but failed",
-      "Being he appeared at the examination but failed"
-    ]
-  },
-  {
     "id": 7110,
     "serial": "SCC-0092",
     "topicSerial": 92,
@@ -1239,9 +1200,9 @@
     "serial": "SCC-0096",
     "topicSerial": 96,
     "topic": "Simple, Complex, Compound Sentence",
-    "question": "é When we woke up, it was raining. (Make it simple) i a",
+    "question": "When we woke up, it was raining. (Make it simple)",
     "options": [
-      "At the time of his waking it was raining “at, On his waking up, it was raining",
+      "On our waking up, it was raining",
       "He woke up and it was raining",
       "He was wokeing up and it was raining",
       "He was woke up and at the same time it was raining"

@@ -1,18 +1,5 @@
 [
   {
-    "id": 10299,
-    "serial": "MISC-0001",
-    "topicSerial": 1,
-    "topic": "Miscellaneous",
-    "question": "Sater toot ster |",
-    "options": [
-      "It has struck five",
-      "It is five",
-      "It is five o’clock now",
-      "It has reached five now"
-    ]
-  },
-  {
     "id": 10300,
     "serial": "MISC-0002",
     "topicSerial": 2,
@@ -62,19 +49,6 @@
       "It is six minutes to ten",
       "It is ten minutes to six",
       "It is ten minutes to six hours"
-    ]
-  },
-  {
-    "id": 10304,
-    "serial": "MISC-0006",
-    "topicSerial": 6,
-    "topic": "Miscellaneous",
-    "question": "Baar aterce FRG ae | _",
-    "options": [
-      "It is ten minutes to two",
-      "It is ten to two",
-      "It is two minutes to ten",
-      "It is ten hours to two"
     ]
   },
   {
@@ -160,10 +134,10 @@
     "serial": "MISC-0013",
     "topicSerial": 13,
     "topic": "Miscellaneous",
-    "question": "Which one of the following is not a response to an apology? i|",
+    "question": "Which one of the following is not a response to an apology?",
     "options": [
       "Nevermind",
-      "That’sok",
+      "That’s ok",
       "No matter",
       "Many thanks"
     ]
@@ -186,7 +160,7 @@
     "serial": "MISC-0015",
     "topicSerial": 15,
     "topic": "Miscellaneous",
-    "question": "Identify the informal expression. — - |",
+    "question": "Identify the informal expression.",
     "options": [
       "Hi",
       "Thank you",
@@ -368,7 +342,7 @@
     "serial": "MISC-0029",
     "topicSerial": 29,
     "topic": "Miscellaneous",
-    "question": "\\notified —I had changed my address. |",
+    "question": "I notified — I had changed my address.",
     "options": [
       "with the bank that",
       "the bank that",
@@ -459,7 +433,7 @@
     "serial": "MISC-0036",
     "topicSerial": 36,
     "topic": "Miscellaneous",
-    "question": "Identify the masculine gender. |",
+    "question": "Identify the masculine gender.",
     "options": [
       "Spinster",
       "Ewe",
@@ -472,12 +446,12 @@
     "serial": "MISC-0037",
     "topicSerial": 37,
     "topic": "Miscellaneous",
-    "question": "Feminine gender of 'Man'— i",
+    "question": "Feminine gender of 'Man' —",
     "options": [
       "Lady",
       "Girl",
       "Female",
-      "Woman _—I cannot help you in this situation"
+      "Woman"
     ]
   },
   {
@@ -488,9 +462,9 @@
     "question": "He gave me five books. In this sentence which is the adjective?",
     "options": [
       "Books",
-      "Gave ~",
+      "Gave",
       "Me",
-      "Five five \"at books (noun)"
+      "Five"
     ]
   },
   {
@@ -563,9 +537,9 @@
     "serial": "MISC-0044",
     "topicSerial": 44,
     "topic": "Miscellaneous",
-    "question": "Change the voice of the sentence- She never understood me, whenever I said | something.",
+    "question": "Change the voice of the sentence — She never understood me, whenever I said something.",
     "options": [
-      "Whenever J said something, I never understood by her",
+      "Whenever I said something, I never understood by her",
       "Whenever I said something, I had never understood by her",
       "Whenever I said something, I was being never understood by her",
       "Whenever I said something, I was never understood by her"
@@ -620,7 +594,7 @@
       "Father said that the earth had moved round the sun",
       "Father said that the earth has moved round the sun",
       "Father said that the earth moved round the sun",
-      "Father said that the earth moves round the sun. ‘ ~ >"
+      "Father said that the earth moves round the sun"
     ]
   },
   {
@@ -706,7 +680,7 @@
     "serial": "MISC-0055",
     "topicSerial": 55,
     "topic": "Miscellaneous",
-    "question": "Simple sentence consists of -— j",
+    "question": "Simple sentence consists of —",
     "options": [
       "four clauses",
       "two clauses",
@@ -719,12 +693,12 @@
     "serial": "MISC-0056",
     "topicSerial": 56,
     "topic": "Miscellaneous",
-    "question": "| He seems to be happy with his achievement, —?",
+    "question": "He seems to be happy with his achievement, —?",
     "options": [
       "wasn’t he",
       "has he",
       "isn’t she",
-      "doesn’t he Ihave done my duty, —?"
+      "doesn’t he"
     ]
   },
   {
@@ -745,10 +719,10 @@
     "serial": "MISC-0058",
     "topicSerial": 58,
     "topic": "Miscellaneous",
-    "question": "Which one is the correet question to ask?",
+    "question": "Which one is the correct question to ask?",
     "options": [
       "Do you have a complain against me?",
-      "Do you have a complained against me? noun @% complaint",
+      "Do you have a complained against me?",
       "Do you have a complains against me?",
       "Do you have a complaint against me?"
     ]
@@ -906,7 +880,7 @@
       "lightness",
       "heaviness",
       "elasticity",
-      "viscosity (AT@eT)"
+      "viscosity"
     ]
   },
   {
@@ -914,10 +888,10 @@
     "serial": "MISC-0071",
     "topicSerial": 71,
     "topic": "Miscellaneous",
-    "question": "\"Taj Mahal! is a- _",
+    "question": "Taj Mahal is a —",
     "options": [
       "Monument",
-      "Castle (@f)",
+      "Castle",
       "Tower",
       "Mansion"
     ]
@@ -953,7 +927,7 @@
     "serial": "MISC-0074",
     "topicSerial": 74,
     "topic": "Miscellaneous",
-    "question": "In the 18th Century the Mughal Empire begun to —. |",
+    "question": "In the 18th Century the Mughal Empire begun to —.",
     "options": [
       "discriminate",
       "differentiate",
@@ -966,7 +940,7 @@
     "serial": "MISC-0075",
     "topicSerial": 75,
     "topic": "Miscellaneous",
-    "question": "| Class relations and societal conflict is the key understanding of —.",
+    "question": "Class relations and societal conflict is the key understanding of —.",
     "options": [
       "Feminism",
       "Structuralism",
@@ -1083,12 +1057,12 @@
     "serial": "MISC-0084",
     "topicSerial": 84,
     "topic": "Miscellaneous",
-    "question": "We couldn’t buy anything because - of the shops were open. | |",
+    "question": "We couldn’t buy anything because — of the shops were open.",
     "options": [
       "all",
       "no one",
       "none",
-      "nothing P"
+      "nothing"
     ]
   },
   {
@@ -1122,12 +1096,12 @@
     "serial": "MISC-0087",
     "topicSerial": 87,
     "topic": "Miscellaneous",
-    "question": "| Since the island soil has been barren for so many years, the islanders must — much | of their food. |",
+    "question": "Since the island soil has been barren for so many years, the islanders must — much of their food.",
     "options": [
       "deliver",
       "import",
       "produce",
-      "utilize a ™~"
+      "utilize"
     ]
   },
   {
@@ -1174,10 +1148,10 @@
     "serial": "MISC-0091",
     "topicSerial": 91,
     "topic": "Miscellaneous",
-    "question": ": The attorney told his client that ..............",
+    "question": "The attorney told his client that —",
     "options": [
       "they had little chance of winning the case",
-      "the case was of a small chance to win. ~",
+      "the case was of a small chance to win",
       "it was nearly impossible to win him the case",
       "the case had a minimum chance to be won by him"
     ]
@@ -1200,7 +1174,7 @@
     "serial": "MISC-0093",
     "topicSerial": 93,
     "topic": "Miscellaneous",
-    "question": "~” People all over the world are starving — a",
+    "question": "People all over the world are starving —",
     "options": [
       "greater numbers",
       "in more numbers",
@@ -1213,7 +1187,7 @@
     "serial": "MISC-0094",
     "topicSerial": 94,
     "topic": "Miscellaneous",
-    "question": "The jurors were told =",
+    "question": "The jurors were told —",
     "options": [
       "talk all they wanted",
       "make lots of expressions",
@@ -1469,19 +1443,6 @@
     ]
   },
   {
-    "id": 10412,
-    "serial": "MISC-0114",
-    "topicSerial": 114,
-    "topic": "Miscellaneous",
-    "question": "How many parts are there in a letter? How many parts are in a private letter?",
-    "options": [
-      "six",
-      "three",
-      "four",
-      "five Private letter @t Zaid"
-    ]
-  },
-  {
     "id": 10413,
     "serial": "MISC-0115",
     "topicSerial": 115,
@@ -1531,32 +1492,6 @@
       "a single idea or topic",
       "topics",
       "more than one para"
-    ]
-  },
-  {
-    "id": 10417,
-    "serial": "MISC-0119",
-    "topicSerial": 119,
-    "topic": "Miscellaneous",
-    "question": "How many paras are in the Paragraph? fatllspstn eracaa Poareparra/sontera-xa| A paragraph must be written in — parn/paras. How many paragraphs are there in paragraph?",
-    "options": [
-      "one",
-      "two",
-      "three",
-      "four"
-    ]
-  },
-  {
-    "id": 10418,
-    "serial": "MISC-0120",
-    "topicSerial": 120,
-    "topic": "Miscellaneous",
-    "question": "A paragraph must have —",
-    "options": [
-      "one",
-      "two",
-      "three",
-      "four"
     ]
   },
   {

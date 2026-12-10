@@ -1261,19 +1261,6 @@
     ]
   },
   {
-    "id": 2814,
-    "serial": "PREP-0098",
-    "topicSerial": 98,
-    "topic": "Preposition",
-    "question": "I lent him a book – New York yesterday. I have just finished reading a book – the sub-Saharan economy.",
-    "options": [
-      "on",
-      "about",
-      "in",
-      "at"
-    ]
-  },
-  {
     "id": 2815,
     "serial": "PREP-0099",
     "topicSerial": 99,
@@ -1362,19 +1349,6 @@
       "toward",
       "over",
       "under"
-    ]
-  },
-  {
-    "id": 2822,
-    "serial": "PREP-0106",
-    "topicSerial": 106,
-    "topic": "Preposition",
-    "question": "He is walking – a corner shop/store. They walk – the room.",
-    "options": [
-      "to",
-      "for",
-      "at",
-      "into"
     ]
   },
   {
@@ -2994,7 +2968,7 @@
     "serial": "PREP-0232",
     "topicSerial": 232,
     "topic": "Preposition",
-    "question": "Professor Razzak was a scholar — refute.",
+    "question": "Professor Razzak was a scholar — repute.",
     "options": [
       "in",
       "of",

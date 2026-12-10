@@ -17,7 +17,7 @@
     "serial": "QUOT-0002",
     "topicSerial": 2,
     "topic": "Quotations",
-    "question": "Ary \"Better three hours too soon than a minute too late\" was said by- y",
+    "question": "“Better three hours too soon than a minute too late” was said by —",
     "options": [
       "Shakespeare",
       "Wordsworth",
@@ -43,7 +43,7 @@
     "serial": "QUOT-0004",
     "topicSerial": 4,
     "topic": "Quotations",
-    "question": "| All the world’s a stage and all the men and women merely players” A quotation from Shakespeare’s — b.",
+    "question": "“All the world’s a stage and all the men and women merely players” — a quotation from Shakespeare’s —",
     "options": [
       "As You Like It",
       "Macbeth",
@@ -56,7 +56,7 @@
     "serial": "QUOT-0005",
     "topicSerial": 5,
     "topic": "Quotations",
-    "question": "*A thing of beauty is a joy forever’ was stated by-",
+    "question": "‘A thing of beauty is a joy forever’ was stated by —",
     "options": [
       "Francis Bacon",
       "John Keats",
@@ -82,12 +82,12 @@
     "serial": "QUOT-0007",
     "topicSerial": 7,
     "topic": "Quotations",
-    "question": "| Who wrote ‘Beauty is truth, truth beauty’? _",
+    "question": "Who wrote ‘Beauty is truth, truth beauty’?",
     "options": [
       "Shakespeare",
       "Wordsworth",
       "Keats",
-      "Eliot ¢"
+      "Eliot"
     ]
   },
   {
@@ -113,7 +113,7 @@
       "Shakespeare",
       "Franklin",
       "Dryden",
-      "Carlyle | Cowards die -- before their death"
+      "Carlyle"
     ]
   },
   {
@@ -212,7 +212,7 @@
     "serial": "QUOT-0017",
     "topicSerial": 17,
     "topic": "Quotations",
-    "question": "'He prayth best, who loveth best'- Who said it? “He prayth best who loveth best. Both man and bird and beast? Who told it?",
+    "question": "‘He prayth best, who loveth best’ — who said it?",
     "options": [
       "S.T. Coleridge",
       "Byron",
@@ -628,11 +628,11 @@
     "serial": "QUOT-0049",
     "topicSerial": 49,
     "topic": "Quotations",
-    "question": "Where do we find the following lines occur in? \"Alone, alone, all, all alone, Alone, on a wide, wide sea.....\" cTt# $.T.",
+    "question": "Where do we find the following lines occur in? \"Alone, alone, all, all alone, Alone, on a wide, wide sea.....\"",
     "options": [
       "The Rime of the Ancient Mariner",
       "Kubla Khan",
-      "The Nightingle",
+      "The Nightingale",
       "The Dungeon"
     ]
   },
@@ -654,10 +654,10 @@
     "serial": "QUOT-0051",
     "topicSerial": 51,
     "topic": "Quotations",
-    "question": "| ‘Water, water everywhere, not a drop to drink’ occurs in- amitits",
+    "question": "‘Water, water everywhere, not a drop to drink’ occurs in —",
     "options": [
       "The Ancient Mariner",
-      "To a Skylark AVA SPPAA-pb",
+      "To a Skylark",
       "The Paradise Lost",
       "The Cloud"
     ]
@@ -719,7 +719,7 @@
     "serial": "QUOT-0056",
     "topicSerial": 56,
     "topic": "Quotations",
-    "question": "‘The strongest man in the world is he who stands most alone’ was stated by- |",
+    "question": "‘The strongest man in the world is he who stands most alone’ was stated by —",
     "options": [
       "William Blake",
       "Henrik Ibsen",
@@ -813,7 +813,7 @@
     "question": "Who of the following is not a poet? |",
     "options": [
       "William Shakespeare",
-      "G.B. Shaw wane",
+      "G.B. Shaw",
       "John Keats",
       "John Milton"
     ]
@@ -968,10 +968,10 @@
     "topic": "Quotations",
     "question": "'Man’s love is of man’s life a thing apart, 'Tis woman's whole existence.' This is taken from the poem of- |",
     "options": [
-      "P.B.Shelly",
+      "P.B. Shelley",
       "Lord Byron",
       "John Keats",
-      "Edmund Spencer"
+      "Edmund Spenser"
     ]
   },
   {
@@ -992,10 +992,10 @@
     "serial": "QUOT-0077",
     "topicSerial": 77,
     "topic": "Quotations",
-    "question": "= ‘Where are the songs of Spring? Aye, where are they? ae Think not of them, thou hast thy music.'-Who wrote this? a.",
+    "question": "‘Where are the songs of Spring? Aye, where are they? Think not of them, thou hast thy music.’ — who wrote this?",
     "options": [
       "William Wordsworth",
-      "Robert Browning cS",
+      "Robert Browning",
       "John Keats",
       "Samuel Coleridge"
     ]
@@ -1109,7 +1109,7 @@
     "serial": "QUOT-0086",
     "topicSerial": 86,
     "topic": "Quotations",
-    "question": "+ 'Made weak by time and fate but strong in will To strive, to seek, to find, and not to yield' is taken from the poem written by- i",
+    "question": "‘Made weak by time and fate but strong in will To strive, to seek, to find, and not to yield’ is taken from the poem written by —",
     "options": [
       "Robert Browning",
       "Matthew Arnold",
@@ -1122,7 +1122,7 @@
     "serial": "QUOT-0087",
     "topicSerial": 87,
     "topic": "Quotations",
-    "question": "In Shakespeare's play Hamlet, Hamlet was prince of - |",
+    "question": "In Shakespeare's play Hamlet, Hamlet was prince of —",
     "options": [
       "Norway",
       "Britain",
@@ -1139,7 +1139,7 @@
     "options": [
       "Caesar",
       "Antony",
-      "Fautus",
+      "Faustus",
       "Romeo"
     ]
   },
@@ -1148,7 +1148,7 @@
     "serial": "QUOT-0089",
     "topicSerial": 89,
     "topic": "Quotations",
-    "question": "| The Character 'Alfred Doolittle' is taken from Shaw's play titled- |",
+    "question": "The Character 'Alfred Doolittle' is taken from Shaw's play titled —",
     "options": [
       "Pygmalion",
       "Man and Superman",
@@ -1161,7 +1161,7 @@
     "serial": "QUOT-0090",
     "topicSerial": 90,
     "topic": "Quotations",
-    "question": ": The poem ‘The Love Song of J. Alfred Prufrock' is written by- ;",
+    "question": "The poem ‘The Love Song of J. Alfred Prufrock’ is written by —",
     "options": [
       "W. B",
       "T. S",
@@ -1174,7 +1174,7 @@
     "serial": "QUOT-0091",
     "topicSerial": 91,
     "topic": "Quotations",
-    "question": "| Who is the author of the first scientific romance 'The Time Machine’? |",
+    "question": "Who is the author of the first scientific romance 'The Time Machine’?",
     "options": [
       "Samuel Butler",
       "H.G. Wells",
@@ -1200,7 +1200,7 @@
     "serial": "QUOT-0093",
     "topicSerial": 93,
     "topic": "Quotations",
-    "question": "| ‘Lady Chatterley’s Lover’ was written by the author of- .",
+    "question": "‘Lady Chatterley’s Lover’ was written by the author of —",
     "options": [
       "Lord Jim",
       "The Rainbow",
@@ -1217,7 +1217,7 @@
     "options": [
       "Samuel Beckett",
       "Henry Livings",
-      "Harold Pinterd",
+      "Harold Pinter",
       "Arthur Miller"
     ]
   },
@@ -1235,19 +1235,6 @@
     ]
   },
   {
-    "id": 11093,
-    "serial": "QUOT-0096",
-    "topicSerial": 96,
-    "topic": "Quotations",
-    "question": "Who of the following is not a novelist?",
-    "options": [
-      "Poet",
-      "Dramatist",
-      "Artist",
-      "None Who wrote ‘Ode to Psyche’?"
-    ]
-  },
-  {
     "id": 11094,
     "serial": "QUOT-0097",
     "topicSerial": 97,
@@ -1255,7 +1242,7 @@
     "question": "Epigram is a short poem that does not exceed more than: |",
     "options": [
       "six lines",
-      "cight lines",
+      "eight lines",
       "twelve lines",
       "fourteen lines"
     ]
@@ -1278,7 +1265,7 @@
     "serial": "QUOT-0099",
     "topicSerial": 99,
     "topic": "Quotations",
-    "question": "| The author of 'A Thousand Splendid Suns’ is - A Thousand Splendid Suns is a novel written by --",
+    "question": "Who is the author of ‘A Thousand Splendid Suns’?",
     "options": [
       "Salman Rushdie",
       "Farah Ahamedi",
@@ -1291,7 +1278,7 @@
     "serial": "QUOT-0100",
     "topicSerial": 100,
     "topic": "Quotations",
-    "question": "| Who is the Turkish novelist?",
+    "question": "Who is the Turkish novelist?",
     "options": [
       "Orhan Pamuk",
       "W.B. Yeats",
@@ -1330,12 +1317,12 @@
     "serial": "QUOT-0103",
     "topicSerial": 103,
     "topic": "Quotations",
-    "question": "i Who of the following is not a poet? |",
+    "question": "Who of the following is not a poet?",
     "options": [
       "William Wordsworth",
       "Charles Dickens",
       "John Keats",
-      "Alfred Tennyson ‘"
+      "Alfred Tennyson"
     ]
   },
   {
@@ -1343,12 +1330,12 @@
     "serial": "QUOT-0104",
     "topicSerial": 104,
     "topic": "Quotations",
-    "question": "ei Helen is the heroine of- : ;",
+    "question": "Helen is the heroine of —",
     "options": [
       "Macbeth",
       "Hamlet",
       "Iliad",
-      "As YouLikelIt"
+      "As You Like It"
     ]
   },
   {
@@ -1374,7 +1361,7 @@
       "Drama",
       "Fiction",
       "Comedy",
-      "Short story ~ -»"
+      "Short story"
     ]
   },
   {
@@ -1421,7 +1408,7 @@
     "serial": "QUOT-0110",
     "topicSerial": 110,
     "topic": "Quotations",
-    "question": "Alfred Tennyson is a- | (ene Pret efonten Pie Rots",
+    "question": "Alfred Tennyson is a —",
     "options": [
       "dramatist",
       "painter",
@@ -1473,7 +1460,7 @@
     "serial": "QUOT-0114",
     "topicSerial": 114,
     "topic": "Quotations",
-    "question": "Who is not a science-fiction writer? | a r -",
+    "question": "Who is not a science-fiction writer?",
     "options": [
       "H G Wells",
       "Victor Hugo",
@@ -1525,7 +1512,7 @@
     "serial": "QUOT-0118",
     "topicSerial": 118,
     "topic": "Quotations",
-    "question": "Who wrote ‘On his blindness”? ;",
+    "question": "Who wrote ‘On his blindness’?",
     "options": [
       "Homer",
       "John Milton",

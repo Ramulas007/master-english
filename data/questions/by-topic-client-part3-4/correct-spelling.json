@@ -17,11 +17,11 @@
     "serial": "SPELL-0002",
     "topicSerial": 2,
     "topic": "Correct Spelling",
-    "question": "Choose the correct spelling. (Sortaarra- wife)",
+    "question": "Choose the correct spelling.",
     "options": [
       "abborigines",
       "aboriginnes",
-      "aborigines {",
+      "aborigines",
       "aboregenes"
     ]
   },
@@ -30,12 +30,12 @@
     "serial": "SPELL-0003",
     "topicSerial": 3,
     "topic": "Correct Spelling",
-    "question": "Which is the correct spelling? . {g",
+    "question": "Which is the correct spelling?",
     "options": [
       "Approvel",
       "Approval",
-      "Aproval i",
-      "Aprovel Choose the correctly spelt word"
+      "Aproval",
+      "Aprovel"
     ]
   },
   {
@@ -537,7 +537,7 @@
     "serial": "SPELL-0042",
     "topicSerial": 42,
     "topic": "Correct Spelling",
-    "question": "\" The correct spelling is - ( _ i",
+    "question": "The correct spelling is —",
     "options": [
       "calandar",
       "calendar",
@@ -667,7 +667,7 @@
     "serial": "SPELL-0052",
     "topicSerial": 52,
     "topic": "Correct Spelling",
-    "question": "Choose the correct spelling. =",
+    "question": "Choose the correct spelling.",
     "options": [
       "crysanthimam",
       "crysinthymum",
@@ -680,12 +680,12 @@
     "serial": "SPELL-0053",
     "topicSerial": 53,
     "topic": "Correct Spelling",
-    "question": "IAT wer att? |",
+    "question": "Choose the correct spelling.",
     "options": [
       "Colarboration",
       "Collarberation",
       "Colaberation",
-      "Collaboration Ree cee re es Re eaten ae Discussion Disease"
+      "Collaboration"
     ]
   },
   {
@@ -758,12 +758,12 @@
     "serial": "SPELL-0059",
     "topicSerial": 59,
     "topic": "Correct Spelling",
-    "question": "The correct spelling is- rer afbarrer",
+    "question": "The correct spelling is —",
     "options": [
       "Dilemma",
       "Dillema",
       "Dellima",
-      "Delemma ~"
+      "Delemma"
     ]
   },
   {
@@ -810,10 +810,10 @@
     "serial": "SPELL-0063",
     "topicSerial": 63,
     "topic": "Correct Spelling",
-    "question": "Find out the correct spelling. ;",
+    "question": "Find out the correct spelling.",
     "options": [
       "Diarrhoea",
-      "Diarhoea ~",
+      "Diarhoea",
       "Diarea",
       "Dairrhoea"
     ]
@@ -914,7 +914,7 @@
     "serial": "SPELL-0072",
     "topicSerial": 72,
     "topic": "Correct Spelling",
-    "question": "Select the correct spelling. @ah(ears- yee)",
+    "question": "Select the correct spelling.",
     "options": [
       "Expedient",
       "Expadient",
@@ -1148,12 +1148,12 @@
     "serial": "SPELL-0090",
     "topicSerial": 90,
     "topic": "Correct Spelling",
-    "question": "Pick up the correct word. = \"",
+    "question": "Pick up the correct word.",
     "options": [
       "focklor",
       "facklore",
       "folklore",
-      "falklor “as-> t:*~=<“‘i‘S™S~SCSCSCSCSS"
+      "falklor"
     ]
   },
   {
@@ -1361,7 +1361,7 @@
       "Implementetion",
       "Implemantation",
       "Implimentation",
-      "Implementation i [ae Cay a a | eopay"
+      "Implementation"
     ]
   },
   {
@@ -1374,7 +1374,7 @@
       "Jurisdiction",
       "Jaurisdiction",
       "Jurizdiction",
-      "Juricsdiction i"
+      "Juricsdiction"
     ]
   },
   {
@@ -1382,7 +1382,7 @@
     "serial": "SPELL-0108",
     "topicSerial": 108,
     "topic": "Correct Spelling",
-    "question": "carafe A? i",
+    "question": "Choose the correct spelling.",
     "options": [
       "Jewelery",
       "Jewellary",
@@ -1473,7 +1473,7 @@
     "serial": "SPELL-0115",
     "topicSerial": 115,
     "topic": "Correct Spelling",
-    "question": "Select the correct spelling. i |",
+    "question": "Select the correct spelling.",
     "options": [
       "Malnatrition",
       "Mulnutrition",
@@ -1746,7 +1746,7 @@
     "serial": "SPELL-0136",
     "topicSerial": 136,
     "topic": "Correct Spelling",
-    "question": "if \\ The correetly spelled word is — by j",
+    "question": "The correctly spelled word is —",
     "options": [
       "Paletable",
       "Palatable",
@@ -1785,7 +1785,7 @@
     "serial": "SPELL-0139",
     "topicSerial": 139,
     "topic": "Correct Spelling",
-    "question": "al The correct spelling is— . = x",
+    "question": "The correct spelling is —",
     "options": [
       "pharmacopoia",
       "pharmaopeia",
@@ -1798,11 +1798,11 @@
     "serial": "SPELL-0140",
     "topicSerial": 140,
     "topic": "Correct Spelling",
-    "question": "ATI? =",
+    "question": "Choose the correct spelling.",
     "options": [
       "Passenger",
       "pasanger",
-      "Pessanger _ i",
+      "Pessanger",
       "Pesanger"
     ]
   },
@@ -1842,7 +1842,7 @@
       "Philosofer",
       "Philosafer",
       "Phelosopher",
-      "Philosopher | ae oma en"
+      "Philosopher"
     ]
   },
   {
@@ -1947,19 +1947,6 @@
       "Rododendron",
       "Rododandron",
       "Rhododandron"
-    ]
-  },
-  {
-    "id": 7534,
-    "serial": "SPELL-0152",
-    "topicSerial": 152,
-    "topic": "Correct Spelling",
-    "question": ": The correct spelling is —",
-    "options": [
-      "reputation",
-      "reputution © repetation",
-      "reapution Sacrilegio™ aw Souvenir | \"HE, Salon",
-      "EGTE, Salien! — | Se"
     ]
   },
   {
@@ -2097,7 +2084,7 @@
     "serial": "SPELL-0163",
     "topicSerial": 163,
     "topic": "Correct Spelling",
-    "question": "Choose the correct spelling. ;",
+    "question": "Choose the correct spelling.",
     "options": [
       "Soverignty",
       "Soveriegnty",
@@ -2110,12 +2097,12 @@
     "serial": "SPELL-0164",
     "topicSerial": 164,
     "topic": "Correct Spelling",
-    "question": "err Choose the correctly spelled word from the given options. |",
+    "question": "Choose the correctly spelled word from the given options.",
     "options": [
       "Salient",
       "Selient",
       "Saliant",
-      "Saliatn ‘"
+      "Saliatn"
     ]
   },
   {
@@ -2188,7 +2175,7 @@
     "serial": "SPELL-0170",
     "topicSerial": 170,
     "topic": "Correct Spelling",
-    "question": "Choose the correctly spelt word: ' i",
+    "question": "Choose the correctly spelt word:",
     "options": [
       "Tsunami",
       "Sunami",
@@ -2240,7 +2227,7 @@
     "serial": "SPELL-0174",
     "topicSerial": 174,
     "topic": "Correct Spelling",
-    "question": "The correct spelling is — i ;",
+    "question": "The correct spelling is —",
     "options": [
       "Transatory",
       "Transctory",
@@ -2266,7 +2253,7 @@
     "serial": "SPELL-0176",
     "topicSerial": 176,
     "topic": "Correct Spelling",
-    "question": "Find out the correct spelling. ;",
+    "question": "Find out the correct spelling.",
     "options": [
       "Transpaerency",
       "Trensparency",
@@ -2318,7 +2305,7 @@
     "serial": "SPELL-0180",
     "topicSerial": 180,
     "topic": "Correct Spelling",
-    "question": "Choose the correct spelling. _ i",
+    "question": "Choose the correct spelling.",
     "options": [
       "vacanci",
       "vacancy",
@@ -2383,7 +2370,7 @@
     "serial": "SPELL-0185",
     "topicSerial": 185,
     "topic": "Correct Spelling",
-    "question": "“Sap?",
+    "question": "Choose the correct spelling.",
     "options": [
       "Yacht",
       "Yot",
@@ -2461,12 +2448,12 @@
     "serial": "SPELL-0191",
     "topicSerial": 191,
     "topic": "Correct Spelling",
-    "question": "Which of the words is wrong in spelling? ; ;",
+    "question": "Which of the words is wrong in spelling?",
     "options": [
       "pneumonia",
       "dyspepsia",
       "chalera",
-      "diarrhoea '"
+      "diarrhoea"
     ]
   },
   {
@@ -2526,7 +2513,7 @@
     "serial": "SPELL-0196",
     "topicSerial": 196,
     "topic": "Correct Spelling",
-    "question": "The — struck the groper. ;",
+    "question": "The — struck the groper.",
     "options": [
       "lightning",
       "lightening",
@@ -2721,12 +2708,12 @@
     "serial": "SPELL-0211",
     "topicSerial": 211,
     "topic": "Correct Spelling",
-    "question": "Choose the correctly spelled word. i",
+    "question": "Choose the correctly spelled word.",
     "options": [
       "sholder",
       "soldeer",
       "shoulder",
-      "soulder Choose the correctly spelled word"
+      "soulder"
     ]
   },
   {
@@ -3111,7 +3098,7 @@
     "serial": "SPELL-0241",
     "topicSerial": 241,
     "topic": "Correct Spelling",
-    "question": "Choose the correct spelling. - - |",
+    "question": "Choose the correct spelling.",
     "options": [
       "recomendation",
       "itinerary",
@@ -3176,7 +3163,7 @@
     "serial": "SPELL-0246",
     "topicSerial": 246,
     "topic": "Correct Spelling",
-    "question": "Choose the correctly spelt word. i",
+    "question": "Choose the correctly spelt word.",
     "options": [
       "Etiquette",
       "Etiquate",
@@ -3189,12 +3176,12 @@
     "serial": "SPELL-0247",
     "topicSerial": 247,
     "topic": "Correct Spelling",
-    "question": "Se TATE BBRRS | |",
+    "question": "Choose the correct spelling.",
     "options": [
       "Category",
       "Catagory",
       "Catagoree",
-      "Catagori {!"
+      "Catagori"
     ]
   },
   {
@@ -3215,12 +3202,12 @@
     "serial": "SPELL-0249",
     "topicSerial": 249,
     "topic": "Correct Spelling",
-    "question": "Choose the correctly spelled word. ; i",
+    "question": "Choose the correctly spelled word.",
     "options": [
       "Profesor",
       "Professer",
       "Profeser",
-      "Professor ' \\"
+      "Professor"
     ]
   },
   {
@@ -3228,12 +3215,12 @@
     "serial": "SPELL-0250",
     "topicSerial": 250,
     "topic": "Correct Spelling",
-    "question": "Choose the correctly spelled word. ' i",
+    "question": "Choose the correctly spelled word.",
     "options": [
       "Problam",
       "Probleme",
       "Problem",
-      "Problum ¢@)Problame ' i"
+      "Problum"
     ]
   },
   {
@@ -3241,12 +3228,12 @@
     "serial": "SPELL-0251",
     "topicSerial": 251,
     "topic": "Correct Spelling",
-    "question": "Hise aT Fete Ser | rer",
+    "question": "Choose the correct spelling.",
     "options": [
       "Critisize",
       "Criticize",
       "Critiscize",
-      "Critisise ; If"
+      "Critisise"
     ]
   },
   {
@@ -3254,12 +3241,12 @@
     "serial": "SPELL-0252",
     "topicSerial": 252,
     "topic": "Correct Spelling",
-    "question": "wife aate fafa err | ; it",
+    "question": "Choose the correct spelling.",
     "options": [
       "Miscreant",
       "Miscrient",
       "Miscriant",
-      "Miskrient ii"
+      "Miskrient"
     ]
   },
   {
@@ -3267,7 +3254,7 @@
     "serial": "SPELL-0253",
     "topicSerial": 253,
     "topic": "Correct Spelling",
-    "question": "OR TATA PR |",
+    "question": "Choose the correct spelling.",
     "options": [
       "Aruement",
       "Argcument",
@@ -3312,32 +3299,6 @@
       "Temperment",
       "Temparament",
       "Temparment"
-    ]
-  },
-  {
-    "id": 7639,
-    "serial": "SPELL-0257",
-    "topicSerial": 257,
-    "topic": "Correct Spelling",
-    "question": "frites catatbos tat Ber?",
-    "options": [
-      "Epilogue",
-      "Earthe",
-      "Stigma",
-      "Erroneous"
-    ]
-  },
-  {
-    "id": 7640,
-    "serial": "SPELL-0258",
-    "topicSerial": 258,
-    "topic": "Correct Spelling",
-    "question": "FACES Catt TIE HBS aE?",
-    "options": [
-      "gymnasium",
-      "tommorrow",
-      "Psychology",
-      "stuff"
     ]
   },
   {
@@ -3387,7 +3348,7 @@
     "question": "Which one is the correct spelling?",
     "options": [
       "Wellcome",
-      "Tuition {",
+      "Tuition",
       "Institusion",
       "Successfull"
     ]
@@ -3410,7 +3371,7 @@
     "serial": "SPELL-0264",
     "topicSerial": 264,
     "topic": "Correct Spelling",
-    "question": "Which word is correctly spelt? ~ |",
+    "question": "Which word is correctly spelt?",
     "options": [
       "Accommodation",
       "Recieve",
@@ -3423,12 +3384,12 @@
     "serial": "SPELL-0265",
     "topicSerial": 265,
     "topic": "Correct Spelling",
-    "question": "Which of the following words is correctly spelt? | )Madona_B) Malicous__&Mistic __) Mattress And aff arin: Madonna (iter, Re Beast), Malicioug , Mystic , Mattress",
+    "question": "Which of the following words is correctly spelt?",
     "options": [
       "escalater",
       "etherial",
       "estuary",
-      "exquisit !"
+      "exquisit"
     ]
   },
   {
@@ -3540,7 +3501,7 @@
     "serial": "SPELL-0274",
     "topicSerial": 274,
     "topic": "Correct Spelling",
-    "question": "Which one is correctly spelt? |",
+    "question": "Which one is correctly spelt?",
     "options": [
       "Theoritical",
       "Theoriticol",
@@ -3631,7 +3592,7 @@
     "serial": "SPELL-0281",
     "topicSerial": 281,
     "topic": "Correct Spelling",
-    "question": "Which one is the sorrect spelling? | _",
+    "question": "Which one is the correct spelling?",
     "options": [
       "Vigilance",
       "Repeatition",
@@ -3670,7 +3631,7 @@
     "serial": "SPELL-0284",
     "topicSerial": 284,
     "topic": "Correct Spelling",
-    "question": "Which of the following is spelled correctly? =",
+    "question": "Which of the following is spelled correctly?",
     "options": [
       "Argueable",
       "Hopeing",
@@ -3683,7 +3644,7 @@
     "serial": "SPELL-0285",
     "topicSerial": 285,
     "topic": "Correct Spelling",
-    "question": "Shakespeare is one of the greatest ~~~ ;",
+    "question": "Shakespeare is one of the greatest —",
     "options": [
       "playwrite",
       "playwright",
@@ -3800,12 +3761,12 @@
     "serial": "SPELL-0294",
     "topicSerial": 294,
     "topic": "Correct Spelling",
-    "question": "Find out the misspelt word. #",
+    "question": "Find out the misspelt word.",
     "options": [
       "Thirty-nine",
       "Fourty-nine",
       "Ninety-nine",
-      "Most (Forty-)"
+      "Forty"
     ]
   },
   {
@@ -3839,7 +3800,7 @@
     "serial": "SPELL-0297",
     "topicSerial": 297,
     "topic": "Correct Spelling",
-    "question": "Which of the following is misspelt? _ m",
+    "question": "Which of the following is misspelt?",
     "options": [
       "psychology",
       "belief",
@@ -3917,7 +3878,7 @@
     "serial": "SPELL-0303",
     "topicSerial": 303,
     "topic": "Correct Spelling",
-    "question": "The correct spelling is -- |",
+    "question": "The correct spelling is —",
     "options": [
       "Devalopment",
       "Versity",

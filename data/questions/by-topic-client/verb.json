@@ -2171,19 +2171,6 @@
     ]
   },
   {
-    "id": 1014,
-    "serial": "VERB-0168",
-    "topicSerial": 168,
-    "topic": "Verb",
-    "question": "Tom rather —. What shall we do to cheer him up? She always makes fun. She is never --- with anyone.",
-    "options": [
-      "depressing",
-      "depressed",
-      "depressingly",
-      "depression"
-    ]
-  },
-  {
     "id": 1015,
     "serial": "VERB-0169",
     "topicSerial": 169,

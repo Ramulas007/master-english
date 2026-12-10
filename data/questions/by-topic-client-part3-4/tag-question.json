@@ -134,10 +134,10 @@
     "serial": "TAG-0011",
     "topicSerial": 11,
     "topic": "Tag Question",
-    "question": "\"He never goes out with his dog, ;",
+    "question": "He never goes out with his dog, —",
     "options": [
       "does he",
-      "doesn’the",
+      "doesn't he",
       "does ever he",
       "does never he"
     ]

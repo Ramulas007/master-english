@@ -69,25 +69,12 @@
     "serial": "CORR-0006",
     "topicSerial": 6,
     "topic": "Correction",
-    "question": "Which one is incorrect? re",
+    "question": "Which one is incorrect?",
     "options": [
       "I need an apple",
-      "Ineed some apples",
+      "I need some apples",
       "I need apple",
-      "I need the apple. com Singular countable noun oF @Ae aan AIT AT!"
-    ]
-  },
-  {
-    "id": 7222,
-    "serial": "CORR-0007",
-    "topicSerial": 7,
-    "topic": "Correction",
-    "question": "Which one is corre",
-    "options": [
-      "The doctor found odlve",
-      "panes ij The doctor examined m ‘",
-      "The doctor took my pulse. Take/feel one’s pulse sarah",
-      "The doctor"
+      "I need the apple."
     ]
   },
   {
@@ -212,11 +199,11 @@
     "serial": "CORR-0018",
     "topicSerial": 18,
     "topic": "Correction",
-    "question": "Choose the wrong sentence. r",
+    "question": "Choose the wrong sentence.",
     "options": [
       "Neither you nor I am in sound position",
       "Laziness is detrimental for success",
-      "He begged the favour of my granting him leave. \\",
+      "He begged the favour of my granting him leave.",
       "Your action is not in conformity with the law"
     ]
   },
@@ -316,7 +303,7 @@
     "serial": "CORR-0026",
     "topicSerial": 26,
     "topic": "Correction",
-    "question": "—~-him yet? Now is your chance to do so. —",
+    "question": "— him yet? Now is your chance to do so.",
     "options": [
       "Don’t you meet",
       "Haven’t you met",
@@ -374,19 +361,6 @@
       "I saw him writing something. ‘",
       "There is no place for doubt in it",
       "He is deaf for hearing"
-    ]
-  },
-  {
-    "id": 7246,
-    "serial": "CORR-0031",
-    "topicSerial": 31,
-    "topic": "Correction",
-    "question": "CTT OR?",
-    "options": [
-      "Panna Is only present",
-      "The man was bom in 1968. ; | feel myself hungry",
-      "The sheeps are quite healthy. a",
-      "Only Panna is present"
     ]
   },
   {
@@ -615,7 +589,7 @@
     "serial": "CORR-0049",
     "topicSerial": 49,
     "topic": "Correction",
-    "question": ": eile |",
+    "question": "Choose the correct sentence.",
     "options": [
       "Sharif absented from the college",
       "Selina prides on her beauty",
@@ -702,19 +676,6 @@
     ]
   },
   {
-    "id": 7271,
-    "serial": "CORR-0056",
-    "topicSerial": 56,
-    "topic": "Correction",
-    "question": "Freya cary staat",
-    "options": [
-      "I took my meal",
-      "Do not throw the milk. a He took offence at my words",
-      "had my meal",
-      "throw spill"
-    ]
-  },
-  {
     "id": 7272,
     "serial": "CORR-0057",
     "topicSerial": 57,
@@ -750,7 +711,7 @@
       "Where are your luggages?",
       "Can you give me an advice?",
       "What beautiful sceneries!",
-      "What an awful weather!"
+      "What awful weather!"
     ]
   },
   {
@@ -945,20 +906,7 @@
       "How do you like it?",
       "He is comparatively better today",
       "I prefer tea than coffee",
-      "I shall prevent you to do this. a P| b) comparatively"
-    ]
-  },
-  {
-    "id": 7291,
-    "serial": "CORR-0076",
-    "topicSerial": 76,
-    "topic": "Correction",
-    "question": "I Choose the correct sentence:",
-    "options": [
-      "Put off the knot Which one the correct sentence?",
-      "ODIO",
-      "Fused yet up curly the morning",
-      "Lid get up carly in the morning"
+      "I shall prevent you to do this."
     ]
   },
   {
@@ -1083,25 +1031,12 @@
     "serial": "CORR-0086",
     "topicSerial": 86,
     "topic": "Correction",
-    "question": "~n-----—e-—- there? ;",
+    "question": "Choose the correct sentence.",
     "options": [
       "Was anything occured",
-      "Did anything occur F",
+      "Did anything occur",
       "Did anything occurred",
-      "Was anything occur s"
-    ]
-  },
-  {
-    "id": 7302,
-    "serial": "CORR-0087",
-    "topicSerial": 87,
-    "topic": "Correction",
-    "question": "| Which of the following sentences correct? | aj Time and tide waits for none.",
-    "options": [
-      "wails it BCH wait",
-      "win ut ger wins",
-      "Bither he or his brother is guilty",
-      "I, you and Habib a You, Habib and"
+      "Was anything occur"
     ]
   },
   {
@@ -1200,10 +1135,10 @@
     "serial": "CORR-0095",
     "topicSerial": 95,
     "topic": "Correction",
-    "question": "Choose the incorrect sentence. _ r",
+    "question": "Choose the incorrect sentence.",
     "options": [
       "She was marry with a rich man",
-      "The doctor cured the patient itn",
+      "The doctor cured the patient",
       "The patient died of cholera",
       "He will succeed in his life"
     ]
@@ -1296,7 +1231,7 @@
       "Each boy and each girl was given a prize",
       "Each boy and each girl have given a prize",
       "Each boy and each girl were given a prize",
-      "Each boy and each girl are given a prize , ™~"
+      "Each boy and each girl are given a prize"
     ]
   },
   {
@@ -1486,7 +1421,7 @@
     "serial": "CORR-0117",
     "topicSerial": 117,
     "topic": "Correction",
-    "question": "Choose the correct verb form. |",
+    "question": "Choose the correct verb form.",
     "options": [
       "The thickness of the books vary",
       "The thickness of the book vary",

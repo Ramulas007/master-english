@@ -147,7 +147,7 @@
     "serial": "GRP-VERB-0012",
     "topicSerial": 12,
     "topic": "Group Verbs/Phrasal verbs/Verbal Idioms",
-    "question": "The child flew — the candle.",
+    "question": "The child blew — the candle.",
     "options": [
       "out",
       "over",
@@ -1157,19 +1157,6 @@
     ]
   },
   {
-    "id": 4080,
-    "serial": "GRP-VERB-0090",
-    "topicSerial": 90,
-    "topic": "Group Verbs/Phrasal verbs/Verbal Idioms",
-    "question": "He died — poison. / He died — suicide.",
-    "options": [
-      "in",
-      "by",
-      "with",
-      "into"
-    ]
-  },
-  {
     "id": 4081,
     "serial": "GRP-VERB-0091",
     "topicSerial": 91,
@@ -1258,19 +1245,6 @@
       "The controversy is unlikely to die away",
       "The controversy is unlikely to die off",
       "The controversy is unlikely to die down"
-    ]
-  },
-  {
-    "id": 4088,
-    "serial": "GRP-VERB-0098",
-    "topicSerial": 98,
-    "topic": "Group Verbs/Phrasal verbs/Verbal Idioms",
-    "question": "She died - natural causes./ He died - old age./ She died - slow strangulation.",
-    "options": [
-      "by",
-      "from",
-      "of",
-      "off"
     ]
   },
   {
@@ -1986,19 +1960,6 @@
       "went with",
       "went in",
       "went away from"
-    ]
-  },
-  {
-    "id": 4144,
-    "serial": "GRP-VERB-0156",
-    "topicSerial": 156,
-    "topic": "Group Verbs/Phrasal verbs/Verbal Idioms",
-    "question": "He went back on me to vote for me.",
-    "options": [
-      "Withdrew",
-      "Forgot",
-      "Reinforced",
-      "Supported"
     ]
   },
   {
@@ -3098,7 +3059,7 @@
     "serial": "GRP-VERB-0241",
     "topicSerial": 241,
     "topic": "Group Verbs/Phrasal verbs/Verbal Idioms",
-    "question": "He has been — a car.",
+    "question": "He has been — by a car.",
     "options": [
       "run out",
       "ran down",
@@ -4375,7 +4336,7 @@
     "question": "Which one of the following sentences is correct?",
     "options": [
       "His name has been cut off",
-      "His name has been stroke off — [MBSTU (D) 14-15}",
+      "His name has been stroke off",
       "His name has been struck off",
       "His name is cut off"
     ]
@@ -5685,7 +5646,7 @@
     "serial": "GRP-VERB-0442",
     "topicSerial": 442,
     "topic": "Group Verbs/Phrasal verbs/Verbal Idioms",
-    "question": "Bad luck! She was — a car.",
+    "question": "Bad luck! She was — by a car.",
     "options": [
       "run into",
       "run after",

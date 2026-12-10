@@ -13,19 +13,6 @@
     ]
   },
   {
-    "id": 2638,
-    "serial": "SAME-WORD-0002",
-    "topicSerial": 2,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "You will not achieve your aim unless you work hard for it.",
-    "options": [
-      "Adverb",
-      "Adjective",
-      "Preposition",
-      "Conjunction"
-    ]
-  },
-  {
     "id": 2639,
     "serial": "SAME-WORD-0003",
     "topicSerial": 3,
@@ -36,19 +23,6 @@
       "An adjective",
       "An adverb",
       "A conjunction"
-    ]
-  },
-  {
-    "id": 2640,
-    "serial": "SAME-WORD-0004",
-    "topicSerial": 4,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "Wait here until I return. Here the underlined word is –",
-    "options": [
-      "a preposition",
-      "a conjunction",
-      "an adverb",
-      "an adjective"
     ]
   },
   {
@@ -65,19 +39,6 @@
     ]
   },
   {
-    "id": 2642,
-    "serial": "SAME-WORD-0006",
-    "topicSerial": 6,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "‘Our blessings come from above. Divine inspiration comes from above.",
-    "options": [
-      "preposition",
-      "adverb",
-      "noun",
-      "adjective"
-    ]
-  },
-  {
     "id": 2643,
     "serial": "SAME-WORD-0007",
     "topicSerial": 7,
@@ -91,19 +52,6 @@
     ]
   },
   {
-    "id": 2644,
-    "serial": "SAME-WORD-0009",
-    "topicSerial": 9,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "Analyze the above sentences. The underlined word is -",
-    "options": [
-      "Preposition",
-      "Adjective",
-      "Pronoun",
-      "Noun"
-    ]
-  },
-  {
     "id": 2645,
     "serial": "SAME-WORD-0010",
     "topicSerial": 10,
@@ -114,19 +62,6 @@
       "The moral law is above the civil law",
       "Analyze the above sentences",
       "Our blessings come from above"
-    ]
-  },
-  {
-    "id": 2646,
-    "serial": "SAME-WORD-0011",
-    "topicSerial": 11,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "After ages will sing his glory. His after ages was miserable.",
-    "options": [
-      "Adjective",
-      "Adverb",
-      "Noun",
-      "Pronoun"
     ]
   },
   {
@@ -156,45 +91,6 @@
     ]
   },
   {
-    "id": 2649,
-    "serial": "SAME-WORD-0014",
-    "topicSerial": 14,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "He lost his all in speculation.",
-    "options": [
-      "Pronoun",
-      "Noun",
-      "Adjective",
-      "Verb"
-    ]
-  },
-  {
-    "id": 2650,
-    "serial": "SAME-WORD-0015",
-    "topicSerial": 15,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "All spoke in his favour.",
-    "options": [
-      "Noun",
-      "Pronoun",
-      "Adverb",
-      "Conjunction"
-    ]
-  },
-  {
-    "id": 2651,
-    "serial": "SAME-WORD-0016",
-    "topicSerial": 16,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "All men are mortal.",
-    "options": [
-      "Adjective",
-      "Adverb",
-      "Pronoun",
-      "Noun"
-    ]
-  },
-  {
     "id": 2652,
     "serial": "SAME-WORD-0017",
     "topicSerial": 17,
@@ -205,45 +101,6 @@
       "conjunction",
       "adverb",
       "noun"
-    ]
-  },
-  {
-    "id": 2653,
-    "serial": "SAME-WORD-0018",
-    "topicSerial": 18,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "I saw him once before. I saw you once before.",
-    "options": [
-      "Noun",
-      "Pronoun",
-      "Verb",
-      "Adverb"
-    ]
-  },
-  {
-    "id": 2654,
-    "serial": "SAME-WORD-0019",
-    "topicSerial": 19,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "He is a better worker than I. I think yours is a better plan.",
-    "options": [
-      "Adverb",
-      "Verb",
-      "Noun",
-      "Adjective"
-    ]
-  },
-  {
-    "id": 2655,
-    "serial": "SAME-WORD-0020",
-    "topicSerial": 20,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "You should honour your betters. Give place to your betters.",
-    "options": [
-      "Noun",
-      "Adjective",
-      "Adverb",
-      "Pronoun"
     ]
   },
   {
@@ -270,19 +127,6 @@
       "None but the brave deserves the fair",
       "He is poor but honest",
       "But me no buts"
-    ]
-  },
-  {
-    "id": 2658,
-    "serial": "SAME-WORD-0023",
-    "topicSerial": 23,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "But me no buts. The underlined word is a ---.",
-    "options": [
-      "Conjunction",
-      "Preposition",
-      "Noun",
-      "Pronoun"
     ]
   },
   {
@@ -322,19 +166,6 @@
       "Down went the Royal George",
       "The down train has left the station",
       "She came down the hill"
-    ]
-  },
-  {
-    "id": 2662,
-    "serial": "SAME-WORD-0027",
-    "topicSerial": 27,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "Either of the two girls will be awarded. The underlined word is-",
-    "options": [
-      "Adjective",
-      "Adverb",
-      "Noun",
-      "Pronoun"
     ]
   },
   {
@@ -429,58 +260,6 @@
     ]
   },
   {
-    "id": 2670,
-    "serial": "SAME-WORD-0035",
-    "topicSerial": 35,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "There is a big pond near the school.",
-    "options": [
-      "Noun",
-      "Pronoun",
-      "Adjective",
-      "Preposition"
-    ]
-  },
-  {
-    "id": 2671,
-    "serial": "SAME-WORD-0036",
-    "topicSerial": 36,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "The day of my sister’s marriage ceremony is drawing near. The underlined word is a/ an — The exams were drawing near.",
-    "options": [
-      "Adjective",
-      "Verb",
-      "Preposition",
-      "Adverb"
-    ]
-  },
-  {
-    "id": 2672,
-    "serial": "SAME-WORD-0037",
-    "topicSerial": 37,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "My needs are few.",
-    "options": [
-      "verb",
-      "adverb",
-      "noun",
-      "pronoun"
-    ]
-  },
-  {
-    "id": 2673,
-    "serial": "SAME-WORD-0038",
-    "topicSerial": 38,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "Choose the correct parts of speech of the underlined word: Please take what I have, only let me go.",
-    "options": [
-      "adjective",
-      "adverb",
-      "conjunction",
-      "preposition"
-    ]
-  },
-  {
     "id": 2674,
     "serial": "SAME-WORD-0039",
     "topicSerial": 39,
@@ -507,19 +286,6 @@
     ]
   },
   {
-    "id": 2676,
-    "serial": "SAME-WORD-0041",
-    "topicSerial": 41,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "I cannot right the wrong.",
-    "options": [
-      "Noun",
-      "Adjective",
-      "Verb",
-      "Pronoun"
-    ]
-  },
-  {
     "id": 2677,
     "serial": "SAME-WORD-0042",
     "topicSerial": 42,
@@ -543,19 +309,6 @@
       "The boy played well in the first round",
       "They rounded the temple silently",
       "At last he came round to their belief"
-    ]
-  },
-  {
-    "id": 2679,
-    "serial": "SAME-WORD-0044",
-    "topicSerial": 44,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "The earth moves round the sun.",
-    "options": [
-      "Noun",
-      "Verb",
-      "Adjective",
-      "Preposition"
     ]
   },
   {
@@ -624,19 +377,6 @@
     ]
   },
   {
-    "id": 2685,
-    "serial": "SAME-WORD-0050",
-    "topicSerial": 50,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "A part of speech of the underlined word is: 'Sit down and rest for a while.' I walked for a while.",
-    "options": [
-      "Adverb",
-      "Adjective",
-      "Preposition",
-      "Noun"
-    ]
-  },
-  {
     "id": 2686,
     "serial": "SAME-WORD-0051",
     "topicSerial": 51,
@@ -647,45 +387,6 @@
       "Why did he come here?",
       "I don’t know the reason why he did it",
       "Why, it is surely Mahboob"
-    ]
-  },
-  {
-    "id": 2687,
-    "serial": "SAME-WORD-0052",
-    "topicSerial": 52,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "He has done no wrong.",
-    "options": [
-      "pronoun",
-      "adverb",
-      "adjective",
-      "noun"
-    ]
-  },
-  {
-    "id": 2688,
-    "serial": "SAME-WORD-0053",
-    "topicSerial": 53,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "Do not go in the wrong path.",
-    "options": [
-      "verb",
-      "noun",
-      "adjective",
-      "adverb"
-    ]
-  },
-  {
-    "id": 2689,
-    "serial": "SAME-WORD-0054",
-    "topicSerial": 54,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "There is more talk yet to be told. The underlined word in is-",
-    "options": [
-      "a noun",
-      "a pronoun",
-      "an adverb",
-      "an adjective"
     ]
   },
   {
@@ -754,19 +455,6 @@
     ]
   },
   {
-    "id": 2695,
-    "serial": "SAME-WORD-0060",
-    "topicSerial": 60,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "The sun went down. The underlined word is used here as a/an:",
-    "options": [
-      "preposition",
-      "adverb",
-      "noun",
-      "Conjunction"
-    ]
-  },
-  {
     "id": 2696,
     "serial": "SAME-WORD-0061",
     "topicSerial": 61,
@@ -793,19 +481,6 @@
     ]
   },
   {
-    "id": 2698,
-    "serial": "SAME-WORD-0063",
-    "topicSerial": 63,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "‘She was found unhurt.’ The underlined word is a/an-",
-    "options": [
-      "noun",
-      "adjective",
-      "verb",
-      "adverb"
-    ]
-  },
-  {
     "id": 2699,
     "serial": "SAME-WORD-0064",
     "topicSerial": 64,
@@ -819,19 +494,6 @@
     ]
   },
   {
-    "id": 2700,
-    "serial": "SAME-WORD-0065",
-    "topicSerial": 65,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "If we finish our work quickly, we can go to the movies. Today they have returned home earlier. Here the underlined word is a/an-",
-    "options": [
-      "noun",
-      "adverb",
-      "adjective",
-      "preposition"
-    ]
-  },
-  {
     "id": 2701,
     "serial": "SAME-WORD-0066",
     "topicSerial": 66,
@@ -842,19 +504,6 @@
       "an adverb",
       "a preposition",
       "an adjective"
-    ]
-  },
-  {
-    "id": 2702,
-    "serial": "SAME-WORD-0067",
-    "topicSerial": 67,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "Justice should be done to the victim. Here the underlined word is a/an-",
-    "options": [
-      "noun",
-      "pronoun",
-      "adjective",
-      "adverb"
     ]
   },
   {
@@ -975,19 +624,6 @@
     ]
   },
   {
-    "id": 2712,
-    "serial": "SAME-WORD-0077",
-    "topicSerial": 77,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "We traveled by a fast train from Dhaka to Rajshahi.",
-    "options": [
-      "adverb",
-      "noun",
-      "adjective",
-      "preposition"
-    ]
-  },
-  {
     "id": 2713,
     "serial": "SAME-WORD-0078",
     "topicSerial": 78,
@@ -998,19 +634,6 @@
       "conjunction",
       "noun",
       "pronoun"
-    ]
-  },
-  {
-    "id": 2714,
-    "serial": "SAME-WORD-0079",
-    "topicSerial": 79,
-    "topic": "Same Word used as Different Parts of Speech",
-    "question": "It is no joke. The underlined word in the sentence is a -",
-    "options": [
-      "noun",
-      "adverb",
-      "adjective",
-      "conjunction"
     ]
   },
   {

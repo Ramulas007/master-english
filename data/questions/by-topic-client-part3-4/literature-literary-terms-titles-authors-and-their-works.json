@@ -82,7 +82,7 @@
     "serial": "LIT-0007",
     "topicSerial": 7,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Tragedy means— |",
+    "question": "Tragedy means—",
     "options": [
       "a serious play with a happy ending",
       "a serious play with a sad ending",
@@ -251,12 +251,12 @@
     "serial": "LIT-0020",
     "topicSerial": 20,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Which of these words rhymes with the word ‘won",
+    "question": "Which of these words rhymes with the word ‘won’?",
     "options": [
       "zone",
       "done",
-      "cone (@A)",
-      "moan (A)"
+      "cone",
+      "moan"
     ]
   },
   {
@@ -329,11 +329,11 @@
     "serial": "LIT-0026",
     "topicSerial": 26,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Which word rhymes with ‘brow @is) -.",
+    "question": "Which word rhymes with ‘brow’?",
     "options": [
-      "crow (G/ct)",
-      "through (@)",
-      "crew (",
+      "crow",
+      "through",
+      "crew",
       "now"
     ]
   },
@@ -342,7 +342,7 @@
     "serial": "LIT-0027",
     "topicSerial": 27,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Find the 'odd one out’. ;",
+    "question": "Find the 'odd one out’.",
     "options": [
       "host",
       "most",
@@ -472,7 +472,7 @@
     "serial": "LIT-0037",
     "topicSerial": 37,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "A poem of fourteen lines is called — | A lyrical poem of fourteen lines is called —",
+    "question": "A poem of fourteen lines is called —",
     "options": [
       "Elegy",
       "Ode",
@@ -524,7 +524,7 @@
     "serial": "LIT-0041",
     "topicSerial": 41,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "An epic is a/an: ;",
+    "question": "An epic is a/an:",
     "options": [
       "eulogy",
       "elegy",
@@ -615,7 +615,7 @@
     "serial": "LIT-0048",
     "topicSerial": 48,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "A mournful poem written on the death of someone loved and lost =",
+    "question": "A mournful poem written on the death of someone loved and lost —",
     "options": [
       "Homage",
       "Ode",
@@ -680,7 +680,7 @@
     "serial": "LIT-0053",
     "topicSerial": 53,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "A “dirge’ is a song to be sung at -- |",
+    "question": "A “dirge’ is a song to be sung at --",
     "options": [
       "weddings",
       "reunions",
@@ -706,10 +706,10 @@
     "serial": "LIT-0055",
     "topicSerial": 55,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "|) \\ Ballad’ is—",
+    "question": "‘Ballad’ is—",
     "options": [
       "a kind of short love poem",
-      "a kind of short condoling poem. ‘ ae",
+      "a kind of short condoling poem",
       "a kind of short narrative poem",
       "a rhyming verse"
     ]
@@ -719,7 +719,7 @@
     "serial": "LIT-0056",
     "topicSerial": 56,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Ballad means — i",
+    "question": "Ballad means —",
     "options": [
       "classical music",
       "classical dance",
@@ -728,24 +728,11 @@
     ]
   },
   {
-    "id": 10596,
-    "serial": "LIT-0057",
-    "topicSerial": 57,
-    "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "! Which of the following is a",
-    "options": [
-      "elegy",
-      "ballad",
-      "ode",
-      "sonnet"
-    ]
-  },
-  {
     "id": 10597,
     "serial": "LIT-0058",
     "topicSerial": 58,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "| Astory in verse — ;",
+    "question": "A story in verse —",
     "options": [
       "Elegy",
       "Hymn",
@@ -758,7 +745,7 @@
     "serial": "LIT-0059",
     "topicSerial": 59,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "| Choose the one which does not fit in — |",
+    "question": "Choose the one which does not fit in —",
     "options": [
       "sonnet",
       "ode",
@@ -797,7 +784,7 @@
     "serial": "LIT-0062",
     "topicSerial": 62,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "* A funny imitation of a poem —",
+    "question": "A funny imitation of a poem —",
     "options": [
       "Counterfeit",
       "Sonnet",
@@ -823,7 +810,7 @@
     "serial": "LIT-0064",
     "topicSerial": 64,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "The *Poet laureate’ is—",
+    "question": "The ‘Poet laureate’ is—",
     "options": [
       "the best poet of the country",
       "a winner of Nobel Prize in literature",
@@ -901,7 +888,7 @@
     "serial": "LIT-0070",
     "topicSerial": 70,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "| A novel is not written in -----.",
+    "question": "A novel is not written in -----.",
     "options": [
       "prose",
       "letter form",
@@ -1031,12 +1018,12 @@
     "serial": "LIT-0080",
     "topicSerial": 80,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Song in praise of God is called — =",
+    "question": "Song in praise of God is called —",
     "options": [
-      "Hymn (f&§)",
+      "Hymn",
       "Madrigal",
       "Homonym",
-      "Theology ————S"
+      "Theology"
     ]
   },
   {
@@ -1044,7 +1031,7 @@
     "serial": "LIT-0081",
     "topicSerial": 81,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "How many lines docs a sonnet have? How many lines are there in a sonnet?",
+    "question": "How many lines are there in a sonnet?",
     "options": [
       "seven",
       "fourteen",
@@ -1076,19 +1063,6 @@
       "farce",
       "melodrama",
       "tragedy"
-    ]
-  },
-  {
-    "id": 10623,
-    "serial": "LIT-0084",
-    "topicSerial": 84,
-    "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Acqe? ~aib Wug arqrg LAT celtp- Dimrenit ae Brera Heal HAD? CHT SAT CTH Werigy?",
-    "options": [
-      "Siti",
-      "eats",
-      "Reta",
-      "a"
     ]
   },
   {
@@ -1135,11 +1109,11 @@
     "serial": "LIT-0088",
     "topicSerial": 88,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "‘Ballad’ is a kind of short - p |",
+    "question": "‘Ballad’ is a kind of short —",
     "options": [
       "narrative poem",
       "condoling poem",
-      "lovepoem",
+      "love poem",
       "rhythmic poem"
     ]
   },
@@ -1183,29 +1157,16 @@
     ]
   },
   {
-    "id": 10631,
-    "serial": "LIT-0092",
-    "topicSerial": 92,
-    "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Aaice Heelers LAT AOA FUT? | _",
-    "options": [
-      "WRcrT",
-      "cores",
-      "catara",
-      "Pies"
-    ]
-  },
-  {
     "id": 10632,
     "serial": "LIT-0093",
     "topicSerial": 93,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "A elegy deals with- |",
+    "question": "An elegy deals with —",
     "options": [
       "mourning",
       "elegance",
       "eligibility",
-      "praise >"
+      "praise"
     ]
   },
   {
@@ -1245,19 +1206,6 @@
       "A novel",
       "An epic",
       "A legend"
-    ]
-  },
-  {
-    "id": 10636,
-    "serial": "LIT-0097",
-    "topicSerial": 97,
-    "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "cne-weTr Seafeew A-",
-    "options": [
-      "Elegy",
-      "Obituary",
-      "Condolence",
-      "Epigram"
     ]
   },
   {
@@ -1421,7 +1369,7 @@
     "serial": "LIT-0110",
     "topicSerial": 110,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Which of the following ages in literary history is the latest? |",
+    "question": "Which of the following ages in literary history is the latest?",
     "options": [
       "The Anglo Saxon Age",
       "The Renaissance Age",
@@ -1538,7 +1486,7 @@
     "serial": "LIT-0119",
     "topicSerial": 119,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "A century poet is —? |",
+    "question": "A twentieth-century poet is —?",
     "options": [
       "John Donne",
       "John Keats",
@@ -1681,7 +1629,7 @@
     "serial": "LIT-0130",
     "topicSerial": 130,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "F amous Irish poet and dramatist is —, |",
+    "question": "Famous Irish poet and dramatist is —",
     "options": [
       "W.B. Yeats",
       "Leo Tolstoy",
@@ -1746,7 +1694,7 @@
     "serial": "LIT-0135",
     "topicSerial": 135,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "a Who of the following was both a poet and painter? PHCRTSTAT TCT TIA PBeaP a fcr? ——-.",
+    "question": "Who of the following was both a poet and painter?",
     "options": [
       "Keats",
       "Donne",
@@ -1765,19 +1713,6 @@
       "historian",
       "poet",
       "dramatist"
-    ]
-  },
-  {
-    "id": 10676,
-    "serial": "LIT-0137",
-    "topicSerial": 137,
-    "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "if al",
-    "options": [
-      "British novelist",
-      "Irish novelist",
-      "American novelist",
-      "Latin American novelist"
     ]
   },
   {
@@ -1811,7 +1746,7 @@
     "serial": "LIT-0140",
     "topicSerial": 140,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "‘Langston Hughes’ means |",
+    "question": "Langston Hughes was a —",
     "options": [
       "Russian poet",
       "British poet",
@@ -1863,7 +1798,7 @@
     "serial": "LIT-0144",
     "topicSerial": 144,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Who of the following was a poet? |",
+    "question": "Who of the following was a poet?",
     "options": [
       "Charles Dickens",
       "T.S. Eliot",
@@ -1879,7 +1814,7 @@
     "question": "Among the following who is not a novelist? |",
     "options": [
       "Hardy",
-      "layce",
+      "Joyce",
       "Thackeray",
       "Blake"
     ]
@@ -1892,7 +1827,7 @@
     "question": "Homer was a—-",
     "options": [
       "political leader",
-      "bard (#f&)",
+      "bard",
       "novelist",
       "acclaimed philosopher"
     ]
@@ -1941,7 +1876,7 @@
     "serial": "LIT-0150",
     "topicSerial": 150,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "W.B. Yeats was a/an — poet. |",
+    "question": "W.B. Yeats was a/an — poet.",
     "options": [
       "American",
       "Irish",
@@ -1995,7 +1930,7 @@
     "topic": "Literature, Literary terms, Titles, Authors & their works",
     "question": "Who is the poet of Victorian Age? |",
     "options": [
-      "Matthew Amold",
+      "Matthew Arnold",
       "Shakespeare",
       "Keats",
       "Walt Whitman"
@@ -2344,12 +2279,12 @@
     "serial": "LIT-0181",
     "topicSerial": 181,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Which is known as Shakespeare’s swansong? Which one is the last work of William Shakespeare?",
+    "question": "Which is known as Shakespeare’s swansong?",
     "options": [
       "Macbeth",
       "Hamlet",
       "Othello",
-      "The Tempest The Tempest @ @rafiacat Grit aIOF AT Fal"
+      "The Tempest"
     ]
   },
   {
@@ -2360,7 +2295,7 @@
     "question": "Who is called/known as the ‘Poet of Nature’ in English Literature? |",
     "options": [
       "Lord Byron",
-      "John K ts * ‘ iakenaaloalethl Who is called the an cals",
+      "John Keats",
       "P.B. Shelley",
       "William Wordsworth"
     ]
@@ -2409,7 +2344,7 @@
     "serial": "LIT-0186",
     "topicSerial": 186,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Ben Jonson introduced --- |",
+    "question": "Ben Jonson introduced ---",
     "options": [
       "allegory",
       "heroic drama",
@@ -2461,7 +2396,7 @@
     "serial": "LIT-0190",
     "topicSerial": 190,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Who is called the poet of poets? _ |",
+    "question": "Who is called the poet of poets?",
     "options": [
       "Geoffrey Chaucer",
       "Edmund Spenser",
@@ -2477,7 +2412,7 @@
     "question": "Who is the Father of Modern English Poetry? |",
     "options": [
       "Cynewulf",
-      "Geoffrey Chaucer (fenelF >>I)",
+      "Geoffrey Chaucer",
       "Robert Browning",
       "None of the above"
     ]
@@ -2487,7 +2422,7 @@
     "serial": "LIT-0192",
     "topicSerial": 192,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Who is considered to be the father of English poem? = | Who is known as the father of English poetry? | Father of English poetry is —/ Who is the father of modern English poetry?",
+    "question": "Who is known as the father of English poetry?",
     "options": [
       "William Langland",
       "Geoffrey Chaucer",
@@ -2526,7 +2461,7 @@
     "serial": "LIT-0195",
     "topicSerial": 195,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Who is considered to be the father of English prose? {crrsta NSTU",
+    "question": "Who is considered to be the father of English prose?",
     "options": [
       "Francis Bacon",
       "King Alfred the Great",
@@ -2578,7 +2513,7 @@
     "serial": "LIT-0199",
     "topicSerial": 199,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "| Who is considered to be the Rebel Poet in English Literature? \"",
+    "question": "Who is considered to be the Rebel Poet in English Literature?",
     "options": [
       "Walter Scott",
       "Lord Byron",
@@ -2596,7 +2531,7 @@
       "Rabindranath Tagore",
       "Jasim Uddin",
       "Kazi Nazrul Islam",
-      "N. Datta | Lord Byron c aifcera facgiat (Rebel Poet)"
+      "N. Datta"
     ]
   },
   {
@@ -2604,7 +2539,7 @@
     "serial": "LIT-0201",
     "topicSerial": 201,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "if | Who is called the greatest dramatist ?",
+    "question": "Who is called the greatest dramatist?",
     "options": [
       "Eugene O’Neil",
       "Shakespeare",
@@ -2617,7 +2552,7 @@
     "serial": "LIT-0202",
     "topicSerial": 202,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "= Who did write the first English dictionary? i Who wrote the first English Dictionary? i aT Glas Say Sey AHA",
+    "question": "Who wrote the first English Dictionary?",
     "options": [
       "Ben Johnson",
       "Boswell",
@@ -2801,7 +2736,7 @@
     "topic": "Literature, Literary terms, Titles, Authors & their works",
     "question": "Who translated the Bible into English for the first time? |",
     "options": [
-      "Nicholus Udal",
+      "Nicholas Udall",
       "Thomas Norton",
       "John Wycliffe",
       "Edmund Spenser"
@@ -2825,7 +2760,7 @@
     "serial": "LIT-0218",
     "topicSerial": 218,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Which of the following books is written by Thomas Hardy? |",
+    "question": "Which of the following books is written by Thomas Hardy?",
     "options": [
       "Vanity Fair",
       "The Return of the Native",
@@ -2864,7 +2799,7 @@
     "serial": "LIT-0221",
     "topicSerial": 221,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Be afermtes egw arr feet? What is the real name of the great English novelist George Eliot?",
+    "question": "What is the real name of the great English novelist George Eliot?",
     "options": [
       "William Hazlitt",
       "Jane Austen",
@@ -2903,7 +2838,7 @@
     "serial": "LIT-0224",
     "topicSerial": 224,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "T.S. Eliot is a — poet. : | | a",
+    "question": "T.S. Eliot is a — poet.",
     "options": [
       "romantic",
       "Victorian",
@@ -2916,7 +2851,7 @@
     "serial": "LIT-0225",
     "topicSerial": 225,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "j T.S. Eliot is an English poet who is famous for his sensuousness. | What do T.S. stand for - |",
+    "question": "What do T.S. stand for —",
     "options": [
       "Thomas Stearns",
       "Thomson Simson",
@@ -2947,7 +2882,7 @@
       "they almost portray himself",
       "they live a very simple",
       "they are good people",
-      "they are sly of themselves — ~"
+      "they are sly of themselves"
     ]
   },
   {
@@ -2955,25 +2890,12 @@
     "serial": "LIT-0228",
     "topicSerial": 228,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "D.H. Lawrence a famous novelist of modern age is not the author of one of the four _ «Novels mentioned below. Which is the Novel? * |",
+    "question": "D.H. Lawrence, a famous novelist of the modern age, is not the author of one of the four novels mentioned below. Which is the novel?",
     "options": [
       "The Rainbow",
       "Ulysses: the Son",
       "Sons and Lovers",
       "Lady Chatterley’s Lover"
-    ]
-  },
-  {
-    "id": 10768,
-    "serial": "LIT-0229",
-    "topicSerial": 229,
-    "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "AAT TES ATT PETCH UCR MIRCHI HTT AAMT A?",
-    "options": [
-      "The Renaissance Period",
-      "The Elizabethan Age",
-      "The Restoration Period",
-      "The Romantic Age"
     ]
   },
   {
@@ -3176,7 +3098,7 @@
     "serial": "LIT-0245",
     "topicSerial": 245,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "John Keats eta +f? | _ ,",
+    "question": "John Keats was a — poet?",
     "options": [
       "Romantic",
       "Modern",
@@ -3189,7 +3111,7 @@
     "serial": "LIT-0246",
     "topicSerial": 246,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "i! Who believed ‘Man is the maker of his fate’? |",
+    "question": "Who believed ‘Man is the maker of his fate’?",
     "options": [
       "Franklin",
       "Dryden",
@@ -3202,7 +3124,7 @@
     "serial": "LIT-0247",
     "topicSerial": 247,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": ". An English poet died of Tuberculosis was — | CHT BAT PT THAT PEIAAT POA? .",
+    "question": "An English poet who died of tuberculosis was —",
     "options": [
       "S.T. Coleridge",
       "John Keats",
@@ -3228,7 +3150,7 @@
     "serial": "LIT-0249",
     "topicSerial": 249,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "H Elizabethan Tragedy centred/centered on: | +",
+    "question": "Elizabethan tragedy centred/centered on:",
     "options": [
       "revenge",
       "nature",
@@ -3254,38 +3176,12 @@
     "serial": "LIT-0251",
     "topicSerial": 251,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "* Dr. Johnson’s full name is -- “Te,",
+    "question": "Dr. Johnson’s full name is —",
     "options": [
       "Richard Johnson",
-      "Samuel Johnson ae >",
+      "Samuel Johnson",
       "Michael Johnson",
       "Ben Jonson"
-    ]
-  },
-  {
-    "id": 10791,
-    "serial": "LIT-0252",
-    "topicSerial": 252,
-    "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "ay A.S.",
-    "options": [
-      "writing dictionaries",
-      "writing poems",
-      "writing songs",
-      "writing text books"
-    ]
-  },
-  {
-    "id": 10792,
-    "serial": "LIT-0253",
-    "topicSerial": 253,
-    "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "a Which one is the shortest dramatic work? |",
-    "options": [
-      "Not",
-      "Breath",
-      "Footballs",
-      "Radio i (| Which one of the following is the first long poem in English?"
     ]
   },
   {
@@ -3410,10 +3306,10 @@
     "serial": "LIT-0263",
     "topicSerial": 263,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Who was the only Laureate to refuse the Nobel Prize? =",
+    "question": "Who was the only Laureate to refuse the Nobel Prize?",
     "options": [
       "Jean-Paul Sartre",
-      "Rabindranath Tagore SAP",
+      "Rabindranath Tagore",
       "Leo Tolstoy",
       "T.S. Eliot"
     ]
@@ -3423,12 +3319,12 @@
     "serial": "LIT-0264",
     "topicSerial": 264,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "te A Russian author who refused Nobel Prize?",
+    "question": "A Russian author who refused the Nobel Prize?",
     "options": [
       "Maxim Gorky",
-      "Ruskin F",
+      "Ruskin",
       "Alexander Solzhenitsyn",
-      "Boris Pasternak , ~"
+      "Boris Pasternak"
     ]
   },
   {
@@ -3436,7 +3332,7 @@
     "serial": "LIT-0265",
     "topicSerial": 265,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Who was the only Laureate to refuse the Nobel Prize? Cal Hara cic erat eresrery pcahecary? —",
+    "question": "Who was the only Laureate to refuse the Nobel Prize?",
     "options": [
       "Jean Paul Sartre",
       "Leo Tolstoy",
@@ -3480,7 +3376,7 @@
       "novels",
       "plays",
       "poetry",
-      "short stories i é"
+      "short stories"
     ]
   },
   {
@@ -3514,7 +3410,7 @@
     "serial": "LIT-0271",
     "topicSerial": 271,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "AS You Like It’ is a ~",
+    "question": "‘As You Like It’ is a —",
     "options": [
       "Comedy",
       "Tragedy",
@@ -3634,7 +3530,7 @@
     "question": "‘A Voyage of Lilliput’ is written by- |",
     "options": [
       "R.L. Stevenson",
-      "Thomas Hardy PPC GIGI APG y",
+      "Thomas Hardy",
       "William Shakespeare",
       "Jonathan Swift"
     ]
@@ -3696,7 +3592,7 @@
     "serial": "LIT-0285",
     "topicSerial": 285,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Who wrote \"Biographia Literaria\"? | -",
+    "question": "Who wrote \"Biographia Literaria\"?",
     "options": [
       "Lord Byron",
       "P.B. Shelley",
@@ -3709,7 +3605,7 @@
     "serial": "LIT-0286",
     "topicSerial": 286,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "| ‘Crime and Punishment’ is a famous novel by--- as Who wrote “Crime and Punishment”? |",
+    "question": "Who wrote “Crime and Punishment”?",
     "options": [
       "Shelley",
       "Tolstoy",
@@ -3767,19 +3663,6 @@
       "Leo Tolstoy",
       "Danie",
       "Robindranath Tagore"
-    ]
-  },
-  {
-    "id": 10830,
-    "serial": "LIT-0291",
-    "topicSerial": 291,
-    "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Selo rabirtst “Stet CHIT acest WAST?",
-    "options": [
-      "Uncle Tom’s Cabin",
-      "A Doll’s House",
-      "Macbeth",
-      "The Comedy of Errors"
     ]
   },
   {
@@ -3878,7 +3761,7 @@
     "serial": "LIT-0299",
     "topicSerial": 299,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "The satirical travel narrative Gulliver’s Travels was written by — Who is the author of “Gulliver’s Travels”? , |",
+    "question": "Who is the author of “Gulliver’s Travels”?",
     "options": [
       "Jonathan Swift",
       "H.G. Wells",
@@ -3917,7 +3800,7 @@
     "serial": "LIT-0302",
     "topicSerial": 302,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "©} Who is the author of ‘Heaven and Earth’? S a",
+    "question": "Who is the author of ‘Heaven and Earth’?",
     "options": [
       "Lord Tennyson",
       "Wordsworth",
@@ -3969,7 +3852,7 @@
     "serial": "LIT-0306",
     "topicSerial": 306,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Who wrote ‘Hamlet’? ‘Hamlet?’ is a play written by — Who is the author of ‘Hamlet’?",
+    "question": "Who wrote ‘Hamlet’?",
     "options": [
       "W. Summerset Maugham",
       "William Wordsworth",
@@ -4008,7 +3891,7 @@
     "serial": "LIT-0309",
     "topicSerial": 309,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Who is the author of ‘Faerie Queene ??",
+    "question": "Who is the author of ‘Faerie Queene’?",
     "options": [
       "Sir Thomas More",
       "Philip Sydney",
@@ -4060,7 +3943,7 @@
     "serial": "LIT-0313",
     "topicSerial": 313,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "| Shakespeare’s Julius Caesar’ is a —",
+    "question": "Shakespeare’s Julius Caesar is a —",
     "options": [
       "comedy",
       "satire",
@@ -4281,7 +4164,7 @@
     "serial": "LIT-0330",
     "topicSerial": 330,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "| Macbeth was written by —",
+    "question": "Macbeth was written by —",
     "options": [
       "Keats",
       "Tennyson",
@@ -4294,7 +4177,7 @@
     "serial": "LIT-0331",
     "topicSerial": 331,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "} ‘Macbeth’ is a—",
+    "question": "‘Macbeth’ is a—",
     "options": [
       "play",
       "novel",
@@ -4567,7 +4450,7 @@
     "serial": "LIT-0352",
     "topicSerial": 352,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "The author of ‘Songs of Innocence and of Experience’ is— | Who has written Songs of Innocence and Experience?",
+    "question": "Who has written ‘Songs of Innocence and Experience’?",
     "options": [
       "John Lennon",
       "Richard Marx",
@@ -4632,10 +4515,10 @@
     "serial": "LIT-0357",
     "topicSerial": 357,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "ef ‘The Rape of Bangladesh’ ataa eRe @?",
+    "question": "Who wrote ‘The Rape of Bangladesh’?",
     "options": [
       "Anthony Mascarenhas",
-      "Matthew Amold so",
+      "Matthew Arnold",
       "G.B. Shaw",
       "Alexander Dumas"
     ]
@@ -4658,7 +4541,7 @@
     "serial": "LIT-0359",
     "topicSerial": 359,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "| Who is the author of ‘Surrender at Dhaka: Birth of a Nation’? |",
+    "question": "Who is the author of ‘Surrender at Dhaka: Birth of a Nation’?",
     "options": [
       "Parvez Musarrof",
       "Nasiruddin",
@@ -4736,7 +4619,7 @@
     "serial": "LIT-0365",
     "topicSerial": 365,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "| “The dairy of a young girl” is written by-",
+    "question": "“The Diary of a Young Girl” is written by —",
     "options": [
       "Otto Frank",
       "James Frank",
@@ -4849,19 +4732,6 @@
     ]
   },
   {
-    "id": 10913,
-    "serial": "LIT-0374",
-    "topicSerial": 374,
-    "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "wre cobs Tat aT Aeey Bist ret wat?",
-    "options": [
-      "William Wordsworth",
-      "W. Somerset Maugham",
-      "William Shakespeare",
-      "Charles Dickens"
-    ]
-  },
-  {
     "id": 10914,
     "serial": "LIT-0375",
     "topicSerial": 375,
@@ -4957,7 +4827,7 @@
     "serial": "LIT-0382",
     "topicSerial": 382,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "‘The Daffodils’ is written by -— |",
+    "question": "‘The Daffodils’ is written by —",
     "options": [
       "Frost",
       "Wordsworth",
@@ -4996,7 +4866,7 @@
     "serial": "LIT-0385",
     "topicSerial": 385,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "The central isidea of “To Daffodils” isthat- SSS™S~S~S~«SU DTI",
+    "question": "The central idea of “To Daffodils” is that —",
     "options": [
       "We feel sad when someone dies",
       "We are unhappy because life is short",
@@ -5035,7 +4905,7 @@
     "serial": "LIT-0388",
     "topicSerial": 388,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "\\ Who is well known for his translation of ‘The Rubaiyat of Omar Khayyam?’ into English?",
+    "question": "Who is well known for his translation of ‘The Rubaiyat of Omar Khayyam’ into English?",
     "options": [
       "Rose Macaulay",
       "Edward Fitzgerald",
@@ -5061,7 +4931,7 @@
     "serial": "LIT-0390",
     "topicSerial": 390,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "The Waste Land is written by --- | Who wrote ‘The Waste Land’? :",
+    "question": "Who wrote ‘The Waste Land’?",
     "options": [
       "T.S. Eliot",
       "George Eliot",
@@ -5256,7 +5126,7 @@
     "serial": "LIT-0405",
     "topicSerial": 405,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Who wrote 'Wuthering Heights'? |",
+    "question": "Who wrote 'Wuthering Heights'?",
     "options": [
       "Jane Austen",
       "Emily Bronte",
@@ -5282,7 +5152,7 @@
     "serial": "LIT-0407",
     "topicSerial": 407,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "\"Gerontion\" is a pocmby—. |",
+    "question": "\"Gerontion\" is a poem by —",
     "options": [
       "T.S. Eliot",
       "W.B. Yeats",
@@ -5308,7 +5178,7 @@
     "serial": "LIT-0409",
     "topicSerial": 409,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "} ‘Heart of Darkness’ is a novel written by-",
+    "question": "‘Heart of Darkness’ is a novel written by —",
     "options": [
       "D H Lawrence",
       "E.M. Forster",
@@ -5334,7 +5204,7 @@
     "serial": "LIT-0411",
     "topicSerial": 411,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Take the odd one out. | |",
+    "question": "Take the odd one out.",
     "options": [
       "Man Booker Prize",
       "Nobel Prize",
@@ -5373,7 +5243,7 @@
     "serial": "LIT-0414",
     "topicSerial": 414,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "| One of the following dramas is not a tragedy -- i",
+    "question": "One of the following dramas is not a tragedy —",
     "options": [
       "Julius Caesar",
       "The Tempest",
@@ -5399,7 +5269,7 @@
     "serial": "LIT-0416",
     "topicSerial": 416,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "f Which poetry is written by Sir Walter Scott? i",
+    "question": "Which poetry is written by Sir Walter Scott?",
     "options": [
       "Patriotism",
       "The Patriot",
@@ -5412,12 +5282,12 @@
     "serial": "LIT-0417",
     "topicSerial": 417,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "London town was found a living in the works of ------ S | |",
+    "question": "London town was found living in the works of —",
     "options": [
       "Thomas Hardy",
-      "Charles Dickens es",
+      "Charles Dickens",
       "William Congreve",
-      "D.H. Lawrence © | | — a _ OO"
+      "D.H. Lawrence"
     ]
   },
   {
@@ -5581,7 +5451,7 @@
     "serial": "LIT-0430",
     "topicSerial": 430,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Walt Whitman was — poet. ;",
+    "question": "Walt Whitman was — poet.",
     "options": [
       "an American",
       "an English",
@@ -5685,10 +5555,10 @@
     "serial": "LIT-0438",
     "topicSerial": 438,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "| A famous short story of Maupassant is---",
+    "question": "A famous short story of Maupassant is —",
     "options": [
       "Gift of the Magi",
-      "Tropic of Cancer !",
+      "Tropic of Cancer",
       "The Diamond Necklace",
       "The Prince"
     ]
@@ -5711,25 +5581,12 @@
     "serial": "LIT-0440",
     "topicSerial": 440,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "| Which of the following is not written by William Shakespeare? =",
+    "question": "Which of the following is not written by William Shakespeare?",
     "options": [
       "Measure for Measure",
       "The Taming of the Shrew",
-      "A Midnight’s Dream",
+      "A Midsummer Night's Dream",
       "Doctor Faustus"
-    ]
-  },
-  {
-    "id": 10980,
-    "serial": "LIT-0441",
-    "topicSerial": 441,
-    "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "my,",
-    "options": [
-      "All’s Well that Ends Well",
-      "Measure for Measure",
-      "Love’s Labour’s Lost",
-      "Caesar and Cleopatra"
     ]
   },
   {
@@ -5759,29 +5616,16 @@
     ]
   },
   {
-    "id": 10983,
-    "serial": "LIT-0444",
-    "topicSerial": 444,
-    "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": ",, : Justice tot apftet @?",
-    "options": [
-      "William Shakespeare",
-      "William Wordsworth i ‘",
-      "Robert Frost",
-      "Henry Wadsworth Longfellow"
-    ]
-  },
-  {
     "id": 10984,
     "serial": "LIT-0445",
     "topicSerial": 445,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
     "question": "Who is the author of the book titled ‘Man in the Iron Mask’?",
     "options": [
-      "Alexandre Dumas ~~",
+      "Alexandre Dumas",
       "Mark Twain",
       "William Shakespeare",
-      "Jonathan Swift - pias"
+      "Jonathan Swift"
     ]
   },
   {
@@ -5815,7 +5659,7 @@
     "serial": "LIT-0448",
     "topicSerial": 448,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "Caliban is a character in- Caliban is an important character from Shakespeare’s- |",
+    "question": "Caliban is a character in —",
     "options": [
       "King Lear",
       "The Tempest",
@@ -5919,12 +5763,12 @@
     "serial": "LIT-0456",
     "topicSerial": 456,
     "topic": "Literature, Literary terms, Titles, Authors & their works",
-    "question": "The name of the Othello’s wife is: _ i",
+    "question": "The name of Othello’s wife is —",
     "options": [
       "Ophelia",
       "Desdemona",
       "Cordelia",
-      "Rosalind Mark Twain Samuel Langhome Captain Hercules"
+      "Rosalind"
     ]
   },
   {

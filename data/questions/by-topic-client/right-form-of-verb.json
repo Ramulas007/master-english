@@ -854,7 +854,7 @@
       "are learning",
       "learn",
       "learned",
-      "have been leaning"
+      "have been learning"
     ]
   },
   {
@@ -867,7 +867,7 @@
       "I'm learning",
       "I've learned",
       "I learn",
-      "I have been leaning"
+      "I have been learning"
     ]
   },
   {
@@ -2548,19 +2548,6 @@
     ]
   },
   {
-    "id": 5484,
-    "serial": "RFV-0197",
-    "topicSerial": 197,
-    "topic": "Right Form of Verb",
-    "question": "Special players — offered for victims next Friday.",
-    "options": [
-      "were being",
-      "having been",
-      "had been",
-      "will be"
-    ]
-  },
-  {
     "id": 5485,
     "serial": "RFV-0198",
     "topicSerial": 198,
@@ -3605,7 +3592,7 @@
     "serial": "RFV-0278",
     "topicSerial": 278,
     "topic": "Right Form of Verb",
-    "question": "Many years have passed since I — my friend. ;",
+    "question": "Many years have passed since I — my friend.",
     "options": [
       "had met",
       "met",
@@ -5265,19 +5252,6 @@
     ]
   },
   {
-    "id": 5693,
-    "serial": "RFV-0406",
-    "topicSerial": 406,
-    "topic": "Right Form of Verb",
-    "question": "He hates — the phone and very often let sit—.",
-    "options": [
-      "attending, off",
-      "ringing, off",
-      "holding, off",
-      "answering, ring"
-    ]
-  },
-  {
     "id": 5694,
     "serial": "RFV-0407",
     "topicSerial": 407,
@@ -5756,19 +5730,6 @@
       "walking",
       "walking on",
       "walking work"
-    ]
-  },
-  {
-    "id": 5731,
-    "serial": "RFV-0444",
-    "topicSerial": 444,
-    "topic": "Right Form of Verb",
-    "question": "Some people re convinced of — something for their health — on energy bars or cornflakes.",
-    "options": [
-      "do, live",
-      "to do, to live",
-      "doing, living",
-      "to do, living"
     ]
   },
   {
@@ -6526,19 +6487,6 @@
     ]
   },
   {
-    "id": 5790,
-    "serial": "RFV-0503",
-    "topicSerial": 503,
-    "topic": "Right Form of Verb",
-    "question": "I went back to work (close) the door.",
-    "options": [
-      "close",
-      "closing",
-      "by closing",
-      "with closing"
-    ]
-  },
-  {
     "id": 5791,
     "serial": "RFV-0504",
     "topicSerial": 504,
@@ -6653,19 +6601,6 @@
       "obeying",
       "obeyed",
       "be obeyed"
-    ]
-  },
-  {
-    "id": 5800,
-    "serial": "RFV-0513",
-    "topicSerial": 513,
-    "topic": "Right Form of Verb",
-    "question": "(Glass) the table.",
-    "options": [
-      "Glassing",
-      "Glass",
-      "Glasses",
-      "To glass"
     ]
   },
   {
@@ -7167,7 +7102,7 @@
     "serial": "RFV-0552",
     "topicSerial": 552,
     "topic": "Right Form of Verb",
-    "question": "He.-- at home, because the lights were on. i",
+    "question": "He.-- at home, because the lights were on.",
     "options": [
       "must have been",
       "should have been",
@@ -7768,7 +7703,7 @@
     "question": "You had better — a doctor.",
     "options": [
       "to see",
-      "sec",
+      "see",
       "saw",
       "seen"
     ]
@@ -8593,19 +8528,6 @@
     ]
   },
   {
-    "id": 5949,
-    "serial": "RFV-0662",
-    "topicSerial": 662,
-    "topic": "Right Form of Verb",
-    "question": "Mr. Khan — this factory in 1961. Jagannath school was — in 1868.",
-    "options": [
-      "founded",
-      "was found",
-      "has found",
-      "was founded"
-    ]
-  },
-  {
     "id": 5950,
     "serial": "RFV-0663",
     "topicSerial": 663,
@@ -8937,7 +8859,7 @@
     "topic": "Right Form of Verb",
     "question": "We look forward — a response from you. দুদকের উপ-সহকারী পরিচালক ও কোর্ট পরিদর্শক-২৩]",
     "options": [
-      "lo receiving",
+      "to receiving",
       "to receive",
       "in receiving",
       "for receiving"
@@ -9208,7 +9130,7 @@
     "serial": "RFV-0710",
     "topicSerial": 710,
     "topic": "Right Form of Verb",
-    "question": "I have — my supper.;",
+    "question": "I have — my supper.",
     "options": [
       "has",
       "will have",
@@ -10989,7 +10911,7 @@
     "serial": "RFV-0850",
     "topicSerial": 850,
     "topic": "Right Form of Verb",
-    "question": "— he worked hard, he — not pass. =",
+    "question": "— he worked hard, he — not pass.",
     "options": [
       "Although, was",
       "if, will",
@@ -11096,8 +11018,8 @@
     "question": "Choose the correct sentence.",
     "options": [
       "A snake bite him yesterday",
-      "A",
-      "snake bit him yesterday",
+      "A snake bit him yesterday",
+      "A snake was bitten him yesterday",
       "A snake bitten him yesterday"
     ]
   },
@@ -11691,7 +11613,7 @@
     "serial": "RFV-0905",
     "topicSerial": 905,
     "topic": "Right Form of Verb",
-    "question": "Seven days have passed since —.",
+    "question": "Seven days have passed —.",
     "options": [
       "since I met you",
       "since I have met you",
@@ -13407,7 +13329,7 @@
     "serial": "RFV-1038",
     "topicSerial": 1038,
     "topic": "Right Form of Verb",
-    "question": "He was happy — his results.;",
+    "question": "He was happy — his results.",
     "options": [
       "to know",
       "of knowing",
@@ -13550,7 +13472,7 @@
     "serial": "RFV-1049",
     "topicSerial": 1049,
     "topic": "Right Form of Verb",
-    "question": "The furniture in this room --- any more. *",
+    "question": "The furniture in this room --- any more.",
     "options": [
       "need not polish",
       "don’t need to polish",

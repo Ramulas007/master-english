@@ -17,7 +17,7 @@
     "serial": "FIG-0002",
     "topicSerial": 2,
     "topic": "Figures of Speech",
-    "question": "‘Known secret’ is an example of- |",
+    "question": "‘Known secret’ is an example of —",
     "options": [
       "open secret",
       "oxymoron",
@@ -88,19 +88,6 @@
       "metonym",
       "euphemism",
       "dysphemism"
-    ]
-  },
-  {
-    "id": 11125,
-    "serial": "FIG-0008",
-    "topicSerial": 8,
-    "topic": "Figures of Speech",
-    "question": "| ‘When the evening is spread out against the sky like a patient etherized upon a table’-is an example of- -",
-    "options": [
-      "Metaphor",
-      "Chiasmus",
-      "oxymoron",
-      "Personification"
     ]
   },
   {
@@ -381,7 +368,7 @@
     "serial": "FIG-0030",
     "topicSerial": 30,
     "topic": "Figures of Speech",
-    "question": "The word ‘Paradoxical’ refers to — _ . |",
+    "question": "The word ‘Paradoxical’ refers to —",
     "options": [
       "Similar",
       "Consistent",
@@ -394,7 +381,7 @@
     "serial": "FIG-0031",
     "topicSerial": 31,
     "topic": "Figures of Speech",
-    "question": "What is a simile? |",
+    "question": "What is a simile?",
     "options": [
       "a contrast between two things",
       "a comparison between two things",
@@ -407,7 +394,7 @@
     "serial": "FIG-0032",
     "topicSerial": 32,
     "topic": "Figures of Speech",
-    "question": "| ‘That men might look and live as glowworms shine/And face the moon.’ | What is the term used for the comparison in the lines? |",
+    "question": "‘That men might look and live as glowworms shine/And face the moon.’ What is the term used for the comparison in the lines?",
     "options": [
       "metaphor",
       "simile",
@@ -420,7 +407,7 @@
     "serial": "FIG-0033",
     "topicSerial": 33,
     "topic": "Figures of Speech",
-    "question": "| “Time waits for none” is an example of - ”",
+    "question": "“Time waits for none” is an example of —",
     "options": [
       "Simile",
       "Metaphor",
@@ -433,7 +420,7 @@
     "serial": "FIG-0034",
     "topicSerial": 34,
     "topic": "Figures of Speech",
-    "question": "When writers give human characteristics and attributes to object, it is called- =",
+    "question": "When writers give human characteristics and attributes to an object, it is called —",
     "options": [
       "Epithet",
       "Paradox",
@@ -446,7 +433,7 @@
     "serial": "FIG-0035",
     "topicSerial": 35,
     "topic": "Figures of Speech",
-    "question": "aN Bengal’s rivers, fields, flowers, wailed like strings of bells on her feet.’ sgh a This is an example of- ~ S",
+    "question": "‘Bengal’s rivers, fields, flowers, wailed like strings of bells on her feet.’ This is an example of —",
     "options": [
       "simile",
       "metaphor",
@@ -468,19 +455,6 @@
     ]
   },
   {
-    "id": 11154,
-    "serial": "FIG-0037",
-    "topicSerial": 37,
-    "topic": "Figures of Speech",
-    "question": ". i",
-    "options": [
-      "Homophone",
-      "Rhyme",
-      "Metonymy",
-      "Onomatopoeia"
-    ]
-  },
-  {
     "id": 11155,
     "serial": "FIG-0038",
     "topicSerial": 38,
@@ -498,7 +472,7 @@
     "serial": "FIG-0039",
     "topicSerial": 39,
     "topic": "Figures of Speech",
-    "question": "Which of the following sentences gives the example of a metaphor? |",
+    "question": "Which of the following sentences gives the example of a metaphor?",
     "options": [
       "She has a heart of stone",
       "Her heart is like a stone",
@@ -719,7 +693,7 @@
     "serial": "FIG-0056",
     "topicSerial": 56,
     "topic": "Figures of Speech",
-    "question": "The ‘merit’ in the sentence ‘The boy showed his merit by making twenty mistakes in ten minutes’ is an example of - |",
+    "question": "The ‘merit’ in the sentence ‘The boy showed his merit by making twenty mistakes in ten minutes’ is an example of —",
     "options": [
       "personification",
       "metaphor",
@@ -810,7 +784,7 @@
     "serial": "FIG-0063",
     "topicSerial": 63,
     "topic": "Figures of Speech",
-    "question": "i The technique of treating non-living things as humans is called -- r |",
+    "question": "The technique of treating non-living things as humans is called —",
     "options": [
       "Living",
       "Description",
@@ -1022,8 +996,8 @@
     "options": [
       "a simile",
       "a symbol",
-      "ahyperbole",
-      "an understatement ~ ‘"
+      "a hyperbole",
+      "an understatement"
     ]
   },
   {
@@ -1174,25 +1148,12 @@
     "serial": "FIG-0091",
     "topicSerial": 91,
     "topic": "Figures of Speech",
-    "question": "Assonance refers to the repetition of similar vowel sounds, Which of the following is an example of assonance? ash, and =",
+    "question": "Assonance refers to the repetition of similar vowel sounds. Which of the following is an example of assonance?",
     "options": [
       "the flash of a hand",
       "burning broom",
       "cawing crow",
       "buzzing bell"
-    ]
-  },
-  {
-    "id": 11209,
-    "serial": "FIG-0092",
-    "topicSerial": 92,
-    "topic": "Figures of Speech",
-    "question": "HE eee SSS",
-    "options": [
-      "Acronym",
-      "Accent",
-      "synonym",
-      "Alliteration"
     ]
   },
   {
@@ -1213,7 +1174,7 @@
     "serial": "FIG-0094",
     "topicSerial": 94,
     "topic": "Figures of Speech",
-    "question": "| In English if two different words have the same spelling and pronunciation they are called — ?",
+    "question": "In English, if two different words have the same spelling and pronunciation, they are called —",
     "options": [
       "synonyms",
       "hallucinogen",
@@ -1239,7 +1200,7 @@
     "serial": "FIG-0096",
     "topicSerial": 96,
     "topic": "Figures of Speech",
-    "question": "| Wright and right",
+    "question": "‘Wright’ and ‘right’ are —",
     "options": [
       "homonyms",
       "homophones",
@@ -1265,7 +1226,7 @@
     "serial": "FIG-0098",
     "topicSerial": 98,
     "topic": "Figures of Speech",
-    "question": "Choose the word or phrase which is nearest in meaning to the word ‘Acronym’ |",
+    "question": "Choose the word or phrase which is nearest in meaning to the word ‘Acronym’",
     "options": [
       "similar meaning",
       "word formed from an abbreviation",
@@ -1291,7 +1252,7 @@
     "serial": "FIG-0100",
     "topicSerial": 100,
     "topic": "Figures of Speech",
-    "question": "TOEFL — |",
+    "question": "TOEFL stands for —",
     "options": [
       "Test of English as First Language",
       "Testing of Efficiency in Foreign Language",
@@ -1304,12 +1265,12 @@
     "serial": "FIG-0101",
     "topicSerial": 101,
     "topic": "Figures of Speech",
-    "question": "GRE stands for — | | ;",
+    "question": "GRE stands for —",
     "options": [
       "General reading in English",
       "Graduation reading English",
-      "Graduate reading Examination {",
-      "Graduate Record Examination ¥"
+      "Graduate Reading Examination",
+      "Graduate Record Examination"
     ]
   },
   {

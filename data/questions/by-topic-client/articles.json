@@ -745,7 +745,7 @@
     "serial": "ART-0058",
     "topicSerial": 58,
     "topic": "Articles",
-    "question": "Choose the correct sentence.;",
+    "question": "Choose the correct sentence.",
     "options": [
       "He is temper",
       "He is in tempers",
@@ -2142,19 +2142,6 @@
       "the",
       "on",
       "of"
-    ]
-  },
-  {
-    "id": 1340,
-    "serial": "ART-0166",
-    "topicSerial": 166,
-    "topic": "Articles",
-    "question": "'This book is — one I was seriously looking for.' I found – old lady came to our house.",
-    "options": [
-      "a",
-      "an",
-      "the",
-      "no article"
     ]
   },
   {

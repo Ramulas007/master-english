@@ -2318,7 +2318,7 @@
     "serial": "APP-PREP-0179",
     "topicSerial": 179,
     "topic": "Appropriate Prepositions",
-    "question": "A style of reporting must confirm – the prevailing practice.",
+    "question": "A style of reporting must conform – the prevailing practice.",
     "options": [
       "into",
       "to",
@@ -7930,19 +7930,6 @@
     ]
   },
   {
-    "id": 3662,
-    "serial": "APP-PREP-0612",
-    "topicSerial": 612,
-    "topic": "Appropriate Prepositions",
-    "question": "One should stick — his ideals — be clear — his conscience.",
-    "options": [
-      "at, to, for",
-      "for, to, for",
-      "to, to, to",
-      "for, to, at"
-    ]
-  },
-  {
     "id": 3663,
     "serial": "APP-PREP-0613",
     "topicSerial": 613,
@@ -10703,7 +10690,7 @@
     "serial": "APP-PREP-0828",
     "topicSerial": 828,
     "topic": "Appropriate Prepositions",
-    "question": "I cannot stop — meanness.",
+    "question": "I cannot stoop — meanness.",
     "options": [
       "of",
       "with",
@@ -11158,25 +11145,12 @@
     "serial": "APP-PREP-0863",
     "topicSerial": 863,
     "topic": "Appropriate Prepositions",
-    "question": "Choose the incorrect sentence.;",
+    "question": "Choose the incorrect sentence.",
     "options": [
       "I prefer drawing to singing",
       "The ship is bound for Thailand",
       "It is ten o’clock in my watch",
       "I reached home the day before yesterday"
-    ]
-  },
-  {
-    "id": 3911,
-    "serial": "APP-PREP-0864",
-    "topicSerial": 864,
-    "topic": "Appropriate Prepositions",
-    "question": "Identify the correct sentence.",
-    "options": [
-      "Someone is knocking in the door",
-      "They have gone for walk",
-      "My son does not like the vegetable",
-      "Discuss the matter in detail"
     ]
   },
   {
@@ -11925,7 +11899,7 @@
     "serial": "APP-PREP-0923",
     "topicSerial": 923,
     "topic": "Appropriate Prepositions",
-    "question": "Choose the appropriate sentence. +=",
+    "question": "Choose the appropriate sentence.",
     "options": [
       "I shall inform this to your father",
       "I shall inform your father of this",
@@ -12107,7 +12081,7 @@
     "serial": "APP-PREP-0937",
     "topicSerial": 937,
     "topic": "Appropriate Prepositions",
-    "question": "Most metals expand and contrast — variations — temperature.",
+    "question": "Most metals expand and contract — variations — temperature.",
     "options": [
       "with, in",
       "from, of",

@@ -290,7 +290,7 @@
     "serial": "TRANS-0025",
     "topicSerial": 25,
     "topic": "Translation",
-    "question": "The meaning of ‘It is a cock and bull story’ is- é",
+    "question": "The meaning of ‘It is a cock and bull story’ is —",
     "options": [
       "সত্য ঘটনা",
       "আজগুবি গল্প",
@@ -945,7 +945,7 @@
       "I have been ongoing for the whole last week. on the go",
       "I have going for last week",
       "I have been gone over the last week",
-      "I have been on the go for last week"
+      "I have been on the go for the last week"
     ]
   },
   {
@@ -1490,7 +1490,7 @@
     "options": [
       "I am travelling the way of the world for thousand years",
       "I have been travelling the way of the world for years",
-      "I have been travelling the way of the world for thousand years",
+      "I have been travelling the way of the world for a thousand years",
       "I travel the world for thousand years"
     ]
   },
@@ -1686,7 +1686,7 @@
       "On the total all of them are happy",
       "After all of them are happy",
       "On the whole all of them are happy",
-      "On all hands, all of them are happy ~"
+      "On all hands, all of them are happy"
     ]
   },
   {
@@ -3020,7 +3020,7 @@
     "serial": "TRANS-0274",
     "topicSerial": 274,
     "topic": "Translation",
-    "question": "| I wonder where he may be now.",
+    "question": "Translate into Bengali: I wonder where he may be now.",
     "options": [
       "আমি ভাবছি সে এখন কোথায় থাকতে পারে",
       "আমি জানি সে এখন কোথায় আছে",

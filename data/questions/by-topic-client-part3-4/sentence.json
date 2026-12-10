@@ -169,24 +169,11 @@
     ]
   },
   {
-    "id": 6862,
-    "serial": "SENT2-0014",
-    "topicSerial": 14,
-    "topic": "Sentence",
-    "question": "SAA SICA eta OLS atte |",
-    "options": [
-      "Compound sentence",
-      "Exclamatory sentence",
-      "Interrogative sentence",
-      "None of the above"
-    ]
-  },
-  {
     "id": 6863,
     "serial": "SENT2-0015",
     "topicSerial": 15,
     "topic": "Sentence",
-    "question": "What type of sentence is ‘If I knew this before!”? | |",
+    "question": "What type of sentence is ‘If I knew this before!’?",
     "options": [
       "assertive",
       "optative",
@@ -199,7 +186,7 @@
     "serial": "SENT2-0016",
     "topicSerial": 16,
     "topic": "Sentence",
-    "question": "Which of the following sentences begins with a complement? |",
+    "question": "Which of the following sentences begins with a complement?",
     "options": [
       "Assertive",
       "Exclamatory",
@@ -433,7 +420,7 @@
     "serial": "SENT2-0034",
     "topicSerial": 34,
     "topic": "Sentence",
-    "question": "‘How will you cross the road?’ This is an — sentence. |",
+    "question": "‘How will you cross the road?’ This is an — sentence.",
     "options": [
       "Imperative",
       "Exclamatory",
@@ -680,7 +667,7 @@
     "serial": "SENT2-0053",
     "topicSerial": 53,
     "topic": "Sentence",
-    "question": "Which sentence is correct? ~",
+    "question": "Which sentence is correct?",
     "options": [
       "How a good man he is!",
       "How good man is he!",
@@ -710,7 +697,7 @@
     "options": [
       "How beautiful the flower is!",
       "Be quiet and listen to my words",
-      "Do you go to the club? {",
+      "Do you go to the club?",
       "I go to school every day"
     ]
   },
@@ -758,25 +745,12 @@
     "serial": "SENT2-0059",
     "topicSerial": 59,
     "topic": "Sentence",
-    "question": "How beautiful the garden is! (Make it assertive) |",
+    "question": "How beautiful the garden is! (Make it assertive)",
     "options": [
       "It is a very beautiful garden",
       "The garden is very beautiful",
       "The garden looks beautiful",
       "The beauty of the garden is really nice"
-    ]
-  },
-  {
-    "id": 6908,
-    "serial": "SENT2-0060",
-    "topicSerial": 60,
-    "topic": "Sentence",
-    "question": "All must submit to destiny. (Make it negative)",
-    "options": [
-      "Had they not work?",
-      "Do they not work?",
-      "Do not he work?",
-      "Could he not worked?"
     ]
   },
   {

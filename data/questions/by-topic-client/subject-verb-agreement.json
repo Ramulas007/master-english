@@ -793,19 +793,6 @@
     ]
   },
   {
-    "id": 5031,
-    "serial": "SVA-0062",
-    "topicSerial": 62,
-    "topic": "Subject-Verb Agreement",
-    "question": "They as well as he — incorrect.",
-    "options": [
-      "is",
-      "be",
-      "will",
-      "not"
-    ]
-  },
-  {
     "id": 5032,
     "serial": "SVA-0063",
     "topicSerial": 63,
@@ -3432,19 +3419,6 @@
     ]
   },
   {
-    "id": 5234,
-    "serial": "SVA-0266",
-    "topicSerial": 266,
-    "topic": "Subject-Verb Agreement",
-    "question": "Which sentence of the following is incorrect?",
-    "options": [
-      "Slow and steady win the race",
-      "Slow and steady won the race",
-      "Slow and steady wins the race",
-      "Slow and steady has won the race"
-    ]
-  },
-  {
     "id": 5235,
     "serial": "SVA-0267",
     "topicSerial": 267,
@@ -3575,19 +3549,6 @@
     ]
   },
   {
-    "id": 5245,
-    "serial": "SVA-0277",
-    "topicSerial": 277,
-    "topic": "Subject-Verb Agreement",
-    "question": "My brother, together with his friends always — round collecting wood for bonfire night?",
-    "options": [
-      "are going",
-      "have gone",
-      "was going",
-      "go"
-    ]
-  },
-  {
     "id": 5246,
     "serial": "SVA-0278",
     "topicSerial": 278,
@@ -3676,19 +3637,6 @@
       "are",
       "whose",
       "are willing"
-    ]
-  },
-  {
-    "id": 5253,
-    "serial": "SVA-0285",
-    "topicSerial": 285,
-    "topic": "Subject-Verb Agreement",
-    "question": "At present, the upsetting issue of abusing children ----------.",
-    "options": [
-      "was made people concern",
-      "have made people concern",
-      "are made people concern",
-      "has made people concern"
     ]
   },
   {

@@ -17,12 +17,12 @@
     "serial": "SYN-0002",
     "topicSerial": 2,
     "topic": "Synonym",
-    "question": "Thesynonym of the word ‘beginner’ is- reeire Pret eae Paoorra Ria \\ |",
+    "question": "The synonym of the word ‘beginner’ is —",
     "options": [
       "adroit",
       "fresh",
       "novice",
-      "expert \\"
+      "expert"
     ]
   },
   {
@@ -173,7 +173,7 @@
     "serial": "SYN-0014",
     "topicSerial": 14,
     "topic": "Synonym",
-    "question": "/ What is the synonym of ‘rehearse’ is i",
+    "question": "What is the synonym of ‘rehearse’?",
     "options": [
       "report",
       "remain",
@@ -212,7 +212,7 @@
     "serial": "SYN-0017",
     "topicSerial": 17,
     "topic": "Synonym",
-    "question": "‘Academic is similar to- | |",
+    "question": "‘Academic’ is similar to —",
     "options": [
       "scholar",
       "scholared",
@@ -264,12 +264,12 @@
     "serial": "SYN-0021",
     "topicSerial": 21,
     "topic": "Synonym",
-    "question": "Luminous meaning |",
+    "question": "Luminous means —",
     "options": [
       "dark",
       "shining",
       "dim",
-      "sink !"
+      "sink"
     ]
   },
   {
@@ -446,7 +446,7 @@
     "serial": "SYN-0035",
     "topicSerial": 35,
     "topic": "Synonym",
-    "question": "N The word ‘Paradigm’ means a, a ;",
+    "question": "The word ‘Paradigm’ means —",
     "options": [
       "Proof",
       "Parallel",
@@ -464,7 +464,7 @@
       "champion",
       "country-man",
       "fellow-man",
-      "colleague Synonym of the word ‘exhibit (@fefeRy is"
+      "colleague"
     ]
   },
   {
@@ -498,7 +498,7 @@
     "serial": "SYN-0039",
     "topicSerial": 39,
     "topic": "Synonym",
-    "question": "| Which one is not synonym of ‘definite’?",
+    "question": "Which one is not a synonym of ‘definite’?",
     "options": [
       "bound",
       "certain",
@@ -517,19 +517,6 @@
       "Jettison",
       "Burst",
       "Drive"
-    ]
-  },
-  {
-    "id": 7944,
-    "serial": "SYN-0041",
-    "topicSerial": 41,
-    "topic": "Synonym",
-    "question": "What is the synonym of the word sheckle’?",
-    "options": [
-      "disrupt",
-      "slow",
-      "rude",
-      "busy"
     ]
   },
   {
@@ -563,7 +550,7 @@
     "serial": "SYN-0044",
     "topicSerial": 44,
     "topic": "Synonym",
-    "question": "The word ‘Tributary’ means-—SSSS—S*«&H",
+    "question": "The word ‘Tributary’ means —",
     "options": [
       "Rivulet",
       "Lake",
@@ -589,7 +576,7 @@
     "serial": "SYN-0046",
     "topicSerial": 46,
     "topic": "Synonym",
-    "question": "The synonym of ‘frustrate’ is- \" m",
+    "question": "The synonym of ‘frustrate’ is —",
     "options": [
       "improve",
       "thwart",
@@ -832,19 +819,6 @@
     ]
   },
   {
-    "id": 7968,
-    "serial": "SYN-0065",
-    "topicSerial": 65,
-    "topic": "Synonym",
-    "question": "Synonym of ‘arf? is—",
-    "options": [
-      "latent",
-      "shrewd",
-      "skill",
-      "convert"
-    ]
-  },
-  {
     "id": 7969,
     "serial": "SYN-0066",
     "topicSerial": 66,
@@ -1044,7 +1018,7 @@
     "serial": "SYN-0081",
     "topicSerial": 81,
     "topic": "Synonym",
-    "question": "| Meager (Synonym) Lede cere fscaee were ener",
+    "question": "Meager (Synonym)",
     "options": [
       "Merge",
       "Too small",
@@ -1076,19 +1050,6 @@
       "youth",
       "controlled",
       "refuse"
-    ]
-  },
-  {
-    "id": 7987,
-    "serial": "SYN-0084",
-    "topicSerial": 84,
-    "topic": "Synonym",
-    "question": "hey A",
-    "options": [
-      "Elucidation",
-      "Complication",
-      "Commotion",
-      "Outset"
     ]
   },
   {
@@ -1148,7 +1109,7 @@
     "serial": "SYN-0089",
     "topicSerial": 89,
     "topic": "Synonym",
-    "question": "Gravity ~afba a ;",
+    "question": "Gravity means —",
     "options": [
       "Irrelevant",
       "Strange",
@@ -1278,7 +1239,7 @@
     "serial": "SYN-0099",
     "topicSerial": 99,
     "topic": "Synonym",
-    "question": "The word ‘exotic’ could be best replaced by--. ;",
+    "question": "The word ‘exotic’ could be best replaced by —",
     "options": [
       "improper",
       "foreign",
@@ -1746,7 +1707,7 @@
     "serial": "SYN-0135",
     "topicSerial": 135,
     "topic": "Synonym",
-    "question": "' I am terrible at mathematics. Here 'terrible' means - |",
+    "question": "I am terrible at mathematics. Here ‘terrible’ means —",
     "options": [
       "great",
       "good",
@@ -1778,19 +1739,6 @@
       "Player",
       "Musician",
       "Novelist"
-    ]
-  },
-  {
-    "id": 8041,
-    "serial": "SYN-0138",
-    "topicSerial": 138,
-    "topic": "Synonym",
-    "question": "ARR ETT SPE INU (D) sere aera Free ATE ATTA wafineraa Basra eed -Se, IKKNIU",
-    "options": [
-      "unthinkable",
-      "unthinking",
-      "unlikely",
-      "unbelievable"
     ]
   },
   {
@@ -1837,7 +1785,7 @@
     "serial": "SYN-0142",
     "topicSerial": 142,
     "topic": "Synonym",
-    "question": "Identify the correct synonym of ‘Magnanimous.’ |",
+    "question": "Identify the correct synonym of ‘Magnanimous’.",
     "options": [
       "generous",
       "unkind",
@@ -1850,7 +1798,7 @@
     "serial": "SYN-0143",
     "topicSerial": 143,
     "topic": "Synonym",
-    "question": "The word ‘disinterested’ means - |",
+    "question": "The word ‘disinterested’ means —",
     "options": [
       "lack of interest",
       "indifferent",
@@ -2084,7 +2032,7 @@
     "serial": "SYN-0161",
     "topicSerial": 161,
     "topic": "Synonym",
-    "question": "f FORSAKE |",
+    "question": "FORSAKE",
     "options": [
       "meet",
       "abandon",
@@ -2110,7 +2058,7 @@
     "serial": "SYN-0163",
     "topicSerial": 163,
     "topic": "Synonym",
-    "question": "‘Bangladesh is overpopulated,’ What is the meaning of the underlined word? ;",
+    "question": "‘Bangladesh is overpopulated,’ What is the meaning of the underlined word?",
     "options": [
       "many people",
       "too many people",
@@ -2165,7 +2113,7 @@
     "question": "Arduous",
     "options": [
       "Hazardous",
-      "Dilficult. Different",
+      "Difficult",
       "Pleasurable",
       "Tedious"
     ]
@@ -2318,7 +2266,7 @@
     "serial": "SYN-0179",
     "topicSerial": 179,
     "topic": "Synonym",
-    "question": "Choose the synonym of the word ‘vindictive’. |",
+    "question": "Choose the synonym of the word ‘vindictive’.",
     "options": [
       "revengeful",
       "fearful",
@@ -2331,7 +2279,7 @@
     "serial": "SYN-0180",
     "topicSerial": 180,
     "topic": "Synonym",
-    "question": "| ‘Felicitation ’ means |",
+    "question": "‘Felicitation’ means —",
     "options": [
       "Expression of good wish",
       "To conduct something",
@@ -2422,7 +2370,7 @@
     "serial": "SYN-0187",
     "topicSerial": 187,
     "topic": "Synonym",
-    "question": "\\ What does ‘wander’ mean? |",
+    "question": "What does ‘wander’ mean?",
     "options": [
       "surprise",
       "miracle",
@@ -2591,7 +2539,7 @@
     "serial": "SYN-0200",
     "topicSerial": 200,
     "topic": "Synonym",
-    "question": "st ‘Turbid’ is most similar in meaning to - i",
+    "question": "‘Turbid’ is most similar in meaning to —",
     "options": [
       "shiny",
       "murky",
@@ -2630,7 +2578,7 @@
     "serial": "SYN-0203",
     "topicSerial": 203,
     "topic": "Synonym",
-    "question": "| ‘Kinship’ means - '",
+    "question": "‘Kinship’ means —",
     "options": [
       "a telephone box",
       "a bed",
@@ -2643,7 +2591,7 @@
     "serial": "SYN-0204",
     "topicSerial": 204,
     "topic": "Synonym",
-    "question": "The synonym of ‘regale’ is - ;",
+    "question": "The synonym of ‘regale’ is —",
     "options": [
       "bore",
       "tire",
@@ -2669,7 +2617,7 @@
     "serial": "SYN-0206",
     "topicSerial": 206,
     "topic": "Synonym",
-    "question": "‘Fall’ means - ;",
+    "question": "‘Fall’ means —",
     "options": [
       "Summer",
       "Rainy season",
@@ -2773,7 +2721,7 @@
     "serial": "SYN-0214",
     "topicSerial": 214,
     "topic": "Synonym",
-    "question": "‘ineredibly* means -",
+    "question": "‘incredibly’ means —",
     "options": [
       "truly",
       "slowly",
@@ -2997,7 +2945,7 @@
     "question": "What is the meaning of the word ‘sequences’?",
     "options": [
       "to follow",
-      "round up*",
+      "round up",
       "withdraw",
       "question closely"
     ]
@@ -3048,10 +2996,10 @@
     "topic": "Synonym",
     "question": "The synonym of ‘embellish’ is- |",
     "options": [
-      "adom",
-      "shock (“%)",
+      "adorn",
+      "shock",
       "impoverish",
-      "destroy #al"
+      "destroy"
     ]
   },
   {
@@ -3103,7 +3051,7 @@
       "very hard",
       "rather",
       "perhaps",
-      "rarely @)remarkably"
+      "rarely"
     ]
   },
   {
@@ -3332,7 +3280,7 @@
     "serial": "SYN-0257",
     "topicSerial": 257,
     "topic": "Synonym",
-    "question": "‘Ageravate? means- ;",
+    "question": "‘Aggravate’ means —",
     "options": [
       "to become sick",
       "to accuse",
@@ -3449,7 +3397,7 @@
     "serial": "SYN-0266",
     "topicSerial": 266,
     "topic": "Synonym",
-    "question": "Choose the correct synonym of ‘Cop (#%)’",
+    "question": "Choose the correct synonym of ‘Cop’",
     "options": [
       "Troops",
       "Hit",
@@ -3501,7 +3449,7 @@
     "serial": "SYN-0270",
     "topicSerial": 270,
     "topic": "Synonym",
-    "question": "Which is the synonym of the word ‘Resolute’? = ;",
+    "question": "Which is the synonym of the word ‘Resolute’?",
     "options": [
       "steadfast",
       "doubtful",
@@ -3553,7 +3501,7 @@
     "serial": "SYN-0274",
     "topicSerial": 274,
     "topic": "Synonym",
-    "question": "The synonym of ‘desultory (cer{fi)’ is-",
+    "question": "The synonym of ‘desultory’ is —",
     "options": [
       "organized",
       "disorganized",
@@ -3709,7 +3657,7 @@
     "serial": "SYN-0286",
     "topicSerial": 286,
     "topic": "Synonym",
-    "question": "The meaning of ‘a privilege’ is a - ;",
+    "question": "The meaning of ‘a privilege’ is —",
     "options": [
       "responsibility",
       "property",
@@ -3722,12 +3670,12 @@
     "serial": "SYN-0287",
     "topicSerial": 287,
     "topic": "Synonym",
-    "question": "The synonym of ‘franchise @rqoIea)” is : ' (B) (BBA) (BBA) (G) sneiire aeett Bree - se, BRDB «a fiona (E) (J) (G) ,",
+    "question": "The synonym of ‘franchise’ is —",
     "options": [
       "Frankness",
       "Privilege",
       "Utility",
-      "French (@*)"
+      "French"
     ]
   },
   {
@@ -3774,11 +3722,11 @@
     "serial": "SYN-0291",
     "topicSerial": 291,
     "topic": "Synonym",
-    "question": "The word ‘drought’ is closet in meaning to-",
+    "question": "The word ‘drought’ is closest in meaning to —",
     "options": [
       "occasional rain",
       "flood",
-      "storm (#",
+      "storm",
       "rainless period"
     ]
   },
@@ -3904,12 +3852,12 @@
     "serial": "SYN-0301",
     "topicSerial": 301,
     "topic": "Synonym",
-    "question": "The word ‘scarce (C#SM)’ means:",
+    "question": "The word ‘scarce’ means —",
     "options": [
       "Fear",
       "Full",
       "Short",
-      "Huge a)Very good b) Verybad c) Very slow d) Provocative"
+      "Huge"
     ]
   },
   {
@@ -3943,7 +3891,7 @@
     "serial": "SYN-0304",
     "topicSerial": 304,
     "topic": "Synonym",
-    "question": "| The synonym for ‘intentional’ is- |",
+    "question": "The synonym for ‘intentional’ is —",
     "options": [
       "accidental",
       "casual",
@@ -3995,10 +3943,10 @@
     "serial": "SYN-0308",
     "topicSerial": 308,
     "topic": "Synonym",
-    "question": "The correct synonym of the word ‘astute is- He is an astute politician. Here ‘astute’ means -",
+    "question": "He is an astute politician. Here ‘astute’ means —",
     "options": [
       "autistic",
-      "Shrewd (@F®)",
+      "Shrewd",
       "economic",
       "acute"
     ]
@@ -4047,7 +3995,7 @@
     "serial": "SYN-0312",
     "topicSerial": 312,
     "topic": "Synonym",
-    "question": "‘Unstable? *ied Synonym",
+    "question": "‘Unstable’ (Synonym)",
     "options": [
       "Constant",
       "Reliable",
@@ -4138,7 +4086,7 @@
     "serial": "SYN-0319",
     "topicSerial": 319,
     "topic": "Synonym",
-    "question": "A synonym of ‘Pertinent! is ;",
+    "question": "A synonym of ‘Pertinent’ is —",
     "options": [
       "particular",
       "disturbed",
@@ -4203,7 +4151,7 @@
     "serial": "SYN-0324",
     "topicSerial": 324,
     "topic": "Synonym",
-    "question": "\"Immense! *caa Hate >?",
+    "question": "‘Immense’ means —",
     "options": [
       "small",
       "proud",
@@ -4229,7 +4177,7 @@
     "serial": "SYN-0326",
     "topicSerial": 326,
     "topic": "Synonym",
-    "question": "Emphasis *c¥a sarge ty?",
+    "question": "Emphasis means —",
     "options": [
       "Importance",
       "Neglect",
@@ -4320,7 +4268,7 @@
     "serial": "SYN-0333",
     "topicSerial": 333,
     "topic": "Synonym",
-    "question": "cart ‘Effort ? FAs +?",
+    "question": "‘Effort’ means —",
     "options": [
       "Assurance",
       "Attempt",
@@ -4541,12 +4489,12 @@
     "serial": "SYN-0350",
     "topicSerial": 350,
     "topic": "Synonym",
-    "question": "Which one is the synonym of fragile ZTE) —",
+    "question": "Which one is the synonym of ‘fragile’?",
     "options": [
       "firm",
-      "able @rrf",
+      "able",
       "durable",
-      "delicate (are)"
+      "delicate"
     ]
   },
   {
@@ -4684,7 +4632,7 @@
     "serial": "SYN-0361",
     "topicSerial": 361,
     "topic": "Synonym",
-    "question": "What is closet meaning of the word ‘ingredient?? _",
+    "question": "What is the closest meaning of the word ‘ingredient’?",
     "options": [
       "communicate",
       "attract",
@@ -4931,7 +4879,7 @@
     "serial": "SYN-0380",
     "topicSerial": 380,
     "topic": "Synonym",
-    "question": "Entreaty *fta ag",
+    "question": "Entreaty means —",
     "options": [
       "Earnest request",
       "Full enjoyment",
@@ -4983,7 +4931,7 @@
     "serial": "SYN-0384",
     "topicSerial": 384,
     "topic": "Synonym",
-    "question": "eae “Panic? *cra ates +P? .",
+    "question": "‘Panic’ means —",
     "options": [
       "Serenity",
       "Horror",
@@ -4996,12 +4944,12 @@
     "serial": "SYN-0385",
     "topicSerial": 385,
     "topic": "Synonym",
-    "question": "The synonym of ‘Aversion’ is - (%) (D) | He has a natural aversion toward duplicity.",
+    "question": "The synonym of ‘Aversion’ is —",
     "options": [
       "Distaste",
       "Attraction",
       "Affinity",
-      "Inclination {"
+      "Inclination"
     ]
   },
   {
@@ -5022,7 +4970,7 @@
     "serial": "SYN-0387",
     "topicSerial": 387,
     "topic": "Synonym",
-    "question": "The synonym of the word ‘scream’ is~ _",
+    "question": "The synonym of the word ‘scream’ is —",
     "options": [
       "yell",
       "sound",
@@ -5109,19 +5057,6 @@
     ]
   },
   {
-    "id": 8297,
-    "serial": "SYN-0394",
-    "topicSerial": 394,
-    "topic": "Synonym",
-    "question": "HEATH CMT CECOAACTS THB BPTI",
-    "options": [
-      "Small",
-      "Little",
-      "Short",
-      "Large"
-    ]
-  },
-  {
     "id": 8298,
     "serial": "SYN-0395",
     "topicSerial": 395,
@@ -5139,7 +5074,7 @@
     "serial": "SYN-0396",
     "topicSerial": 396,
     "topic": "Synonym",
-    "question": "‘Postulate’ *iwita synonym -",
+    "question": "The synonym of ‘Postulate’ is —",
     "options": [
       "Assume",
       "Prove",
@@ -5165,7 +5100,7 @@
     "serial": "SYN-0398",
     "topicSerial": 398,
     "topic": "Synonym",
-    "question": "Full *foq synonym",
+    "question": "‘Full’ (Synonym)",
     "options": [
       "Filled",
       "Fulfilment",

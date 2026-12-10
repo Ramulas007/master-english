@@ -17,7 +17,7 @@
     "serial": "PROV-0002",
     "topicSerial": 2,
     "topic": "Proverbs",
-    "question": "Hurry spoils ---. j",
+    "question": "Hurry spoils —.",
     "options": [
       "the work",
       "the curry",
@@ -65,45 +65,6 @@
     ]
   },
   {
-    "id": 9706,
-    "serial": "PROV-0006",
-    "topicSerial": 6,
-    "topic": "Proverbs",
-    "question": "BAT Covet B’- The best translation is-",
-    "options": [
-      "The lemon becomes bitter if it is rubbed",
-      "A jest is driven hard, loses its point",
-      "Don’t try to do anything again and again",
-      "A hungry fox is an angry fox"
-    ]
-  },
-  {
-    "id": 9707,
-    "serial": "PROV-0007",
-    "topicSerial": 7,
-    "topic": "Proverbs",
-    "question": "‘A bolt from the blue’",
-    "options": [
-      "Ate aT",
-      "fat as aes",
-      "Tyce we HE",
-      "CHS OAT Ft"
-    ]
-  },
-  {
-    "id": 9708,
-    "serial": "PROV-0008",
-    "topicSerial": 8,
-    "topic": "Proverbs",
-    "question": "What is the correct translation of ‘AS GCS SST",
-    "options": [
-      "No risk no gain",
-      "As you sow so shall",
-      "Grasp all, lose all",
-      "Look before you leap"
-    ]
-  },
-  {
     "id": 9709,
     "serial": "PROV-0009",
     "topicSerial": 9,
@@ -114,45 +75,6 @@
       "oil your own machine",
       "oil the car",
       "oil the wheel"
-    ]
-  },
-  {
-    "id": 9710,
-    "serial": "PROV-0010",
-    "topicSerial": 10,
-    "topic": "Proverbs",
-    "question": "‘A golden key can open any door’ amfoa",
-    "options": [
-      "De AICI GACT",
-      "afer arena visas",
-      "Bret cacs CTT OTF",
-      "Gals career wicca Bifs"
-    ]
-  },
-  {
-    "id": 9711,
-    "serial": "PROV-0011",
-    "topicSerial": 11,
-    "topic": "Proverbs",
-    "question": "‘Like priest, like pupil’ Cte?",
-    "options": [
-      "CONT Fi",
-      "CAR ANAT, COW NSA",
-      "OF, CO COATT",
-      "COM OUT ASA"
-    ]
-  },
-  {
-    "id": 9712,
-    "serial": "PROV-0012",
-    "topicSerial": 12,
-    "topic": "Proverbs",
-    "question": "‘Brevity is the soul of wit’ amTaot FATS A TAA-",
-    "options": [
-      "afte we",
-      "aiced wictt arenort ae",
-      "Par set",
-      "atteta Pat Se ace !"
     ]
   },
   {
@@ -221,19 +143,6 @@
     ]
   },
   {
-    "id": 9718,
-    "serial": "PROV-0018",
-    "topicSerial": 18,
-    "topic": "Proverbs",
-    "question": "Translate into English: Wet CAlOG, HI TAT ayA pet lamb makes a cross ram.",
-    "options": [
-      "SOIT At AAT IMT, Hes DIP",
-      "area (GAT Se)",
-      "A scalded dog fears cold water",
-      "A still tongue makes a wise head"
-    ]
-  },
-  {
     "id": 9719,
     "serial": "PROV-0019",
     "topicSerial": 19,
@@ -244,32 +153,6 @@
       "never leave your root",
       "take your decision by your own conscience",
       "do not criticize somebody for a fault that you possess yourself"
-    ]
-  },
-  {
-    "id": 9720,
-    "serial": "PROV-0020",
-    "topicSerial": 20,
-    "topic": "Proverbs",
-    "question": "Give someone an inch and they’ll take a mile. What does this saying mean in Bangla?",
-    "options": [
-      "Tice fret OTS BIT",
-      "cad aprEe BE",
-      "fag fay aera Peg ae",
-      "fae BAe area wiSet aT N.B. Give someone an inch and"
-    ]
-  },
-  {
-    "id": 9721,
-    "serial": "PROV-0021",
-    "topicSerial": 21,
-    "topic": "Proverbs",
-    "question": ". Which is the idiomatic Bengali meaning of ‘Barking dogs seldom bite.’? =",
-    "options": [
-      "Pees FIA PAI MGT",
-      "fosaia eacad Soa POT at",
-      "RT se",
-      "ste act"
     ]
   },
   {
@@ -325,19 +208,6 @@
     ]
   },
   {
-    "id": 9726,
-    "serial": "PROV-0026",
-    "topicSerial": 26,
-    "topic": "Proverbs",
-    "question": "‘To count the chickens before they are hatched’ —_",
-    "options": [
-      "OTe ATIC AICS",
-      "sitet weft, atc wafaorat",
-      "Sitar afte are atta wie aT",
-      "stey Ste cotter CoAT I"
-    ]
-  },
-  {
     "id": 9727,
     "serial": "PROV-0027",
     "topicSerial": 27,
@@ -348,32 +218,6 @@
       "never",
       "whatever",
       "however"
-    ]
-  },
-  {
-    "id": 9728,
-    "serial": "PROV-0028",
-    "topicSerial": 28,
-    "topic": "Proverbs",
-    "question": "Sqalntee afoas?",
-    "options": [
-      "An ass that is a common property is always worst saddle",
-      "Sweet are the uses of adversity",
-      "All seem yellow to the jaundiced eye",
-      "To err is human"
-    ]
-  },
-  {
-    "id": 9729,
-    "serial": "PROV-0029",
-    "topicSerial": 29,
-    "topic": "Proverbs",
-    "question": "None but a fool is always right. ware qaqa &- ;",
-    "options": [
-      "Sat fre cate",
-      "ater Be wigs",
-      "area",
-      "arg ae"
     ]
   },
   {
@@ -407,7 +251,7 @@
     "serial": "PROV-0032",
     "topicSerial": 32,
     "topic": "Proverbs",
-    "question": "Which one of the following five statements below tells the meaning of the proverb “The early bird catches the worm”? | Do not do the impossible.",
+    "question": "Which one of the following statements tells the meaning of the proverb “The early bird catches the worm”?",
     "options": [
       "Early birds like worms best",
       "Prompt persons often secure advantages over tardy ones",
@@ -455,32 +299,6 @@
     ]
   },
   {
-    "id": 9736,
-    "serial": "PROV-0036",
-    "topicSerial": 36,
-    "topic": "Proverbs",
-    "question": "The appropriate translation of ‘aIat @Z Tae",
-    "options": [
-      "A beggar can never be a bankrupt",
-      "A beggar has not right to be a bankrupt",
-      "A bankrupt is never like a beggar",
-      "None of the above"
-    ]
-  },
-  {
-    "id": 9737,
-    "serial": "PROV-0037",
-    "topicSerial": 37,
-    "topic": "Proverbs",
-    "question": "The correct translation of “scr at atc Ba Star” is-",
-    "options": [
-      "A bad workman quarrels with his tools",
-      "A bad dancer complains about the stage",
-      "Pride goes before destruction",
-      "The wearer knows best where the shoe pinches"
-    ]
-  },
-  {
     "id": 9738,
     "serial": "PROV-0038",
     "topicSerial": 38,
@@ -507,32 +325,6 @@
     ]
   },
   {
-    "id": 9740,
-    "serial": "PROV-0040",
-    "topicSerial": 40,
-    "topic": "Proverbs",
-    "question": "# ‘Birds of a feather flock together.’ Seater apes fier ACHR CHA ART LAB?",
-    "options": [
-      "Aras att ed aaa wea",
-      "ace cat",
-      "FY reser ora",
-      "ae wher Coates"
-    ]
-  },
-  {
-    "id": 9741,
-    "serial": "PROV-0041",
-    "topicSerial": 41,
-    "topic": "Proverbs",
-    "question": "Like cures like .",
-    "options": [
-      "aca Cheat wet",
-      "Sidr FoI ort",
-      "fore wat",
-      "Ane eAATET"
-    ]
-  },
-  {
     "id": 9742,
     "serial": "PROV-0042",
     "topicSerial": 42,
@@ -543,71 +335,6 @@
       "It is best do everything on time",
       "Everyone needs help from other people !",
       "Your own home is the most comfortable place to live in"
-    ]
-  },
-  {
-    "id": 9743,
-    "serial": "PROV-0043",
-    "topicSerial": 43,
-    "topic": "Proverbs",
-    "question": "SAF GUT GOT I?",
-    "options": [
-      "Penny wise pound foolish",
-      "Good wine needs no bush",
-      "To rob Peter to pay Paul",
-      "Too much courtesy too much craft"
-    ]
-  },
-  {
-    "id": 9744,
-    "serial": "PROV-0044",
-    "topicSerial": 44,
-    "topic": "Proverbs",
-    "question": "Every dog has his day",
-    "options": [
-      "Cieriy Beat forest",
-      "ae freer rT Be",
-      "SEA COMA TOA",
-      "Agta Cet"
-    ]
-  },
-  {
-    "id": 9745,
-    "serial": "PROV-0045",
-    "topicSerial": 45,
-    "topic": "Proverbs",
-    "question": "COT HAA A, HAC AY?",
-    "options": [
-      "Give the devil his due",
-      "Give a dog a bad name and hang him",
-      "Fingers were made before forks",
-      "Call a spade a spade"
-    ]
-  },
-  {
-    "id": 9746,
-    "serial": "PROV-0046",
-    "topicSerial": 46,
-    "topic": "Proverbs",
-    "question": "SCHAIGTNS PT ATR? OF HSS ANT",
-    "options": [
-      "There are lees to every wine",
-      "Even the walls have ears",
-      "There is no unmixed good",
-      "Pride has its fall"
-    ]
-  },
-  {
-    "id": 9747,
-    "serial": "PROV-0047",
-    "topicSerial": 47,
-    "topic": "Proverbs",
-    "question": "‘Let the sleeping dogs lie’",
-    "options": [
-      "TIS HHACTA SINS A",
-      "tra cao AT",
-      "faa wear at",
-      "som CHBAT aT"
     ]
   },
   {
@@ -624,19 +351,6 @@
     ]
   },
   {
-    "id": 9749,
-    "serial": "PROV-0049",
-    "topicSerial": 49,
-    "topic": "Proverbs",
-    "question": "Att acta aise Seater---",
-    "options": [
-      "One sows, another reaps",
-      "All’s well that ends well",
-      "Much cry and little water",
-      "O the times, O the manners!"
-    ]
-  },
-  {
     "id": 9750,
     "serial": "PROV-0050",
     "topicSerial": 50,
@@ -650,19 +364,6 @@
     ]
   },
   {
-    "id": 9751,
-    "serial": "PROV-0051",
-    "topicSerial": 51,
-    "topic": "Proverbs",
-    "question": "Choose the correct translation of the proverb;",
-    "options": [
-      "Two thieves are cousins",
-      "Better late than never",
-      "Morning shows the day",
-      "Birds of the same feather flock together"
-    ]
-  },
-  {
     "id": 9752,
     "serial": "PROV-0052",
     "topicSerial": 52,
@@ -673,32 +374,6 @@
       "Silence is value Serta SIReCAT",
       "Silence is golden",
       "Silence is meritorious"
-    ]
-  },
-  {
-    "id": 9753,
-    "serial": "PROV-0053",
-    "topicSerial": 53,
-    "topic": "Proverbs",
-    "question": "‘Self-preservation is the first law of nature.’ otis eapaios etter Rt Ate efaOT cantb?",
-    "options": [
-      "SIT Pare acta aac A — by",
-      "Gra At acer aE",
-      "Sea sipteeTs Caicat",
-      "Brot ert tet ator"
-    ]
-  },
-  {
-    "id": 9754,
-    "serial": "PROV-0054",
-    "topicSerial": 54,
-    "topic": "Proverbs",
-    "question": "‘Nothing succeeds like success.’",
-    "options": [
-      "Ort atenicet afar stow",
-      "bere wre ace",
-      "Bead ies",
-      "Star areas ott tteca"
     ]
   },
   {
@@ -732,7 +407,7 @@
     "serial": "PROV-0057",
     "topicSerial": 57,
     "topic": "Proverbs",
-    "question": "\\ Something is better than —. |",
+    "question": "Something is better than —.",
     "options": [
       "everything",
       "nothing",
@@ -745,7 +420,7 @@
     "serial": "PROV-0058",
     "topicSerial": 58,
     "topic": "Proverbs",
-    "question": "A friend — need is a friend indeed. =",
+    "question": "A friend — need is a friend indeed.",
     "options": [
       "to",
       "in",
@@ -849,25 +524,12 @@
     "serial": "PROV-0066",
     "topicSerial": 66,
     "topic": "Proverbs",
-    "question": "‘burnt child dreads — fire.’ |",
+    "question": "‘burnt child dreads — fire.’",
     "options": [
       "The, the",
       "A,a",
       "A, the",
       "none"
-    ]
-  },
-  {
-    "id": 9767,
-    "serial": "PROV-0067",
-    "topicSerial": 67,
-    "topic": "Proverbs",
-    "question": "United we stand divided we —. |",
-    "options": [
-      "fall",
-      "stable (f=) ) slide (Pre",
-      "jump",
-      "stumble"
     ]
   },
   {
@@ -927,7 +589,7 @@
     "serial": "PROV-0072",
     "topicSerial": 72,
     "topic": "Proverbs",
-    "question": "Don’t build castle in the —. You’ll be disappointed. |",
+    "question": "Don’t build castle in the —. You’ll be disappointed.",
     "options": [
       "house",
       "air",
@@ -940,7 +602,7 @@
     "serial": "PROV-0073",
     "topicSerial": 73,
     "topic": "Proverbs",
-    "question": "It is an old — that says ‘The wearer best knows where the shoe pinches.’ |",
+    "question": "It is an old — that says ‘The wearer best knows where the shoe pinches.’",
     "options": [
       "belief",
       "perception",
@@ -1057,7 +719,7 @@
     "serial": "PROV-0082",
     "topicSerial": 82,
     "topic": "Proverbs",
-    "question": "\\ Always look before you —. |",
+    "question": "Always look before you —.",
     "options": [
       "lip",
       "leap",
@@ -1148,38 +810,12 @@
     "serial": "PROV-0089",
     "topicSerial": 89,
     "topic": "Proverbs",
-    "question": "Fal APT ASI |",
+    "question": "Choose the correct proverb.",
     "options": [
-      "To erris human",
+      "To err is human",
       "To err is a human",
       "To err is humans",
       "To err are human"
-    ]
-  },
-  {
-    "id": 9790,
-    "serial": "PROV-0090",
-    "topicSerial": 90,
-    "topic": "Proverbs",
-    "question": "‘Saqcy yet Boe best translation is :",
-    "options": [
-      "Do not help the bad people",
-      "Do not cast pearls before swine",
-      "Do not advise the wicked people",
-      "Do not cast pearls in the forest {"
-    ]
-  },
-  {
-    "id": 9791,
-    "serial": "PROV-0091",
-    "topicSerial": 91,
-    "topic": "Proverbs",
-    "question": "What is the best translation of “ata aca BI st Mah?",
-    "options": [
-      "A guilty mind denies the fact",
-      "A guilty mind is never suspicious",
-      "I haven’t taken banana though I am in the room",
-      "A guilty mind is always suspicious"
     ]
   },
   {
@@ -1187,7 +823,7 @@
     "serial": "PROV-0092",
     "topicSerial": 92,
     "topic": "Proverbs",
-    "question": "AIS stata CoCT SHAT AAT SIT |",
+    "question": "Choose the correct proverb.",
     "options": [
       "Something is gooder than nothing",
       "Some uncles is better than no uncle",
@@ -1226,51 +862,12 @@
     "serial": "PROV-0095",
     "topicSerial": 95,
     "topic": "Proverbs",
-    "question": "Reeve act wrRT TAT |",
+    "question": "Choose the correct proverb.",
     "options": [
       "Misfortunes comes never alone",
       "Misfortunes never come alone",
       "Misfortunes never alone comes",
       "Misfortunes comes alone ever"
-    ]
-  },
-  {
-    "id": 9796,
-    "serial": "PROV-0096",
-    "topicSerial": 96,
-    "topic": "Proverbs",
-    "question": "u wits aAPFICw tery -Translate it into English.",
-    "options": [
-      "Too many cooks spoil the broth",
-      "Too much courtesy, too much craft",
-      "Grasp all, lose all",
-      "To the pure all things are pure"
-    ]
-  },
-  {
-    "id": 9797,
-    "serial": "PROV-0097",
-    "topicSerial": 97,
-    "topic": "Proverbs",
-    "question": "Too much courtesy, too much craft.—Bengaliis-",
-    "options": [
-      "SS Cifrerat yey",
-      "afte apres aire",
-      "SS cotcat",
-      "Ste citerncare SAT Ae"
-    ]
-  },
-  {
-    "id": 9798,
-    "serial": "PROV-0098",
-    "topicSerial": 98,
-    "topic": "Proverbs",
-    "question": "Faults are thick where love is thin. |",
-    "options": [
-      "Sear arS ATA",
-      "wef tear FRAN ”",
-      "OCS AIR att",
-      "ato ONTaT ofoy"
     ]
   },
   {
@@ -1284,58 +881,6 @@
       "All that glitter is not gold",
       "All that glitters are not gold",
       "All which glitters is not gold"
-    ]
-  },
-  {
-    "id": 9800,
-    "serial": "PROV-0100",
-    "topicSerial": 100,
-    "topic": "Proverbs",
-    "question": "; ‘To rob Peter to ppay Paul.’ Its Bangla equivalent is-",
-    "options": [
-      "fer Hot ora",
-      "cocaa Gora abi",
-      "Cac St",
-      "Beats Pate genta ICT"
-    ]
-  },
-  {
-    "id": 9801,
-    "serial": "PROV-0101",
-    "topicSerial": 101,
-    "topic": "Proverbs",
-    "question": "As you sow, so (will) you reap. «a",
-    "options": [
-      "COM ef, Com Ba",
-      "curr BIR com",
-      "ae Gite, wMEE AT",
-      "corattea"
-    ]
-  },
-  {
-    "id": 9802,
-    "serial": "PROV-0102",
-    "topicSerial": 102,
-    "topic": "Proverbs",
-    "question": "Which is the good Bangla of ‘A barking dog seldom bites.’?",
-    "options": [
-      "Fes eae STEHT AT",
-      "eos ear gaa",
-      "sree AT",
-      "stetrerat Sea SAT AT"
-    ]
-  },
-  {
-    "id": 9803,
-    "serial": "PROV-0103",
-    "topicSerial": 103,
-    "topic": "Proverbs",
-    "question": "‘ SALA Sei TET Ha” . \\,",
-    "options": [
-      "Ignorance is vociferous",
-      "An incompetent man speaks much",
-      "A barking dog seldom bites",
-      "None of the above"
     ]
   },
   {
@@ -1417,19 +962,6 @@
     ]
   },
   {
-    "id": 9810,
-    "serial": "PROV-0110",
-    "topicSerial": 110,
-    "topic": "Proverbs",
-    "question": "‘Bring coals to the Newcastle’ What is the meaning of sentence?",
-    "options": [
-      "COAT MTN COT",
-      "eee area sat",
-      "Fat A cas Bae Bata",
-      "OIF CHAT"
-    ]
-  },
-  {
     "id": 9811,
     "serial": "PROV-0111",
     "topicSerial": 111,
@@ -1443,84 +975,6 @@
     ]
   },
   {
-    "id": 9812,
-    "serial": "PROV-0112",
-    "topicSerial": 112,
-    "topic": "Proverbs",
-    "question": "eRe at cca?",
-    "options": [
-      "Much cry, little water",
-      "The cat is out of their bag wit",
-      "Penny wise, pound foolish",
-      "All is well that ends well"
-    ]
-  },
-  {
-    "id": 9813,
-    "serial": "PROV-0113",
-    "topicSerial": 113,
-    "topic": "Proverbs",
-    "question": "“Let bygones be bygones” —which one is the correct translation?",
-    "options": [
-      "whe mat ere",
-      "areas or arr",
-      "WStecs HLA",
-      "der aeate fats I"
-    ]
-  },
-  {
-    "id": 9814,
-    "serial": "PROV-0114",
-    "topicSerial": 114,
-    "topic": "Proverbs",
-    "question": "Example is better than precept- ASS BAIT CHATS? \"",
-    "options": [
-      "Barents coer Bact Ste",
-      "Sareacta oor ae Seat",
-      "Brees coca GBI ete",
-      "Sacrt Carers coor ata"
-    ]
-  },
-  {
-    "id": 9815,
-    "serial": "PROV-0115",
-    "topicSerial": 115,
-    "topic": "Proverbs",
-    "question": "Cut your coat according to your cloth- RAT OTA CHIANG? |",
-    "options": [
-      "CUR CONN OTT",
-      "oar com are",
-      "Sty Sat cas",
-      "CER CORT"
-    ]
-  },
-  {
-    "id": 9816,
-    "serial": "PROV-0116",
-    "topicSerial": 116,
-    "topic": "Proverbs",
-    "question": "‘Nero fiddles while Rome burns’ tet SqatT GAT?",
-    "options": [
-      "ret fey caeToRT THI?",
-      "Sifter aaprAtes ster",
-      "wie wet So are",
-      "Firat aft ore, as Perfo ae ae"
-    ]
-  },
-  {
-    "id": 9817,
-    "serial": "PROV-0117",
-    "topicSerial": 117,
-    "topic": "Proverbs",
-    "question": "SACANGT Ae CTACT AT efaTAfo Aecaer AOR-",
-    "options": [
-      "At daggers dawn",
-      "Once bitten, twice shy",
-      "From the cradle to the grave",
-      "He makes no friend, who never made a foe"
-    ]
-  },
-  {
     "id": 9818,
     "serial": "PROV-0118",
     "topicSerial": 118,
@@ -1531,19 +985,6 @@
       "Make hay while the sun shines",
       "No smoke without fire",
       "What is the spot to the cat is death to the rat"
-    ]
-  },
-  {
-    "id": 9819,
-    "serial": "PROV-0119",
-    "topicSerial": 119,
-    "topic": "Proverbs",
-    "question": "SICA AHS HHA HSH ACAAET aT HIATT?",
-    "options": [
-      "Pride goes before destruction",
-      "To cast pearls before swine",
-      "Morning shows the day",
-      "The nearer the church, the further from God"
     ]
   },
   {
@@ -1586,24 +1027,11 @@
     ]
   },
   {
-    "id": 9823,
-    "serial": "PROV-0123",
-    "topicSerial": 123,
-    "topic": "Proverbs",
-    "question": "‘Wishes never fill the bag’ targa c@nio?",
-    "options": [
-      "SS PIT",
-      "Fatt cad wea AT",
-      "Oras Glaca Bale SCT AT",
-      "cory ora aire Saar"
-    ]
-  },
-  {
     "id": 9824,
     "serial": "PROV-0124",
     "topicSerial": 124,
     "topic": "Proverbs",
-    "question": "Fill in the gap: “All that glitters — not gold.” = ;",
+    "question": "Fill in the gap: “All that glitters — not gold.”",
     "options": [
       "are",
       "were",
@@ -1612,133 +1040,16 @@
     ]
   },
   {
-    "id": 9825,
-    "serial": "PROV-0125",
-    "topicSerial": 125,
-    "topic": "Proverbs",
-    "question": "Patience has its reward.",
-    "options": [
-      "FCA Cheat Be",
-      "GAY ora CATATR",
-      "ota war praia se",
-      "tea ae"
-    ]
-  },
-  {
-    "id": 9826,
-    "serial": "PROV-0126",
-    "topicSerial": 126,
-    "topic": "Proverbs",
-    "question": "pill To err is human.",
-    "options": [
-      "wal",
-      "arraens etfefeeittarat aw",
-      "AIS HA",
-      "carafe"
-    ]
-  },
-  {
-    "id": 9827,
-    "serial": "PROV-0127",
-    "topicSerial": 127,
-    "topic": "Proverbs",
-    "question": "Choose the correct translation: ‘Gacy Tet Abs AT |”",
-    "options": [
-      "Do not help the bad people",
-      "Do not cast pearls before the swine",
-      "Do not cast pearls in the forest",
-      "Do not advise the wicked people"
-    ]
-  },
-  {
-    "id": 9828,
-    "serial": "PROV-0128",
-    "topicSerial": 128,
-    "topic": "Proverbs",
-    "question": "‘Much cry and little water’ qamfoa",
-    "options": [
-      "OIC GAT ORICA COR",
-      "ef aS",
-      "We te we Teh at",
-      "cored A an FimeR cats ATT"
-    ]
-  },
-  {
-    "id": 9829,
-    "serial": "PROV-0129",
-    "topicSerial": 129,
-    "topic": "Proverbs",
-    "question": "“ofenctao are”",
-    "options": [
-      "Pride comes/goes before a fall",
-      "Excessive pride takes Lanka to destruction",
-      "If you are pride you are dead",
-      "None of the above"
-    ]
-  },
-  {
-    "id": 9830,
-    "serial": "PROV-0130",
-    "topicSerial": 130,
-    "topic": "Proverbs",
-    "question": "‘Til got ill Seater aca aad GAIT -",
-    "options": [
-      "fee next Ase",
-      "ane aratet ae",
-      "PAX AMSAT MAY AeA",
-      "SPrs cet OTT A eeE THT"
-    ]
-  },
-  {
-    "id": 9831,
-    "serial": "PROV-0131",
-    "topicSerial": 131,
-    "topic": "Proverbs",
-    "question": "Choose the correct English translation of “cry fia is sty HE”",
-    "options": [
-      "Pride goes before a fall",
-      "Ill got, ill spent",
-      "Small boast, big roast",
-      "Big boast, small roast"
-    ]
-  },
-  {
-    "id": 9832,
-    "serial": "PROV-0132",
-    "topicSerial": 132,
-    "topic": "Proverbs",
-    "question": "“None but the brave deserves the fair.”",
-    "options": [
-      "Steaat past crcacrs",
-      "cocnat Sta osecaa “Shy act aca",
-      "ts conn TAT",
-      "caren"
-    ]
-  },
-  {
-    "id": 9833,
-    "serial": "PROV-0133",
-    "topicSerial": 133,
-    "topic": "Proverbs",
-    "question": "‘dine Fre wicR’- Translate it. ox",
-    "options": [
-      "No smoke with out fire",
-      "Many drops makes a shower",
-      "There are lees to every wine",
-      "While there is life, there is hope"
-    ]
-  },
-  {
     "id": 9834,
     "serial": "PROV-0134",
     "topicSerial": 134,
     "topic": "Proverbs",
-    "question": "Complete the proverb: Barking dogs --- _",
+    "question": "Complete the proverb: Barking dogs —",
     "options": [
       "sound much",
       "catch a thief",
       "seldom bite",
-      "save nine é) always crying ~~"
+      "save nine"
     ]
   },
   {
@@ -1752,19 +1063,6 @@
       "To make a mountain out of a mole hill",
       "Mountain is bigger than hill",
       "Hill is not as big as mountain ts"
-    ]
-  },
-  {
-    "id": 9836,
-    "serial": "PROV-0136",
-    "topicSerial": 136,
-    "topic": "Proverbs",
-    "question": "Find out the best translation. fowta via det Sta atte ;",
-    "options": [
-      "Donated Tee pure",
-      "Begged rice should not be checked",
-      "Beg - mee",
-      "Beggars must not be choosers {"
     ]
   },
   {
@@ -1785,7 +1083,7 @@
     "serial": "PROV-0138",
     "topicSerial": 138,
     "topic": "Proverbs",
-    "question": "Our policy will be to kill two birds with one stone. i",
+    "question": "Our policy will be to kill two birds with one stone.",
     "options": [
       "Our policy will be to be doubly aggressive",
       "Our policy will be to achieve both goals in one attempt",
@@ -1824,7 +1122,7 @@
     "serial": "PROV-0141",
     "topicSerial": 141,
     "topic": "Proverbs",
-    "question": "COS AIR Wis Day Stat Hos Secale CHAie? =",
+    "question": "Choose the correct proverb.",
     "options": [
       "Faults are thin where love is thick",
       "Faults are thick where love is thin",
@@ -1833,24 +1131,11 @@
     ]
   },
   {
-    "id": 9842,
-    "serial": "PROV-0142",
-    "topicSerial": 142,
-    "topic": "Proverbs",
-    "question": "Which of the following pair contain correct translation of that English Proverb?",
-    "options": [
-      "To carry coals to Newcastle- Coal Wata Coa AGT",
-      "To add fuel to the fire.- cattet qeat cart aTat",
-      "Strike the iron while it is hot- frea corm \"",
-      "Practice makes a man perfect- Wacongt Pitt GI CATT Wale"
-    ]
-  },
-  {
     "id": 9843,
     "serial": "PROV-0143",
     "topicSerial": 143,
     "topic": "Proverbs",
-    "question": "ACT AT OTA CHeT | AS Sica Secale SAI- (B)",
+    "question": "Choose the correct proverb.",
     "options": [
       "A fool to others, to himself a sage",
       "A fool to others, to himself a fool",

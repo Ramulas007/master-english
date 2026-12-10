@@ -13,19 +13,6 @@
     ]
   },
   {
-    "id": 4479,
-    "serial": "VOICE-0002",
-    "topicSerial": 2,
-    "topic": "Voice",
-    "question": "Could you please help me? Here ‘could’ is used as — ‘Would you mind having a cup of tea’ is a sentence in-",
-    "options": [
-      "Present tense",
-      "Present continuous tense",
-      "past tense",
-      "past continuous tense"
-    ]
-  },
-  {
     "id": 4480,
     "serial": "VOICE-0003",
     "topicSerial": 3,
@@ -303,7 +290,7 @@
     "serial": "VOICE-0024",
     "topicSerial": 24,
     "topic": "Voice",
-    "question": "Chapal has made tea. Make it passive voice. f",
+    "question": "Chapal has made tea. Make it passive voice.",
     "options": [
       "Tea is being made by Chapal",
       "Tea has been made by Chapal",
@@ -478,19 +465,6 @@
       "We were given milk by the cow",
       "Milk is given to us by the cow",
       "Milk is being given to us by the cow"
-    ]
-  },
-  {
-    "id": 4515,
-    "serial": "VOICE-0038",
-    "topicSerial": 38,
-    "topic": "Voice",
-    "question": "The passive voice of “He made us work.” is —",
-    "options": [
-      "We was made the work by him",
-      "Work was made by him for us",
-      "Work were made by him to us",
-      "We were made the work for him"
     ]
   },
   {
@@ -1219,19 +1193,6 @@
       "Let the book be brought by me",
       "The book is brought for me",
       "The book is brought by me"
-    ]
-  },
-  {
-    "id": 4572,
-    "serial": "VOICE-0095",
-    "topicSerial": 95,
-    "topic": "Voice",
-    "question": "‘Spread a mat on it? Passive of it is-",
-    "options": [
-      "A mat should be spread on it",
-      "A mat should have been spread on it by you",
-      "A mat be spread on it",
-      "Have a mat spread on it"
     ]
   },
   {
@@ -2009,7 +1970,7 @@
     "question": "Rome was not built in a day. (Active)",
     "options": [
       "The Romans did not build Rome in a day",
-      "People were not build Rome in a day",
+      "People were not built Rome in a day",
       "The Romans were not build Rome in a day",
       "A day was not built by Rome"
     ]
@@ -2037,7 +1998,7 @@
       "The work is wanted by him to do",
       "I am wanted to do the work by him",
       "He wants the work to be done by me",
-      "I am to do the work is waned by him"
+      "I am to do the work is wanted by him"
     ]
   },
   {
@@ -2236,19 +2197,6 @@
     ]
   },
   {
-    "id": 4650,
-    "serial": "VOICE-0173",
-    "topicSerial": 173,
-    "topic": "Voice",
-    "question": "The passive form of the sentence ‘I am sorry to disturb you’ —",
-    "options": [
-      "I am sorry to be disturbed by you",
-      "You are sorry to be disturbed by me",
-      "I am sorry to have disturbed you",
-      "I am disturbed by your sorrow"
-    ]
-  },
-  {
     "id": 4651,
     "serial": "VOICE-0174",
     "topicSerial": 174,
@@ -2357,7 +2305,7 @@
     "serial": "VOICE-0182",
     "topicSerial": 182,
     "topic": "Voice",
-    "question": "The un fed should be fed. (Active) _",
+    "question": "The unfed should be fed. (Active)",
     "options": [
       "Feed the unfed",
       "We should feed the unfed",

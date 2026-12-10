@@ -1798,7 +1798,7 @@
     "serial": "INTER-POS-0141",
     "topicSerial": 141,
     "topic": "Interchange of Parts of Speech",
-    "question": "What is the verb form of ‘poor’? What is the verb form of ‘poverty’?",
+    "question": "What is the verb form of ‘poor’?",
     "options": [
       "poorify",
       "impoverish",
@@ -2662,19 +2662,6 @@
       "various",
       "variful",
       "varied"
-    ]
-  },
-  {
-    "id": 2221,
-    "serial": "INTER-POS-0208",
-    "topicSerial": 208,
-    "topic": "Interchange of Parts of Speech",
-    "question": "Which is the noun of ‘vacate’? Abstract noun of the word ‘vacant’ is ---",
-    "options": [
-      "vacated",
-      "vacating",
-      "vacation",
-      "vacancy"
     ]
   },
   {

@@ -16,7 +16,7 @@ const excludedSerials = new Set([
 ]);
 const duplicateDrops = ['IDIOM-0345', 'CORR-0008'];
 const expectedSourceCount = 11219;
-const expectedBaseCount = 11361;
+const expectedBaseCount = 11065;
 
 function parseCsv(text) {
   const rows = [];

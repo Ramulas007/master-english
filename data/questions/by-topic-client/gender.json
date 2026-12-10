@@ -680,7 +680,7 @@
     "serial": "GEN-0053",
     "topicSerial": 53,
     "topic": "Gender",
-    "question": "Masculine gender of 'abbot' is —",
+    "question": "Feminine gender of 'abbot' is —",
     "options": [
       "abess",
       "abbes",
@@ -745,7 +745,7 @@
     "serial": "GEN-0058",
     "topicSerial": 58,
     "topic": "Gender",
-    "question": "The masculine gender of ‘Bride’ is =",
+    "question": "The masculine gender of ‘Bride’ is —",
     "options": [
       "Husband",
       "Bridegroom",
@@ -771,7 +771,7 @@
     "serial": "GEN-0060",
     "topicSerial": 60,
     "topic": "Gender",
-    "question": "The feminine gender of the word ‘John’ is =",
+    "question": "The feminine gender of the word ‘John’ is —",
     "options": [
       "Jane",
       "June",
@@ -784,7 +784,7 @@
     "serial": "GEN-0061",
     "topicSerial": 61,
     "topic": "Gender",
-    "question": "The feminine gender of ‘Signor’ is =",
+    "question": "The feminine gender of ‘Signor’ is —",
     "options": [
       "signora",
       "signoff",

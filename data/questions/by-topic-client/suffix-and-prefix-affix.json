@@ -147,7 +147,7 @@
     "serial": "SUF-PRE-0012",
     "topicSerial": 12,
     "topic": "Suffix & Prefix, Affix",
-    "question": "Add a prefix to make a word of opposite meaning: logical, fair, satisfied. if}",
+    "question": "Add a prefix to make a word of opposite meaning: logical, fair, satisfied.",
     "options": [
       "anti; un, over",
       "il, un, dis",
@@ -238,7 +238,7 @@
     "serial": "SUF-PRE-0019",
     "topicSerial": 19,
     "topic": "Suffix & Prefix, Affix",
-    "question": "Which prefix is used for the word ‘handle’? i",
+    "question": "Which prefix is used for the word ‘handle’?",
     "options": [
       "mis",
       "not",
@@ -589,7 +589,7 @@
     "serial": "SUF-PRE-0046",
     "topicSerial": 46,
     "topic": "Suffix & Prefix, Affix",
-    "question": "This is my (office) name. The suffix which should be added to the bracketed part. =",
+    "question": "This is my (office) name. The suffix which should be added to the bracketed part is —",
     "options": [
       "-er",
       "-ial",

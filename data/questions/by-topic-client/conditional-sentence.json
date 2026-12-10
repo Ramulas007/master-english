@@ -368,7 +368,7 @@
     "serial": "COND-0029",
     "topicSerial": 29,
     "topic": "Conditional Sentence",
-    "question": "I would tell you the answer if I — what it was. =",
+    "question": "I would tell you the answer if I — what it was.",
     "options": [
       "know",
       "had known",
@@ -868,19 +868,6 @@
       "had studied more",
       "studies more",
       "would study more"
-    ]
-  },
-  {
-    "id": 6481,
-    "serial": "COND-0068",
-    "topicSerial": 68,
-    "topic": "Conditional Sentence",
-    "question": "No one would have ———_",
-    "options": [
-      "attended the lecture if you",
-      "told",
-      "the truth about the",
-      "guest speaker"
     ]
   },
   {
@@ -1577,7 +1564,7 @@
     "serial": "COND-0123",
     "topicSerial": 123,
     "topic": "Conditional Sentence",
-    "question": "If you studied well, youn———- 7 os",
+    "question": "If you studied well, you —.",
     "options": [
       "may pass",
       "will pass",
@@ -1635,19 +1622,6 @@
       "the harvest, this year, will be adverse affected",
       "this year will adversely affect the harvest",
       "the harvest will adversely affect this year"
-    ]
-  },
-  {
-    "id": 6540,
-    "serial": "COND-0128",
-    "topicSerial": 128,
-    "topic": "Conditional Sentence",
-    "question": "If you had studied harder, you — in the admission test. If I had studied harder, you —— for admission.",
-    "options": [
-      "qualified",
-      "would have qualified",
-      "would qualify",
-      "will qualify"
     ]
   },
   {

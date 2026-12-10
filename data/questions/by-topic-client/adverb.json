@@ -30,7 +30,7 @@
     "serial": "ADV-0003",
     "topicSerial": 3,
     "topic": "Adverb",
-    "question": "Which of the flowing does an adverb usually answer? An adverb usually answers which of the following questions?",
+    "question": "Which of the following does an adverb usually answer?",
     "options": [
       "when",
       "where",

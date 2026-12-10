@@ -39,32 +39,6 @@
     ]
   },
   {
-    "id": 10432,
-    "serial": "ANALOGY-0004",
-    "topicSerial": 4,
-    "topic": "Analogy",
-    "question": "Distort :",
-    "options": [
-      "Straighten",
-      "Deform : Reform",
-      "Harmonize",
-      "Observe : Blur Q: fags Fat : Po sat"
-    ]
-  },
-  {
-    "id": 10433,
-    "serial": "ANALOGY-0005",
-    "topicSerial": 5,
-    "topic": "Analogy",
-    "question": "Lengthen :",
-    "options": [
-      "stretch",
-      "distance: reduce",
-      "draw out : shorten",
-      "reach out : cut out"
-    ]
-  },
-  {
     "id": 10434,
     "serial": "ANALOGY-0006",
     "topicSerial": 6,
@@ -78,32 +52,6 @@
     ]
   },
   {
-    "id": 10435,
-    "serial": "ANALOGY-0007",
-    "topicSerial": 7,
-    "topic": "Analogy",
-    "question": "Submission :",
-    "options": [
-      "Subjection : Liberation",
-      "Restrain : Indulge",
-      "Compliant",
-      "Restriction"
-    ]
-  },
-  {
-    "id": 10436,
-    "serial": "ANALOGY-0008",
-    "topicSerial": 8,
-    "topic": "Analogy",
-    "question": "Tranquility : Peace",
-    "options": [
-      "chaos",
-      "retraction: indictment i",
-      "combustion : waste",
-      "miracle : belief"
-    ]
-  },
-  {
     "id": 10437,
     "serial": "ANALOGY-0009",
     "topicSerial": 9,
@@ -114,32 +62,6 @@
       "noxious : harmful",
       "condolence",
       "doleful"
-    ]
-  },
-  {
-    "id": 10438,
-    "serial": "ANALOGY-0010",
-    "topicSerial": 10,
-    "topic": "Analogy",
-    "question": "Peak :",
-    "options": [
-      "foreign: nature",
-      "gun: soldier",
-      "mutation: change",
-      "switch: current"
-    ]
-  },
-  {
-    "id": 10439,
-    "serial": "ANALOGY-0011",
-    "topicSerial": 11,
-    "topic": "Analogy",
-    "question": "EXHAUSTING :",
-    "options": [
-      "pitful : miserable",
-      "cruel",
-      "disturbing",
-      "vexing : irritating"
     ]
   },
   {
@@ -195,45 +117,6 @@
     ]
   },
   {
-    "id": 10444,
-    "serial": "ANALOGY-0016",
-    "topicSerial": 16,
-    "topic": "Analogy",
-    "question": "Ephemeral : Eternal : fetaqat) ;",
-    "options": [
-      "dexterous",
-      "sinister",
-      "vicarious",
-      "clandestine : hidden ca Ts. Captive > Free “ O"
-    ]
-  },
-  {
-    "id": 10445,
-    "serial": "ANALOGY-0017",
-    "topicSerial": 17,
-    "topic": "Analogy",
-    "question": "Coward : Brave . C",
-    "options": [
-      "hesitate : uncertain",
-      "vacation : holiday cargt: philanthropist : selfish",
-      "hedonist : pleasure",
-      "break"
-    ]
-  },
-  {
-    "id": 10446,
-    "serial": "ANALOGY-0018",
-    "topicSerial": 18,
-    "topic": "Analogy",
-    "question": "Credulous :",
-    "options": [
-      "placate : irritate",
-      "cogent : brilliant",
-      "ingenuous",
-      "proscribe"
-    ]
-  },
-  {
     "id": 10447,
     "serial": "ANALOGY-0019",
     "topicSerial": 19,
@@ -257,32 +140,6 @@
       "fuse: join",
       "praise: criticize",
       "sympathize: improve"
-    ]
-  },
-  {
-    "id": 10449,
-    "serial": "ANALOGY-0021",
-    "topicSerial": 21,
-    "topic": "Analogy",
-    "question": "Delay :",
-    "options": [
-      "related",
-      "block: obstruct",
-      "drag: procrastinate",
-      "detain: dispatch"
-    ]
-  },
-  {
-    "id": 10450,
-    "serial": "ANALOGY-0022",
-    "topicSerial": 22,
-    "topic": "Analogy",
-    "question": "Assert :",
-    "options": [
-      "Affirm : Object",
-      "Reject",
-      "Acknowledge : Recognize",
-      "Endorse : Ratify Q: Boor Heed A :"
     ]
   },
   {
@@ -329,7 +186,7 @@
     "serial": "ANALOGY-0026",
     "topicSerial": 26,
     "topic": "Analogy",
-    "question": "TELLER : BANK :: r",
+    "question": "TELLER : BANK ::",
     "options": [
       "artist : museum",
       "cashier : check",
@@ -429,32 +286,6 @@
     ]
   },
   {
-    "id": 10462,
-    "serial": "ANALOGY-0034",
-    "topicSerial": 34,
-    "topic": "Analogy",
-    "question": "Cardiology ; Heart",
-    "options": [
-      "pathology",
-      "pharmacology",
-      "tautology : education",
-      "apology : sorrow"
-    ]
-  },
-  {
-    "id": 10463,
-    "serial": "ANALOGY-0035",
-    "topicSerial": 35,
-    "topic": "Analogy",
-    "question": "Finch :",
-    "options": [
-      "skull",
-      "felus",
-      "rain ; geology",
-      "mind: philosophy"
-    ]
-  },
-  {
     "id": 10464,
     "serial": "ANALOGY-0036",
     "topicSerial": 36,
@@ -537,25 +368,12 @@
     "serial": "ANALOGY-0042",
     "topicSerial": 42,
     "topic": "Analogy",
-    "question": "CONSTELLATION: STARS ~~ O",
+    "question": "CONSTELLATION : STARS",
     "options": [
       "prison : bars",
       "assembly : speaker",
       "mountain : peak",
-      "flock ; shepherds oo >\" Gender"
-    ]
-  },
-  {
-    "id": 10471,
-    "serial": "ANALOGY-0043",
-    "topicSerial": 43,
-    "topic": "Analogy",
-    "question": "GOOSE (see) : GANDER (ae) #: ajhen: chicken",
-    "options": [
-      "dog",
-      "duck",
-      "sheep : flock",
-      "horse"
+      "flock : shepherds"
     ]
   },
   {
@@ -585,32 +403,6 @@
     ]
   },
   {
-    "id": 10474,
-    "serial": "ANALOGY-0046",
-    "topicSerial": 46,
-    "topic": "Analogy",
-    "question": "i Wince: Pain (am agbe Rem, doer WET: SCE",
-    "options": [
-      "FST AT Vea",
-      "Sat",
-      "Sat : art",
-      "Witenes walAT Vea: OAT"
-    ]
-  },
-  {
-    "id": 10475,
-    "serial": "ANALOGY-0047",
-    "topicSerial": 47,
-    "topic": "Analogy",
-    "question": "Crest :",
-    "options": [
-      "crown ATES",
-      "basin ; water",
-      "mountain : range",
-      "sand"
-    ]
-  },
-  {
     "id": 10476,
     "serial": "ANALOGY-0048",
     "topicSerial": 48,
@@ -628,12 +420,12 @@
     "serial": "ANALOGY-0049",
     "topicSerial": 49,
     "topic": "Analogy",
-    "question": "ANARCHY : GOVERNMENT (Law)",
+    "question": "ANARCHY : GOVERNMENT",
     "options": [
       "penury : wealth",
       "chaos",
       "monarchy",
-      "verbosity : words ~"
+      "verbosity : words"
     ]
   },
   {
@@ -647,19 +439,6 @@
       "cultivate : garden",
       "vanquish : defeat",
       "qualify : limit"
-    ]
-  },
-  {
-    "id": 10479,
-    "serial": "ANALOGY-0051",
-    "topicSerial": 51,
-    "topic": "Analogy",
-    "question": "Parsimony :",
-    "options": [
-      "agony : pain",
-      "anger",
-      "steam : water",
-      "pleasure"
     ]
   },
   {
@@ -689,19 +468,6 @@
     ]
   },
   {
-    "id": 10482,
-    "serial": "ANALOGY-0054",
-    "topicSerial": 54,
-    "topic": "Analogy",
-    "question": "Author :",
-    "options": [
-      "paper : metal",
-      "plot : machine",
-      "inventor",
-      "novel : reward"
-    ]
-  },
-  {
     "id": 10483,
     "serial": "ANALOGY-0055",
     "topicSerial": 55,
@@ -712,32 +478,6 @@
       "criticism : book",
       "frugality : money",
       "gluttony : food t"
-    ]
-  },
-  {
-    "id": 10484,
-    "serial": "ANALOGY-0056",
-    "topicSerial": 56,
-    "topic": "Analogy",
-    "question": "Wealth :",
-    "options": [
-      "story : moral",
-      "sandwich : bread",
-      "enemies : friends",
-      "ticket : admission Os wen : Peeper"
-    ]
-  },
-  {
-    "id": 10485,
-    "serial": "ANALOGY-0057",
-    "topicSerial": 57,
-    "topic": "Analogy",
-    "question": "DOG: LEASH",
-    "options": [
-      "Belt",
-      "Cow",
-      "Bird",
-      "Bicycle : Chain"
     ]
   },
   {
@@ -780,19 +520,6 @@
     ]
   },
   {
-    "id": 10489,
-    "serial": "ANALOGY-0061",
-    "topicSerial": 61,
-    "topic": "Analogy",
-    "question": "aN Funds :",
-    "options": [
-      "ransom : prey",
-      "writing",
-      "truth : hidden",
-      "loot"
-    ]
-  },
-  {
     "id": 10490,
     "serial": "ANALOGY-0062",
     "topicSerial": 62,
@@ -829,19 +556,6 @@
       "Architect : Design",
       "Nurse : Hospital",
       "Teacher : School"
-    ]
-  },
-  {
-    "id": 10493,
-    "serial": "ANALOGY-0065",
-    "topicSerial": 65,
-    "topic": "Analogy",
-    "question": "Recall : Remember :: ©",
-    "options": [
-      "Counterfeit",
-      "Behave",
-      "Construct",
-      "Predict : Prove"
     ]
   },
   {
@@ -897,19 +611,6 @@
     ]
   },
   {
-    "id": 10498,
-    "serial": "ANALOGY-0070",
-    "topicSerial": 70,
-    "topic": "Analogy",
-    "question": "SYMPHONY :",
-    "options": [
-      "rain ; flood",
-      "light",
-      "novel (GI) : author (",
-      "song (‘I) : music (7418) | Urs"
-    ]
-  },
-  {
     "id": 10499,
     "serial": "ANALOGY-0071",
     "topicSerial": 71,
@@ -949,19 +650,6 @@
     ]
   },
   {
-    "id": 10502,
-    "serial": "ANALOGY-0074",
-    "topicSerial": 74,
-    "topic": "Analogy",
-    "question": "Teacher :",
-    "options": [
-      "stream : river",
-      "student : study",
-      "lighting : electricity",
-      "light: darkness Q: Free : Geet"
-    ]
-  },
-  {
     "id": 10503,
     "serial": "ANALOGY-0075",
     "topicSerial": 75,
@@ -972,19 +660,6 @@
       "poll",
       "petition : name",
       "census : population"
-    ]
-  },
-  {
-    "id": 10504,
-    "serial": "ANALOGY-0076",
-    "topicSerial": 76,
-    "topic": "Analogy",
-    "question": "PAIN :",
-    "options": [
-      "Comfort",
-      "Ache",
-      "Trance",
-      "Grief"
     ]
   },
   {
@@ -1014,19 +689,6 @@
     ]
   },
   {
-    "id": 10507,
-    "serial": "ANALOGY-0079",
-    "topicSerial": 79,
-    "topic": "Analogy",
-    "question": "Oxygen :",
-    "options": [
-      "improvement : care",
-      "photography : camera",
-      "sunlight",
-      "drama : acting"
-    ]
-  },
-  {
     "id": 10508,
     "serial": "ANALOGY-0080",
     "topicSerial": 80,
@@ -1040,19 +702,6 @@
     ]
   },
   {
-    "id": 10509,
-    "serial": "ANALOGY-0081",
-    "topicSerial": 81,
-    "topic": "Analogy",
-    "question": "Choose the correct analogy. Vindictive : Mercy |",
-    "options": [
-      "Avaricious : Greed",
-      "Insightful : Hope",
-      "Modest : Dignity",
-      "Skeptical"
-    ]
-  },
-  {
     "id": 10510,
     "serial": "ANALOGY-0082",
     "topicSerial": 82,
@@ -1063,32 +712,6 @@
       "traitor : country",
       "adherent : belief",
       "attorney : law"
-    ]
-  },
-  {
-    "id": 10511,
-    "serial": "ANALOGY-0083",
-    "topicSerial": 83,
-    "topic": "Analogy",
-    "question": "Cartographer :",
-    "options": [
-      "architect",
-      "satire : contempt",
-      "farce : frown",
-      "smile : humour"
-    ]
-  },
-  {
-    "id": 10512,
-    "serial": "ANALOGY-0084",
-    "topicSerial": 84,
-    "topic": "Analogy",
-    "question": "i . f Tacit : Words a",
-    "options": [
-      "visible",
-      "unanimous",
-      "colorful",
-      "year : birthday"
     ]
   },
   {
@@ -1200,7 +823,7 @@
     "serial": "ANALOGY-0093",
     "topicSerial": 93,
     "topic": "Analogy",
-    "question": "‘Circular’ is to 'Ball' as ‘Triangular’ isto~ @B) (F",
+    "question": "‘Circular’ is to ‘Ball’ as ‘Triangular’ is to",
     "options": [
       "box",
       "sphere",
@@ -1252,7 +875,7 @@
     "serial": "ANALOGY-0097",
     "topicSerial": 97,
     "topic": "Analogy",
-    "question": "Flower: Fragrance :: Fire: ? #",
+    "question": "Flower : Fragrance :: Fire : ?",
     "options": [
       "Plant",
       "Petals",
@@ -1271,19 +894,6 @@
       "Shirt",
       "Entrance : Exit",
       "Smoke : Chimney"
-    ]
-  },
-  {
-    "id": 10527,
-    "serial": "ANALOGY-0099",
-    "topicSerial": 99,
-    "topic": "Analogy",
-    "question": "Which of the following is analogous to \"Refinery : Petroleum\"?",
-    "options": [
-      "mill",
-      "mine : ore -aef) HRT tS} generator: electricity",
-      "warehouse",
-      "forest"
     ]
   },
   {
@@ -1326,19 +936,6 @@
     ]
   },
   {
-    "id": 10531,
-    "serial": "ANALOGY-0103",
-    "topicSerial": 103,
-    "topic": "Analogy",
-    "question": "Biography :",
-    "options": [
-      "Mobile",
-      "Dead : Living",
-      "Testimony : Confession",
-      "Memories : History"
-    ]
-  },
-  {
     "id": 10532,
     "serial": "ANALOGY-0104",
     "topicSerial": 104,
@@ -1378,19 +975,6 @@
     ]
   },
   {
-    "id": 10535,
-    "serial": "ANALOGY-0107",
-    "topicSerial": 107,
-    "topic": "Analogy",
-    "question": "Donor :",
-    "options": [
-      "Journalist : news",
-      "River : bank",
-      "Poem",
-      "Mobile : SMS"
-    ]
-  },
-  {
     "id": 10536,
     "serial": "ANALOGY-0108",
     "topicSerial": 108,
@@ -1408,7 +992,7 @@
     "serial": "ANALOGY-0109",
     "topicSerial": 109,
     "topic": "Analogy",
-    "question": "EXPEDITIOUS : SPEED :: |",
+    "question": "EXPEDITIOUS : SPEED ::",
     "options": [
       "astute : wisdom",
       "decorous",

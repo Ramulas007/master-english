@@ -2015,19 +2015,6 @@
     ]
   },
   {
-    "id": 4924,
-    "serial": "NARR-0158",
-    "topicSerial": 158,
-    "topic": "Narration/Speech",
-    "question": "Choose the correct indirect form.",
-    "options": [
-      "She said that she was happy to be there that evening",
-      "She said she was happy to be there that evening",
-      "She said that she is happy to be there that evening",
-      "She said that she were happy to be there that evening,"
-    ]
-  },
-  {
     "id": 4925,
     "serial": "NARR-0159",
     "topicSerial": 159,
@@ -2136,7 +2123,7 @@
     "serial": "NARR-0167",
     "topicSerial": 167,
     "topic": "Narration/Speech",
-    "question": "I said angrily, ‘Leave me alone’. Find out the correct indirect narration. }",
+    "question": "I said angrily, ‘Leave me alone’. Find out the correct indirect narration.",
     "options": [
       "I said to him angrily to leave me alone",
       "I told him angrily to leave me alone",

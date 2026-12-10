@@ -4,7 +4,7 @@
     "serial": "ANT-0001",
     "topicSerial": 1,
     "topic": "Antonym",
-    "question": "What is the antonym of the word ‘unwitting? ;",
+    "question": "What is the antonym of the word ‘unwitting’?",
     "options": [
       "stupid",
       "intentional",
@@ -17,7 +17,7 @@
     "serial": "ANT-0002",
     "topicSerial": 2,
     "topic": "Antonym",
-    "question": "Antonym of the word ‘Repudiate’ | ;",
+    "question": "Antonym of the word ‘Repudiate’?",
     "options": [
       "Disown",
       "Admit",
@@ -381,7 +381,7 @@
     "serial": "ANT-0030",
     "topicSerial": 30,
     "topic": "Antonym",
-    "question": "The opposite of accidental is —. _ =",
+    "question": "The opposite of accidental is —.",
     "options": [
       "intentional",
       "occupational",
@@ -407,7 +407,7 @@
     "serial": "ANT-0032",
     "topicSerial": 32,
     "topic": "Antonym",
-    "question": "| ARTICULATE = _ (INU",
+    "question": "The antonym of ‘ARTICULATE’ is —",
     "options": [
       "Friendship",
       "Clearly",
@@ -543,19 +543,6 @@
       "Indifferent",
       "Ignorance",
       "Familiar"
-    ]
-  },
-  {
-    "id": 8350,
-    "serial": "ANT-0043",
-    "topicSerial": 43,
-    "topic": "Antonym",
-    "question": "The antonym of the word",
-    "options": [
-      "despise",
-      "glorify",
-      "pacify",
-      "undermine"
     ]
   },
   {
@@ -741,19 +728,6 @@
     ]
   },
   {
-    "id": 8365,
-    "serial": "ANT-0058",
-    "topicSerial": 58,
-    "topic": "Antonym",
-    "question": "Select the word that is the most closely opposite in meaning to the capitalized word:",
-    "options": [
-      "toxic",
-      "spurious",
-      "harmless",
-      "lethal"
-    ]
-  },
-  {
     "id": 8366,
     "serial": "ANT-0059",
     "topicSerial": 59,
@@ -797,7 +771,7 @@
     "serial": "ANT-0062",
     "topicSerial": 62,
     "topic": "Antonym",
-    "question": "Which of the following is the synonym of ‘benefit’? =",
+    "question": "Which of the following is the synonym of ‘benefit’?",
     "options": [
       "Basement",
       "Favour",
@@ -849,7 +823,7 @@
     "serial": "ANT-0066",
     "topicSerial": 66,
     "topic": "Antonym",
-    "question": "| The antonym of ‘order’ is:",
+    "question": "The antonym of ‘order’ is:",
     "options": [
       "regular",
       "sequence",
@@ -894,19 +868,6 @@
       "Unimportant",
       "Disposed",
       "Mature"
-    ]
-  },
-  {
-    "id": 8377,
-    "serial": "ANT-0070",
-    "topicSerial": 70,
-    "topic": "Antonym",
-    "question": "The opposite of the",
-    "options": [
-      "Harmless",
-      "Harmful",
-      "Kind",
-      "Honest"
     ]
   },
   {
@@ -1070,7 +1031,7 @@
     "serial": "ANT-0083",
     "topicSerial": 83,
     "topic": "Antonym",
-    "question": "Antonym for the word ‘abundant’ is - =",
+    "question": "Antonym for the word ‘abundant’ is —",
     "options": [
       "wrong",
       "accidental",
@@ -1083,7 +1044,7 @@
     "serial": "ANT-0084",
     "topicSerial": 84,
     "topic": "Antonym",
-    "question": "Antonym of ‘abundant’ is - ;",
+    "question": "Antonym of ‘abundant’ is —",
     "options": [
       "enough",
       "scant",
@@ -1101,7 +1062,7 @@
       "Populous",
       "Isolated",
       "Abandoned",
-      "Disfigured {fage }"
+      "Disfigured"
     ]
   },
   {
@@ -1226,12 +1187,12 @@
     "serial": "ANT-0095",
     "topicSerial": 95,
     "topic": "Antonym",
-    "question": "= The antonym of ‘booming? is -- = _ r",
+    "question": "The antonym of ‘booming’ is —",
     "options": [
       "Explosive",
       "Shrinking",
       "Peaking",
-      "Sliming : ‘"
+      "Sliming"
     ]
   },
   {
@@ -1434,7 +1395,7 @@
     "serial": "ANT-0111",
     "topicSerial": 111,
     "topic": "Antonym",
-    "question": "The antonym of OBSOLETE =",
+    "question": "The antonym of OBSOLETE is —",
     "options": [
       "venerable",
       "modern",
@@ -1447,7 +1408,7 @@
     "serial": "ANT-0112",
     "topicSerial": 112,
     "topic": "Antonym",
-    "question": "What is the antonym of ‘Quiescent’ is - ;",
+    "question": "What is the antonym of ‘Quiescent’?",
     "options": [
       "active",
       "asleep",
@@ -1668,12 +1629,12 @@
     "serial": "ANT-0129",
     "topicSerial": 129,
     "topic": "Antonym",
-    "question": "s, The opposite of ‘optimism’ is-",
+    "question": "The opposite of ‘optimism’ is —",
     "options": [
       "pessimism",
       "opulence",
       "pestilence",
-      "Opportunities ~~"
+      "Opportunities"
     ]
   },
   {
@@ -1772,7 +1733,7 @@
     "serial": "ANT-0137",
     "topicSerial": 137,
     "topic": "Antonym",
-    "question": "What is the opposite word of ‘ally ? ?",
+    "question": "What is the opposite word of ‘ally’?",
     "options": [
       "wane",
       "bottom",
@@ -1802,7 +1763,7 @@
     "options": [
       "weak",
       "pleasant",
-      "quiet @ vigorous",
+      "vigorous",
       "obvious"
     ]
   },
@@ -1843,19 +1804,6 @@
       "Abhor",
       "Concem",
       "Loathe"
-    ]
-  },
-  {
-    "id": 8450,
-    "serial": "ANT-0143",
-    "topicSerial": 143,
-    "topic": "Antonym",
-    "question": "at Antonym of ‘tolerance’ is- '",
-    "options": [
-      "forbearance",
-      "patient",
-      "fortitude i) restlessness tolerance/ forbearance",
-      "Aft ; patient (CS) adj. COIs, ARH n"
     ]
   },
   {
@@ -1993,7 +1941,7 @@
     "serial": "ANT-0154",
     "topicSerial": 154,
     "topic": "Antonym",
-    "question": "vel The antonym of Amplify is — n",
+    "question": "The antonym of ‘Amplify’ is —",
     "options": [
       "distract",
       "infer",
@@ -2097,7 +2045,7 @@
     "serial": "ANT-0162",
     "topicSerial": 162,
     "topic": "Antonym",
-    "question": "‘Panacea’ means) =~=~=~S~SCS*~*~*~CS i re ase,",
+    "question": "‘Panacea’ means —",
     "options": [
       "widespread disease",
       "gland",
@@ -2136,7 +2084,7 @@
     "serial": "ANT-0165",
     "topicSerial": 165,
     "topic": "Antonym",
-    "question": "The antonym of ‘plaintiff? is- |",
+    "question": "The antonym of ‘plaintiff’ is —",
     "options": [
       "complainant",
       "defendant",
@@ -2318,7 +2266,7 @@
     "serial": "ANT-0179",
     "topicSerial": 179,
     "topic": "Antonym",
-    "question": "What is the antonym of ‘unco’? i",
+    "question": "What is the antonym of ‘unco’?",
     "options": [
       "unusual",
       "natural",
@@ -2331,7 +2279,7 @@
     "serial": "ANT-0180",
     "topicSerial": 180,
     "topic": "Antonym",
-    "question": "’, The opposite ‘lovely’ is — ;",
+    "question": "The opposite of ‘lovely’ is —",
     "options": [
       "hideous",
       "exquisite",
@@ -2422,7 +2370,7 @@
     "serial": "ANT-0187",
     "topicSerial": 187,
     "topic": "Antonym",
-    "question": "‘Nude’ *rfes antonym @ --- (arm_arie nee Pre (=A)",
+    "question": "The antonym of ‘Nude’ is —",
     "options": [
       "Naked",
       "Open",
@@ -2630,7 +2578,7 @@
     "serial": "ANT-0203",
     "topicSerial": 203,
     "topic": "Antonym",
-    "question": "The antonym of the word ‘spacious’ is- |",
+    "question": "The antonym of the word ‘spacious’ is —",
     "options": [
       "wide",
       "roomy",
@@ -2656,7 +2604,7 @@
     "serial": "ANT-0205",
     "topicSerial": 205,
     "topic": "Antonym",
-    "question": "Select the word that means different from the three others. |",
+    "question": "Select the word that means different from the three others.",
     "options": [
       "disinterested",
       "objective",
@@ -2669,7 +2617,7 @@
     "serial": "ANT-0206",
     "topicSerial": 206,
     "topic": "Antonym",
-    "question": "Which is the antonym of ‘Transparent’? |",
+    "question": "Which is the antonym of ‘Transparent’?",
     "options": [
       "Opaque",
       "Clear",
@@ -2682,7 +2630,7 @@
     "serial": "ANT-0207",
     "topicSerial": 207,
     "topic": "Antonym",
-    "question": "What is the antonym of ‘limpid??",
+    "question": "What is the antonym of ‘limpid’?",
     "options": [
       "bright",
       "transparent",

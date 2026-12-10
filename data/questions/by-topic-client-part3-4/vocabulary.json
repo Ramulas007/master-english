@@ -17,12 +17,12 @@
     "serial": "VOCAB-0002",
     "topicSerial": 2,
     "topic": "Vocabulary",
-    "question": "The synonym of the word ‘word? is -",
+    "question": "The synonym of the word ‘word’ is —",
     "options": [
       "vocable",
       "name",
       "noun",
-      "initial Synonym'& Antonym| | indifferent fae"
+      "initial"
     ]
   },
   {
@@ -43,7 +43,7 @@
     "serial": "VOCAB-0004",
     "topicSerial": 4,
     "topic": "Vocabulary",
-    "question": "What is the synonym for the word ‘indifferent ??",
+    "question": "What is the synonym for the word ‘indifferent’?",
     "options": [
       "Similar",
       "Unhappy",
@@ -95,12 +95,12 @@
     "serial": "VOCAB-0008",
     "topicSerial": 8,
     "topic": "Vocabulary",
-    "question": "The antonym of the word ‘domestic’ is- i",
+    "question": "The antonym of the word ‘domestic’ is —",
     "options": [
       "foreign",
       "home",
       "national",
-      "none \""
+      "none"
     ]
   },
   {
@@ -186,7 +186,7 @@
     "serial": "VOCAB-0015",
     "topicSerial": 15,
     "topic": "Vocabulary",
-    "question": "r The synonym of *Concord’ is- ; ve",
+    "question": "The synonym of ‘Concord’ is —",
     "options": [
       "Mesmerise",
       "Intrude",
@@ -212,7 +212,7 @@
     "serial": "VOCAB-0017",
     "topicSerial": 17,
     "topic": "Vocabulary",
-    "question": "The synonym of the word ‘huge is k",
+    "question": "The synonym of the word ‘huge’ is —",
     "options": [
       "sanctified",
       "tiny",
@@ -277,7 +277,7 @@
     "serial": "VOCAB-0022",
     "topicSerial": 22,
     "topic": "Vocabulary",
-    "question": "I ‘Malice? ae MEE Carat?",
+    "question": "What is the synonym of the word ‘Malice’?",
     "options": [
       "Affection",
       "Love",
@@ -329,7 +329,7 @@
     "serial": "VOCAB-0026",
     "topicSerial": 26,
     "topic": "Vocabulary",
-    "question": "What is the synonym of the word ‘viable??",
+    "question": "What is the synonym of the word ‘viable’?",
     "options": [
       "feasible",
       "edible",
@@ -394,12 +394,12 @@
     "serial": "VOCAB-0031",
     "topicSerial": 31,
     "topic": "Vocabulary",
-    "question": "Choose the antonym of ‘Tangible’ is - |",
+    "question": "Choose the antonym of ‘Tangible’ —",
     "options": [
       "concrete",
       "manifest",
       "initial",
-      "abstract \\"
+      "abstract"
     ]
   },
   {
@@ -407,7 +407,7 @@
     "serial": "VOCAB-0032",
     "topicSerial": 32,
     "topic": "Vocabulary",
-    "question": "What is the synonym ofthe word ‘Imminent’? __ ;",
+    "question": "What is the synonym of the word ‘Imminent’?",
     "options": [
       "Upcoming",
       "Impure",
@@ -472,7 +472,7 @@
     "serial": "VOCAB-0037",
     "topicSerial": 37,
     "topic": "Vocabulary",
-    "question": "The word ‘offspring’ means- ’ / _ ;",
+    "question": "The word ‘offspring’ means —",
     "options": [
       "Twins",
       "Children",
@@ -589,7 +589,7 @@
     "serial": "VOCAB-0046",
     "topicSerial": 46,
     "topic": "Vocabulary",
-    "question": "Find the antonym of HETEROGENEOUS |",
+    "question": "Find the antonym of HETEROGENEOUS",
     "options": [
       "Orthodox",
       "Similar",
@@ -667,7 +667,7 @@
     "serial": "VOCAB-0052",
     "topicSerial": 52,
     "topic": "Vocabulary",
-    "question": "What is the synonym of ‘altruism ?? it",
+    "question": "What is the synonym of ‘altruism’?",
     "options": [
       "Honesty",
       "Philanthropy",
@@ -797,7 +797,7 @@
     "serial": "VOCAB-0062",
     "topicSerial": 62,
     "topic": "Vocabulary",
-    "question": "Which one is the synonym of the word ‘amicable’? |",
+    "question": "Which one is the synonym of the word ‘amicable’?",
     "options": [
       "rude",
       "sincere",
@@ -827,7 +827,7 @@
     "options": [
       "very fat",
       "ugly",
-      "tardy {",
+      "tardy",
       "obnoxious"
     ]
   },
@@ -875,12 +875,12 @@
     "serial": "VOCAB-0068",
     "topicSerial": 68,
     "topic": "Vocabulary",
-    "question": "= What is the antonym of ‘equivocal’? &",
+    "question": "What is the antonym of ‘equivocal’?",
     "options": [
       "mistaken",
       "azure",
       "quiet",
-      "clear : ~"
+      "clear"
     ]
   },
   {
@@ -940,7 +940,7 @@
     "serial": "VOCAB-0073",
     "topicSerial": 73,
     "topic": "Vocabulary",
-    "question": "i\" Give the antonym of impromptu ;",
+    "question": "Give the antonym of ‘impromptu’.",
     "options": [
       "extempore",
       "spontaneous",
@@ -1018,7 +1018,7 @@
     "serial": "VOCAB-0079",
     "topicSerial": 79,
     "topic": "Vocabulary",
-    "question": "The opposite of ‘terminate’— |",
+    "question": "The opposite of ‘terminate’ —",
     "options": [
       "depart",
       "prevent",
@@ -1213,10 +1213,10 @@
     "serial": "VOCAB-0094",
     "topicSerial": 94,
     "topic": "Vocabulary",
-    "question": "Which is the antonym of ‘Material’ is - ;",
+    "question": "Which is the antonym of ‘Material’?",
     "options": [
-      "Sickle (ms)",
-      "Wraith (=)",
+      "Sickle",
+      "Wraith",
       "Spiritual",
       "Flashy"
     ]
@@ -1265,7 +1265,7 @@
     "serial": "VOCAB-0098",
     "topicSerial": 98,
     "topic": "Vocabulary",
-    "question": "# What is the synonym of ‘Diligent’? \" ”",
+    "question": "What is the synonym of ‘Diligent’?",
     "options": [
       "Lethargic",
       "Weak",
@@ -1278,11 +1278,11 @@
     "serial": "VOCAB-0099",
     "topicSerial": 99,
     "topic": "Vocabulary",
-    "question": "a The antonym of ‘Diligent? is- “i",
+    "question": "The antonym of ‘Diligent’ is —",
     "options": [
       "lazy",
       "shy",
-      "brave (@¥s)",
+      "brave",
       "hard-working"
     ]
   },
@@ -1460,7 +1460,7 @@
     "serial": "VOCAB-0113",
     "topicSerial": 113,
     "topic": "Vocabulary",
-    "question": "Which is the antonym of the word ‘feasible’ is ;",
+    "question": "Which is the antonym of the word ‘feasible’?",
     "options": [
       "constant",
       "possible",
@@ -1469,26 +1469,13 @@
     ]
   },
   {
-    "id": 7801,
-    "serial": "VOCAB-0114",
-    "topicSerial": 114,
-    "topic": "Vocabulary",
-    "question": "| ‘",
-    "options": [
-      "bondage",
-      "similar",
-      "honest",
-      "spurious"
-    ]
-  },
-  {
     "id": 7802,
     "serial": "VOCAB-0115",
     "topicSerial": 115,
     "topic": "Vocabulary",
-    "question": "u The synonym of ‘Bonafide’ is — v",
+    "question": "The synonym of ‘Bonafide’ is —",
     "options": [
-      "artificial ($f)",
+      "artificial",
       "permanent",
       "imaginary",
       "genuine"
@@ -1820,19 +1807,6 @@
     ]
   },
   {
-    "id": 7828,
-    "serial": "VOCAB-0141",
-    "topicSerial": 141,
-    "topic": "Vocabulary",
-    "question": "arate ‘Sober’ re rd —r",
-    "options": [
-      "Informal",
-      "Sedate",
-      "Ominary _ i",
-      "Boisterous"
-    ]
-  },
-  {
     "id": 7829,
     "serial": "VOCAB-0142",
     "topicSerial": 142,
@@ -1876,7 +1850,7 @@
     "serial": "VOCAB-0145",
     "topicSerial": 145,
     "topic": "Vocabulary",
-    "question": "att What is the antonym of ‘Demise (free)? ? i :",
+    "question": "What is the antonym of ‘Demise’?",
     "options": [
       "iritation",
       "integrity",
@@ -1915,7 +1889,7 @@
     "serial": "VOCAB-0148",
     "topicSerial": 148,
     "topic": "Vocabulary",
-    "question": "Mufti Sabur had a clandestine connection with the terrorist group. {",
+    "question": "Mufti Sabur had a clandestine connection with the terrorist group.",
     "options": [
       "counterfeit",
       "undesirable",
@@ -2045,7 +2019,7 @@
     "serial": "VOCAB-0158",
     "topicSerial": 158,
     "topic": "Vocabulary",
-    "question": "| Choose the antonym of ‘pinnacle’ | ves | |",
+    "question": "Choose the antonym of ‘pinnacle’.",
     "options": [
       "Acme",
       "Zenith",
@@ -2058,25 +2032,12 @@
     "serial": "VOCAB-0159",
     "topicSerial": 159,
     "topic": "Vocabulary",
-    "question": "| ‘He reached the pinnacle of ‘success’ here opposite meaning of pinnacle is F | |",
+    "question": "‘He reached the pinnacle of success’ — here the opposite meaning of ‘pinnacle’ is —",
     "options": [
       "acme",
       "nadir",
       "zenith",
       "vertex"
-    ]
-  },
-  {
-    "id": 7847,
-    "serial": "VOCAB-0160",
-    "topicSerial": 160,
-    "topic": "Vocabulary",
-    "question": "tne war resisters were rraned Which means- ; F Inesty.",
-    "options": [
-      "condemnation",
-      "bondage",
-      "reward",
-      "forgi"
     ]
   },
   {
@@ -2149,7 +2110,7 @@
     "serial": "VOCAB-0166",
     "topicSerial": 166,
     "topic": "Vocabulary",
-    "question": "| The antonym of ‘sporadic’ is-",
+    "question": "The antonym of ‘sporadic’ is —",
     "options": [
       "twisted",
       "continuous",
@@ -2232,7 +2193,7 @@
       "purebred",
       "mixed",
       "simple",
-      "productive ~"
+      "productive"
     ]
   },
   {
@@ -2344,7 +2305,7 @@
     "serial": "VOCAB-0181",
     "topicSerial": 181,
     "topic": "Vocabulary",
-    "question": "Synonym of ‘Candid? is~",
+    "question": "Synonym of ‘Candid’ is —",
     "options": [
       "Skill",
       "Frank",
@@ -2474,9 +2435,9 @@
     "serial": "VOCAB-0191",
     "topicSerial": 191,
     "topic": "Vocabulary",
-    "question": "Purchase (Choose the synonymous word) - | |",
+    "question": "Purchase (Choose the synonymous word) —",
     "options": [
-      "Pace \"",
+      "Pace",
       "Business",
       "Buy",
       "Sell"
@@ -2487,7 +2448,7 @@
     "serial": "VOCAB-0192",
     "topicSerial": 192,
     "topic": "Vocabulary",
-    "question": "Desiccated (synonym) ;",
+    "question": "Desiccated (synonym)",
     "options": [
       "dry",
       "drain",
@@ -2539,11 +2500,11 @@
     "serial": "VOCAB-0196",
     "topicSerial": 196,
     "topic": "Vocabulary",
-    "question": "Choose the correct meaning of ‘Articulate’: ;",
+    "question": "Choose the correct meaning of ‘Articulate’.",
     "options": [
-      "(o insert articles",
+      "to insert articles",
       "Artistic",
-      "tocharm",
+      "to charm",
       "to express clearly"
     ]
   },
@@ -2698,9 +2659,9 @@
     "question": "Antonym of ‘Vilify’ is:",
     "options": [
       "Commend’",
-      "Pray } Admonish",
-      "Worship )",
-      "Pray-erdat vat, Brahe FAs ‘Admonish- for a , AST Fah"
+      "Admonish",
+      "Worship",
+      "Pray"
     ]
   },
   {

@@ -147,7 +147,7 @@
     "serial": "FOREIGN-0012",
     "topicSerial": 12,
     "topic": "Foreign Phrases",
-    "question": "l B.C. stands for— i",
+    "question": "B.C. stands for —",
     "options": [
       "Before Catastrophe",
       "Before Christ",
@@ -160,7 +160,7 @@
     "serial": "FOREIGN-0013",
     "topicSerial": 13,
     "topic": "Foreign Phrases",
-    "question": "slit The meaning of “cul-de-sac” is -- ; ;",
+    "question": "The meaning of “cul-de-sac” is —",
     "options": [
       "a man who is very selfish",
       "a street closed at one end",
@@ -251,9 +251,9 @@
     "serial": "FOREIGN-0020",
     "topicSerial": 20,
     "topic": "Foreign Phrases",
-    "question": "‘etc’ stand for- /What is the full meaning of ‘etc’?",
+    "question": "What is the full meaning of ‘etc’?",
     "options": [
-      "cetera",
+      "et cetera",
       "etcatra",
       "etcectra",
       "none"
@@ -468,19 +468,6 @@
     ]
   },
   {
-    "id": 9261,
-    "serial": "FOREIGN-0037",
-    "topicSerial": 37,
-    "topic": "Foreign Phrases",
-    "question": "me\"",
-    "options": [
-      "misunderstand",
-      "best work",
-      "magnolia",
-      "first work"
-    ]
-  },
-  {
     "id": 9262,
     "serial": "FOREIGN-0038",
     "topicSerial": 38,
@@ -563,7 +550,7 @@
     "serial": "FOREIGN-0044",
     "topicSerial": 44,
     "topic": "Foreign Phrases",
-    "question": "‘Prima facie (ei@st cra)’ means —",
+    "question": "‘Prima facie’ means —",
     "options": [
       "last supper",
       "premier value",
@@ -784,7 +771,7 @@
     "serial": "FOREIGN-0061",
     "topicSerial": 61,
     "topic": "Foreign Phrases",
-    "question": "‘viz? means — ;",
+    "question": "‘viz’ means —",
     "options": [
       "namely",
       "that is",
@@ -893,7 +880,7 @@
       "Dishonest mind",
       "Guilty mind",
       "Mens’ Smartness",
-      "None of these - . ~"
+      "None of these"
     ]
   }
 ]

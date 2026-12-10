@@ -2890,7 +2890,7 @@
     "serial": "PRON-0223",
     "topicSerial": 223,
     "topic": "Pronoun",
-    "question": "We cannot believe that the man whose saved you from drowning.",
+    "question": "We cannot believe that the man — saved you from drowning.",
     "options": [
       "that",
       "whom",
@@ -3098,7 +3098,7 @@
     "serial": "PRON-0239",
     "topicSerial": 239,
     "topic": "Pronoun",
-    "question": "I could not buy anything because — of the shop was open.",
+    "question": "I could not buy anything because — of the shops were open.",
     "options": [
       "all",
       "no one",

@@ -1,18 +1,5 @@
 [
   {
-    "id": 6,
-    "serial": "NOUN-0001",
-    "topicSerial": 1,
-    "topic": "Noun",
-    "question": "The word ‘Adjective’ is a/an — The word ‘noun’ is a —",
-    "options": [
-      "Pronoun",
-      "Noun",
-      "Verb",
-      "Adjective"
-    ]
-  },
-  {
     "id": 7,
     "serial": "NOUN-0002",
     "topicSerial": 2,
@@ -179,19 +166,6 @@
       "common noun",
       "collective noun",
       "material noun"
-    ]
-  },
-  {
-    "id": 20,
-    "serial": "NOUN-0015",
-    "topicSerial": 15,
-    "topic": "Noun",
-    "question": "I recognized your voice at once.",
-    "options": [
-      "Common",
-      "Proper",
-      "Collective",
-      "Abstract"
     ]
   },
   {
@@ -699,19 +673,6 @@
       "Abstract",
       "Material",
       "Collective"
-    ]
-  },
-  {
-    "id": 60,
-    "serial": "NOUN-0055",
-    "topicSerial": 55,
-    "topic": "Noun",
-    "question": "Nelson is famous for his victory at Trafalgar.",
-    "options": [
-      "Proper noun",
-      "Common noun",
-      "Collective noun",
-      "Abstract noun"
     ]
   },
   {
@@ -1512,7 +1473,7 @@
     "serial": "NOUN-0119",
     "topicSerial": 119,
     "topic": "Noun",
-    "question": "কোনটি Collective Noun? -;",
+    "question": "কোনটি Collective Noun?",
     "options": [
       "Boy",
       "Books",
@@ -1996,7 +1957,7 @@
     "question": "— returned the library books in time.",
     "options": [
       "Most of boys",
-      "by Most of the boys",
+      "Most of the boys",
       "The many of the boys",
       "The most boys"
     ]
@@ -2194,19 +2155,6 @@
       "the furnitures",
       "piece of furniture",
       "pieces of furnitures"
-    ]
-  },
-  {
-    "id": 175,
-    "serial": "NOUN-0172",
-    "topicSerial": 172,
-    "topic": "Noun",
-    "question": "Nasrin is an interior decorator, designs ------- 7",
-    "options": [
-      "furniture",
-      "the furniture",
-      "furnitutre’s",
-      "some furniture"
     ]
   },
   {
@@ -2539,7 +2487,7 @@
     "serial": "NOUN-0199",
     "topicSerial": 199,
     "topic": "Noun",
-    "question": "There aren’t — people here. = (CU (1) 13-14]",
+    "question": "There aren’t — people here.",
     "options": [
       "much",
       "many",
@@ -3533,19 +3481,6 @@
       "He gave me many advice",
       "He gave me many advices",
       "He gave me too much advice"
-    ]
-  },
-  {
-    "id": 278,
-    "serial": "NOUN-0276",
-    "topicSerial": 276,
-    "topic": "Noun",
-    "question": "Which of the following sentences is incorrect?",
-    "options": [
-      "I wonder whether there is any time left",
-      "Are there some roses in the garden?",
-      "The train has just arrived",
-      "I have left my purse at home"
     ]
   },
   {

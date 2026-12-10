@@ -286,19 +286,6 @@
     ]
   },
   {
-    "id": 1155,
-    "serial": "ADJ-0023",
-    "topicSerial": 23,
-    "topic": "Adjective",
-    "question": "This is his pen. What kind of adjective 'his' is? Which pen have you bought?",
-    "options": [
-      "Numeral adjective",
-      "Pronominal adjective",
-      "Quantitative adjective",
-      "Descriptive adjective"
-    ]
-  },
-  {
     "id": 1156,
     "serial": "ADJ-0024",
     "topicSerial": 24,

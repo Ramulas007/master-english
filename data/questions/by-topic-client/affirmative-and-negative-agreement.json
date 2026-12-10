@@ -273,19 +273,6 @@
     ]
   },
   {
-    "id": 6699,
-    "serial": "AFF-NEG-0022",
-    "topicSerial": 22,
-    "topic": "Affirmative & Negative Agreement",
-    "question": "The professor wanted me to send email address and:",
-    "options": [
-      "so send I",
-      "so do I",
-      "so did I",
-      "so I send"
-    ]
-  },
-  {
     "id": 6700,
     "serial": "AFF-NEG-0023",
     "topicSerial": 23,
