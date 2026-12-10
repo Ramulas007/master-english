@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import { Mail, Phone, MapPin, Clock, Send, Check } from 'lucide-react';
+import { Mail, MapPin, Clock, Send, Check } from 'lucide-react';
 
 export default function ContactPage() {
   const [formData, setFormData] = React.useState({
@@ -11,15 +11,12 @@ export default function ContactPage() {
     message: '',
   });
   const [submitted, setSubmitted] = React.useState(false);
-  const [ticketId, setTicketId] = React.useState('');
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.name.trim() || !formData.contact.trim() || !formData.message.trim()) {
       return;
     }
-    const generatedId = 'MEA-' + Math.floor(100000 + Math.random() * 900000);
-    setTicketId(generatedId);
     setSubmitted(true);
   };
 
@@ -51,7 +48,8 @@ export default function ContactPage() {
                     Direct Channels
                   </h2>
                   <p className="text-[14px] text-white/70 leading-relaxed">
-                    Typical response time is under 24 hours during Bangladesh Standard Time operating hours.
+                    Email is the way to reach us. The message form below is a
+                    preview and does not send anything yet.
                   </p>
                 </div>
 
@@ -65,16 +63,6 @@ export default function ContactPage() {
                       <p className="text-[15px] font-semibold text-white">
                         support@masterenglish.academy
                       </p>
-                    </div>
-                  </div>
-
-                  <div className="flex items-start gap-3.5">
-                    <div className="h-10 w-10 rounded-[12px] bg-white/10 text-[#BBF451] flex items-center justify-center shrink-0">
-                      <Phone className="h-4 w-4" />
-                    </div>
-                    <div>
-                      <p className="font-mono text-[11px] uppercase text-[#8E8E8E]">WhatsApp Helpline</p>
-                      <p className="text-[15px] font-semibold text-white">+880 1700-000000</p>
                     </div>
                   </div>
 
@@ -113,11 +101,16 @@ export default function ContactPage() {
                     <Check className="h-7 w-7 stroke-[2.5]" />
                   </div>
                   <h3 className="text-[26px] font-semibold tracking-[-0.02em] text-[#181818]">
-                    Message Received
+                    Not sent — preview form
                   </h3>
                   <p className="text-[15px] text-[#8E8E8E] max-w-md leading-relaxed">
-                    Thank you, <span className="font-semibold text-[#181818]">{formData.name}</span>. Your ticket ID is{' '}
-                    <span className="font-mono font-semibold text-[#007AFF]">{ticketId}</span>. Our academic team will respond shortly.
+                    Thank you, <span className="font-semibold text-[#181818]">{formData.name}</span>. This form does not send
+                    anything yet, so your message was not delivered. To reach
+                    us, email{' '}
+                    <a href="mailto:support@masterenglish.academy" className="font-semibold text-[#007AFF] underline">
+                      support@masterenglish.academy
+                    </a>
+                    .
                   </p>
                   <div className="pt-3">
                     <button
@@ -139,7 +132,12 @@ export default function ContactPage() {
                       Send an Inquiry
                     </h2>
                     <p className="text-[14px] text-[#8E8E8E]">
-                      Fill out the details below and our support desk will get back to you.
+                      Fill out the details below. This form is a preview and
+                      does not send — for a reply, email{' '}
+                      <a href="mailto:support@masterenglish.academy" className="font-semibold text-[#007AFF] underline">
+                        support@masterenglish.academy
+                      </a>
+                      .
                     </p>
                   </div>
 

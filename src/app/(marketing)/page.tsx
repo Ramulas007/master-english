@@ -745,6 +745,11 @@ export default function MarketingHomePage() {
             <p className="text-[18px] sm:text-[20px] text-[#8E8E8E] max-w-[560px] mx-auto leading-[1.4] tracking-[-0.01em]">
               Start practicing free. Upgrade to Full Academy Access for complete question banks, unlimited mock exams, and readiness analytics.
             </p>
+            <p className="text-[14px] text-[#8E8E8E] max-w-[560px] mx-auto">
+              Demo period — no payments are taken yet and no plan limits are
+              enforced, so everything here is free to try. See Pricing for the
+              full picture.
+            </p>
           </div>
 
           <div className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-4">

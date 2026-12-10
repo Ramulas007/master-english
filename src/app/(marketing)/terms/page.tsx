@@ -30,7 +30,7 @@ export default function TermsOfServicePage() {
 
         <h2 className="text-xl font-bold text-foreground">2. Proprietary Intellectual Property</h2>
         <p className="text-xs sm:text-sm">
-          All pedagogical taxonomies, concept dependency graphs, distractor explanations, and simulated mock test structures are the proprietary intellectual property of Master English Academy and its curriculum authors.
+          All curriculum taxonomies, distractor explanations, and simulated mock test structures are the proprietary intellectual property of Master English Academy and its curriculum authors.
         </p>
 
         <h2 className="text-xl font-bold text-foreground">3. Independent Educational Service</h2>
@@ -40,7 +40,7 @@ export default function TermsOfServicePage() {
 
         <h2 className="text-xl font-bold text-foreground">4. Subscriptions & Billing</h2>
         <p className="text-xs sm:text-sm">
-          Access to premium question banks and unlimited mock simulations is subject to payment of the relevant Season Pass or Monthly Pass fee. In this development prototype, payment transactions operate in safe simulation mode (`demo_active`).
+          Master English Academy is currently in a demo period: no payments are taken, passes cannot be purchased, and no premium gating is enforced — all features are available to try. When paid passes open, access to premium tiers will require payment of the relevant Season Pass or Monthly Pass fee, and the terms in force at that time will be published here before any payment is taken.
         </p>
 
         <h2 className="text-xl font-bold text-foreground">5. Modifications to Service</h2>

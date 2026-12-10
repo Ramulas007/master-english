@@ -2,7 +2,6 @@
 
 import * as React from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
 import {
   Check,
   Minus,
@@ -11,7 +10,7 @@ import {
   Building2,
   Plus,
 } from 'lucide-react';
-import { getAuthenticatedUser, processSimulatedPayment } from '@/lib/auth';
+import { getAuthenticatedUser } from '@/lib/auth';
 
 const FEATURE_MATRIX = [
   { name: 'Topics', free: '10 Foundational', monthly: 'All 59 topics', season: 'All 59 topics' },
@@ -22,7 +21,7 @@ const FEATURE_MATRIX = [
   { name: 'Mistake Re-tests', free: 'Limited', monthly: 'Full Access', season: 'Full Access' },
   { name: 'Bilingual Rule Explanations', free: 'Basic', monthly: 'Comprehensive', season: 'Comprehensive' },
   { name: 'Exam Readiness (from your results)', free: 'Basic %', monthly: 'Deep Analysis', season: 'Deep Analysis' },
-  { name: 'High-Yield Vocabulary Sets', free: 'Core 100 Words', monthly: 'All 1,200+ Words', season: 'All 1,200+ Words' },
+  { name: 'High-Yield Vocabulary Sets', free: 'Core 40 words', monthly: 'All 40 words', season: 'All 40 words' },
   { name: 'Priority Doubt Assistance', free: false, monthly: true, season: true },
 ];
 
@@ -37,7 +36,7 @@ const FAQS = [
   },
   {
     q: 'What is the Refund Policy?',
-    a: 'We offer an unconditional 7-day refund policy. If you feel Master English Academy does not fit your preparation style, simply contact us within 7 days for a full refund.',
+    a: 'There is no payment system live yet, so there is nothing to refund: demo pass activations are free and no money is taken. When paid passes open, the refund terms in force at that time will be published on the Refund Policy page before any payment is taken.',
   },
   {
     q: 'Does this cover BCS and Bank English?',
@@ -46,50 +45,9 @@ const FAQS = [
 ];
 
 export default function PricingPage() {
-  const router = useRouter();
   const [billingCycle, setBillingCycle] = React.useState<'season' | 'monthly'>('season');
-  const [user, setUser] = React.useState(getAuthenticatedUser);
-  const [isProcessing, setIsProcessing] = React.useState(false);
-  const [successMessage, setSuccessMessage] = React.useState<string | null>(null);
-  const [errorMessage, setErrorMessage] = React.useState<string | null>(null);
+  const [user] = React.useState(getAuthenticatedUser);
   const [openFaq, setOpenFaq] = React.useState<number | null>(0);
-
-  // The Season Pass maps to the 'academy' plan and Monthly to 'pro'. When
-  // the signed-in account already holds the selected plan, the button says
-  // so and does nothing — the old code always offered "Activate Demo Pass"
-  // and left "Current Active Tier" on the Free card after activation.
-  const selectedPlanId = billingCycle === 'season' ? 'academy' : 'pro';
-  const isCurrentPlan = user?.subscriptionPlan === selectedPlanId;
-
-  const handleSimulateUpgrade = async (plan: 'premium_monthly' | 'premium_season') => {
-    if (!user) {
-      router.push(`/signup?plan=${plan}`);
-      return;
-    }
-
-    setIsProcessing(true);
-    try {
-      const targetPlan = plan === 'premium_season' ? 'academy' : 'pro';
-      setErrorMessage(null);
-      await processSimulatedPayment(targetPlan, 'bKash');
-      const refreshed = getAuthenticatedUser();
-      setUser(refreshed);
-      setSuccessMessage(
-        `Demo activation successful! You are now on the ${
-          plan === 'premium_season' ? 'Season Pass' : 'Monthly Pass'
-        }.`
-      );
-      setTimeout(() => {
-        router.push('/dashboard');
-      }, 1500);
-    } catch (error) {
-      console.error('Unable to activate the demo subscription.', error);
-      setErrorMessage(
-        error instanceof Error ? error.message : 'The demo subscription could not be activated.'
-      );
-      setIsProcessing(false);
-    }
-  };
 
   return (
     <div className="bg-[#F5F5F5] text-[#181818] py-16 sm:py-24 px-6">
@@ -138,16 +96,18 @@ export default function PricingPage() {
             </div>
           </div>
 
-          {successMessage && (
-            <div className="p-4 rounded-[14px] bg-[#BBF451] text-[#181818] text-[14px] font-semibold">
-              {successMessage}
-            </div>
-          )}
-          {errorMessage && (
-            <div role="alert" className="p-4 rounded-[14px] bg-rose-50 border border-rose-200 text-rose-700 text-[14px] font-semibold">
-              {errorMessage}
-            </div>
-          )}
+          <div className="pt-2 space-y-2">
+            <p className="mx-auto max-w-[560px] rounded-[14px] bg-[#181818] px-4 py-3 text-[14px] font-medium leading-relaxed text-white">
+              Demo period — no payments are taken yet. Passes cannot be
+              purchased and no plan limits are enforced, so everything below
+              is free to try. The prices and limits shown are what the plans
+              will include when payments open.
+            </p>
+            <p className="text-[14px] text-[#8E8E8E]">
+              Season (one-time ৳1,490) covers up to 6 months through your exam
+              intake — less than 4 months of Monthly (৳390/month).
+            </p>
+          </div>
         </div>
 
         {/* 2. 3-Column Talkee Pricing Cards */}
@@ -230,18 +190,10 @@ export default function PricingPage() {
               </ul>
             </div>
 
-            <button
-              type="button"
-              onClick={() =>
-                handleSimulateUpgrade(
-                  billingCycle === 'season' ? 'premium_season' : 'premium_monthly'
-                )
-              }
-              disabled={isProcessing || isCurrentPlan}
-              className="inline-flex items-center justify-center h-[52px] w-full rounded-[16px] bg-[#181818] hover:bg-[#2A2A2A] disabled:opacity-60 text-white text-[15px] font-semibold transition-colors cursor-pointer"
-            >
-              {isProcessing ? 'Activating...' : !user ? 'Get Full Access' : isCurrentPlan ? 'Current Plan' : 'Activate Demo Pass'}
-            </button>
+            <div className="flex items-center justify-center h-[52px] w-full rounded-[16px] bg-[#181818] px-4 text-center text-[14px] font-medium leading-snug text-white/90">
+              Passes are not on sale yet — demo period. Full access is free
+              to try for now; nothing is charged.
+            </div>
           </div>
 
           {/* Institutional / Coaching */}
