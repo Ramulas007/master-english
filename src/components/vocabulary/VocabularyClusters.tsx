@@ -12,6 +12,7 @@ import {
   saveVocabCard,
   advanceVocabCard,
   isValidVocabWord,
+  isValidMockMistakeWord,
   pruneVocabDeck,
   localDateKey,
   SRS_LADDER_DAYS,
@@ -86,7 +87,13 @@ export function VocabularyClusters() {
   const cluster = VOCABULARY_CLUSTERS.find((c) => c.id === clusterId) ?? VOCABULARY_CLUSTERS[0];
   // The deck can only hold real words now, but filter at display too so a
   // card saved by an older build can never render as a flashcard.
-  const dueCards = deck.filter((card) => isValidVocabWord(card.word) && card.dueDate <= localDateKey(new Date()));
+  // Mock-mistake cards must be single words: multi-word answer phrases
+  // saved under the old 1–3-word rule are not headwords.
+  const dueCards = deck.filter(
+    (card) =>
+      (card.source === 'mock-mistake' ? isValidMockMistakeWord(card.word) : isValidVocabWord(card.word)) &&
+      card.dueDate <= localDateKey(new Date()),
+  );
   const newWords = ALL_CLUSTER_WORDS.filter(
     (w) => !deck.some((card) => card.word.toLowerCase() === w.word.toLowerCase()),
   ).slice(0, 5);
@@ -236,9 +243,9 @@ export function VocabularyClusters() {
       {/* SRS deck: 5 new + 5 review */}
       <section className="rounded-[20px] bg-white p-6 space-y-4">
         <div className="space-y-0.5">
-          <h2 className="text-[18px] font-semibold text-[#181818]">Your spaced-repetition deck</h2>
+          <h2 className="text-[18px] font-semibold text-[#181818]">Your spaced-repetition deck ({deck.length} {deck.length === 1 ? 'card' : 'cards'})</h2>
           <p className="text-[13px] text-[#8E8E8E]">
-            5 new words + 5 reviews a day, on a 1 / 3 / 7 / 14-day ladder. Words you miss in a mock are saved here automatically.
+            5 new words + 5 reviews a day, on a 1 / 3 / 7 / 14-day ladder. Single-word answers you miss in a mock are saved here automatically.
           </p>
         </div>
         <div className="grid gap-3 md:grid-cols-2">

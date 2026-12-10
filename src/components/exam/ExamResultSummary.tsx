@@ -50,6 +50,16 @@ export function ExamResultSummary({ attempt, questions, onRetake }: ExamResultSu
     (a, b) => b[1].percentage - a[1].percentage
   )[0];
 
+  // A "weak area" only exists when the weakest topic is below 100%.
+  // The old code picked the lowest topic by sort with no threshold, so
+  // a 9/9 (100%) result listed its only topic as NEEDS FOCUS and told
+  // the student to practice it while also calling it the STRONGEST
+  // AREA. When every topic is 100% there is nothing to focus on, so
+  // both the Needs Focus card and the Practice Weak Areas button hide.
+  // Judgement call: the threshold is 100% — anything less is a real
+  // miss worth practising. See the Phase 6 change log.
+  const hasWeakArea = !!weakestTopicEntry && weakestTopicEntry[1].percentage < 100;
+
   return (
     <div className="max-w-2xl mx-auto py-8 px-4 space-y-6">
       {/* Hero Score Banner */}
@@ -180,7 +190,7 @@ export function ExamResultSummary({ attempt, questions, onRetake }: ExamResultSu
             </div>
           )}
 
-          {weakestTopicEntry && (
+          {hasWeakArea && weakestTopicEntry && (
             <div className="p-3 rounded-xl bg-card border border-border">
               <span className="text-[11px] font-bold uppercase text-rose-600">Needs Focus</span>
               <p className="text-sm font-bold text-foreground mt-0.5">
@@ -195,7 +205,7 @@ export function ExamResultSummary({ attempt, questions, onRetake }: ExamResultSu
             passed the raw topic id ('prepositions'), which matched no
             topic, so it opened unfiltered practice and the button itself
             printed the lowercase id. */}
-        {weakestTopicEntry && (
+        {hasWeakArea && weakestTopicEntry && (
           <Button
             onClick={() => router.push(`/practice?topic=${encodeURIComponent(displayTopicName(weakestTopicEntry[0]))}`)}
             className="w-full gap-2 font-bold h-12 text-sm cursor-pointer"

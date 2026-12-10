@@ -74,12 +74,19 @@ export function PracticeEngineHome({
             Your daily loop — diagnose, drill, mock, fix
           </h2>
           <p className="text-[13px] text-white/70">
-            One mastery score per topic, shared across Learn, Practice and Mock. 11,055 exam-ready questions.
+            One mastery score per topic, shared across Learn, Practice and Mock. 11,053 exam-ready questions.
           </p>
         </div>
+        {/* One streak, everywhere: the Daily Study Streak from the
+            server stats (consecutive days with a submitted attempt).
+            This card used to show a separate localStorage "challenge
+            streak", so the same dashboard read "0-day challenge streak"
+            next to "1 Days Daily Study Streak". The challenge card now
+            shows the shared streak; the server still computes the
+            challenge-only streak but nothing displays it. */}
         <div className="flex items-center gap-2 text-[13px] font-semibold shrink-0">
           <Flame className="h-4 w-4 text-[#BBF451]" />
-          <span>{challenge.streakDays}-day challenge streak</span>
+          <span>{stats.streakDays}-day Daily Study Streak</span>
         </div>
       </div>
 
@@ -105,7 +112,7 @@ export function PracticeEngineHome({
           <p className="text-[13px] text-[#8E8E8E]">
             {weakestScore === null
               ? 'No practice recorded yet — start with the largest topic.'
-              : `${weakestScore}% accuracy · ${weakestEntry?.answered ?? 0} answered · ${weakest?.count.toLocaleString() ?? ''} questions in the bank`}
+              : `${weakestScore}% accuracy · ${weakestEntry?.answered ?? 0} answered`}
           </p>
           <Link
             href={weakest ? `/exams/mcq/create?topic=${encodeURIComponent(weakest.topic)}` : '/exams/mcq/create'}
@@ -124,7 +131,7 @@ export function PracticeEngineHome({
             {challengeDone ? 'Done for today — well done' : '10 mixed questions · 10 minutes'}
           </p>
           <p className="text-[13px] text-[#8E8E8E]">
-            {challenge.totalDone} {challenge.totalDone === 1 ? 'challenge' : 'challenges'} completed · streak {challenge.streakDays} {challenge.streakDays === 1 ? 'day' : 'days'}
+            {challenge.totalDone} {challenge.totalDone === 1 ? 'challenge' : 'challenges'} completed · Daily Study Streak: {stats.streakDays} {stats.streakDays === 1 ? 'day' : 'days'}
           </p>
           <Link
             href="/exams/mcq/create?preset=challenge"

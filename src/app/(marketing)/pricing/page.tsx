@@ -16,7 +16,11 @@ const FEATURE_MATRIX = [
   { name: 'Topics', free: '10 Foundational', monthly: 'All 59 topics', season: 'All 59 topics' },
   { name: 'Daily Practice Limit', free: '10 questions/day', monthly: 'Unlimited', season: 'Unlimited' },
   { name: 'Full Mock Exams', free: '1 per track', monthly: 'Unlimited', season: 'Unlimited' },
-  { name: 'Negative Marking Simulation', free: 'Standard (-0.25)', monthly: 'Exact by Track', season: 'Exact by Track' },
+  // Negative marking is exact by track in the code (DU −0.25, BCS/Bank
+  // −0.50 — see MOCK_PRESETS and mcq-exams.server.ts) for every plan,
+  // including free: the old Free cell said "Standard (-0.25)", which is
+  // only true for DU — a free BCS mock deducts −0.50 per wrong answer.
+  { name: 'Negative Marking', free: 'Exact by track: DU −0.25 · BCS/Bank −0.50', monthly: 'Exact by track: DU −0.25 · BCS/Bank −0.50', season: 'Exact by track: DU −0.25 · BCS/Bank −0.50' },
   { name: 'Mistake Notebook', free: 'Max 15 items', monthly: 'Unlimited Deck', season: 'Unlimited Deck' },
   { name: 'Mistake Re-tests', free: 'Limited', monthly: 'Full Access', season: 'Full Access' },
   { name: 'Bilingual Rule Explanations', free: 'Basic', monthly: 'Comprehensive', season: 'Comprehensive' },
@@ -176,7 +180,7 @@ export default function PricingPage() {
               </div>
               <ul className="space-y-3 text-[14px] text-[#181818] pt-2">
                 {[
-                  'All 59 topics & 11,055-question MCQ bank',
+                  'All 59 topics & 11,053-question MCQ bank',
                   'Unlimited Practice Questions (Zero Daily Limits)',
                   'Unlimited Mock Exams with Negative Marking',
                   'Mistake Notebook with re-tests',

@@ -118,8 +118,7 @@ export default function LearnIndexPage() {
             <div>
               <h2 className="text-[20px] font-semibold tracking-[-0.02em] text-[#181818]">{subject.title}</h2>
               <p className="text-[13px] text-[#8E8E8E]">
-                {subject.bengaliTitle} · {subject.topics.length} topics ·{' '}
-                {subject.topics.reduce((sum, item) => sum + item.count, 0).toLocaleString()} questions
+                {subject.bengaliTitle} · {subject.topics.length} topics
               </p>
             </div>
             <p className="text-[13px] text-[#8E8E8E] max-w-md text-right">{subject.description}</p>
@@ -147,9 +146,6 @@ export default function LearnIndexPage() {
                         >
                           <BookOpen className="h-3 w-3" />
                           {item.top12 ? 'High-yield' : subject.title.split(':')[0]}
-                        </span>
-                        <span className="font-mono text-[12px] text-[#8E8E8E]">
-                          {item.count.toLocaleString()} Qs
                         </span>
                       </div>
                       <div>

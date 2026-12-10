@@ -79,7 +79,7 @@ function VocabularyContent() {
           {[
             { id: 'all', label: 'All Words' },
             { id: 'flashcards', label: 'Flashcards' },
-            { id: 'saved', label: `Saved (${savedIds.length})` },
+            { id: 'saved', label: `Saved words (${savedIds.length})` },
           ].map((tab) => (
             <button
               key={tab.id}

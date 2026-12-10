@@ -27,9 +27,18 @@ export const PLAN_ENTITLEMENTS: Record<string, Entitlement[]> = {
 export const HUMAN_PLAN_FEATURES: Record<string, { title: string; features: string[] }> = {
   free: {
     title: 'Free Starter',
+    // These numbers must match the pricing page exactly (Free Tier card
+    // and feature matrix): the old copy said "5 Foundational Concept
+    // Lessons" and "50 Adaptive Practice Questions" while Pricing said
+    // 10 topics / 10 questions a day / 1 mock per track / 15-item
+    // mistake notebook. Nothing is enforced during the demo period
+    // (see the pricing page notice), but the two places must at least
+    // promise the same numbers.
     features: [
-      '5 Foundational Concept Lessons',
-      '50 Adaptive Practice Questions',
+      '10 Foundational Grammar Topics',
+      '10 Practice Questions per day',
+      '1 Full Timed Mock Exam per track',
+      'Mistake Notebook (15 items)',
       'Basic Bilingual Vocabulary Cards',
       'Standard Practice Progress Ledger',
     ],

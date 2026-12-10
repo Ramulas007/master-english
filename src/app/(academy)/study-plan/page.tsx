@@ -223,9 +223,6 @@ export default function StudyPlanPage() {
                 <div className="space-y-1.5 flex-1">
                   <div className="flex items-center gap-2">
                     <span className="font-mono text-[12px] text-[#8E8E8E]">0{index + 1}</span>
-                    <span className="px-2.5 py-0.5 rounded-full bg-white text-[11px] font-semibold uppercase text-[#181818]">
-                      {topic.count.toLocaleString()} questions in bank
-                    </span>
                     <span className="text-[12px] text-[#8E8E8E]">
                       {score === undefined
                         ? topic.answered > 0

@@ -70,9 +70,6 @@ export function McqTopicBrowser({
               <h2 className="text-[16px] font-semibold text-[#181818] group-hover:text-[#007AFF] transition-colors truncate">
                 {item.topic}
               </h2>
-              <p className="mt-1 font-mono text-[12px] text-[#8E8E8E]">
-                {item.count.toLocaleString()} questions
-              </p>
             </div>
             <span className="h-8 w-8 rounded-[10px] bg-[#F5F5F5] group-hover:bg-[#181818] group-hover:text-[#BBF451] text-[#8E8E8E] flex items-center justify-center shrink-0 transition-colors">
               <ArrowRight className="h-4 w-4" />

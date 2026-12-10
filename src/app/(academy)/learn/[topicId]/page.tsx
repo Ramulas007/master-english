@@ -160,7 +160,7 @@ export default function LessonPlayerPage() {
         )}
         {grouped && (
           <p className="rounded-lg border border-border bg-card p-3 text-xs font-medium text-muted-foreground">
-            {grouped.topic.count.toLocaleString()} questions in the bank for this topic · Subject: {grouped.subject.title}
+            Subject: {grouped.subject.title}
           </p>
         )}
         <p className="pt-2 text-xs text-muted-foreground">
@@ -246,7 +246,7 @@ export default function LessonPlayerPage() {
           {Math.min(10, topic.totalQuestions)}-question quick check
         </h3>
         <p className="text-sm text-muted-foreground">
-          {Math.min(10, topic.totalQuestions)} questions from the {topic.totalQuestions.toLocaleString()}-question {topic.title} bank, in Learn mode, untimed — or in Exam mode, timed. Answers are reviewed after you submit, never during the test.
+          {Math.min(10, topic.totalQuestions)} questions in Learn mode, untimed — or in Exam mode, timed. Answers are reviewed after you submit, never during the test.
         </p>
         <div className="flex flex-wrap gap-2">
           <Button asChild className="gap-2 font-bold">

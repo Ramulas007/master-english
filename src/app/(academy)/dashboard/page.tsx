@@ -68,7 +68,10 @@ export default function DashboardPage() {
   const goalFullName = primaryExam?.name ?? 'No target exam set';
   const examDate = user?.targetExamDate ? new Date(`${user.targetExamDate}T00:00:00`) : null;
   const readiness = stats.readiness;
-  const firstName = (user?.name || profile.name || 'Student').split(' ')[0];
+  // Greeting uses the full name, not the first word only: a test
+  // account named "Phase Six Test" used to read "Welcome back, Phase".
+  // Judgement call — see the Phase 6 change log.
+  const displayName = user?.name || profile.name || 'Student';
 
   // Focus areas = real weakest topics, from submitted attempts only.
   // One shared definition (see getWeakestTopics): lowest accuracy
@@ -152,7 +155,7 @@ export default function DashboardPage() {
         <div className="space-y-1">
           <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-tight">
             <span className="text-[#181818]">Welcome back, </span>
-            <span className="text-[#8E8E8E]">{firstName}</span>
+            <span className="text-[#8E8E8E]">{displayName}</span>
           </h1>
           {demoAccount ? (
             <p className="text-[13px] text-[#8E8E8E]">

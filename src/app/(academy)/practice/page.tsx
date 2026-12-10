@@ -76,9 +76,6 @@ function PracticeContent() {
               </span>
               <h2 className="text-[18px] font-semibold text-[#181818]">Select Topic</h2>
             </div>
-            <span className="px-3 py-1 rounded-full bg-[#F5F5F5] text-[12px] font-medium text-[#181818]" aria-live="polite">
-              {selectedCount.toLocaleString()} questions in this set&apos;s pool
-            </span>
           </div>
 
           <input
@@ -133,7 +130,7 @@ function PracticeContent() {
                   <div className="min-w-0">
                     <div className="text-[14px] font-semibold truncate">{topic.topic}</div>
                     <div className={cn('text-[12px] truncate', active ? 'text-white/70' : 'text-[#8E8E8E]')}>
-                      {topic.bengaliTitle} · {topic.count.toLocaleString()} questions
+                      {topic.bengaliTitle}
                     </div>
                   </div>
                   {active && (

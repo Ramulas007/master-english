@@ -157,8 +157,20 @@ function writeJson(key: string, value: unknown): void {
   }
 }
 
+// Calendar date in Asia/Dhaka, not the device's local timezone: the
+// app serves Bangladeshi students, and the server counts activity by
+// Dhaka dates (see mcq-exams.server.ts), so client-side "today" must
+// be the same day or the challenge, vocab due dates and next-mock
+// maths disagree with the server by a day after midnight UTC.
+const dhakaDateFormatter = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'Asia/Dhaka',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+});
+
 export function localDateKey(date: Date): string {
-  return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
+  return dhakaDateFormatter.format(date);
 }
 
 export function getChallengeState(): ChallengeState {
@@ -238,15 +250,37 @@ export function isValidVocabWord(word: string): boolean {
 
 /** Auto-save a word missed in a mock into the flashcard deck. Returns false when the text is not a real word and was not saved. */
 export function saveMissedWord(word: string): boolean {
-  if (!isValidVocabWord(word)) return false;
+  if (!isValidMockMistakeWord(word)) return false;
   const today = new Date();
   return saveVocabCard({ word: word.trim(), rung: 0, dueDate: localDateKey(today), source: 'mock-mistake' });
 }
 
-/** Drop cards that fail the real-word check (legacy garbage saved before the filter existed). Returns how many were removed. */
+/**
+ * A mock-mistake card must be a single word. The deck is a vocabulary
+ * deck: its cards are headwords to learn, not answer phrases. The old
+ * 1–3-word rule let definition phrases through ("Economic slow down",
+ * "take into") — real English, but not words, and they polluted the
+ * deck. Judgement call — see the Phase 6 change log. Single-word
+ * answers from vocab topics ("Unimportant") still save: they are
+ * genuine words from a substitution question.
+ */
+export function isValidMockMistakeWord(word: string): boolean {
+  const text = word.trim();
+  if (/\s/.test(text)) return false;
+  return isValidVocabWord(text);
+}
+
+/**
+ * Drop cards that fail the real-word check (legacy garbage saved before
+ * the filter existed). Multi-word mock-mistake cards are dropped too:
+ * they were saved under the old 1–3-word rule and are answer phrases,
+ * not headwords. Returns how many were removed.
+ */
 export function pruneVocabDeck(): number {
   const deck = getVocabDeck();
-  const kept = deck.filter((card) => isValidVocabWord(card.word));
+  const kept = deck.filter((card) =>
+    card.source === 'mock-mistake' ? isValidMockMistakeWord(card.word) : isValidVocabWord(card.word),
+  );
   if (kept.length === deck.length) return 0;
   writeJson(VOCAB_DECK_KEY, kept);
   return deck.length - kept.length;

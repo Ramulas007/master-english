@@ -8,8 +8,10 @@ import { MockPresets } from '@/components/exam/MockPresets';
 import { LEARN_TOPICS } from '@/lib/learn-groups';
 
 // Track totals computed from the real bank (LEARN_TOPICS, 59 topics /
-// 11,055 questions) — never hardcoded. A topic can belong to more than
-// one track, so the three tracks' totals overlap by design.
+// 11,053 questions) — never hardcoded. A topic can belong to more than
+// one track, so the three tracks' totals overlap by design. The
+// per-track question totals are no longer displayed (Phase 6: per-topic
+// question counts were removed from the UI); only the topic counts show.
 function trackStats(track: 'du' | 'bcs' | 'bank') {
   const topics = LEARN_TOPICS.filter((topic) => topic.tracks.includes(track));
   return {
@@ -72,8 +74,6 @@ export default function ExamsIndexPage() {
             </p>
             <div className="flex gap-3 text-[12px] font-mono text-[#8E8E8E] pt-1">
               <span>{TRACK_STATS.du.topics} Topics</span>
-              <span>·</span>
-              <span>{TRACK_STATS.du.questions.toLocaleString()} Questions</span>
             </div>
             {MODEL_TESTS.du && (
               <p className="text-[12px] text-[#8E8E8E]">
@@ -102,8 +102,6 @@ export default function ExamsIndexPage() {
             </p>
             <div className="flex gap-3 text-[12px] font-mono text-[#8E8E8E] pt-1">
               <span>{TRACK_STATS.bcs.topics} Topics</span>
-              <span>·</span>
-              <span>{TRACK_STATS.bcs.questions.toLocaleString()} Questions</span>
             </div>
             {MODEL_TESTS.bcs && (
               <p className="text-[12px] text-[#8E8E8E]">
@@ -132,8 +130,6 @@ export default function ExamsIndexPage() {
             </p>
             <div className="flex gap-3 text-[12px] font-mono text-[#181818]/75 pt-1">
               <span>{TRACK_STATS.bank.topics} Topics</span>
-              <span>·</span>
-              <span>{TRACK_STATS.bank.questions.toLocaleString()} Questions</span>
             </div>
             {MODEL_TESTS.bank && (
               <p className="text-[12px] text-[#181818]/75">
@@ -158,7 +154,7 @@ export default function ExamsIndexPage() {
         <div className="space-y-1.5">
           <div className="flex items-center gap-2">
             <span className="px-2.5 py-0.5 rounded-full bg-[#BBF451] text-[#181818] text-[11px] font-semibold">
-              11,055 Questions
+              11,053 Questions
             </span>
             <span className="text-[12px] text-[#8E8E8E]">Custom exams: no negative marking · One-tap mocks &amp; model tests use the track penalty</span>
           </div>

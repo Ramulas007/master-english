@@ -979,8 +979,8 @@ export function getLessonTemplate(topicName: string): LessonTemplate | null {
   return {
     topic: topic.topic,
     slug: topic.slug,
-    ruleBn: `এই টপিকের প্রশ্নগুলো ${topic.count}টি — নিয়মটি ভালোভাবে পড়ে নিচের ১০টি প্রশ্নের কুইক চেক দাও। পূর্ণাঙ্গ লেসনটি শীঘ্রই আসছে।`,
-    ruleEn: `This topic has ${topic.count} questions in the bank. Read the rule, then take the 10-question quick check below. A full lesson for this topic is being prepared.`,
+    ruleBn: `নিয়মটি ভালোভাবে পড়ে নিচের ১০টি প্রশ্নের কুইক চেক দাও। পূর্ণাঙ্গ লেসনটি শীঘ্রই আসছে।`,
+    ruleEn: `Read the rule, then take the 10-question quick check below. A full lesson for this topic is being prepared.`,
     examples: [],
     traps: [
       'প্রতিটি প্রশ্নের অপশনগুলো মনোযোগ দিয়ে পড়ো — পরীক্ষায় প্রায়-সঠিক অপশনই সবচেয়ে বড় ফাঁদ।',

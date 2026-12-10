@@ -44,7 +44,6 @@ export function InteractiveQuestionCard({
   const [isSaved, setIsSaved] = React.useState(false);
   const [showBengali, setShowBengali] = React.useState(false);
   const [ruleModalOpen, setRuleModalOpen] = React.useState(false);
-  const [activeTierTab, setActiveTierTab] = React.useState<'simple' | 'shortcut' | 'advanced'>('simple');
   const [confirmedReason, setConfirmedReason] = React.useState<StudentConfirmedReason | null>(null);
 
   const [prevQuestionId, setPrevQuestionId] = React.useState(question.id);
@@ -54,7 +53,6 @@ export function InteractiveQuestionCard({
     setIsAnswerChecked(!!initialAnswer);
     setShowBengali(false);
     setConfidence(null);
-    setActiveTierTab('simple');
     setConfirmedReason(null);
   }
 
@@ -346,59 +344,29 @@ export function InteractiveQuestionCard({
             </div>
           )}
 
-          {/* 3-Tiered Bengali Pedagogy Tabs */}
-          <div className="rounded-[14px] bg-white p-4 space-y-3">
-            <div className="flex flex-wrap gap-1.5 p-1 rounded-[12px] bg-[#F5F5F5]">
-              {[
-                { id: 'simple', label: '১. সহজ বাংলা ব্যাখ্যা' },
-                { id: 'shortcut', label: '২. পরীক্ষার শর্টকাট ও ট্র্যাপ' },
-                { id: 'advanced', label: '৩. বিস্তারিত ব্যাকরণ' },
-              ].map((tab) => (
-                <button
-                  key={tab.id}
-                  type="button"
-                  onClick={() => setActiveTierTab(tab.id as 'simple' | 'shortcut' | 'advanced')}
-                  className={cn(
-                    'flex-1 py-2 px-3 rounded-[9px] text-[12px] font-semibold transition-colors cursor-pointer',
-                    activeTierTab === tab.id
-                      ? 'bg-[#181818] text-white'
-                      : 'text-[#8E8E8E] hover:text-[#181818]'
-                  )}
-                >
-                  {tab.label}
-                </button>
-              ))}
-            </div>
-
-            <div className="text-[14px] text-[#181818] leading-relaxed px-1">
-              {activeTierTab === 'simple' && (
-                <p>
-                  {question.tieredExplanation?.simpleBn ||
-                    question.bengaliExplanation ||
-                    question.explanation}
-                </p>
-              )}
-
-              {activeTierTab === 'shortcut' && (
-                <p>
-                  {question.tieredExplanation?.examTipBn ||
-                    question.ruleSummary ||
-                    question.explanation ||
-                    'নিয়মিত অনুশীলনের মাধ্যমে এই ধরনের প্রশ্ন দ্রুত সমাধান করা যায়।'}
-                </p>
-              )}
-
-              {activeTierTab === 'advanced' && (
-                <div className="space-y-2">
-                  <p>{question.tieredExplanation?.advancedEn || question.explanation}</p>
-                  {question.ruleSummary && (
-                    <p className="text-[13px] font-semibold text-[#007AFF] pt-2 border-t border-[#E0E0E0]/60">
-                      Formula: {question.ruleSummary}
-                    </p>
-                  )}
-                </div>
-              )}
-            </div>
+          {/* Why this is the answer — one honest explanation. The three
+              Bengali tabs used to sit here, but no tiered Bengali,
+              shortcut/trap or detailed-grammar content exists anywhere:
+              all three tabs fell back to the same English paragraph, so
+              the tab pretence is gone. When a per-question explanation
+              exists it is shown; otherwise the topic rule; otherwise the
+              card says plainly that no explanation is written yet. */}
+          <div className="rounded-[14px] bg-white p-4 space-y-2">
+            <span className="text-[12px] font-semibold text-[#8E8E8E] block">
+              Why this is the answer
+            </span>
+            {question.explanation ? (
+              <p className="text-[14px] text-[#181818] leading-relaxed">{question.explanation}</p>
+            ) : question.ruleSummary ? (
+              <p className="text-[14px] text-[#181818] leading-relaxed">
+                <span className="font-semibold">Topic rule: </span>
+                {question.ruleSummary}
+              </p>
+            ) : (
+              <p className="text-[14px] text-[#8E8E8E] leading-relaxed">
+                No explanation is written for this question yet.
+              </p>
+            )}
           </div>
 
           {/* Provenance & Continue Row */}

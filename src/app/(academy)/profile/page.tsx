@@ -314,7 +314,12 @@ export default function ProfilePage() {
                 <span className="font-medium text-white">
                   {user?.createdAt
                     ? new Date(user.createdAt).toLocaleDateString(undefined, {
-                        timeZone: 'UTC',
+                        // Asia/Dhaka, not UTC: an account created 11 Dec
+                        // 01:51 +06 used to show "Joined Dec 10, 2026".
+                        // (Valid Through below stays UTC on purpose: the
+                        // stored period end is end-of-day UTC, and
+                        // rendering it in +06 shifted it a day forward.)
+                        timeZone: 'Asia/Dhaka',
                         month: 'short',
                         day: 'numeric',
                         year: 'numeric',
@@ -497,7 +502,11 @@ export default function ProfilePage() {
                       : 'No expiry set'}
                   </p>
                   <span className="text-[11px] text-[#8E8E8E]">
-                    {user?.currentPeriodEnd ? 'End of current period' : 'Demo access has no expiry date'}
+                    {user?.currentPeriodEnd
+                      ? 'End of current period'
+                      : user?.subscriptionStatus === 'demo_active'
+                        ? 'Demo access has no expiry date'
+                        : 'No period end on record'}
                   </span>
                 </div>
               </div>

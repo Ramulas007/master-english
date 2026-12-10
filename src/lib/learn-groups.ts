@@ -1,11 +1,11 @@
 // Learn grouping for the Master English question bank.
 //
-// The bank holds 59 topics and 11,055 exam-ready questions (cleaned set;
+// The bank holds 59 topics and 11,053 exam-ready questions (cleaned set;
 // see data/questions/topics.json). Learn previously showed only the 6
 // hand-written topics in mock-data. These groups are the single source of
 // truth for the Learn index: 7 subjects, topics inside, sorted by exam
 // weight (question count) rather than alphabetically. Counts below are the
-// cleaned counts from topics.json and sum to exactly 11,055. No answer
+// cleaned counts from topics.json and sum to exactly 11,053. No answer
 // keys live in this file or anywhere client-side.
 
 export type ExamTrack = 'du' | 'bcs' | 'bank';
@@ -117,7 +117,7 @@ export const LEARN_SUBJECTS: LearnSubject[] = [
       topic('Synonym', 398, 'সমার্থক শব্দ', 'Closest-meaning words, with the near-miss distractors explained.', ['du', 'bcs', 'bank'], true),
       topic('Vocabulary', 213, 'শব্দার্থ', 'High-frequency exam words and their meanings.', ['du', 'bcs', 'bank']),
       topic('Antonym', 207, 'বিপরীতার্থক শব্দ', 'Opposite-meaning words — the mirror of the synonym set.', ['du', 'bcs', 'bank']),
-      topic('Proverbs', 92, 'প্রবাদ', 'Proverbs and their meanings, in exam form.', ['bcs']),
+      topic('Proverbs', 91, 'প্রবাদ', 'Proverbs and their meanings, in exam form.', ['bcs']),
       topic('Analogy', 78, 'সাদৃশ্য', 'Word-pair relationships: part to whole, cause to effect.', ['bank', 'bcs']),
       topic('Difference Between Words', 100, 'শব্দের পার্থক্য', 'Confusing pairs: similar words, different meanings.', ['du', 'bcs', 'bank']),
       topic('Foreign Phrases', 68, 'বিদেশি শব্দগুচ্ছ', 'Latin and French phrases used in English.', ['bcs']),
@@ -128,7 +128,7 @@ export const LEARN_SUBJECTS: LearnSubject[] = [
     id: 'appropriate-prepositions',
     title: 'Appropriate Prepositions',
     bengaliTitle: 'এপ্রোপ্রিয়েট প্রিপজিশন',
-    description: 'Fixed prepositions after verbs, adjectives and nouns — 937 questions, a subject on its own.',
+    description: 'Fixed prepositions after verbs, adjectives and nouns.',
     topics: [
       topic('Appropriate Prepositions', 937, 'এপ্রোপ্রিয়েট প্রিপজিশন', 'The fixed combinations examiners love: good at, fond of, aware of, and hundreds more.', ['du', 'bcs', 'bank'], true),
     ],
@@ -152,7 +152,7 @@ export const LEARN_SUBJECTS: LearnSubject[] = [
     description: 'Correct spelling, sentence correction and pinpointing the error.',
     topics: [
       topic('Correct Spelling', 299, 'সঠিক বানান', 'The most commonly misspelled exam words.', ['du', 'bcs', 'bank'], true),
-      topic('Correction', 111, 'সংশোধন', 'Choose the correct sentence from four near-identical ones.', ['du', 'bcs', 'bank']),
+      topic('Correction', 110, 'সংশোধন', 'Choose the correct sentence from four near-identical ones.', ['du', 'bcs', 'bank']),
       topic('Identifying the missing word in a sentence', 31, 'অনুপস্থিত শব্দ', 'Find the missing word that completes the sentence.', ['du', 'bcs']),
       topic('Pinpoint error', 9, 'ভুল শনাক্তকরণ', 'Spot the underlined part that is wrong.', ['du', 'bcs']),
     ],

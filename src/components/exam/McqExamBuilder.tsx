@@ -182,9 +182,6 @@ export function McqExamBuilder({
       <section className="rounded-2xl border border-border bg-card p-5 sm:p-6">
         <div className="flex items-center justify-between gap-3 mb-4">
           <h2 className="font-bold">Topics</h2>
-          <span className="text-xs text-muted-foreground">
-            {availableCount.toLocaleString()} questions available
-          </span>
         </div>
         <div className="mb-4 space-y-3">
           <label htmlFor="mcq-topic-search" className="sr-only">Search topics</label>
@@ -253,9 +250,6 @@ export function McqExamBuilder({
               />
               <span className="min-w-0 flex-1">
                 <span className="block text-sm font-semibold">{item.topic}</span>
-                <span className="block text-xs text-muted-foreground">
-                  {item.count.toLocaleString()} questions
-                </span>
               </span>
             </label>
           ))}

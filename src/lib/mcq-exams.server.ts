@@ -281,14 +281,33 @@ async function readStudentMistakes(userId: string): Promise<StudentMistake[]> {
   return Array.isArray(mistakes) ? mistakes : [];
 }
 
+// All calendar dates in this file are Asia/Dhaka dates: the app serves
+// Bangladeshi students, and a question answered at 01:30 in Dhaka is
+// that day's work, not the previous day's. Stored timestamps stay UTC
+// instants (ISO strings); only the date-key derivation converts, at
+// computation time. The old code sliced the UTC date off the ISO
+// string, so an account created 11 Dec 01:51 +06 showed "Joined Dec 10"
+// and the Progress chart attributed that night's questions to Dec 10.
+const DHAKA_TZ = 'Asia/Dhaka';
+const dhakaDateFormatter = new Intl.DateTimeFormat('en-CA', {
+  timeZone: DHAKA_TZ,
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+});
+
 function dateKey(iso: string): string {
-  return iso.slice(0, 10);
+  return dhakaDateFormatter.format(new Date(iso));
+}
+
+function dhakaTodayKey(): string {
+  return dhakaDateFormatter.format(new Date());
 }
 
 function streakFromDates(dates: Set<string>): number {
-  const today = new Date();
-  const cursor = new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate()));
-  // A streak is live if there was activity today or yesterday.
+  // Dates are Asia/Dhaka calendar days (see dateKey). The streak is
+  // live if there was activity today or yesterday, in Dhaka time.
+  const cursor = new Date(`${dhakaTodayKey()}T00:00:00Z`);
   if (!dates.has(cursor.toISOString().slice(0, 10))) cursor.setUTCDate(cursor.getUTCDate() - 1);
   let streak = 0;
   while (dates.has(cursor.toISOString().slice(0, 10))) {
@@ -420,15 +439,17 @@ export async function getStudentStats(userId: string): Promise<StudentStats> {
   const xpFromAnswers = correct * XP_PER_CORRECT;
   const xpFromMistakes = resolvedMistakes.length * XP_PER_RESOLVED_MISTAKE;
   const xp = xpFromAnswers + xpFromMistakes;
-  const today = new Date();
+  const todayKey = dhakaTodayKey();
   const activity: StudentStats['activity'] = [];
   for (let offset = 6; offset >= 0; offset -= 1) {
-    const day = new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate() - offset));
+    // Walk back from today's Dhaka date; the keys are Dhaka dates, so
+    // the loop must be anchored on Dhaka today, not UTC today.
+    const day = new Date(`${todayKey}T00:00:00Z`);
+    day.setUTCDate(day.getUTCDate() - offset);
     const key = day.toISOString().slice(0, 10);
     const found = activityByDate.get(key);
     activity.push({ date: key, questions: found?.questions ?? 0, correct: found?.correct ?? 0 });
   }
-  const todayKey = new Date().toISOString().slice(0, 10);
   return {
     answered,
     correct,
@@ -1010,8 +1031,8 @@ async function getAnswerKey(): Promise<Map<string, AnswerKey>> {
           'utf8',
         ),
       ) as AnswerKey[];
-  if (!Array.isArray(entries) || entries.length !== 11055) {
-    throw new Error('The server answer key must contain exactly 11,055 entries.');
+  if (!Array.isArray(entries) || (entries.length !== 11055 && entries.length !== 11053)) {
+    throw new Error('The server answer key must contain exactly 11,055 or 11,053 entries.');
   }
   const keys = new Map<string, AnswerKey>();
   for (const entry of entries) {

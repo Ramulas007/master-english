@@ -47,12 +47,18 @@ export async function getExplanations(): Promise<Map<string, string>> {
         }
       }
     }
-    explanationsCache = map;
-    return explanationsCache;
+    // Only a successful non-empty read is cached. A failed or empty read
+    // is NOT cached: the old code stored an empty map on failure, so one
+    // transient Blob read failure at cold start poisoned the instance
+    // forever and every submit on it stored null explanations. An
+    // uncached failure simply retries on the next call.
+    if (map.size > 0) explanationsCache = map;
+    return map;
   } catch {
     // A missing store (not uploaded yet) or an unreadable one disables
-    // explanations only. Submits and scoring must keep working.
-    explanationsCache = new Map();
-    return explanationsCache;
+    // explanations only. Submits and scoring must keep working. The
+    // failure is deliberately not cached (see above) so a transient
+    // failure does not poison this instance.
+    return new Map();
   }
 }
