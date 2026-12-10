@@ -383,6 +383,7 @@ export function InteractiveQuestionCard({
                 <p>
                   {question.tieredExplanation?.examTipBn ||
                     question.ruleSummary ||
+                    question.explanation ||
                     'নিয়মিত অনুশীলনের মাধ্যমে এই ধরনের প্রশ্ন দ্রুত সমাধান করা যায়।'}
                 </p>
               )}

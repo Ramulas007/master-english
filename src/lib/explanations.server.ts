@@ -40,7 +40,7 @@ export async function getExplanations(): Promise<Map<string, string>> {
           typeof entry?.serial === 'string' &&
           typeof entry?.explanation === 'string' &&
           entry.explanation.trim() &&
-          entry.explanation.trim().split(/\s+/).length <= 60 &&
+          entry.explanation.trim().split(/\s+/).length <= 100 &&
           !map.has(entry.serial)
         ) {
           map.set(entry.serial, entry.explanation.trim());
