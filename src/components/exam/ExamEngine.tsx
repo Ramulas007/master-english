@@ -14,17 +14,73 @@ interface ExamEngineProps {
   exam: Exam;
 }
 
+interface StoredModelExamProgress {
+  answers: Record<string, string>;
+  flaggedIds: string[];
+  currentIndex: number;
+  /** Wall-clock start, so a reload keeps the timer running instead of resetting it. */
+  startedAt: number;
+}
+
+function modelExamStorageKey(examId: string): string {
+  return `master-english-model-exam:${examId}`;
+}
+
+function readStoredModelExamProgress(examId: string): StoredModelExamProgress | null {
+  try {
+    const raw = window.localStorage.getItem(modelExamStorageKey(examId));
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as Partial<StoredModelExamProgress>;
+    if (!parsed || typeof parsed.startedAt !== 'number' || !parsed.answers || typeof parsed.answers !== 'object') {
+      return null;
+    }
+    return {
+      answers: parsed.answers as Record<string, string>,
+      flaggedIds: Array.isArray(parsed.flaggedIds) ? parsed.flaggedIds.filter((id): id is string => typeof id === 'string') : [],
+      currentIndex: typeof parsed.currentIndex === 'number' ? parsed.currentIndex : 0,
+      startedAt: parsed.startedAt,
+    };
+  } catch {
+    return null;
+  }
+}
+
 export function ExamEngine({ exam }: ExamEngineProps) {
-  const [currentIndex, setCurrentIndex] = React.useState(0);
-  const [answers, setAnswers] = React.useState<Record<string, string>>({});
-  const [flaggedIds, setFlaggedIds] = React.useState<string[]>([]);
-  const [secondsRemaining, setSecondsRemaining] = React.useState(exam.durationMinutes * 60);
+  // Answers, flags, position and start time live in localStorage as well
+  // as in React state: a reload used to wipe every answer and reset the
+  // timer to the full duration, so submitting after a reload scored 0/9.
+  // Restoring from storage keeps the timer running and the answers given
+  // before the reload count.
+  const [storedProgress] = React.useState<StoredModelExamProgress | null>(() => readStoredModelExamProgress(exam.id));
+  const [currentIndex, setCurrentIndex] = React.useState(() =>
+    Math.max(0, Math.min(storedProgress?.currentIndex ?? 0, Math.max(0, exam.questions.length - 1))),
+  );
+  const [answers, setAnswers] = React.useState<Record<string, string>>(() => storedProgress?.answers ?? {});
+  const [flaggedIds, setFlaggedIds] = React.useState<string[]>(() => storedProgress?.flaggedIds ?? []);
+  // State, not a ref: the initialiser below reads it during render.
+  const [startedAt, setStartedAt] = React.useState<number>(() => storedProgress?.startedAt ?? Date.now());
+  const [secondsRemaining, setSecondsRemaining] = React.useState(() =>
+    Math.max(0, exam.durationMinutes * 60 - Math.floor((Date.now() - startedAt) / 1000)),
+  );
   const [isCompleted, setIsCompleted] = React.useState(false);
   const [attemptResult, setAttemptResult] = React.useState<ExamAttempt | null>(null);
   const [submitDialogOpen, setSubmitDialogOpen] = React.useState(false);
   // Guard the server record call: the timer and the button can both fire a
   // submit for the same attempt id. A retake gets a fresh id, so it records.
   const recordedAttemptIdRef = React.useRef<string | null>(null);
+
+  // Save progress on every change, so a reload restores it (see above).
+  React.useEffect(() => {
+    if (isCompleted) return;
+    try {
+      window.localStorage.setItem(
+        modelExamStorageKey(exam.id),
+        JSON.stringify({ answers, flaggedIds, currentIndex, startedAt }),
+      );
+    } catch {
+      // Browser storage is a nicety; a failure must not block the exam.
+    }
+  }, [answers, flaggedIds, currentIndex, exam.id, isCompleted, startedAt]);
 
   const questions = exam.questions;
   const currentQuestion = questions[currentIndex];
@@ -33,6 +89,13 @@ export function ExamEngine({ exam }: ExamEngineProps) {
   const handleSubmitExam = React.useCallback(() => {
     setSubmitDialogOpen(false);
     setIsCompleted(true);
+    // The attempt is scored now; drop the saved progress so a later
+    // visit to this exam starts fresh instead of restoring old answers.
+    try {
+      window.localStorage.removeItem(modelExamStorageKey(exam.id));
+    } catch {
+      // Ignore storage failures on submit.
+    }
 
     const timeSpent = exam.durationMinutes * 60 - secondsRemaining;
     let correct = 0;
@@ -169,10 +232,16 @@ export function ExamEngine({ exam }: ExamEngineProps) {
         onRetake={() => {
           setAnswers({});
           setFlaggedIds([]);
+          setStartedAt(Date.now());
           setSecondsRemaining(exam.durationMinutes * 60);
           setIsCompleted(false);
           setAttemptResult(null);
           setCurrentIndex(0);
+          try {
+            window.localStorage.removeItem(modelExamStorageKey(exam.id));
+          } catch {
+            // Ignore storage failures on retake.
+          }
         }}
       />
     );

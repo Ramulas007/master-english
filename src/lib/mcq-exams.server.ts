@@ -1,6 +1,6 @@
 import { randomUUID } from 'node:crypto';
-import { appendFile, mkdir, readFile, rename, writeFile } from 'node:fs/promises';
-import { readBlobJson, usesBlobStore, writeBlobJson } from './blob-store.server';
+import { appendFile, mkdir, readFile, readdir, rename, writeFile } from 'node:fs/promises';
+import { listBlobPathnames, readBlobJson, usesBlobStore, writeBlobJson } from './blob-store.server';
 import path from 'node:path';
 import { getMcqQuestionPools, type McqQuestion } from './mcq-data.server';
 import { getLessonTemplate } from './lessons';
@@ -67,14 +67,26 @@ interface AnswerKey {
 // ---------------------------------------------------------------------------
 // Student stats: computed ONLY from this user's real submitted attempts.
 // ---------------------------------------------------------------------------
-// Every attempt is recorded in a per-user index (one small Blob object per
-// user) when it is created and updated when it is submitted. Dashboard,
-// Progress, Study Plan, sidebar and header all read the same stats, so a
-// student who solves 10 questions sees exactly 10 — never an invented
-// 184 solved / 2,480 XP / 71% readiness. A user with no submitted attempt
-// has zeros and no readiness figure at all. Attempts submitted before this
-// index existed are deliberately NOT backfilled: they were never indexed,
-// so the index is the single source of truth from here on.
+// Every attempt is recorded in the student's own index when it is created
+// and updated when it is submitted. Dashboard, Progress, Study Plan,
+// sidebar and header all read the same stats, so a student who solves 10
+// questions sees exactly 10 — never an invented 184 solved / 2,480 XP /
+// 71% readiness. A user with no submitted attempt has zeros and no
+// readiness figure at all. Attempts submitted before this index existed
+// are deliberately NOT backfilled: they were never indexed, so the index
+// is the single source of truth from here on.
+//
+// The index is one small Blob object PER ATTEMPT (mcq-attempts/index/
+// <user>/<attemptId>.json), never one shared file per user. The old design
+// kept a single per-user index file updated by read-modify-write: a start
+// or submit that had read the file before another submit's write landed
+// overwrote the submitted entry with its stale copy, so a submitted
+// attempt vanished from Dashboard/Progress (0 answered, 0 XP) while the
+// in-memory sidebar still showed the XP — the dashboard-zero bug. A
+// per-attempt object cannot be clobbered by any other attempt's write:
+// starting or submitting attempt B never touches attempt A's entry.
+// The legacy per-user file is still read (merged, per-attempt entries
+// win) so entries written before this change are not lost.
 //
 // XP rule (stated in the UI wherever XP appears): 10 XP per correct answer
 // in a submitted attempt, plus 20 XP per mistake resolved. Level is
@@ -181,12 +193,61 @@ async function writeStudentJson(blobPath: string, filePath: string, value: unkno
   await write;
 }
 
+function attemptIndexEntryBlobPath(userId: string, attemptId: string): string {
+  return `mcq-attempts/index/${studentFileKey(userId)}/${attemptId}.json`;
+}
+
+function attemptIndexEntryFilePath(userId: string, attemptId: string): string {
+  return path.join(attemptsDirectory, 'index', studentFileKey(userId), `${attemptId}.json`);
+}
+
+/** One attempt's index entry, or null when it was never indexed. */
+async function readIndexEntry(userId: string, attemptId: string): Promise<StudentAttemptIndexEntry | null> {
+  const entry = await readStudentJson<StudentAttemptIndexEntry>(
+    attemptIndexEntryBlobPath(userId, attemptId),
+    attemptIndexEntryFilePath(userId, attemptId),
+  );
+  return entry && typeof entry.attemptId === 'string' ? entry : null;
+}
+
 async function readAttemptIndex(userId: string): Promise<StudentAttemptIndexEntry[]> {
-  const entries = await readStudentJson<StudentAttemptIndexEntry[]>(
+  const byId = new Map<string, StudentAttemptIndexEntry>();
+  // Legacy single-file index (written before per-attempt entries existed).
+  const legacy = await readStudentJson<StudentAttemptIndexEntry[]>(
     attemptIndexBlobPath(userId),
     path.join(attemptsDirectory, 'index', `${studentFileKey(userId)}.json`),
   );
-  return Array.isArray(entries) ? entries : [];
+  if (Array.isArray(legacy)) {
+    for (const entry of legacy) {
+      if (entry && typeof entry.attemptId === 'string') byId.set(entry.attemptId, entry);
+    }
+  }
+  // Per-attempt entries win over the legacy file: they are the newer
+  // write path, and each one is written by exactly one submit/start.
+  if (usesBlobStore()) {
+    const prefix = `mcq-attempts/index/${studentFileKey(userId)}/`;
+    for (const pathname of await listBlobPathnames(prefix)) {
+      const entry = await readBlobJson<StudentAttemptIndexEntry>(pathname);
+      if (entry && typeof entry.attemptId === 'string') byId.set(entry.attemptId, entry);
+    }
+  } else {
+    const directory = path.join(attemptsDirectory, 'index', studentFileKey(userId));
+    let names: string[] = [];
+    try {
+      names = await readdir(directory);
+    } catch {
+      names = [];
+    }
+    for (const name of names.filter((item) => item.endsWith('.json'))) {
+      try {
+        const entry = JSON.parse(await readFile(path.join(directory, name), 'utf8')) as StudentAttemptIndexEntry;
+        if (entry && typeof entry.attemptId === 'string') byId.set(entry.attemptId, entry);
+      } catch {
+        // A corrupt entry file must not hide every other attempt.
+      }
+    }
+  }
+  return [...byId.values()];
 }
 
 async function readStudentMistakes(userId: string): Promise<StudentMistake[]> {
@@ -251,14 +312,16 @@ function recordMistakesForResult(
 }
 
 async function upsertIndexEntry(userId: string, entry: StudentAttemptIndexEntry): Promise<void> {
-  const entries = await readAttemptIndex(userId);
-  const existing = entries.findIndex((item) => item.attemptId === entry.attemptId);
-  if (existing >= 0) entries[existing] = { ...entries[existing], ...entry };
-  else entries.push(entry);
+  // Write only this attempt's own entry object. There is deliberately no
+  // read-modify-write of a shared index file here: a start or submit that
+  // read a shared file before another submit's write landed used to
+  // overwrite the submitted entry with its stale copy (dashboard-zero).
+  // This write cannot touch any other attempt's entry, and no other
+  // attempt's write can touch this one.
   await writeStudentJson(
-    attemptIndexBlobPath(userId),
-    path.join(attemptsDirectory, 'index', `${studentFileKey(userId)}.json`),
-    entries,
+    attemptIndexEntryBlobPath(userId, entry.attemptId),
+    attemptIndexEntryFilePath(userId, entry.attemptId),
+    entry,
   );
 }
 
@@ -1018,8 +1081,10 @@ export async function submitMcqAttempt(attemptId: string, userId: string): Promi
   // wrong answer as a mistake — this is what Dashboard, Progress and
   // the Mistakes page now read. If the index entry is missing (attempt
   // started before the index existed), create it from the result.
-  const entries = await readAttemptIndex(userId);
-  const entry = entries.find((item) => item.attemptId === attemptId);
+  // Read only this attempt's own entry (startedAt / label from when it
+  // was created) — never the whole index: a whole-index read here is what
+  // let a stale copy overwrite the submitted entry.
+  const entry = await readIndexEntry(userId, attemptId);
   await upsertIndexEntry(userId, {
     attemptId,
     startedAt: entry?.startedAt ?? new Date(attempt.startedAt).toISOString(),
@@ -1035,6 +1100,28 @@ export async function submitMcqAttempt(attemptId: string, userId: string): Promi
     negativeScore: result.negativeScore,
     perTopic: result.perTopic,
   });
+  // Verify the submitted entry is actually readable before returning:
+  // if the write did not land, write it once more (a single-entry write
+  // is idempotent). A submit must never report success while the
+  // dashboard would still show 0 for it.
+  const verified = await readIndexEntry(userId, attemptId);
+  if (!verified || verified.submittedAt === null) {
+    await upsertIndexEntry(userId, {
+      attemptId,
+      startedAt: entry?.startedAt ?? new Date(attempt.startedAt).toISOString(),
+      submittedAt: new Date().toISOString(),
+      label: entry?.label ?? (attempt.mode === 'learn' ? 'learn' : 'mock'),
+      mode: attempt.mode ?? 'exam',
+      topics: attempt.settings.topics,
+      total: result.total,
+      correct: result.correct,
+      wrong: result.wrong,
+      unanswered: result.unanswered,
+      percentage: result.percentage,
+      negativeScore: result.negativeScore,
+      perTopic: result.perTopic,
+    });
+  }
   const mistakes = recordMistakesForResult(await readStudentMistakes(userId), result);
   await writeStudentJson(
     mistakesBlobPath(userId),

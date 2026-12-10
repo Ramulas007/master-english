@@ -23,6 +23,15 @@ const TRACK_STATS = {
   bank: trackStats('bank'),
 };
 
+// The model test each track card links to, with its real size — the
+// 9-question, 15-minute test must not be mistaken for the 25-question
+// one-tap DU mock advertised on the marketing page.
+const MODEL_TESTS = {
+  du: MOCK_EXAMS.find((exam) => exam.id === 'exam-admission-01'),
+  bcs: MOCK_EXAMS.find((exam) => exam.id === 'exam-bcs-preli-01'),
+  bank: MOCK_EXAMS.find((exam) => exam.id === 'exam-bank-officer-01'),
+};
+
 export default function ExamsIndexPage() {
   return (
     <div className="w-full px-4 sm:px-6 py-5 sm:py-6 space-y-6">
@@ -66,6 +75,11 @@ export default function ExamsIndexPage() {
               <span>·</span>
               <span>{TRACK_STATS.du.questions.toLocaleString()} Questions</span>
             </div>
+            {MODEL_TESTS.du && (
+              <p className="text-[12px] text-[#8E8E8E]">
+                Model test: {MODEL_TESTS.du.questionCount} questions · {MODEL_TESTS.du.durationMinutes} mins
+              </p>
+            )}
           </div>
           <Link
             href="/exams/exam-admission-01"
@@ -91,6 +105,11 @@ export default function ExamsIndexPage() {
               <span>·</span>
               <span>{TRACK_STATS.bcs.questions.toLocaleString()} Questions</span>
             </div>
+            {MODEL_TESTS.bcs && (
+              <p className="text-[12px] text-[#8E8E8E]">
+                Model test: {MODEL_TESTS.bcs.questionCount} questions · {MODEL_TESTS.bcs.durationMinutes} mins
+              </p>
+            )}
           </div>
           <Link
             href="/exams/exam-bcs-preli-01"
@@ -116,6 +135,11 @@ export default function ExamsIndexPage() {
               <span>·</span>
               <span>{TRACK_STATS.bank.questions.toLocaleString()} Questions</span>
             </div>
+            {MODEL_TESTS.bank && (
+              <p className="text-[12px] text-[#181818]/75">
+                Model test: {MODEL_TESTS.bank.questionCount} questions · {MODEL_TESTS.bank.durationMinutes} mins
+              </p>
+            )}
           </div>
           <Link
             href="/exams/exam-bank-officer-01"

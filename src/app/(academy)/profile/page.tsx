@@ -344,8 +344,22 @@ export default function ProfilePage() {
                   <span className="font-mono text-[10px] text-[#8E8E8E] uppercase block">
                     Valid Through
                   </span>
-                  <p className="text-[15px] font-semibold text-[#181818] mt-1">Dec 31, 2026</p>
-                  <span className="text-[11px] text-[#8E8E8E]">Until exam date</span>
+                  {/* The date comes from the account's own currentPeriodEnd
+                      (the demo account has Dec 31, 2026 stored). Never
+                      invent an expiry: an account with no period end
+                      says so instead of showing a made-up date. */}
+                  <p className="text-[15px] font-semibold text-[#181818] mt-1">
+                    {user?.currentPeriodEnd
+                      ? new Date(user.currentPeriodEnd).toLocaleDateString(undefined, {
+                          month: 'short',
+                          day: 'numeric',
+                          year: 'numeric',
+                        })
+                      : 'No expiry set'}
+                  </p>
+                  <span className="text-[11px] text-[#8E8E8E]">
+                    {user?.currentPeriodEnd ? 'End of current period' : 'Demo access has no expiry date'}
+                  </span>
                 </div>
               </div>
 
