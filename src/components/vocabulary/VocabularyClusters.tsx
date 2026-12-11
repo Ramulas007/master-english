@@ -13,7 +13,6 @@ import {
   advanceVocabCard,
   isValidVocabWord,
   isValidMockMistakeWord,
-  pruneVocabDeck,
   localDateKey,
   SRS_LADDER_DAYS,
   type VocabCardState,
@@ -69,19 +68,21 @@ function buildQuiz(word: ClusterWord, kind: TestKind, pool: ClusterWord[]): Quiz
  * with a 1/3/7/14-day spaced-repetition deck. Words missed in a mock
  * are auto-saved into the deck by the exam results view.
  */
-export function VocabularyClusters() {
+export function VocabularyClusters({
+  deck,
+  onDeckChange,
+}: {
+  deck: VocabCardState[];
+  onDeckChange: (deck: VocabCardState[]) => void;
+}) {
   const [clusterId, setClusterId] = React.useState(VOCABULARY_CLUSTERS[0].id);
   const [quiz, setQuiz] = React.useState<QuizQuestion | null>(null);
   const [picked, setPicked] = React.useState<string | null>(null);
   const [score, setScore] = React.useState({ correct: 0, total: 0 });
-  // Deck state is read lazily at first render; every mutation re-reads it.
-  // The lazy read also prunes once: cards saved before the real-word filter
-  // existed (garbled mock-mistake text such as "negligible difference AVA HET")
-  // are dropped from storage before the deck is shown.
-  const [deck, setDeck] = React.useState<VocabCardState[]>(() => {
-    pruneVocabDeck();
-    return getVocabDeck();
-  });
+  // Deck state is owned by the vocabulary page (the one store behind the
+  // Saved-words count, the cluster Save buttons and this deck), so all
+  // three always agree. Every mutation here re-reads storage and hands
+  // the fresh deck up.
   const [savedNote, setSavedNote] = React.useState('');
 
   const cluster = VOCABULARY_CLUSTERS.find((c) => c.id === clusterId) ?? VOCABULARY_CLUSTERS[0];
@@ -109,19 +110,19 @@ export function VocabularyClusters() {
     setScore((s) => ({ correct: s.correct + (option === quiz.correct ? 1 : 0), total: s.total + 1 }));
     if (option !== quiz.correct) {
       saveVocabCard({ word: quiz.word.word, rung: 0, dueDate: localDateKey(new Date()), source: 'cluster' });
-      setDeck(getVocabDeck());
+      onDeckChange(getVocabDeck());
     }
   }
 
   function saveWord(word: string) {
     saveVocabCard({ word, rung: 0, dueDate: localDateKey(new Date()), source: 'cluster' });
-    setDeck(getVocabDeck());
+    onDeckChange(getVocabDeck());
     setSavedNote(`${word} saved to your deck.`);
   }
 
   function reviewCard(word: string, remembered: boolean) {
     advanceVocabCard(word, remembered);
-    setDeck(getVocabDeck());
+    onDeckChange(getVocabDeck());
   }
 
   const kinds: TestKind[] = ['synonym', 'antonym', 'fill-blank', 'substitution'];
@@ -159,13 +160,25 @@ export function VocabularyClusters() {
                   <h3 className="text-[17px] font-semibold text-[#181818]">{word.word}</h3>
                   <p className="text-[13px] text-[#8E8E8E]">বাংলা: {word.meaningBn} · Root: {word.root}</p>
                 </div>
-                <button
-                  type="button"
-                  onClick={() => saveWord(word.word)}
-                  className="px-3 py-1.5 rounded-[10px] bg-white text-[12px] font-semibold text-[#181818] hover:bg-[#BBF451] shrink-0"
-                >
-                  Save
-                </button>
+                {(() => {
+                  const inDeck = deck.some(
+                    (card) => card.word.toLowerCase() === word.word.toLowerCase(),
+                  );
+                  return (
+                    <button
+                      type="button"
+                      onClick={() => saveWord(word.word)}
+                      disabled={inDeck}
+                      aria-pressed={inDeck}
+                      aria-label={inDeck ? `${word.word} saved to your deck` : `Save ${word.word}`}
+                      className={`px-3 py-1.5 rounded-[10px] text-[12px] font-semibold text-[#181818] shrink-0 ${
+                        inDeck ? 'bg-[#BBF451] cursor-default' : 'bg-white hover:bg-[#BBF451]'
+                      }`}
+                    >
+                      {inDeck ? 'Saved' : 'Save'}
+                    </button>
+                  );
+                })()}
               </div>
               <p className="text-[13px] text-[#181818]/85 italic">&ldquo;{word.exampleSentence}&rdquo;</p>
               <p className="text-[13px] text-[#8E8E8E]">

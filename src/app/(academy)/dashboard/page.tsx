@@ -4,7 +4,7 @@ import * as React from 'react';
 import Link from 'next/link';
 import {
   Flame,
-  Zap,
+  CheckCircle2,
   ArrowRight,
   AlertTriangle,
   RotateCcw,
@@ -101,11 +101,11 @@ export default function DashboardPage() {
 
   // While the stats are still loading and no real numbers exist yet,
   // show the loading state instead of the empty stats: a full load used
-  // to paint "0 XP / Not measured yet" as if the student had done
+  // to paint "0 answered / Not measured yet" as if the student had done
   // nothing, and a slow or failed fetch left it there. A student with
   // genuinely no attempts still sees the honest zeros once loading ends.
   const statsAreEmpty =
-    stats.answered === 0 && stats.correct === 0 && stats.xp === 0 && stats.submittedAttempts === 0;
+    stats.answered === 0 && stats.correct === 0 && stats.submittedAttempts === 0;
   if (!isHydrated || (statsLoading && statsAreEmpty)) {
     return (
       <div className="max-w-[1160px] mx-auto px-6 py-12 text-center text-[14px] text-[#8E8E8E]">
@@ -316,14 +316,14 @@ Demo mode — every number on this page is counted from your real attempts only.
 
         <div className="rounded-[16px] bg-white p-5 flex items-center gap-4">
           <div className="h-11 w-11 rounded-[14px] bg-[#007AFF] flex items-center justify-center text-white shrink-0">
-            <Zap className="h-5 w-5" />
+            <CheckCircle2 className="h-5 w-5" />
           </div>
           <div>
             <p className="text-[22px] font-semibold tracking-[-0.02em] text-[#181818] leading-tight">
-              {stats.xp.toLocaleString()} XP
+              {stats.answered.toLocaleString()} answered
             </p>
             <p className="text-[13px] text-[#8E8E8E]">
-              {stats.xpFromAnswers.toLocaleString()} XP from {stats.correct} correct answers · {stats.xpFromMistakes.toLocaleString()} XP from {stats.xpFromMistakes / 20} resolved {stats.xpFromMistakes / 20 === 1 ? 'mistake' : 'mistakes'}
+              {stats.correct} correct · {stats.wrong} wrong
             </p>
           </div>
         </div>

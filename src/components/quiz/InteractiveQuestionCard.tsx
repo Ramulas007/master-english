@@ -71,9 +71,9 @@ export function InteractiveQuestionCard({
     if (!selectedOptionId || !confidence || isAnswerChecked) return;
 
     setIsAnswerChecked(true);
-    // No local XP or mastery is recorded here: XP is earned only from
-    // real submitted attempts (server stats), so a single practice
-    // check cannot inflate the dashboard. The parent decides what a
+    // No local mastery is recorded here: dashboard numbers come only
+    // from real submitted attempts (server stats), so a single practice
+    // check cannot inflate them. The parent decides what a
     // correct answer means (for real mistakes: clear the record).
     onAnswered?.({ questionId: question.id, selectedOptionId, isCorrect });
 

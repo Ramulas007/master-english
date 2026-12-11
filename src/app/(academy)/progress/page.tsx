@@ -56,7 +56,7 @@ export default function ProgressPage() {
   // A student with genuinely no attempts still sees the honest zeros
   // once loading ends.
   const statsAreEmpty =
-    stats.answered === 0 && stats.correct === 0 && stats.xp === 0 && stats.submittedAttempts === 0;
+    stats.answered === 0 && stats.correct === 0 && stats.submittedAttempts === 0;
   if (!isHydrated || (statsLoading && statsAreEmpty)) {
     return (
       <div className="max-w-[1160px] mx-auto px-6 py-12 text-center text-[14px] text-[#8E8E8E]">
@@ -106,11 +106,11 @@ export default function ProgressPage() {
         </div>
 
         <div className="rounded-[20px] bg-[#007AFF] text-white p-6 space-y-1">
-          <span className="font-mono text-[11px] uppercase text-white/75">Student Level</span>
+          <span className="font-mono text-[11px] uppercase text-white/75">Accuracy</span>
           <p className="text-[36px] font-semibold tracking-[-0.03em] leading-tight">
-            Lvl {stats.level}
+            {stats.answered > 0 ? `${Math.round((stats.correct / stats.answered) * 100)}%` : '—'}
           </p>
-          <p className="text-[12px] text-white/80">{stats.xpFromAnswers.toLocaleString()} XP from {stats.correct} correct answers · {stats.xpFromMistakes.toLocaleString()} XP from {stats.xpFromMistakes / 20} resolved {stats.xpFromMistakes / 20 === 1 ? 'mistake' : 'mistakes'}</p>
+          <p className="text-[12px] text-white/80">{stats.correct} correct of {stats.answered} answered</p>
         </div>
       </div>
 

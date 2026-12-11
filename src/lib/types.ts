@@ -294,8 +294,6 @@ export interface StudentProfile {
   targetExam: string;
   dreamInstitution?: string;
   streakDays: number;
-  xp: number;
-  level: number;
   overallMastery: number;
   totalQuestionsPracticed: number;
   totalExamsTaken: number;

@@ -208,7 +208,7 @@ export interface VocabCardState {
   word: string;
   rung: number; // 0 = new, 1..4 = ladder rungs
   dueDate: string; // YYYY-MM-DD
-  source: 'cluster' | 'mock-mistake';
+  source: 'cluster' | 'mock-mistake' | 'saved';
 }
 
 const VOCAB_DECK_KEY = 'master-english-vocab-deck';
@@ -222,6 +222,14 @@ export function saveVocabCard(card: VocabCardState): boolean {
   if (deck.some((item) => item.word.toLowerCase() === card.word.toLowerCase())) return false;
   deck.push(card);
   writeJson(VOCAB_DECK_KEY, deck);
+  return true;
+}
+
+export function removeVocabCard(word: string): boolean {
+  const deck = getVocabDeck();
+  const kept = deck.filter((item) => item.word.toLowerCase() !== word.toLowerCase());
+  if (kept.length === deck.length) return false;
+  writeJson(VOCAB_DECK_KEY, kept);
   return true;
 }
 

@@ -16,10 +16,6 @@ export const EMPTY_STATS: StudentStats = {
   totalQuestions: 0,
   submittedAttempts: 0,
   mocksTaken: 0,
-  xp: 0,
-  xpFromAnswers: 0,
-  xpFromMistakes: 0,
-  level: 1,
   streakDays: 0,
   perTopic: {},
   activity: [],
@@ -65,9 +61,6 @@ export function getWeakestTopics(stats: StudentStats, limit = 3): WeakestTopic[]
     .slice(0, limit);
 }
 
-/** XP is earned only from real submitted attempts: 10 XP per correct answer, +20 XP per mistake resolved. */
-export const XP_RULE = '10 XP per correct answer · +20 XP per mistake resolved';
-
 let cachedStats: StudentStats | null = null;
 let fetchSequence = 0;
 // One shared in-flight fetch: the sidebar, header and page all mount at
@@ -110,7 +103,7 @@ export async function fetchStudentStats(): Promise<StudentStats> {
 }
 
 /**
- * The one shared source for streak / XP / solved counts on every page.
+ * The one shared source for streak / solved counts on every page.
  * Refetches on every mount and route change and whenever an attempt is
  * submitted or a mistake is resolved, so the sidebar, header, dashboard
  * and Progress can never show different numbers for the same student.

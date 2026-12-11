@@ -5,7 +5,6 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
   Flame,
-  Zap,
   Search,
   User,
   LogOut,
@@ -97,16 +96,6 @@ export function AcademyHeader() {
             >
               <Flame className="h-4 w-4 fill-amber-500" />
               <span className="hidden xs:inline">{stats.streakDays}d</span>
-            </div>
-
-            {/* Total XP Points */}
-            <div
-              className="hidden sm:flex items-center gap-1.5 h-9 px-2.5 rounded-lg border border-blue-500/20 bg-blue-500/10 text-blue-600 dark:text-blue-400 text-xs font-bold"
-              title={`${stats.xp.toLocaleString()} XP earned`}
-              aria-label={`${stats.xp.toLocaleString()} XP earned`}
-            >
-              <Zap className="h-4 w-4 fill-blue-500" />
-              <span>{stats.xp.toLocaleString()} XP</span>
             </div>
 
             {/* User Profile Dropdown Menu */}

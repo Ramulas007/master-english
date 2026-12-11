@@ -35,7 +35,7 @@ export default function ProfilePage() {
   const isHydrated = useHasHydrated();
   const [profile] = React.useState(getStoredProfile);
   const [user, setUser] = React.useState(getAuthenticatedUser);
-  // Level and XP are the server stats, not the old seeded profile values.
+  // Answered count is the server stat, not an old seeded profile value.
   const { stats } = useStudentStats();
   const [avatarUrl, setAvatarUrl] = React.useState<string | null>(readStoredAvatar);
   const [uploadError, setUploadError] = React.useState<string | null>(null);
@@ -304,9 +304,9 @@ export default function ProfilePage() {
                 </span>
               </div>
               <div className="flex items-center justify-between">
-                <span className="text-[#8E8E8E]">Level</span>
+                <span className="text-[#8E8E8E]">Questions answered</span>
                 <span className="font-medium text-white">
-                  Level {stats.level} ({stats.xp.toLocaleString()} XP)
+                  {stats.answered.toLocaleString()}
                 </span>
               </div>
               <div className="flex items-center justify-between">

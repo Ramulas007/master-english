@@ -27,7 +27,7 @@ const STORAGE_KEYS = {
 };
 
 // The demo account starts with ZERO real activity. There is no invented
-// 184 solved, 2,480 XP, 7-day streak, 71% readiness or Dec 14, 2026 exam
+// 184 solved, 7-day streak, 71% readiness or Dec 14, 2026 exam
 // date: the server user record has no exam date set, and readiness is
 // only computed from real submitted attempts (see lib/student-stats.ts).
 // Any numbers shown on Dashboard / Progress / sidebar come from there.
@@ -36,8 +36,6 @@ const DEFAULT_PROFILE: StudentProfile = {
   targetExam: 'DU KHA Unit',
   dreamInstitution: 'Dhaka University',
   streakDays: 0,
-  xp: 0,
-  level: 1,
   overallMastery: 0,
   totalQuestionsPracticed: 0,
   totalExamsTaken: 0,
@@ -67,8 +65,6 @@ const EMPTY_PROFILE: StudentProfile = {
   name: 'Student',
   targetExam: 'Choose a target exam',
   streakDays: 0,
-  xp: 0,
-  level: 1,
   overallMastery: 0,
   totalQuestionsPracticed: 0,
   totalExamsTaken: 0,
@@ -155,14 +151,6 @@ export function updateStoredProfile(updates: Partial<StudentProfile>): StudentPr
   return updated;
 }
 
-export function addXP(amount: number): number {
-  const profile = getStoredProfile();
-  const newXP = profile.xp + amount;
-  const newLevel = Math.floor(newXP / 700) + 1;
-  updateStoredProfile({ xp: newXP, level: newLevel });
-  return newXP;
-}
-
 export function getStoredMastery(): Record<string, number> {
   const fallback = getCurrentUserId() === DEMO_STUDENT_ID ? DEFAULT_MASTERY : {};
   return readState(STORAGE_KEYS.MASTERY, fallback);
@@ -211,27 +199,23 @@ export function recordCalibratedAnswer(params: {
   confidence: ConfidenceLevel;
   timeSpentSeconds?: number;
   errorType?: ErrorType;
-}): { xpGained: number; stabilityMultiplier: number; recoveryStage: RecoveryStage } {
+}): { stabilityMultiplier: number; recoveryStage: RecoveryStage } {
   const { questionId, isCorrect, confidence, errorType } = params;
   const question = QUESTIONS.find((q) => q.id === questionId);
   const topicId = question?.topicId || 'grammar';
 
-  let xpGained = 0;
   let stabilityMultiplier = 1.0;
   let stage: RecoveryStage = isCorrect ? 'healthy' : 'stage1_triggered';
 
   if (isCorrect) {
     if (confidence === 'sure') {
-      xpGained = 20;
       stabilityMultiplier = 1.2;
       updateTopicMastery(topicId, 3);
     } else if (confidence === 'fifty_fifty') {
-      xpGained = 15;
       stabilityMultiplier = 1.0;
       updateTopicMastery(topicId, 2);
     } else {
       // lucky guess
-      xpGained = 10;
       stabilityMultiplier = 0.5;
       updateTopicMastery(topicId, 1);
     }
@@ -239,7 +223,6 @@ export function recordCalibratedAnswer(params: {
     stage = 'healthy';
   } else {
     // Error
-    xpGained = 0;
     if (confidence === 'sure') {
       // Dangerous misconception: confidence was high, but answer failed
       stabilityMultiplier = 0.25;
@@ -293,12 +276,9 @@ export function recordCalibratedAnswer(params: {
 
   writeState(STORAGE_KEYS.CALIBRATED_MISTAKES, calibratedMistakes);
 
-  if (xpGained > 0) {
-    addXP(xpGained);
-  }
   recordStudyActivity(isCorrect);
 
-  return { xpGained, stabilityMultiplier, recoveryStage: stage };
+  return { stabilityMultiplier, recoveryStage: stage };
 }
 
 export interface StudyActivityDay {
@@ -463,6 +443,10 @@ export function getPriorityStudyQueue(): PriorityQueueItem[] {
 export function getSavedWordIds(): string[] {
   const fallback: string[] = []; // No sample saved words.
   return readState(STORAGE_KEYS.SAVED_WORDS, fallback);
+}
+
+export function setSavedWordIds(wordIds: string[]): void {
+  writeState(STORAGE_KEYS.SAVED_WORDS, [...new Set(wordIds)]);
 }
 
 export function toggleSaveWord(wordId: string): boolean {

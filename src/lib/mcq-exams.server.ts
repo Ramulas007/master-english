@@ -79,7 +79,7 @@ interface AnswerKey {
 // Every attempt is recorded in the student's own index when it is created
 // and updated when it is submitted. Dashboard, Progress, Study Plan,
 // sidebar and header all read the same stats, so a student who solves 10
-// questions sees exactly 10 — never an invented 184 solved / 2,480 XP /
+// questions sees exactly 10 — never an invented 184 solved /
 // 71% readiness. A user with no submitted attempt has zeros and no
 // readiness figure at all. Attempts submitted before this index existed
 // are deliberately NOT backfilled: they were never indexed, so the index
@@ -90,17 +90,15 @@ interface AnswerKey {
 // kept a single per-user index file updated by read-modify-write: a start
 // or submit that had read the file before another submit's write landed
 // overwrote the submitted entry with its stale copy, so a submitted
-// attempt vanished from Dashboard/Progress (0 answered, 0 XP) while the
-// in-memory sidebar still showed the XP — the dashboard-zero bug. A
+// attempt vanished from Dashboard/Progress (0 answered) while the
+// in-memory sidebar still showed the count — the dashboard-zero bug. A
 // per-attempt object cannot be clobbered by any other attempt's write:
 // starting or submitting attempt B never touches attempt A's entry.
 // The legacy per-user file is still read (merged, per-attempt entries
 // win) so entries written before this change are not lost.
 //
-// XP rule (stated in the UI wherever XP appears): 10 XP per correct answer
-// in a submitted attempt, plus 20 XP per mistake resolved. Level is
-// floor(XP / 700) + 1. Streak is consecutive days with at least one
-// submitted attempt, ending today or yesterday.
+// Streak is consecutive days with at least one submitted attempt,
+// ending today or yesterday.
 export type AttemptLabel = 'diagnostic' | 'challenge' | 'mock' | 'practice' | 'learn' | 'model-test';
 
 export interface StudentAttemptIndexEntry {
@@ -137,7 +135,6 @@ export interface StudentMistake {
   firstSeen: string;
   lastSeen: string;
   resolved: boolean;
-  xpAwarded: boolean;
   attemptId: string;
 }
 
@@ -149,11 +146,6 @@ export interface StudentStats {
   totalQuestions: number;
   submittedAttempts: number;
   mocksTaken: number;
-  xp: number;
-  /** XP from correct answers (10 each) and from resolved mistakes (20 each) — the two parts that add up to xp. */
-  xpFromAnswers: number;
-  xpFromMistakes: number;
-  level: number;
   streakDays: number;
   perTopic: Record<string, { correct: number; total: number; answered: number }>;
   activity: Array<{ date: string; questions: number; correct: number }>;
@@ -169,9 +161,6 @@ export interface StudentStats {
   challenge: { doneToday: boolean; totalDone: number; streakDays: number };
   mistakesCount: number;
 }
-
-const XP_PER_CORRECT = 10;
-const XP_PER_RESOLVED_MISTAKE = 20;
 
 function studentFileKey(userId: string): string {
   return userId.replace(/[^A-Za-z0-9_-]/g, '_');
@@ -341,7 +330,8 @@ function recordMistakesForResult(
       existing.selectedIndex = item.selectedIndex;
       existing.attemptId = result.attemptId;
       existing.resolved = false;
-      existing.xpAwarded = false;
+      // Drop the legacy points flag an older write may have stored.
+      delete (existing as unknown as Record<string, unknown>).xpAwarded;
       // Reference-only storage: a record being rewritten drops any
       // explanation text an older write may have stored. Display already
       // ignores stored text and attaches by serial at read time, so this
@@ -363,7 +353,6 @@ function recordMistakesForResult(
         firstSeen: now,
         lastSeen: now,
         resolved: false,
-        xpAwarded: false,
         attemptId: result.attemptId,
       });
     }
@@ -450,10 +439,6 @@ export async function getStudentStats(userId: string): Promise<StudentStats> {
     }
   }
 
-  const resolvedMistakes = mistakes.filter((m) => m.resolved && m.xpAwarded);
-  const xpFromAnswers = correct * XP_PER_CORRECT;
-  const xpFromMistakes = resolvedMistakes.length * XP_PER_RESOLVED_MISTAKE;
-  const xp = xpFromAnswers + xpFromMistakes;
   const todayKey = dhakaTodayKey();
   const activity: StudentStats['activity'] = [];
   for (let offset = 6; offset >= 0; offset -= 1) {
@@ -473,10 +458,6 @@ export async function getStudentStats(userId: string): Promise<StudentStats> {
     totalQuestions,
     submittedAttempts: submitted.length,
     mocksTaken,
-    xp,
-    xpFromAnswers,
-    xpFromMistakes,
-    level: Math.floor(xp / 700) + 1,
     streakDays: streakFromDates(submittedDates),
     perTopic,
     activity,
@@ -531,7 +512,7 @@ export async function resolveStudentMistake(userId: string, serial: string): Pro
   if (!mistake) throw new McqExamError('That mistake is not in your list.', 404);
   if (!mistake.resolved) {
     mistake.resolved = true;
-    mistake.xpAwarded = true;
+    delete (mistake as unknown as Record<string, unknown>).xpAwarded;
     // Reference-only storage (see recordMistakesForResult): the record
     // being rewritten stores no explanation text; the return value below
     // attaches it by serial.

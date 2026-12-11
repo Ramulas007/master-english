@@ -15,7 +15,7 @@ import {
   User,
   Search,
   Flame,
-  Zap,
+  CheckCircle2,
   LogOut,
   Target,
 } from 'lucide-react';
@@ -48,11 +48,11 @@ export function AcademySidebar() {
   const [loggingOut, setLoggingOut] = React.useState(false);
   const [profile] = React.useState(getStoredProfile);
   const [user] = React.useState(getAuthenticatedUser);
-  // Streak and XP are the server stats — the same numbers as Dashboard
+  // Streak and answered count are the server stats — the same numbers as Dashboard
   // and Progress — not the old seeded profile values. While they are
   // still loading (no server seed and no cached copy yet) a literal 0
   // must never be painted: on a full load the sidebar would flash
-  // "0d streak / 0 XP" for a student with real progress. A neutral
+  // "0d streak / 0 answered" for a student with real progress. A neutral
   // skeleton is shown instead; once loading ends the real numbers
   // appear — including honest 0 for a genuinely new student, whose
   // server seed already carries 0 and therefore never loads.
@@ -222,7 +222,7 @@ export function AcademySidebar() {
 
         {/* Bottom Stats + User Profile Card */}
         <div className="pt-4 mt-4 border-t border-[#E0E0E0]/70 space-y-3">
-          {/* Streak & XP Pills */}
+          {/* Streak & Answered Pills */}
           <div className="grid grid-cols-2 gap-2">
             <div className="flex items-center gap-1.5 px-2.5 py-2 rounded-[12px] bg-[#F5F5F5]">
               <Flame className="h-3.5 w-3.5 text-[#181818] fill-[#BBF451] shrink-0" />
@@ -235,12 +235,12 @@ export function AcademySidebar() {
               </span>
             </div>
             <div className="flex items-center gap-1.5 px-2.5 py-2 rounded-[12px] bg-[#F5F5F5]">
-              <Zap className="h-3.5 w-3.5 text-[#007AFF] fill-[#007AFF] shrink-0" />
+              <CheckCircle2 className="h-3.5 w-3.5 text-[#007AFF] shrink-0" />
               <span className="text-[12px] font-semibold text-[#181818] truncate">
                 {statsLoading ? (
-                  <span className="inline-block h-3 w-8 animate-pulse rounded bg-[#D8D8D8]" aria-label="Loading XP" />
+                  <span className="inline-block h-3 w-8 animate-pulse rounded bg-[#D8D8D8]" aria-label="Loading answered count" />
                 ) : (
-                  `${stats.xp.toLocaleString()} XP`
+                  `${stats.answered.toLocaleString()} answered`
                 )}
               </span>
             </div>

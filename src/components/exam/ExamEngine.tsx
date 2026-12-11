@@ -150,8 +150,8 @@ export function ExamEngine({ exam }: ExamEngineProps) {
 
     // Record this model test in the same server stats as MCQ attempts, so
     // the dashboard, Progress and Mistakes count it exactly once. The old
-    // localStorage calls (recordExamAttempt / addXP) wrote numbers nothing
-    // reads anymore, and local XP would disagree with the server totals.
+    // localStorage calls wrote numbers nothing reads anymore and would
+    // disagree with the server totals.
     if (recordedAttemptIdRef.current !== attemptId) {
       recordedAttemptIdRef.current = attemptId;
       const results = questions.map((q) => {

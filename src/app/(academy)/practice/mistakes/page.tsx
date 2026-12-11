@@ -118,7 +118,7 @@ export default function MistakesPracticePage() {
   };
 
   // Answering a real mistake correctly clears that real record
-  // server-side (+20 XP, counted in the same stats as the dashboard).
+  // server-side.
   const handleAnswered = async (result: { questionId: string; isCorrect: boolean }) => {
     if (!result.isCorrect) return;
     try {
@@ -224,7 +224,7 @@ export default function MistakesPracticePage() {
         <div className="rounded-[16px] bg-[#BBF451] p-5 space-y-1 text-[#181818]">
           <span className="font-mono text-[11px] text-[#181818]/70">STEP 2</span>
           <p className="text-[17px] font-semibold">Answer it correctly</p>
-          <p className="text-[13px] text-[#181818]/80">Re-test the same question — +20 XP when you get it right.</p>
+          <p className="text-[13px] text-[#181818]/80">Re-test the same question — get it right to clear it.</p>
         </div>
         <div className="rounded-[16px] bg-[#181818] p-5 space-y-1 text-white">
           <span className="font-mono text-[11px] text-[#BBF451]">STEP 3</span>

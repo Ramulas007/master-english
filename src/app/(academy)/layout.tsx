@@ -8,7 +8,7 @@ import { getStudentStats, type StudentStats } from '@/lib/mcq-exams.server';
 // the academy pages paint the true numbers on a full load / reload /
 // direct URL load instead of the empty stats the client hook used to
 // start from. Verified live 2026-12-10: the API returns the right
-// numbers (31 answered / 300 XP for the demo student) — the full-load
+// numbers (31 answered for the demo student) — the full-load
 // zeros were the client first paint, not the server. The fetch runs
 // inside a Suspense boundary (see the cookies() docs: reading cookies
 // outside Suspense would block prerendering), so the page shell streams

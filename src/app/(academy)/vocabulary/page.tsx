@@ -7,8 +7,43 @@ import { VOCABULARY } from '@/lib/mock-data';
 import { VocabularyCard } from '@/components/vocabulary/VocabularyCard';
 import { VocabularyClusters } from '@/components/vocabulary/VocabularyClusters';
 import { cn } from '@/lib/utils';
-import { getSavedWordIds, isDemoStudent } from '@/lib/store';
+import { getSavedWordIds, setSavedWordIds, isDemoStudent } from '@/lib/store';
+import {
+  getVocabDeck,
+  saveVocabCard,
+  removeVocabCard,
+  pruneVocabDeck,
+  localDateKey,
+  type VocabCardState,
+} from '@/lib/practice-engine';
 import { useHasHydrated } from '@/lib/use-hydrated';
+
+/**
+ * The spaced-repetition deck is the one saved-words store: the header
+ * count, the cluster Save buttons, the Saved tab and the deck heading
+ * all read it, so they can never disagree. Words saved through the old
+ * saved-IDs list (word-list bookmarks from before the deck existed) are
+ * migrated into the deck once here; the saved-IDs list is then kept as
+ * a mirror of the deck's list words. The prune also runs here: cards
+ * saved before the real-word filter existed are dropped before the
+ * deck is shown or counted.
+ */
+function loadDeck(): VocabCardState[] {
+  pruneVocabDeck();
+  for (const wordId of getSavedWordIds()) {
+    const item = VOCABULARY.find((entry) => entry.id === wordId);
+    if (item) {
+      saveVocabCard({ word: item.word, rung: 0, dueDate: localDateKey(new Date()), source: 'saved' });
+    }
+  }
+  const deck = getVocabDeck();
+  setSavedWordIds(
+    VOCABULARY.filter((item) =>
+      deck.some((card) => card.word.toLowerCase() === item.word.toLowerCase()),
+    ).map((item) => item.id),
+  );
+  return deck;
+}
 
 function VocabularyContent() {
   const isHydrated = useHasHydrated();
@@ -21,7 +56,24 @@ function VocabularyContent() {
   const [flashcardIndex, setFlashcardIndex] = React.useState(0);
   const [isFlipped, setIsFlipped] = React.useState(false);
 
-  const [savedIds, setSavedIds] = React.useState<string[]>(getSavedWordIds);
+  const [deck, setDeck] = React.useState<VocabCardState[]>(loadDeck);
+  // Saved list words are derived from the deck, never a second count.
+  const savedIds = React.useMemo(
+    () =>
+      VOCABULARY.filter((item) =>
+        deck.some((card) => card.word.toLowerCase() === item.word.toLowerCase()),
+      ).map((item) => item.id),
+    [deck],
+  );
+
+  const handleDeckChange = React.useCallback((nextDeck: VocabCardState[]) => {
+    setDeck(nextDeck);
+    setSavedWordIds(
+      VOCABULARY.filter((item) =>
+        nextDeck.some((card) => card.word.toLowerCase() === item.word.toLowerCase()),
+      ).map((item) => item.id),
+    );
+  }, []);
   const demoAccount = isDemoStudent();
 
   const filteredWords = React.useMemo(() => {
@@ -79,7 +131,7 @@ function VocabularyContent() {
           {[
             { id: 'all', label: 'All Words' },
             { id: 'flashcards', label: 'Flashcards' },
-            { id: 'saved', label: `Saved words (${savedIds.length})` },
+            { id: 'saved', label: `Saved words (${deck.length})` },
           ].map((tab) => (
             <button
               key={tab.id}
@@ -233,7 +285,7 @@ function VocabularyContent() {
 
       {/* Clusters first: words in meaning families, tested four ways,
           with the spaced-repetition deck. The A–Z list below stays. */}
-      <VocabularyClusters />
+      <VocabularyClusters deck={deck} onDeckChange={handleDeckChange} />
 
       {/* LIST VIEW */}
       {activeTab !== 'flashcards' && (
@@ -260,9 +312,19 @@ function VocabularyContent() {
                   item={item}
                   isSavedInitial={savedIds.includes(item.id)}
                   onSavedChange={(wordId, saved) => {
-                    setSavedIds((current) =>
-                      saved ? [...new Set([...current, wordId])] : current.filter((id) => id !== wordId)
-                    );
+                    const item = VOCABULARY.find((entry) => entry.id === wordId);
+                    if (!item) return;
+                    if (saved) {
+                      saveVocabCard({
+                        word: item.word,
+                        rung: 0,
+                        dueDate: localDateKey(new Date()),
+                        source: 'saved',
+                      });
+                    } else {
+                      removeVocabCard(item.word);
+                    }
+                    handleDeckChange(getVocabDeck());
                   }}
                 />
               ))}
