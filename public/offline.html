@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Offline — Master English</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100svh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #ffffff;
+        color: #181818;
+        font-family: Inter, "Hind Siliguri", system-ui, -apple-system, sans-serif;
+        padding: 24px;
+        box-sizing: border-box;
+      }
+      main {
+        max-width: 420px;
+        text-align: center;
+      }
+      img {
+        width: 72px;
+        height: 72px;
+        border-radius: 16px;
+      }
+      h1 {
+        font-size: 24px;
+        margin: 20px 0 8px;
+      }
+      p {
+        color: #555555;
+        line-height: 1.6;
+        margin: 0 0 24px;
+      }
+      button {
+        background: #bbf451;
+        color: #181818;
+        border: 0;
+        border-radius: 999px;
+        padding: 12px 28px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="/icons/icon-192.png" alt="Master English" />
+      <h1>You are offline</h1>
+      <p>
+        Master English needs an internet connection for mock tests and
+        practice. Check your connection, then try again — nothing you were
+        working on has been changed by this page.
+      </p>
+      <button type="button" onclick="window.location.reload()">Try again</button>
+    </main>
+  </body>
+</html>
