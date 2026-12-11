@@ -22,7 +22,11 @@ function mistakeToQuestion(mistake: StudentMistake): Question {
       isCorrect: index === mistake.correctIndex,
     })),
     correctOptionId: `opt-${mistake.correctIndex}`,
-    explanation: mistake.explanation ?? `Correct answer: ${mistake.answerText}.`,
+    // No "Correct answer: X." substitution here: the card treats a falsy
+    // explanation as "no explanation written yet", and that honest text
+    // must match the list card. (Question.explanation is a required
+    // string, so the missing case is the empty string, not undefined.)
+    explanation: mistake.explanation ?? '',
     topicId: mistake.topic.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
     difficulty: 'medium',
     examTypes: [],
@@ -230,11 +234,11 @@ export default function MistakesPracticePage() {
       </div>
 
       {loading ? (
-        <div className="rounded-[24px] bg-white p-10 text-center text-[14px] text-[#8E8E8E]">
+        <div className="rounded-[24px] bg-white p-6 sm:p-10 text-center text-[14px] text-[#8E8E8E]">
           Loading your mistakes...
         </div>
       ) : unresolved.length === 0 ? (
-        <div className="rounded-[24px] bg-white p-10 text-center space-y-3">
+        <div className="rounded-[24px] bg-white p-6 sm:p-10 text-center space-y-3">
           <div className="h-12 w-12 rounded-[14px] bg-[#BBF451] text-[#181818] flex items-center justify-center mx-auto">
             <CheckCircle className="h-6 w-6" />
           </div>
@@ -294,6 +298,23 @@ export default function MistakesPracticePage() {
                       Topic: <span className="text-[#181818] font-medium">{mistake.topic}</span>
                       {' · '}Correct answer: {mistake.answerText}
                     </p>
+                    {/* Why this is the answer — the same single explanation
+                        block the Remediate flow shows. No topic-rule tier
+                        exists for real mistakes (ruleSummary only lives on
+                        sample questions), so a row with no explanation says
+                        so plainly instead of repeating the correct answer. */}
+                    <div className="rounded-[12px] bg-white p-3.5 space-y-1">
+                      <span className="text-[12px] font-semibold text-[#8E8E8E] block">
+                        Why this is the answer
+                      </span>
+                      {mistake.explanation ? (
+                        <p className="text-[13px] text-[#181818] leading-relaxed">{mistake.explanation}</p>
+                      ) : (
+                        <p className="text-[13px] text-[#8E8E8E] leading-relaxed">
+                          No explanation is written for this question yet.
+                        </p>
+                      )}
+                    </div>
                   </div>
 
                   <button

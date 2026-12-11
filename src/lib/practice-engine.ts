@@ -230,9 +230,12 @@ export function saveVocabCard(card: VocabCardState): boolean {
  * saved verbatim as cards, and for idiom questions the answer text can be a
  * garbled OCR fragment ("negligible difference AVA HET") — that is not a
  * word and must never become a flashcard. Rules: 1–3 words, letters/spaces/
- * hyphens/apostrophes only, every word at least 2 letters, and no all-caps
- * fragment (OCR junk such as AVA / HET). Judgement call — see the Phase 5
- * change log.
+ * hyphens/apostrophes only, every word at least 2 letters, and no short
+ * all-caps fragment (OCR junk such as AVA / HET, 3 letters or fewer).
+ * Longer all-caps words are real cluster words — LAUD is 4 letters — and
+ * must pass: the deck prune runs on every load, so rejecting them silently
+ * undid a cluster save the moment the page reloaded (the toast still said
+ * "saved to your deck"). Judgement call — see the Phase 5 change log.
  */
 export function isValidVocabWord(word: string): boolean {
   const text = word.trim();
@@ -243,7 +246,7 @@ export function isValidVocabWord(word: string): boolean {
   return words.every((w) => {
     const letters = w.replace(/['’\-]/g, '');
     if (letters.length < 2) return false;
-    if (/^[A-Z]{2,}$/.test(letters)) return false;
+    if (/^[A-Z]{2,}$/.test(letters) && letters.length <= 3) return false;
     return true;
   });
 }

@@ -422,7 +422,7 @@ export default function MarketingHomePage() {
           <div className="mt-16 space-y-8 lg:space-y-14 relative">
             {/* Feature Row 1: Watermark 1 + Blue DAG Card */}
             <div className="sticky top-[96px] z-10 grid grid-cols-1 lg:grid-cols-2 gap-4">
-              <div className="relative overflow-hidden rounded-[16px] bg-white p-10 sm:p-14 min-h-[380px] lg:min-h-[520px] flex flex-col items-center justify-center text-center">
+              <div className="relative overflow-hidden rounded-[16px] bg-white p-6 sm:p-14 min-h-[380px] lg:min-h-[520px] flex flex-col items-center justify-center text-center">
                 <span
                   className="pointer-events-none select-none absolute text-[260px] sm:text-[320px] font-semibold text-[#F5F5F5] leading-none"
                   aria-hidden="true"
@@ -506,7 +506,7 @@ export default function MarketingHomePage() {
 
             {/* Feature Row 2: Watermark 2 + Lime Floating Recovery & Mock Graphic */}
             <div className="sticky top-[96px] z-20 grid grid-cols-1 lg:grid-cols-2 gap-4">
-              <div className="relative overflow-hidden rounded-[16px] bg-white p-10 sm:p-14 min-h-[380px] lg:min-h-[520px] flex flex-col items-center justify-center text-center">
+              <div className="relative overflow-hidden rounded-[16px] bg-white p-6 sm:p-14 min-h-[380px] lg:min-h-[520px] flex flex-col items-center justify-center text-center">
                 <span
                   className="pointer-events-none select-none absolute text-[260px] sm:text-[320px] font-semibold text-[#F5F5F5] leading-none"
                   aria-hidden="true"
@@ -580,7 +580,7 @@ export default function MarketingHomePage() {
 
             {/* Feature Row 3: Watermark 3 + Dark Floating Bilingual Card Graphic */}
             <div className="sticky top-[96px] z-30 grid grid-cols-1 lg:grid-cols-2 gap-4">
-              <div className="relative overflow-hidden rounded-[16px] bg-white p-10 sm:p-14 min-h-[380px] lg:min-h-[520px] flex flex-col items-center justify-center text-center">
+              <div className="relative overflow-hidden rounded-[16px] bg-white p-6 sm:p-14 min-h-[380px] lg:min-h-[520px] flex flex-col items-center justify-center text-center">
                 <span
                   className="pointer-events-none select-none absolute text-[260px] sm:text-[320px] font-semibold text-[#F5F5F5] leading-none"
                   aria-hidden="true"
@@ -638,7 +638,7 @@ export default function MarketingHomePage() {
 
             {/* Feature Row 4: Watermark 4 + Blue Radial & Readiness Graphic */}
             <div className="sticky top-[96px] z-40 grid grid-cols-1 lg:grid-cols-2 gap-4">
-              <div className="relative overflow-hidden rounded-[16px] bg-white p-10 sm:p-14 min-h-[380px] lg:min-h-[520px] flex flex-col items-center justify-center text-center">
+              <div className="relative overflow-hidden rounded-[16px] bg-white p-6 sm:p-14 min-h-[380px] lg:min-h-[520px] flex flex-col items-center justify-center text-center">
                 <span
                   className="pointer-events-none select-none absolute text-[260px] sm:text-[320px] font-semibold text-[#F5F5F5] leading-none"
                   aria-hidden="true"
@@ -742,7 +742,7 @@ export default function MarketingHomePage() {
           </div>
 
           <div className="mt-12 overflow-x-auto rounded-[16px] border border-white/10">
-            <table className="w-full text-left text-[15px]">
+            <table className="w-full min-w-[560px] text-left text-[15px]">
               <thead className="bg-white/5 text-[12px] font-mono uppercase tracking-wider text-[#8E8E8E] border-b border-white/10">
                 <tr>
                   <th className="p-4 sm:p-5">Preparation Capability</th>

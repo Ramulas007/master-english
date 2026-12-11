@@ -40,7 +40,13 @@ export interface McqExamResult {
     correctIndex: number;
     correctAnswer: string;
     answerText: string;
-    /** Plain-language explanation, or null when the row has none (flagged rows). */
+    /**
+     * Plain-language explanation, or null when the row has none (flagged
+     * rows). Reference-only in storage: new attempt records store null
+     * here and the text is attached by serial lookup at read/display time
+     * (attachExplanations). Records stored before that change carry the
+     * text itself, which display keeps using as-is.
+     */
     explanation: string | null;
   }>;
 }
@@ -120,7 +126,11 @@ export interface StudentMistake {
   options: string[];
   correctIndex: number;
   answerText: string;
-  /** Plain-language explanation, or null when the row has none (flagged rows). */
+  /**
+   * Plain-language explanation, or null when the row has none (flagged
+   * rows). Stored mistake records carry null; getStudentMistakes and
+   * resolveStudentMistake attach the text by serial at read time.
+   */
   explanation: string | null;
   selectedIndex: number | null;
   count: number;
@@ -332,6 +342,11 @@ function recordMistakesForResult(
       existing.attemptId = result.attemptId;
       existing.resolved = false;
       existing.xpAwarded = false;
+      // Reference-only storage: a record being rewritten drops any
+      // explanation text an older write may have stored. Display already
+      // ignores stored text and attaches by serial at read time, so this
+      // changes nothing a student sees.
+      existing.explanation = null;
     } else {
       mistakes.push({
         serial: item.serial,
@@ -517,6 +532,10 @@ export async function resolveStudentMistake(userId: string, serial: string): Pro
   if (!mistake.resolved) {
     mistake.resolved = true;
     mistake.xpAwarded = true;
+    // Reference-only storage (see recordMistakesForResult): the record
+    // being rewritten stores no explanation text; the return value below
+    // attaches it by serial.
+    mistake.explanation = null;
     await writeStudentJson(
       mistakesBlobPath(userId),
       path.join(process.cwd(), 'data', 'student-mistakes', `${studentFileKey(userId)}.json`),
@@ -562,7 +581,6 @@ export async function recordExternalAttempt(
   const negativeMarking = typeof input.negativeMarking === 'number' && input.negativeMarking > 0 ? input.negativeMarking : 0;
   const negativeScore = Math.max(0, correct - wrong * negativeMarking);
   const now = new Date().toISOString();
-  const explanations = await getExplanations();
   // Model-test questions carry short topic slugs ('prepositions',
   // 'tense', …). Normalise them to bank topic names before the result
   // is built, so the index entry, the per-topic split and every mistake
@@ -595,7 +613,13 @@ export async function recordExternalAttempt(
     results: results.map((r) => ({
       ...r,
       correctAnswer: String.fromCharCode(65 + r.correctIndex),
-      explanation: explanations.get(r.serial) ?? null,
+      // Reference-only: no explanation text is built into this result.
+      // It is never persisted or returned (only the index entry, the
+      // mistakes and the stats leave this function), and model-test
+      // serials are curated ids ('q-101', …) with no entry in the
+      // explanations store — their "Why:" text is static content in the
+      // exam definition, shown by ExamResultSummary.
+      explanation: null,
     })),
   };
   for (const r of results) {
@@ -1053,7 +1077,6 @@ async function getAnswerKey(): Promise<Map<string, AnswerKey>> {
 
 async function scoreAttempt(attempt: Attempt): Promise<McqExamResult> {
   const answerKey = await getAnswerKey();
-  const explanations = await getExplanations();
   let correct = 0;
   let wrong = 0;
   let unanswered = 0;
@@ -1089,7 +1112,12 @@ async function scoreAttempt(attempt: Attempt): Promise<McqExamResult> {
       correctIndex,
       correctAnswer: key.correctAnswer,
       answerText: key.answerText,
-      explanation: explanations.get(question.serial) ?? null,
+      // Reference-only storage: the stored attempt record keeps the
+      // serial (above) and no explanation text. attachExplanations
+      // fills this in by serial lookup when the result is displayed,
+      // so the same ~174-char strings are no longer duplicated into
+      // every student's attempt record.
+      explanation: null,
     });
   }
 
@@ -1117,6 +1145,30 @@ async function scoreAttempt(attempt: Attempt): Promise<McqExamResult> {
     settings: attempt.settings,
     perTopic,
     results,
+  };
+}
+
+/**
+ * Attach explanation text to a result for display, by serial lookup in
+ * the central explanations store. New stored records are reference-only
+ * (explanation: null, serial kept), so this is where their "Why:" text
+ * comes from. Records stored before that change carry the text itself:
+ * stored text wins and is returned untouched, so old attempts render
+ * exactly as they did when submitted. The lookup only fills rows with
+ * no stored text. Returns a copy — the stored record is never mutated
+ * or rewritten by a read.
+ */
+async function attachExplanations(result: McqExamResult): Promise<McqExamResult> {
+  if (result.results.every((item) => item.explanation?.trim())) return result;
+  const explanations = await getExplanations();
+  return {
+    ...result,
+    results: result.results.map((item) => ({
+      ...item,
+      explanation: item.explanation?.trim()
+        ? item.explanation
+        : (explanations.get(item.serial) ?? null),
+    })),
   };
 }
 
@@ -1178,13 +1230,17 @@ export async function submitMcqAttempt(attemptId: string, userId: string): Promi
     path.join(process.cwd(), 'data', 'student-mistakes', `${studentFileKey(userId)}.json`),
     mistakes,
   );
-  return result;
+  // The stored record above is reference-only (no explanation text);
+  // the response still carries the "Why:" text for immediate review.
+  return attachExplanations(result);
 }
 
 export async function getSubmittedMcqResult(attemptId: string, userId: string): Promise<McqExamResult> {
   const attempt = await loadAttempt(attemptId, userId);
   if (!attempt.submitted) throw new McqExamError('This attempt has not been submitted.', 409);
-  return attempt.submitted;
+  // Reference-only records get their "Why:" text by serial lookup here;
+  // older records keep the text they were stored with.
+  return attachExplanations(attempt.submitted);
 }
 
 export async function logMcqExamEvent(attemptId: string, userId: string, eventType: ExamEventType): Promise<{ ok: true }> {

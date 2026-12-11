@@ -339,7 +339,7 @@ export default function SignupPage() {
   return (
     <React.Suspense
       fallback={
-        <div className="p-10 text-center text-[14px] text-[#8E8E8E]">
+        <div className="p-6 sm:p-10 text-center text-[14px] text-[#8E8E8E]">
           Loading signup...
         </div>
       }

@@ -49,7 +49,7 @@ export function MockPresets() {
         <h2 className="text-[18px] font-semibold text-[#181818]">One-tap mock tests</h2>
         <p className="text-[13px] text-[#8E8E8E]">
           Pick a track and a size — questions are sampled from the real bank, with the track&apos;s negative marking.
-          30 questions per page, with a Submit button below each page.
+          A 25-question mock fits on one page; 50- and 100-question mocks split into pages of 30, with a Submit button below each page.
         </p>
       </div>
       {error && <p role="alert" className="text-sm font-semibold text-rose-600">{error}</p>}

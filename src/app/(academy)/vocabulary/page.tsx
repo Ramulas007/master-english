@@ -239,7 +239,7 @@ function VocabularyContent() {
       {activeTab !== 'flashcards' && (
         <div>
           {filteredWords.length === 0 ? (
-            <div className="rounded-[20px] bg-white p-10 text-center space-y-3">
+            <div className="rounded-[20px] bg-white p-6 sm:p-10 text-center space-y-3">
               <p className="text-[15px] text-[#8E8E8E]">No vocabulary items match your criteria.</p>
               <button
                 type="button"
@@ -278,7 +278,7 @@ export default function VocabularyPage() {
   return (
     <React.Suspense
       fallback={
-        <div className="max-w-[1160px] mx-auto p-10 text-center text-[14px] text-[#8E8E8E]">
+        <div className="max-w-[1160px] mx-auto p-6 sm:p-10 text-center text-[14px] text-[#8E8E8E]">
           Loading vocabulary hub...
         </div>
       }

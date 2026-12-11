@@ -252,7 +252,7 @@ export default function PricingPage() {
           </div>
 
           <div className="overflow-x-auto rounded-[16px] border border-white/10">
-            <table className="w-full text-left text-[14px]">
+            <table className="w-full min-w-[560px] text-left text-[14px]">
               <thead className="bg-white/5 font-mono text-[11px] uppercase tracking-wider text-[#8E8E8E] border-b border-white/10">
                 <tr>
                   <th className="p-4 sm:p-5">Feature</th>

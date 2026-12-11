@@ -146,7 +146,7 @@ export default function ExamsIndexPage() {
         </div>
       </div>
 
-      {/* One-tap mocks: DU / BCS / Bank x 25 / 50 / 100, 30 questions per page */}
+      {/* One-tap mocks: DU / BCS / Bank x 25 / 50 / 100. 25 fits on one page; 50/100 split into pages of 30, Submit below each page. */}
       <MockPresets />
 
       {/* Compact Dark Custom MCQ Bank Strip */}
