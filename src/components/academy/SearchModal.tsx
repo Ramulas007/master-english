@@ -68,13 +68,13 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="sm:max-w-xl p-0 overflow-hidden rounded-2xl gap-0 border-border">
+      <DialogContent className="max-h-[92dvh] w-[calc(100vw-1.5rem)] max-w-[calc(100vw-1.5rem)] overflow-hidden rounded-[28px] gap-0 border-border p-0 max-md:border-0 max-md:bg-[#F7F5EF] sm:max-w-xl sm:rounded-2xl">
         <DialogHeader className="sr-only">
           <DialogTitle>Search Academy</DialogTitle>
         </DialogHeader>
 
         {/* Search Input Bar */}
-        <div className="flex items-center px-4 py-3.5 border-b border-border bg-card">
+        <div className="flex min-h-16 items-center px-4 py-3 border-b border-border bg-card max-md:border-[#E7EFE9] max-md:bg-white sm:min-h-0 sm:py-3.5">
           <Search className="h-5 w-5 text-muted-foreground mr-3 shrink-0" />
           <input
             type="text"
@@ -82,7 +82,7 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
             placeholder="Search lessons, vocabulary, questions, or exams..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            className="w-full bg-transparent text-sm focus:outline-none placeholder:text-muted-foreground text-foreground"
+            className="min-h-11 w-full bg-transparent text-base focus:outline-none placeholder:text-muted-foreground text-foreground sm:min-h-0 sm:text-sm"
             autoFocus
           />
           {query && (
@@ -90,7 +90,7 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
               type="button"
               aria-label="Clear search"
               onClick={() => setQuery('')}
-              className="text-xs text-muted-foreground hover:text-foreground font-medium px-1.5 py-0.5 rounded bg-secondary cursor-pointer"
+              className="min-h-11 shrink-0 text-[13px] text-muted-foreground hover:text-foreground font-semibold px-3 py-2 rounded-xl bg-secondary cursor-pointer sm:min-h-0 sm:text-xs sm:font-medium sm:px-1.5 sm:py-0.5 sm:rounded"
             >
               Clear
             </button>
@@ -98,7 +98,7 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
         </div>
 
         {/* Search Results Display */}
-        <div className="max-h-[60vh] overflow-y-auto p-4 space-y-5 bg-background">
+        <div className="max-h-[calc(92dvh-4.5rem)] overflow-y-auto p-4 space-y-5 bg-background max-md:bg-[#F7F5EF] sm:max-h-[60vh]">
           {!trimmed ? (
             <div className="py-8 text-center text-muted-foreground">
               <p className="text-sm font-medium">Type a grammar rule, vocabulary word, or concept</p>
@@ -134,7 +134,7 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
                       <button
                         key={topic.id}
                         onClick={() => handleSelectTopic(topic.slug)}
-                        className="w-full text-left p-2.5 rounded-xl hover:bg-secondary/70 flex items-center justify-between group transition-colors cursor-pointer"
+                        className="flex min-h-14 w-full items-center justify-between rounded-[20px] bg-white p-3 text-left shadow-[0_6px_18px_rgba(11,61,46,0.06)] transition-colors hover:bg-secondary/70 md:bg-transparent md:shadow-none group cursor-pointer sm:min-h-0 sm:rounded-xl sm:p-2.5"
                       >
                         <div className="flex items-center gap-3">
                           <div className="h-8 w-8 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0">
@@ -164,7 +164,7 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
                       <button
                         key={q.id}
                         onClick={() => handleSelectPractice(q.topicId)}
-                        className="w-full text-left p-2.5 rounded-xl hover:bg-secondary/70 flex items-center justify-between group transition-colors cursor-pointer"
+                        className="flex min-h-14 w-full items-center justify-between rounded-[20px] bg-white p-3 text-left shadow-[0_6px_18px_rgba(11,61,46,0.06)] transition-colors hover:bg-secondary/70 md:bg-transparent md:shadow-none group cursor-pointer sm:min-h-0 sm:rounded-xl sm:p-2.5"
                       >
                         <div className="flex items-center gap-3">
                           <div className="h-8 w-8 rounded-lg bg-amber-500/10 text-amber-600 flex items-center justify-center shrink-0">
@@ -194,7 +194,7 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
                       <button
                         key={v.id}
                         onClick={handleSelectVocab}
-                        className="w-full text-left p-2.5 rounded-xl hover:bg-secondary/70 flex items-center justify-between group transition-colors cursor-pointer"
+                        className="flex min-h-14 w-full items-center justify-between rounded-[20px] bg-white p-3 text-left shadow-[0_6px_18px_rgba(11,61,46,0.06)] transition-colors hover:bg-secondary/70 md:bg-transparent md:shadow-none group cursor-pointer sm:min-h-0 sm:rounded-xl sm:p-2.5"
                       >
                         <div className="flex items-center gap-3">
                           <div className="h-8 w-8 rounded-lg bg-emerald-500/10 text-emerald-600 flex items-center justify-center shrink-0">
@@ -225,7 +225,7 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
                       onOpenChange(false);
                       router.push('/exams');
                     }}
-                    className="w-full text-left p-2.5 rounded-xl hover:bg-secondary/70 flex items-center justify-between group transition-colors"
+                    className="flex min-h-14 w-full items-center justify-between rounded-[20px] bg-white p-3 text-left shadow-[0_6px_18px_rgba(11,61,46,0.06)] transition-colors hover:bg-secondary/70 md:bg-transparent md:shadow-none group sm:min-h-0 sm:rounded-xl sm:p-2.5"
                   >
                     <span className="flex items-center gap-3">
                       <span className="h-8 w-8 rounded-lg bg-violet-500/10 text-violet-600 flex items-center justify-center">

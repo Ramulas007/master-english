@@ -23,6 +23,7 @@ export const EMPTY_STATS: StudentStats = {
   latestMock: null,
   challenge: { doneToday: false, totalDone: 0, streakDays: 0 },
   mistakesCount: 0,
+  recentAttempts: [],
 };
 
 /**

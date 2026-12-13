@@ -162,7 +162,7 @@ export default function ProfilePage() {
 
   if (!isHydrated) {
     return (
-      <div className="w-full px-6 py-12 text-center text-[14px] text-[#8E8E8E]">
+      <div className="w-full px-4 sm:px-6 py-12 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63]">
         Loading your profile...
       </div>
     );
@@ -171,13 +171,13 @@ export default function ProfilePage() {
   return (
     <div className="w-full px-4 sm:px-6 py-5 sm:py-6 space-y-5">
       {/* Header */}
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 max-md:bg-[#0B3D2E] max-md:rounded-[28px] max-md:p-5 max-md:shadow-[0_10px_28px_rgba(11,61,46,0.18)] max-md:gap-5">
         <div className="space-y-1">
-          <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-tight">
-            <span className="text-[#181818]">Student </span>
-            <span className="text-[#8E8E8E]">Profile</span>
+          <h1 className="text-[28px] sm:text-[34px] font-semibold max-md:font-extrabold tracking-[-0.025em] leading-tight">
+            <span className="text-[#181818] max-md:text-white">Student </span>
+            <span className="text-[#8E8E8E] max-md:text-[#B8E62E]">Profile</span>
           </h1>
-          <p className="text-[14px] text-[#8E8E8E]">
+          <p className="text-[15px] sm:text-[14px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-white/75">
             Account preferences, target examination goal, and seasonal pass details.
           </p>
         </div>
@@ -197,7 +197,7 @@ export default function ProfilePage() {
               );
             }
           }}
-          className="inline-flex items-center gap-2 h-[42px] px-5 rounded-[14px] bg-white hover:bg-rose-50 hover:text-rose-600 text-[#181818] text-[13px] font-semibold transition-colors cursor-pointer w-fit"
+          className="inline-flex items-center justify-center gap-2 h-12 sm:h-[42px] px-5 rounded-[14px] bg-white hover:bg-rose-50 hover:text-rose-600 text-[#181818] max-md:text-white max-md:bg-white/15 max-md:hover:bg-white/25 max-md:hover:text-white max-md:rounded-[16px] max-md:h-[52px] text-[14px] sm:text-[13px] font-semibold max-md:font-bold transition-colors cursor-pointer w-full sm:w-fit"
         >
           <LogOut className="h-4 w-4" />
           <span>Log Out</span>
@@ -205,7 +205,7 @@ export default function ProfilePage() {
       </div>
 
       {logoutError && (
-        <p role="alert" className="rounded-[14px] bg-rose-50 border border-rose-200 p-3.5 text-[13px] text-rose-700 font-medium">
+        <p role="alert" className="rounded-[14px] bg-rose-50 border border-rose-200 p-4 sm:p-3.5 text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-rose-700 font-medium">
           {logoutError}
         </p>
       )}
@@ -215,7 +215,7 @@ export default function ProfilePage() {
         {/* Left Column: Identity (with Profile Picture Upload) + Goal */}
         <div className="lg:col-span-4 flex flex-col gap-4">
           {/* Dark Identity Card */}
-          <div className="rounded-[20px] bg-[#181818] text-white p-6 space-y-5">
+          <div className="rounded-[20px] bg-[#181818] max-md:bg-[#0B3D2E] text-white p-5 sm:p-6 space-y-5 max-md:rounded-[28px] max-md:shadow-[0_10px_28px_rgba(11,61,46,0.18)] max-md:p-6">
             <div className="flex items-center gap-4">
               {/* Interactive Profile Picture Uploader */}
               <div className="relative shrink-0">
@@ -231,7 +231,7 @@ export default function ProfilePage() {
                   type="button"
                   onClick={() => fileInputRef.current?.click()}
                   title="Upload profile picture"
-                  className="group relative h-16 w-16 rounded-[16px] bg-[#BBF451] text-[#181818] flex items-center justify-center font-semibold text-[22px] overflow-hidden cursor-pointer ring-2 ring-[#BBF451]/40 hover:ring-[#BBF451] transition-all"
+                  className="group relative h-16 w-16 rounded-[16px] bg-[#BBF451] max-md:bg-[#B8E62E] text-[#181818] max-md:text-[#14201B] flex items-center justify-center font-semibold max-md:font-bold text-[22px] overflow-hidden cursor-pointer ring-2 ring-[#BBF451]/40 max-md:ring-[#B8E62E]/40 hover:ring-[#BBF451] max-md:hover:ring-[#B8E62E] transition-all"
                 >
                   {avatarUrl ? (
                     // eslint-disable-next-line @next/next/no-img-element
@@ -251,24 +251,24 @@ export default function ProfilePage() {
                   type="button"
                   onClick={() => fileInputRef.current?.click()}
                   aria-label="Change profile photo"
-                  className="absolute -bottom-1 -right-1 h-7 w-7 rounded-full bg-[#BBF451] hover:bg-[#A6DB46] text-[#181818] border-2 border-[#181818] flex items-center justify-center cursor-pointer transition-colors"
+                  className="absolute -bottom-1 -right-1 h-9 w-9 sm:h-7 sm:w-7 rounded-full bg-[#BBF451] max-md:bg-[#B8E62E] hover:bg-[#A6DB46] text-[#181818] max-md:text-[#14201B] border-2 border-[#181818] max-md:border-[#0B3D2E] flex items-center justify-center cursor-pointer transition-colors"
                 >
                   <Camera className="h-3.5 w-3.5" />
                 </button>
               </div>
 
               <div className="min-w-0 flex-1 space-y-1">
-                <p className="text-[18px] font-semibold text-white truncate leading-tight">
+                <p className="text-[19px] sm:text-[18px] font-semibold max-md:font-bold text-white break-words sm:truncate leading-snug sm:leading-tight">
                   {user?.name || profile.name}
                 </p>
-                <p className="text-[12px] text-[#8E8E8E] truncate">
+                <p className="text-[13px] sm:text-[12px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-white/65 break-all sm:truncate">
                   {user?.email || 'student@masterenglish.com'}
                 </p>
                 <div className="flex items-center gap-2 pt-0.5">
                   <button
                     type="button"
                     onClick={() => fileInputRef.current?.click()}
-                    className="text-[11px] font-semibold text-[#BBF451] hover:underline cursor-pointer"
+                    className="inline-flex min-h-11 sm:min-h-0 items-center px-1 sm:px-0 text-[13px] sm:text-[11px] font-semibold max-md:font-bold text-[#BBF451] max-md:text-[#B8E62E] hover:underline cursor-pointer"
                   >
                     {avatarUrl ? 'Change photo' : 'Upload photo'}
                   </button>
@@ -276,7 +276,7 @@ export default function ProfilePage() {
                     <button
                       type="button"
                       onClick={handleRemoveAvatar}
-                      className="inline-flex items-center gap-1 text-[11px] font-medium text-[#8E8E8E] hover:text-rose-400 cursor-pointer"
+                      className="inline-flex min-h-11 sm:min-h-0 items-center gap-1 px-1 sm:px-0 text-[13px] sm:text-[11px] font-medium text-[#8E8E8E] max-md:text-white/65 hover:text-rose-400 cursor-pointer"
                     >
                       <Trash2 className="h-3 w-3" />
                       <span>Remove</span>
@@ -287,30 +287,30 @@ export default function ProfilePage() {
             </div>
 
             {uploadError && (
-              <p className="text-[12px] text-rose-400 font-medium">{uploadError}</p>
+              <p className="text-[13px] sm:text-[12px] leading-relaxed sm:leading-normal text-rose-400 font-medium">{uploadError}</p>
             )}
 
-            <div className="pt-4 border-t border-white/10 space-y-2.5 text-[13px]">
+            <div className="pt-4 border-t border-white/10 space-y-3 sm:space-y-2.5 text-[14px] sm:text-[13px]">
               <div className="flex items-center justify-between">
-                <span className="text-[#8E8E8E]">Status</span>
-                <span className="px-2.5 py-0.5 rounded-full bg-[#BBF451] text-[#181818] text-[11px] font-semibold uppercase">
+                <span className="text-[#8E8E8E] max-md:text-white/65">Status</span>
+                <span className="px-2.5 py-1 sm:py-0.5 rounded-full bg-[#BBF451] max-md:bg-[#B8E62E] text-[#181818] max-md:text-[#14201B] text-[12px] sm:text-[11px] font-semibold max-md:font-bold uppercase">
                   {user?.accountStatus || 'ACTIVE'}
                 </span>
               </div>
               <div className="flex items-center justify-between">
-                <span className="text-[#8E8E8E]">Role</span>
+                <span className="text-[#8E8E8E] max-md:text-white/65">Role</span>
                 <span className="font-medium text-white capitalize">
                   {user?.role || 'student'}
                 </span>
               </div>
               <div className="flex items-center justify-between">
-                <span className="text-[#8E8E8E]">Questions answered</span>
+                <span className="text-[#8E8E8E] max-md:text-white/65">Questions answered</span>
                 <span className="font-medium text-white">
                   {stats.answered.toLocaleString()}
                 </span>
               </div>
               <div className="flex items-center justify-between">
-                <span className="text-[#8E8E8E]">Joined</span>
+                <span className="text-[#8E8E8E] max-md:text-white/65">Joined</span>
                 <span className="font-medium text-white">
                   {user?.createdAt
                     ? new Date(user.createdAt).toLocaleDateString(undefined, {
@@ -331,31 +331,31 @@ export default function ProfilePage() {
           </div>
 
           {/* Primary Goal Card */}
-          <div className="rounded-[20px] bg-white p-6 space-y-4 flex-1 flex flex-col justify-between">
+          <div className="rounded-[20px] bg-white max-md:rounded-3xl max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] max-md:border max-md:border-[#E7EFE9] p-5 sm:p-6 space-y-4 flex-1 flex flex-col justify-between">
             <div className="space-y-4">
               <div className="flex items-center justify-between">
-                <span className="font-mono text-[11px] uppercase text-[#8E8E8E]">
+                <span className="font-mono text-[12px] sm:text-[11px] uppercase text-[#8E8E8E] max-md:text-[#5C6B63]">
                   Primary Goal
                 </span>
                 <Link
                   href="/onboarding"
-                  className="text-[12px] font-semibold text-[#007AFF] hover:underline"
+                  className="inline-flex min-h-11 sm:min-h-0 items-center px-1 sm:px-0 text-[13px] sm:text-[12px] font-semibold max-md:font-bold text-[#007AFF] max-md:text-[#0B7A55] hover:underline"
                 >
                   Change
                 </Link>
               </div>
 
-              <div className="rounded-[14px] bg-[#F5F5F5] p-4 space-y-1.5">
+              <div className="rounded-[14px] bg-[#F5F5F5] max-md:bg-[#F7F5EF] max-md:rounded-[20px] max-md:border max-md:border-[#E7EFE9] p-3.5 sm:p-4 min-w-0 space-y-1.5">
                 <div className="flex items-center gap-2">
-                  <Target className="h-4 w-4 text-[#007AFF] shrink-0" />
-                  <p className="text-[14px] font-semibold text-[#181818] leading-snug">
+                  <Target className="h-4 w-4 text-[#007AFF] max-md:text-[#0B7A55] shrink-0" />
+                  <p className="text-[15px] sm:text-[14px] font-semibold max-md:font-bold text-[#181818] max-md:text-[#14201B] leading-snug break-words">
                     {primaryExam?.shortName || 'No target exam selected'}
                   </p>
                 </div>
-                <p className="pl-6 text-[12px] text-[#8E8E8E]">
+                <p className="pl-6 text-[13px] sm:text-[12px] leading-relaxed sm:leading-normal break-words text-[#8E8E8E] max-md:text-[#5C6B63]">
                   {primaryExam?.name ?? ''}
                 </p>
-                <p className="pl-6 text-[12px] text-[#8E8E8E]">
+                <p className="pl-6 text-[13px] sm:text-[12px] leading-relaxed sm:leading-normal break-words text-[#8E8E8E] max-md:text-[#5C6B63]">
                   {user?.targetExamDate ? `Target: ${user.targetExamDate}` : 'No target date set'}
                   {user?.dailyStudyMinutes ? ` · ${user.dailyStudyMinutes}m/day` : ''}
                 </p>
@@ -364,7 +364,7 @@ export default function ProfilePage() {
 
             <Link
               href="/study-plan"
-              className="inline-flex items-center justify-center gap-1.5 h-[42px] w-full rounded-[12px] bg-[#F5F5F5] hover:bg-[#181818] hover:text-white text-[#181818] text-[13px] font-semibold transition-colors"
+              className="inline-flex items-center justify-center gap-1.5 h-12 sm:h-[42px] w-full rounded-[12px] bg-[#F5F5F5] max-md:bg-[#EFF7E4] hover:bg-[#181818] max-md:hover:bg-[#0B3D2E] hover:text-white max-md:h-[52px] max-md:rounded-[16px] text-[#181818] max-md:text-[#14201B] text-[14px] sm:text-[13px] font-semibold max-md:font-bold transition-colors"
             >
               <span>View Study Plan</span>
               <ExternalLink className="h-3.5 w-3.5" />
@@ -372,18 +372,18 @@ export default function ProfilePage() {
           </div>
 
           {/* Edit name & exam date, in place (no onboarding round-trip) */}
-          <div className="rounded-[20px] bg-white p-6 space-y-4">
+          <div className="rounded-[20px] bg-white max-md:rounded-3xl max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] max-md:border max-md:border-[#E7EFE9] p-5 sm:p-6 space-y-4">
             <div className="space-y-1">
-              <span className="font-mono text-[11px] uppercase text-[#8E8E8E] block">
+              <span className="font-mono text-[12px] sm:text-[11px] uppercase text-[#8E8E8E] max-md:text-[#5C6B63] block">
                 Edit Name &amp; Exam Date
               </span>
-              <p className="text-[12px] text-[#8E8E8E]">
+              <p className="text-[13px] sm:text-[12px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-[#5C6B63]">
                 Saved to your account right here. To change the target exam itself, use Change above.
               </p>
             </div>
 
             <div className="space-y-1.5">
-              <label htmlFor="profile-name" className="block text-[13px] font-semibold text-[#181818]">
+              <label htmlFor="profile-name" className="block text-[14px] sm:text-[13px] font-semibold max-md:font-bold text-[#181818] max-md:text-[#14201B]">
                 Your name
               </label>
               <input
@@ -395,12 +395,12 @@ export default function ProfilePage() {
                   setProfileSaved(false);
                 }}
                 maxLength={100}
-                className="w-full h-[44px] px-4 rounded-[12px] bg-[#F5F5F5] border border-transparent focus:border-[#007AFF] focus:bg-white text-[15px] text-[#181818] outline-none transition-colors"
+                className="w-full h-12 sm:h-[44px] px-4 rounded-[12px] bg-[#F5F5F5] max-md:bg-[#F7F5EF] border border-transparent focus:border-[#007AFF] max-md:focus:border-[#0B7A55] focus:bg-white max-md:h-[54px] max-md:rounded-[16px] max-md:border-[#E7EFE9] text-[16px] sm:text-[15px] text-[#181818] max-md:text-[#14201B] outline-none transition-colors"
               />
             </div>
 
             <div className="space-y-1.5">
-              <label htmlFor="profile-exam-date" className="block text-[13px] font-semibold text-[#181818]">
+              <label htmlFor="profile-exam-date" className="block text-[14px] sm:text-[13px] font-semibold max-md:font-bold text-[#181818] max-md:text-[#14201B]">
                 Target exam date
               </label>
               <input
@@ -410,20 +410,20 @@ export default function ProfilePage() {
                 placeholder="YYYY-MM-DD"
                 value={editDate}
                 onChange={(event) => handleDateInput(event.target.value)}
-                className="w-full h-[44px] px-4 rounded-[12px] bg-[#F5F5F5] border border-transparent focus:border-[#007AFF] focus:bg-white text-[15px] text-[#181818] placeholder:text-[#8E8E8E] outline-none transition-colors"
+                className="w-full h-12 sm:h-[44px] px-4 rounded-[12px] bg-[#F5F5F5] max-md:bg-[#F7F5EF] border border-transparent focus:border-[#007AFF] max-md:focus:border-[#0B7A55] focus:bg-white max-md:h-[54px] max-md:rounded-[16px] max-md:border-[#E7EFE9] text-[16px] sm:text-[15px] text-[#181818] max-md:text-[#14201B] placeholder:text-[#8E8E8E] outline-none transition-colors"
               />
-              <p className="text-[12px] text-[#8E8E8E]">
+              <p className="text-[13px] sm:text-[12px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-[#5C6B63]">
                 Type the date as year-month-day. Leave it blank to clear the saved date.
               </p>
             </div>
 
             {profileError && (
-              <p role="alert" className="rounded-[12px] bg-rose-50 border border-rose-200 p-3 text-[13px] text-rose-700 font-medium">
+              <p role="alert" className="rounded-[12px] bg-rose-50 border border-rose-200 p-3.5 sm:p-3 text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-rose-700 font-medium">
                 {profileError}
               </p>
             )}
             {profileSaved && (
-              <p role="status" className="rounded-[12px] bg-emerald-50 border border-emerald-200 p-3 text-[13px] text-emerald-700 font-medium">
+              <p role="status" className="rounded-[12px] bg-emerald-50 border border-emerald-200 p-3.5 sm:p-3 text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-emerald-700 font-medium">
                 Saved — your name and exam date are updated.
               </p>
             )}
@@ -432,7 +432,7 @@ export default function ProfilePage() {
               type="button"
               onClick={handleSaveProfile}
               disabled={savingProfile}
-              className="inline-flex items-center justify-center h-[42px] w-full rounded-[12px] bg-[#181818] hover:bg-[#007AFF] disabled:opacity-60 text-white text-[13px] font-semibold transition-colors cursor-pointer"
+              className="inline-flex items-center justify-center h-12 sm:h-[42px] w-full rounded-[12px] bg-[#181818] max-md:bg-[#0B3D2E] hover:bg-[#007AFF] max-md:hover:bg-[#0B7A55] disabled:opacity-60 text-white max-md:h-[52px] max-md:rounded-[16px] text-[14px] sm:text-[13px] font-semibold max-md:font-bold transition-colors cursor-pointer"
             >
               {savingProfile ? 'Saving…' : 'Save name & exam date'}
             </button>
@@ -441,47 +441,47 @@ export default function ProfilePage() {
 
         {/* Right Column: Subscription Plan */}
         <div className="lg:col-span-8">
-          <div className="rounded-[20px] bg-white p-6 sm:p-7 h-full flex flex-col justify-between gap-6">
-            <div className="space-y-6">
+          <div className="rounded-[20px] bg-white max-md:rounded-3xl max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] max-md:border max-md:border-[#E7EFE9] p-5 sm:p-7 h-full flex flex-col justify-between gap-6">
+            <div className="space-y-5 sm:space-y-6">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-[#E0E0E0]/70">
                 <div className="space-y-1">
                   <div className="flex items-center gap-2">
-                    <CreditCard className="h-5 w-5 text-[#007AFF]" />
-                    <h2 className="text-[19px] font-semibold text-[#181818]">
+                    <CreditCard className="h-5 w-5 text-[#007AFF] max-md:text-[#0B7A55]" />
+                    <h2 className="text-[20px] sm:text-[19px] font-semibold max-md:font-bold leading-snug break-words text-[#181818] max-md:text-[#14201B]">
                       Current Subscription Plan
                     </h2>
                   </div>
-                  <p className="text-[13px] text-[#8E8E8E]">
+                  <p className="text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-[#5C6B63]">
                     Enrolled in the Master English Academy seasonal preparation package.
                   </p>
                 </div>
 
-                <span className="px-3.5 py-1.5 rounded-full bg-[#BBF451] text-[#181818] text-[12px] font-semibold uppercase self-start sm:self-auto">
+                <span className="px-3.5 py-1.5 rounded-full bg-[#BBF451] max-md:bg-[#B8E62E] text-[#181818] max-md:text-[#14201B] text-[13px] sm:text-[12px] font-semibold max-md:font-bold uppercase self-start sm:self-auto">
                   {planFeatures.title}
                 </span>
               </div>
 
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-                <div className="rounded-[14px] bg-[#F5F5F5] p-4">
-                  <span className="font-mono text-[10px] text-[#8E8E8E] uppercase block">
+                <div className="rounded-[14px] bg-[#F5F5F5] max-md:bg-[#F7F5EF] max-md:rounded-[20px] max-md:border max-md:border-[#E7EFE9] p-3.5 sm:p-4 min-w-0">
+                  <span className="font-mono text-[11px] sm:text-[10px] text-[#8E8E8E] max-md:text-[#5C6B63] uppercase block">
                     Billing Mode
                   </span>
-                  <p className="text-[15px] font-semibold text-[#181818] mt-1">Seasonal Pass</p>
-                  <span className="text-[11px] text-[#8E8E8E]">Exam Season 2026</span>
+                  <p className="text-[16px] sm:text-[15px] font-semibold max-md:font-bold leading-snug break-words text-[#181818] max-md:text-[#14201B] mt-1">Seasonal Pass</p>
+                  <span className="text-[12px] sm:text-[11px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-[#5C6B63]">Exam Season 2026</span>
                 </div>
 
-                <div className="rounded-[14px] bg-[#F5F5F5] p-4">
-                  <span className="font-mono text-[10px] text-[#8E8E8E] uppercase block">
+                <div className="rounded-[14px] bg-[#F5F5F5] max-md:bg-[#F7F5EF] max-md:rounded-[20px] max-md:border max-md:border-[#E7EFE9] p-3.5 sm:p-4 min-w-0">
+                  <span className="font-mono text-[11px] sm:text-[10px] text-[#8E8E8E] max-md:text-[#5C6B63] uppercase block">
                     Status
                   </span>
-                  <p className="text-[15px] font-semibold text-emerald-600 mt-1">
+                  <p className="text-[16px] sm:text-[15px] font-semibold max-md:font-bold leading-snug break-words text-emerald-600 mt-1">
                     {user?.subscriptionStatus === 'demo_active' ? 'Demo Active' : 'Active'}
                   </p>
-                  <span className="text-[11px] text-[#8E8E8E]">Valid access</span>
+                  <span className="text-[12px] sm:text-[11px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-[#5C6B63]">Valid access</span>
                 </div>
 
-                <div className="rounded-[14px] bg-[#F5F5F5] p-4 col-span-2 sm:col-span-1">
-                  <span className="font-mono text-[10px] text-[#8E8E8E] uppercase block">
+                <div className="rounded-[14px] bg-[#F5F5F5] max-md:bg-[#F7F5EF] max-md:rounded-[20px] max-md:border max-md:border-[#E7EFE9] p-3.5 sm:p-4 min-w-0 col-span-2 sm:col-span-1">
+                  <span className="font-mono text-[11px] sm:text-[10px] text-[#8E8E8E] max-md:text-[#5C6B63] uppercase block">
                     Valid Through
                   </span>
                   {/* The date comes from the account's own currentPeriodEnd
@@ -491,7 +491,7 @@ export default function ProfilePage() {
                       stored value is end-of-day UTC, so it is rendered
                       in UTC: rendering it in the viewer's timezone
                       shifted it to Jan 1, 2027 in +06. */}
-                  <p className="text-[15px] font-semibold text-[#181818] mt-1">
+                  <p className="text-[16px] sm:text-[15px] font-semibold max-md:font-bold leading-snug break-words text-[#181818] max-md:text-[#14201B] mt-1">
                     {user?.currentPeriodEnd
                       ? new Date(user.currentPeriodEnd).toLocaleDateString(undefined, {
                           timeZone: 'UTC',
@@ -501,7 +501,7 @@ export default function ProfilePage() {
                         })
                       : 'No expiry set'}
                   </p>
-                  <span className="text-[11px] text-[#8E8E8E]">
+                  <span className="text-[12px] sm:text-[11px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-[#5C6B63]">
                     {user?.currentPeriodEnd
                       ? 'End of current period'
                       : user?.subscriptionStatus === 'demo_active'
@@ -512,13 +512,13 @@ export default function ProfilePage() {
               </div>
 
               <div className="space-y-3">
-                <span className="font-mono text-[11px] uppercase tracking-wider text-[#8E8E8E] block">
+                <span className="font-mono text-[12px] sm:text-[11px] uppercase tracking-wider text-[#8E8E8E] max-md:text-[#5C6B63] block">
                   Included Features
                 </span>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {planFeatures.features.map((feature, idx) => (
-                    <div key={idx} className="flex items-start gap-2.5 text-[13px] text-[#181818]">
-                      <span className="mt-0.5 h-4 w-4 rounded-full bg-[#BBF451] text-[#181818] flex items-center justify-center shrink-0">
+                    <div key={idx} className="flex items-start gap-2.5 text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal break-words text-[#181818] max-md:text-[#14201B]">
+                      <span className="mt-0.5 h-5 w-5 sm:h-4 sm:w-4 rounded-full bg-[#BBF451] max-md:bg-[#B8E62E] text-[#181818] max-md:text-[#14201B] flex items-center justify-center shrink-0">
                         <Check className="h-3 w-3 stroke-[2.5]" />
                       </span>
                       <span>{feature}</span>
@@ -528,13 +528,13 @@ export default function ProfilePage() {
               </div>
             </div>
 
-            <div className="pt-4 border-t border-[#E0E0E0]/70 flex flex-col sm:flex-row items-center justify-between gap-3">
-              <p className="text-[13px] text-[#8E8E8E]">
+            <div className="pt-4 border-t border-[#E0E0E0]/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <p className="text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-[#5C6B63]">
                 Looking for unlimited full mock tests &amp; priority adaptive study queues?
               </p>
               <Link
                 href="/pricing"
-                className="inline-flex items-center gap-1.5 h-[42px] px-5 rounded-[14px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-[13px] font-semibold transition-colors shrink-0"
+                className="inline-flex w-full sm:w-auto items-center justify-center gap-1.5 h-12 sm:h-[42px] px-5 rounded-[14px] bg-[#007AFF] max-md:bg-[#0B3D2E] hover:bg-[#0061D6] max-md:hover:bg-[#0B7A55] text-white max-md:h-[52px] max-md:rounded-[16px] text-[14px] sm:text-[13px] font-semibold max-md:font-bold transition-colors shrink-0"
               >
                 <span>Explore Plans</span>
                 <ArrowRight className="h-4 w-4" />
@@ -545,27 +545,27 @@ export default function ProfilePage() {
       </div>
 
       {/* Full-Width Academic Data Privacy & Security Card */}
-      <div className="w-full rounded-[20px] bg-white p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="w-full rounded-[20px] bg-white max-md:rounded-3xl max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] max-md:border max-md:border-[#E7EFE9] p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="space-y-1.5 max-w-3xl">
-          <div className="flex items-center gap-2 text-[15px] font-semibold text-[#181818]">
-            <Shield className="h-4 w-4 text-[#007AFF] shrink-0" />
+          <div className="flex items-center gap-2 text-[16px] sm:text-[15px] font-semibold max-md:font-bold text-[#181818] max-md:text-[#14201B]">
+            <Shield className="h-4 w-4 text-[#007AFF] max-md:text-[#0B7A55] shrink-0" />
             <span>Academic Data Privacy &amp; Security</span>
           </div>
-          <p className="text-[13px] text-[#8E8E8E] leading-relaxed">
+          <p className="text-[14px] sm:text-[13px] text-[#8E8E8E] max-md:text-[#5C6B63] leading-relaxed">
             Your learning progress, saved vocabulary, mistake recovery ledger, and profile photo are stored securely under your account session. Review our policies anytime for full transparency.
           </p>
         </div>
 
-        <div className="flex items-center gap-2.5 shrink-0">
+        <div className="flex items-center gap-2.5 shrink-0 w-full md:w-auto">
           <Link
             href="/privacy"
-            className="inline-flex items-center justify-center h-[40px] px-4 rounded-[12px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[#181818] text-[13px] font-semibold transition-colors"
+            className="inline-flex flex-1 md:flex-none items-center justify-center h-11 sm:h-[40px] px-4 rounded-[12px] bg-[#F5F5F5] max-md:bg-[#F7F5EF] hover:bg-[#EAEAEA] max-md:hover:bg-[#EFF7E4] text-[#181818] max-md:text-[#14201B] max-md:rounded-full max-md:border max-md:border-[#E7EFE9] text-[14px] sm:text-[13px] font-semibold max-md:font-bold transition-colors"
           >
             Privacy Policy
           </Link>
           <Link
             href="/terms"
-            className="inline-flex items-center justify-center h-[40px] px-4 rounded-[12px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[#181818] text-[13px] font-semibold transition-colors"
+            className="inline-flex flex-1 md:flex-none items-center justify-center h-11 sm:h-[40px] px-4 rounded-[12px] bg-[#F5F5F5] max-md:bg-[#F7F5EF] hover:bg-[#EAEAEA] max-md:hover:bg-[#EFF7E4] text-[#181818] max-md:text-[#14201B] max-md:rounded-full max-md:border max-md:border-[#E7EFE9] text-[14px] sm:text-[13px] font-semibold max-md:font-bold transition-colors"
           >
             Terms of Service
           </Link>

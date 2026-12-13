@@ -160,6 +160,23 @@ export interface StudentStats {
   } | null;
   challenge: { doneToday: boolean; totalDone: number; streakDays: number };
   mistakesCount: number;
+  /**
+   * Most recent submitted attempts, newest first, capped at 20. Built
+   * from the same index entries getStudentStats already reads, so the
+   * attempt-history list on Progress costs no extra Blob reads. Each
+   * entry links to the existing results route for that attempt.
+   */
+  recentAttempts: Array<{
+    attemptId: string;
+    label: AttemptLabel;
+    submittedAt: string;
+    correct: number;
+    wrong: number;
+    unanswered: number;
+    total: number;
+    percentage: number;
+    topics: string[];
+  }>;
 }
 
 function studentFileKey(userId: string): string {
@@ -488,6 +505,20 @@ export async function getStudentStats(userId: string): Promise<StudentStats> {
       streakDays: streakFromDates(challengeDates),
     },
     mistakesCount: mistakes.filter((m) => !m.resolved).length,
+    recentAttempts: [...submitted]
+      .sort((a, b) => (b.submittedAt as string).localeCompare(a.submittedAt as string))
+      .slice(0, 20)
+      .map((entry) => ({
+        attemptId: entry.attemptId,
+        label: entry.label,
+        submittedAt: entry.submittedAt as string,
+        correct: entry.correct,
+        wrong: entry.wrong,
+        unanswered: entry.unanswered,
+        total: entry.total,
+        percentage: entry.percentage,
+        topics: entry.topics,
+      })),
   };
 }
 

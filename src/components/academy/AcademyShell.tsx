@@ -19,9 +19,9 @@ export function AcademyShell({
 }) {
   return (
     <StudentStatsProvider initialStats={initialStats}>
-      <div className="min-h-screen flex flex-col lg:flex-row bg-[#F5F5F5] text-[#181818]">
+      <div className="min-h-screen flex flex-col lg:flex-row bg-[#F5F5F5] text-[#181818] max-md:bg-[#F7F5EF] max-md:text-[#14201B]">
         <AcademySidebar />
-        <main className="flex-1 min-w-0 pb-24 lg:pb-12 animate-in">{children}</main>
+        <main className="flex-1 min-w-0 pb-[calc(6.5rem+env(safe-area-inset-bottom,0px))] max-md:pb-[calc(8.25rem+env(safe-area-inset-bottom,0px))] lg:pb-12 animate-in">{children}</main>
         <AcademyBottomNav />
       </div>
     </StudentStatsProvider>

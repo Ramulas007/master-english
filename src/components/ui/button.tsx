@@ -18,10 +18,10 @@ const buttonVariants = cva(
         warning: 'bg-amber-500 text-white shadow-sm hover:bg-amber-600',
       },
       size: {
-        default: 'h-11 px-5 py-2.5',
-        sm: 'h-9 rounded-lg px-3 text-xs',
-        lg: 'h-13 rounded-2xl px-8 text-base font-bold',
-        icon: 'h-10 w-10',
+        default: 'h-12 px-5 py-2.5 text-[15px] sm:h-11 sm:text-sm',
+        sm: 'h-11 rounded-xl px-4 text-[13px] sm:h-9 sm:rounded-lg sm:px-3 sm:text-xs',
+        lg: 'h-14 rounded-2xl px-8 text-base font-bold sm:h-13',
+        icon: 'h-11 w-11 sm:h-10 sm:w-10',
       },
     },
     defaultVariants: {

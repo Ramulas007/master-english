@@ -158,33 +158,33 @@ function McqExamResults({
   }
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
-      <header className="rounded-2xl border border-border bg-card p-6 text-center">
-        <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Exam submitted</p>
-        <h1 className="mt-2 text-4xl font-extrabold">{result.score} / {result.total}</h1>
-        <p className="mt-1 text-sm font-semibold text-primary">{result.percentage}%</p>
+    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-28 sm:py-8 space-y-5 sm:space-y-6">
+      <header className="rounded-2xl border border-border bg-card p-5 sm:p-6 text-center max-md:rounded-3xl max-md:border-0 max-md:bg-[#0B3D2E] max-md:p-6 max-md:text-white max-md:shadow-[0_12px_28px_rgba(11,61,46,0.22)]">
+        <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground max-md:text-[#B8E62E] max-md:tracking-[0.08em]">Exam submitted</p>
+        <h1 className="mt-2 text-4xl font-extrabold max-md:text-white">{result.score} / {result.total}</h1>
+        <p className="mt-1 text-sm font-semibold text-primary max-md:text-[#B8E62E] max-md:text-base max-md:font-extrabold">{result.percentage}%</p>
         {result.negativeMarking > 0 && (
-          <p className="mt-1 text-sm font-semibold text-rose-600">
+          <p className="mt-1 text-sm font-semibold text-rose-600 max-md:text-rose-300">
             Score with negative marking (−{result.negativeMarking} per wrong): {result.negativeScore} / {result.total}
           </p>
         )}
-        <p className="mt-2 text-xs text-muted-foreground">
+        <p className="mt-2 text-[13px] sm:text-xs leading-relaxed text-muted-foreground max-md:text-white/80">
           Correct {result.correct} · Wrong {result.wrong} · Unanswered {result.unanswered} ·
           {' '}Time {formatTime(result.timeTakenSeconds)}
         </p>
-        <p className="mt-1 text-xs text-muted-foreground">
+        <p className="mt-1 text-[13px] sm:text-xs leading-relaxed text-muted-foreground max-md:text-white/70">
           Time analysis: average {result.total ? Math.round(result.timeTakenSeconds / result.total) : 0}s per question
           {result.timeTakenSeconds > 0 && result.total > 0 && ` · pace ${Math.round(result.timeTakenSeconds / result.total)}s/question`}
         </p>
       </header>
 
-      <section className="rounded-2xl border border-border bg-card p-5">
-        <h2 className="font-bold mb-4">Performance by topic</h2>
+      <section className="rounded-2xl border border-border bg-card p-4 sm:p-5 max-md:rounded-3xl max-md:border-0 max-md:bg-white max-md:p-[18px] max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)]">
+        <h2 className="font-bold mb-4 max-md:text-[#14201B] max-md:font-extrabold">Performance by topic</h2>
         <div className="space-y-3">
           {Object.entries(result.perTopic).map(([topic, stats]) => (
-            <div key={topic} className="flex items-center justify-between gap-4 text-sm">
-              <span>{topic}</span>
-              <span className="font-semibold text-muted-foreground">
+            <div key={topic} className="flex items-center justify-between gap-3 sm:gap-4 text-[15px] sm:text-sm max-md:rounded-2xl max-md:bg-[#F7F5EF] max-md:px-4 max-md:py-3 max-md:text-[#14201B]">
+              <span className="min-w-0 break-words leading-relaxed">{topic}</span>
+              <span className="shrink-0 font-semibold text-muted-foreground max-md:text-[#5C6B63]">
                 {stats.correct} / {stats.total} · {stats.total ? Math.round((stats.correct / stats.total) * 100) : 0}%
               </span>
             </div>
@@ -194,31 +194,31 @@ function McqExamResults({
 
       <section className="space-y-3">
         <div>
-          <h2 className="text-xl font-bold">Review answers</h2>
-          <p className="text-xs text-muted-foreground mt-1">
+          <h2 className="text-xl font-bold max-md:text-[#14201B] max-md:font-extrabold">Review answers</h2>
+          <p className="text-[13px] sm:text-xs leading-relaxed text-muted-foreground max-md:text-[#5C6B63] mt-1">
             Expand a question to review it. Answers come from the printed key and have not been independently verified.
           </p>
         </div>
         {result.results.map((item) => (
-          <details key={item.serial} className="rounded-2xl border border-border bg-card">
-            <summary className="flex cursor-pointer flex-wrap items-center justify-between gap-2 p-5">
-              <span className="text-xs font-semibold text-muted-foreground">
+          <details key={item.serial} className="rounded-2xl border border-border bg-card max-md:rounded-3xl max-md:border-0 max-md:bg-white max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)]">
+            <summary className="flex min-h-[56px] sm:min-h-0 cursor-pointer flex-wrap items-center justify-between gap-2 p-4 sm:p-5">
+              <span className="min-w-0 break-words text-[13px] sm:text-xs font-semibold leading-relaxed text-muted-foreground max-md:text-[#5C6B63]">
                 {item.topic} · {item.serial}
               </span>
-              <span className={item.selectedIndex === item.correctIndex ? 'text-xs font-bold text-emerald-600' : 'text-xs font-bold text-rose-600'}>
+              <span className={item.selectedIndex === item.correctIndex ? 'shrink-0 text-[13px] sm:text-xs font-bold text-emerald-600 max-md:text-[#0B7A55]' : 'shrink-0 text-[13px] sm:text-xs font-bold text-rose-600'}>
                 {item.selectedIndex === null ? 'Unanswered' : item.selectedIndex === item.correctIndex ? 'Correct' : 'Incorrect'}
               </span>
             </summary>
-            <div className="space-y-3 border-t border-border p-5">
-              <p className="font-semibold leading-relaxed">{item.question}</p>
-              <p className="text-sm text-muted-foreground">
+            <div className="space-y-3 border-t border-border p-4 sm:p-5 max-md:border-[#E7EFE9]">
+              <p className="min-w-0 break-words text-[17px] sm:text-base font-semibold leading-relaxed max-md:text-[#14201B] max-md:font-bold">{item.question}</p>
+              <p className="min-w-0 break-words text-[15px] sm:text-sm leading-relaxed text-muted-foreground max-md:text-[#5C6B63]">
                 Your answer: {item.selectedIndex === null ? 'Unanswered' : item.options[item.selectedIndex]}
               </p>
-              <p className="text-sm font-semibold">
+              <p className="min-w-0 break-words text-[15px] sm:text-sm leading-relaxed font-semibold max-md:text-[#14201B]">
                 Printed key: {item.answerText} ({String.fromCharCode(65 + item.correctIndex)})
               </p>
               {item.explanation && (
-                <p className="text-sm leading-relaxed rounded-xl bg-muted/50 p-3">
+                <p className="min-w-0 break-words text-[15px] sm:text-sm leading-relaxed rounded-xl bg-muted/50 p-4 sm:p-3 max-md:rounded-2xl max-md:bg-[#EFF7E4] max-md:text-[#14201B]">
                   <span className="font-semibold">Why: </span>
                   {item.explanation}
                 </p>
@@ -226,24 +226,24 @@ function McqExamResults({
               <div className="flex flex-wrap gap-2 pt-1">
                 <Link
                   href={`/learn/${slugifyTopic(item.topic)}`}
-                  className="rounded-lg bg-secondary px-3 py-2 text-xs font-bold"
+                  className="inline-flex min-h-[44px] sm:min-h-0 items-center rounded-lg bg-secondary px-3.5 sm:px-3 py-2 text-[13px] sm:text-xs font-bold leading-snug max-md:rounded-full max-md:bg-[#EFF7E4] max-md:text-[#0B3D2E]"
                 >
                   Learn the {item.topic} rule
                 </Link>
                 <Link
                   href={`/exams/mcq/create?topic=${encodeURIComponent(item.topic)}`}
-                  className="rounded-lg border border-border px-3 py-2 text-xs font-bold"
+                  className="inline-flex min-h-[44px] sm:min-h-0 items-center rounded-lg border border-border px-3.5 sm:px-3 py-2 text-[13px] sm:text-xs font-bold leading-snug max-md:rounded-full max-md:border-[#E1E8E0] max-md:bg-white max-md:text-[#14201B]"
                 >
                   Try a similar question
                 </Link>
                 {vocabTopics.includes(item.topic) && item.selectedIndex !== item.correctIndex && savedVocabSerials.has(item.serial) && (
-                  <span className="rounded-lg bg-amber-100 px-3 py-2 text-xs font-semibold text-amber-800">
+                  <span className="inline-flex min-h-[44px] sm:min-h-0 items-center rounded-lg bg-amber-100 px-3.5 max-md:rounded-full sm:px-3 py-2 text-[13px] sm:text-xs font-semibold leading-snug text-amber-800">
                     &ldquo;{item.answerText}&rdquo; saved to your vocabulary deck
                   </span>
                 )}
               </div>
-              <div className="space-y-2 border-t border-border pt-3">
-                <label className="block text-xs font-semibold" htmlFor={`report-${item.serial}`}>
+              <div className="space-y-2 border-t border-border pt-3 max-md:border-[#E7EFE9]">
+                <label className="block text-[13px] sm:text-xs font-semibold" htmlFor={`report-${item.serial}`}>
                   Report a possible wrong question
                 </label>
                 <textarea
@@ -252,7 +252,7 @@ function McqExamResults({
                   onChange={(event) => setNotes((current) => ({ ...current, [item.serial]: event.target.value }))}
                   maxLength={1000}
                   placeholder="Describe the issue for the content reviewer."
-                  className="min-h-20 w-full rounded-lg border border-input bg-background p-3 text-sm"
+                  className="min-h-24 sm:min-h-20 w-full rounded-lg border border-input bg-background p-3.5 sm:p-3 text-base sm:text-sm leading-relaxed max-md:rounded-2xl max-md:border-[#E7EFE9] max-md:bg-[#F7F5EF] max-md:text-[#14201B]"
                 />
                 <div className="flex items-center gap-3">
                   <button
@@ -263,12 +263,12 @@ function McqExamResults({
                       reportStatuses[item.serial] === 'Sending report…' ||
                       reportStatuses[item.serial] === 'Report recorded.'
                     }
-                    className="rounded-lg border border-border px-3 py-2 text-xs font-bold disabled:opacity-50"
+                    className="min-h-[48px] sm:min-h-0 rounded-lg border border-border px-4 sm:px-3 py-2.5 sm:py-2 text-sm sm:text-xs font-bold disabled:opacity-50 max-md:rounded-full max-md:border-[#E1E8E0] max-md:bg-white max-md:text-[#14201B]"
                   >
                     Submit report
                   </button>
                   {reportStatuses[item.serial] && (
-                    <span role="status" className="text-xs text-muted-foreground">{reportStatuses[item.serial]}</span>
+                    <span role="status" className="text-[13px] sm:text-xs leading-relaxed text-muted-foreground max-md:text-[#5C6B63]">{reportStatuses[item.serial]}</span>
                   )}
                 </div>
               </div>
@@ -277,7 +277,7 @@ function McqExamResults({
         ))}
       </section>
 
-      <div className="flex flex-wrap gap-3">
+      <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3">
         <button
           type="button"
           disabled={retaking}
@@ -299,11 +299,11 @@ function McqExamResults({
               setRetaking(false);
             }
           }}
-          className="rounded-xl bg-primary px-5 py-3 text-sm font-bold text-primary-foreground disabled:opacity-50"
+          className="flex min-h-[52px] sm:min-h-0 w-full sm:w-auto items-center justify-center rounded-xl bg-primary px-5 py-3.5 sm:py-3 text-[15px] sm:text-sm font-bold text-primary-foreground disabled:opacity-50 max-md:min-h-[56px] max-md:rounded-[20px] max-md:bg-[#0B3D2E] max-md:shadow-[0_10px_24px_rgba(11,61,46,0.25)]"
         >
           {retaking ? 'Starting…' : 'Retake with same settings'}
         </button>
-        <Link href="/exams/mcq/create" className="rounded-xl border border-border px-5 py-3 text-sm font-bold">
+        <Link href="/exams/mcq/create" className="flex min-h-[52px] sm:min-h-0 w-full sm:w-auto items-center justify-center rounded-xl border border-border px-5 py-3.5 sm:py-3 text-[15px] sm:text-sm font-bold max-md:min-h-[56px] max-md:rounded-[20px] max-md:border-0 max-md:bg-white max-md:text-[#14201B] max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)]">
           New exam
         </Link>
         {missedSerials.length > 0 && (
@@ -311,7 +311,7 @@ function McqExamResults({
             type="button"
             disabled={retesting}
             onClick={() => void retestMistakes()}
-            className="rounded-xl bg-[#BBF451] px-5 py-3 text-sm font-bold text-[#181818] disabled:opacity-50"
+            className="flex min-h-[52px] sm:min-h-0 w-full sm:w-auto items-center justify-center rounded-xl bg-[#BBF451] px-5 py-3.5 sm:py-3 text-[15px] sm:text-sm font-bold leading-snug text-[#181818] disabled:opacity-50 max-md:min-h-[56px] max-md:rounded-[20px] max-md:bg-[#B8E62E] max-md:text-[#0B3D2E]"
           >
             {retesting ? 'Starting…' : `Re-test only my ${missedSerials.length} mistake${missedSerials.length === 1 ? '' : 's'}`}
           </button>
@@ -348,16 +348,16 @@ export function McqExamResultsPage({ attemptId }: { attemptId: string }) {
 
   if (error) {
     return (
-      <div className="mx-auto max-w-3xl space-y-3 p-8">
-        <h1 className="text-xl font-bold">Result unavailable</h1>
+      <div className="mx-auto max-w-3xl space-y-3 px-4 py-8 sm:p-8">
+        <h1 className="text-xl font-bold max-md:text-[#14201B] max-md:font-extrabold">Result unavailable</h1>
         <p role="alert" className="text-sm text-rose-600">{error}</p>
-        <Link href="/exams/mcq" className="text-sm font-semibold text-primary">Return to topics</Link>
+        <Link href="/exams/mcq" className="inline-flex min-h-[44px] sm:min-h-0 items-center text-[15px] sm:text-sm font-semibold text-primary max-md:text-[#0B7A55]">Return to topics</Link>
       </div>
     );
   }
 
   if (!result) {
-    return <div className="mx-auto max-w-4xl p-8 text-sm text-muted-foreground">Loading result…</div>;
+    return <div className="mx-auto max-w-4xl px-4 py-8 sm:p-8 text-[15px] sm:text-sm text-muted-foreground max-md:text-[#5C6B63]">Loading result…</div>;
   }
 
   return (
@@ -656,17 +656,17 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
   }
 
   if (loading && !attemptState) {
-    return <div className="max-w-4xl mx-auto p-8 text-sm text-muted-foreground">Loading exam…</div>;
+    return <div className="max-w-4xl mx-auto px-4 py-8 sm:p-8 text-[15px] sm:text-sm text-muted-foreground max-md:text-[#5C6B63]">Loading exam…</div>;
   }
 
   if (!attemptState) {
     return (
-      <div className="max-w-3xl mx-auto p-8 space-y-3">
-        <h1 className="text-xl font-bold">Exam unavailable</h1>
+      <div className="max-w-3xl mx-auto px-4 py-8 sm:p-8 space-y-3">
+        <h1 className="text-xl font-bold max-md:text-[#14201B] max-md:font-extrabold">Exam unavailable</h1>
         <p role="alert" className="text-sm text-rose-600">
           {error || 'This in-progress attempt may have been lost when the server restarted.'}
         </p>
-        <Link href="/exams/mcq" className="text-sm font-semibold text-primary">Return to topics</Link>
+        <Link href="/exams/mcq" className="inline-flex min-h-[44px] sm:min-h-0 items-center text-[15px] sm:text-sm font-semibold text-primary max-md:text-[#0B7A55]">Return to topics</Link>
       </div>
     );
   }
@@ -678,42 +678,52 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
   const isLearnMode = attemptState.mode === 'learn';
 
   return (
-    <div className="min-h-[calc(100vh-7rem)] bg-background">
-      <header className="sticky top-0 z-30 border-b border-border bg-card/95 px-4 py-3 backdrop-blur">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-3">
-          <div>
-            <p className="text-sm font-bold">
-              Master English MCQ Exam{' '}
-              <span className="ml-1 rounded-full bg-secondary px-2 py-0.5 text-[11px] font-bold text-muted-foreground">
+    <div className="min-h-[calc(100vh-7rem)] bg-background max-md:bg-[#F7F5EF] max-md:text-[#14201B]">
+      <header className="sticky top-0 z-30 border-b border-border bg-card/95 px-4 py-2.5 sm:py-3 backdrop-blur max-md:border-0 max-md:bg-[#F7F5EF]/95 max-md:px-[18px] max-md:pt-4 max-md:pb-3">
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 sm:gap-3">
+          <div className="min-w-0">
+            <p className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[15px] sm:text-sm font-bold leading-snug max-md:text-[#14201B] max-md:font-extrabold">
+              <span className="max-md:hidden">Master English MCQ Exam</span><span className="md:hidden">MCQ Exam</span>{' '}
+              <span className="sm:ml-1 rounded-full bg-secondary px-2 py-0.5 text-[11px] font-bold text-muted-foreground max-md:bg-white max-md:text-[#0B7A55] max-md:shadow-[0_4px_12px_rgba(11,61,46,0.08)]">
                 {isLearnMode ? 'Learn mode' : 'Exam mode'}
               </span>
               {attemptState.negativeMarking > 0 && (
-                <span className="ml-1 rounded-full bg-rose-100 px-2 py-0.5 text-[11px] font-bold text-rose-700">
+                <span className="sm:ml-1 rounded-full bg-rose-100 px-2 py-0.5 text-[11px] font-bold text-rose-700">
                   −{attemptState.negativeMarking} per wrong
                 </span>
               )}
             </p>
-            <p className="text-xs text-muted-foreground">
+            <p className="mt-0.5 sm:mt-0 text-[13px] sm:text-xs leading-snug text-muted-foreground max-md:text-[#5C6B63]">
               Page {pageIndex + 1} of {totalPages} · Questions {pageStart + 1}–{pageEnd} of {attemptState.total} · {answeredCount} answered
             </p>
           </div>
-          <div className="flex items-center gap-3">
-            <p className="font-mono text-sm font-bold" aria-live="polite">{timerLabel}</p>
+          <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+            <p className="font-mono text-[13px] sm:text-sm font-bold leading-snug max-md:rounded-full max-md:bg-[#0B3D2E] max-md:px-3 max-md:py-2.5 max-md:text-[12px] max-md:text-white" aria-live="polite">{timerLabel}</p>
             <button
               type="button"
               onClick={() => setSubmitDialogOpen(true)}
-              className="rounded-lg bg-primary px-4 py-2 text-xs font-bold text-primary-foreground"
+              className="min-h-[44px] sm:min-h-0 rounded-lg bg-primary px-4 py-2.5 sm:py-2 text-sm sm:text-xs font-bold text-primary-foreground max-md:rounded-full max-md:bg-[#B8E62E] max-md:text-[#0B3D2E]"
             >
               Submit
             </button>
           </div>
         </div>
+        {/* Phone app progress: answered count / total, from the same state
+            as the header meta. Hidden at md and up (desktop untouched). */}
+        <div className="mx-auto mt-3 max-w-6xl md:hidden" aria-hidden="true">
+          <div className="h-2 overflow-hidden rounded-full bg-[#E7EFE9]">
+            <div
+              className="h-full rounded-full bg-[#0B7A55] transition-all duration-300"
+              style={{ width: `${attemptState.total ? Math.round((answeredCount / attemptState.total) * 100) : 0}%` }}
+            />
+          </div>
+        </div>
       </header>
 
-      <main className="mx-auto grid max-w-6xl gap-5 p-4 sm:p-6 lg:grid-cols-[minmax(0,2fr)_minmax(16rem,1fr)]">
+      <main className="mx-auto grid max-w-6xl gap-4 sm:gap-5 px-4 pt-4 pb-28 sm:p-6 lg:grid-cols-[minmax(0,2fr)_minmax(16rem,1fr)] max-md:px-[18px]">
         <section className="space-y-4">
           {pageLoading ? (
-            <div className="rounded-2xl border border-border bg-card p-8 text-sm text-muted-foreground">
+            <div className="rounded-2xl border border-border bg-card p-5 sm:p-8 text-[15px] sm:text-sm leading-relaxed text-muted-foreground max-md:text-[#5C6B63] max-md:rounded-3xl max-md:border-0 max-md:bg-white max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)]">
               Loading questions {pageStart + 1}–{pageEnd}…
             </div>
           ) : (
@@ -728,26 +738,26 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
                 <article
                   key={pageQuestion.serial}
                   id={`mcq-question-${qIndex}`}
-                  className="rounded-2xl border border-border bg-card p-5 sm:p-7 scroll-mt-24"
+                  className="min-w-0 rounded-2xl border border-border bg-card p-4 sm:p-7 scroll-mt-36 sm:scroll-mt-24 max-md:rounded-3xl max-md:border-0 max-md:bg-white max-md:p-[22px] max-md:shadow-[0_10px_28px_rgba(11,61,46,0.09)]"
                 >
-                  <div className="mb-5 flex flex-wrap items-center justify-between gap-3 border-b border-border pb-4">
-                    <div>
-                      <p className="text-xs font-bold uppercase text-muted-foreground">
+                  <div className="mb-4 sm:mb-5 flex flex-wrap items-center justify-between gap-2 sm:gap-3 border-b border-border pb-3 sm:pb-4 max-md:border-[#E7EFE9]">
+                    <div className="min-w-0">
+                      <p className="min-w-0 break-words text-[13px] sm:text-xs font-bold uppercase leading-relaxed text-muted-foreground max-md:text-[#0B7A55] max-md:tracking-[0.08em]">
                         {pageQuestion.topic} · Question {qIndex + 1} of {attemptState.total}
                       </p>
-                      <p className="mt-1 font-mono text-[11px] text-muted-foreground">{pageQuestion.serial}</p>
+                      <p className="mt-1 font-mono text-xs sm:text-[11px] text-muted-foreground max-md:text-[#5C6B63]">{pageQuestion.serial}</p>
                     </div>
                     <button
                       type="button"
                       onClick={() => void toggleReview(pageQuestion)}
                       disabled={savingReview}
-                      className={`rounded-lg border px-3 py-2 text-xs font-bold disabled:opacity-50 ${currentMarked ? 'border-amber-500 bg-amber-500/10 text-amber-700' : 'border-border'}`}
+                      className={`min-h-[44px] sm:min-h-0 shrink-0 rounded-lg border px-3.5 sm:px-3 py-2.5 sm:py-2 text-[13px] sm:text-xs font-bold disabled:opacity-50 max-md:rounded-full ${currentMarked ? 'border-amber-500 bg-amber-500/10 text-amber-700' : 'border-border max-md:border-[#E1E8E0] max-md:bg-white max-md:text-[#5C6B63]'}`}
                     >
                       {currentMarked ? 'Marked for review' : 'Mark for review'}
                     </button>
                   </div>
-                  <h2 className="text-lg font-semibold leading-relaxed">{pageQuestion.question}</h2>
-                  <div className="mt-6 space-y-3">
+                  <h2 className="min-w-0 break-words text-[18px] sm:text-lg font-semibold leading-relaxed max-md:text-[21px] max-md:font-bold max-md:leading-[1.45] max-md:text-[#14201B]">{pageQuestion.question}</h2>
+                  <div className="mt-5 sm:mt-6 space-y-2.5 sm:space-y-3">
                     {pageQuestion.options.map((option, optionIndex) => {
                       const isSelected = currentAnswer === optionIndex;
                       return (
@@ -757,34 +767,34 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
                           disabled={saving}
                           onClick={() => void selectOption(pageQuestion, optionIndex)}
                           aria-pressed={isSelected}
-                          className={`flex w-full items-center gap-3 rounded-xl border p-4 text-left text-sm transition disabled:opacity-60 ${
+                          className={`flex min-h-[56px] sm:min-h-0 w-full items-center gap-3.5 sm:gap-3 rounded-xl border px-4 py-3.5 sm:p-4 text-left text-base sm:text-sm leading-relaxed transition disabled:opacity-60 max-md:min-h-[60px] max-md:rounded-[19px] max-md:border-2 max-md:p-4 max-md:text-[#14201B] ${
                             isSelected
-                              ? 'border-primary bg-primary/5 font-semibold'
-                              : 'border-border hover:bg-secondary/50'
+                              ? 'border-primary bg-primary/5 font-semibold max-md:border-[#0B7A55] max-md:bg-[#F2FAE9]'
+                              : 'border-border hover:bg-secondary/50 max-md:border-[#E7EFE9] max-md:bg-white'
                           }`}
                         >
-                          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border text-xs font-bold">
+                          <span className={`flex h-8 w-8 sm:h-7 sm:w-7 shrink-0 items-center justify-center rounded-full border text-[13px] sm:text-xs font-bold max-md:h-[34px] max-md:w-[34px] max-md:border-0 max-md:text-[15px] max-md:font-extrabold ${isSelected ? 'max-md:bg-[#0B7A55] max-md:text-white' : 'max-md:bg-[#EFF7E4] max-md:text-[#0B7A55]'}`}>
                             {String.fromCharCode(65 + optionIndex)}
                           </span>
-                          <span>{option}</span>
+                          <span className="min-w-0 flex-1 break-words leading-relaxed">{option}</span>
                         </button>
                       );
                     })}
                   </div>
-                  <div className="mt-4 flex flex-wrap items-center gap-2 text-xs">
-                    <span className="font-semibold text-muted-foreground">How sure are you?</span>
+                  <div className="mt-4 flex flex-wrap items-center gap-2 text-[13px] sm:text-xs">
+                    <span className="font-semibold text-muted-foreground max-md:text-[#5C6B63]">How sure are you?</span>
                     {(['sure', 'guess'] as const).map((level) => (
                       <button
                         key={level}
                         type="button"
                         onClick={() => setQuestionConfidence(qIndex, level)}
                         aria-pressed={questionConfidence === level}
-                        className={`rounded-full px-3 py-1.5 font-bold ${questionConfidence === level ? 'bg-primary text-primary-foreground' : 'bg-secondary text-muted-foreground'}`}
+                        className={`min-h-[44px] sm:min-h-0 rounded-full px-4 sm:px-3 py-2.5 sm:py-1.5 text-[13px] sm:text-xs font-bold max-md:px-5 ${questionConfidence === level ? 'bg-primary text-primary-foreground max-md:bg-[#0B3D2E]' : 'bg-secondary text-muted-foreground max-md:border max-md:border-[#E1E8E0] max-md:bg-white max-md:text-[#14201B]'}`}
                       >
                         {level === 'sure' ? 'Sure' : 'Guess'}
                       </button>
                     ))}
-                    <span className="text-muted-foreground">
+                    <span className="leading-relaxed text-muted-foreground max-md:text-[#5C6B63]">
                       {answeredSeconds[qIndex] !== undefined
                         ? `Answered in ${answeredSeconds[qIndex]}s`
                         : 'Not answered yet'}
@@ -794,25 +804,25 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
               );
             })
           )}
-          {saving && <p className="text-xs text-muted-foreground">Saving answer…</p>}
+          {saving && <p className="text-[13px] sm:text-xs text-muted-foreground max-md:text-[#5C6B63]">Saving answer…</p>}
 
-          <div className="flex items-center justify-between">
+          <div className={`flex items-center justify-between gap-2 sm:gap-3 ${totalPages > 1 ? 'max-md:sticky' : 'max-md:static'} max-md:bottom-[calc(1rem+env(safe-area-inset-bottom,0px))] max-md:z-20 max-md:rounded-[24px] max-md:bg-[#F7F5EF]/95 max-md:p-2 max-md:shadow-[0_10px_28px_rgba(11,61,46,0.14)] max-md:backdrop-blur`}>
             <button
               type="button"
               onClick={() => setPageIndex((page) => Math.max(0, page - 1))}
               disabled={pageIndex === 0}
-              className="rounded-lg border border-border bg-card px-4 py-2 text-sm font-semibold disabled:opacity-40"
+              className="min-h-[52px] sm:min-h-0 flex-1 sm:flex-none rounded-lg border border-border bg-card px-3 sm:px-4 py-3 sm:py-2 text-[15px] sm:text-sm font-semibold disabled:opacity-40 max-md:min-h-[56px] max-md:rounded-[19px] max-md:border-0 max-md:bg-white max-md:text-[#14201B] max-md:whitespace-nowrap max-md:text-[14px] max-md:font-bold max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)]"
             >
               Previous page
             </button>
-            <span className="text-xs font-semibold text-muted-foreground">
+            <span className="shrink-0 px-1 text-center text-[13px] sm:text-xs font-semibold leading-snug text-muted-foreground max-md:text-[#5C6B63]">
               Page {pageIndex + 1} of {totalPages}
             </span>
             <button
               type="button"
               onClick={() => setPageIndex((page) => Math.min(totalPages - 1, page + 1))}
               disabled={pageIndex >= totalPages - 1}
-              className="rounded-lg border border-border bg-card px-4 py-2 text-sm font-semibold disabled:opacity-40"
+              className="min-h-[52px] sm:min-h-0 flex-1 sm:flex-none rounded-lg border border-border bg-card px-3 sm:px-4 py-3 sm:py-2 text-[15px] sm:text-sm font-semibold disabled:opacity-40 max-md:min-h-[56px] max-md:flex-[1.4] max-md:rounded-[19px] max-md:border-0 max-md:whitespace-nowrap max-md:text-[14px] max-md:bg-[#0B3D2E] max-md:text-white max-md:font-bold"
             >
               Next page
             </button>
@@ -822,11 +832,11 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
             type="button"
             onClick={() => setSubmitDialogOpen(true)}
             disabled={submitting}
-            className="w-full rounded-xl bg-[#BBF451] px-6 py-3.5 text-sm font-bold text-[#181818] hover:bg-[#A6DB46] disabled:opacity-50"
+            className="min-h-[56px] sm:min-h-0 w-full scroll-mb-28 sm:scroll-mb-0 rounded-xl bg-[#BBF451] px-5 sm:px-6 py-4 sm:py-3.5 text-base sm:text-sm font-bold leading-snug text-[#181818] hover:bg-[#A6DB46] disabled:opacity-50 max-md:min-h-[60px] max-md:rounded-[19px] max-md:bg-[#0B3D2E] max-md:text-white max-md:shadow-[0_10px_24px_rgba(11,61,46,0.25)]"
           >
             Submit mock test ({answeredCount}/{attemptState.total} answered)
           </button>
-          <p className="text-center text-xs text-muted-foreground">
+          <p className="text-center text-[13px] sm:text-xs leading-relaxed text-muted-foreground max-md:text-[#5C6B63]">
             Submitting ends this page and the whole test — answers on every page are included.
           </p>
         </section>
@@ -837,16 +847,16 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
             aria-expanded={paletteOpen}
             aria-controls="mcq-question-palette"
             onClick={() => setPaletteOpen((open) => !open)}
-            className="flex w-full items-center justify-between rounded-xl border border-border bg-card p-4 text-left text-sm font-bold lg:hidden"
+            className="flex min-h-[52px] w-full items-center justify-between gap-3 rounded-xl border border-border bg-card p-4 text-left text-[15px] font-bold leading-snug lg:hidden max-md:min-h-[56px] max-md:rounded-3xl max-md:border-0 max-md:bg-white max-md:text-[#14201B] max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)]"
           >
             <span>Question palette · {answeredCount} answered</span>
             <span aria-hidden="true">{paletteOpen ? '−' : '+'}</span>
           </button>
           <section
             id="mcq-question-palette"
-            className={`rounded-2xl border border-border bg-card p-5 ${paletteOpen ? 'block' : 'hidden'} lg:block`}
+            className={`rounded-2xl border border-border bg-card p-4 sm:p-5 max-md:rounded-3xl max-md:border-0 max-md:bg-white max-md:p-[18px] max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] ${paletteOpen ? 'block' : 'hidden'} lg:block`}
           >
-            <h2 className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Question palette</h2>
+            <h2 className="text-[13px] sm:text-xs font-bold uppercase tracking-wide text-muted-foreground max-md:text-[#5C6B63]">Question palette</h2>
             <div className="mt-3 grid grid-cols-5 gap-2">
               {Array.from({ length: attemptState.total }, (_, index) => {
                 const isAnswered = Object.hasOwn(answers, index);
@@ -857,45 +867,45 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
                     type="button"
                     onClick={() => void navigateTo(index)}
                     aria-label={`Go to question ${index + 1}`}
-                    className={`h-9 rounded-lg border text-xs font-bold ${index >= pageStart && index < pageEnd ? 'border-primary ring-2 ring-primary/40' : 'border-border'} ${isMarked ? 'bg-amber-500 text-white' : isAnswered ? 'bg-primary text-primary-foreground' : 'bg-background'}`}
+                    className={`h-11 sm:h-9 rounded-lg border text-sm sm:text-xs font-bold max-md:h-11 max-md:rounded-[12px] ${index >= pageStart && index < pageEnd ? 'border-primary ring-2 ring-primary/40 max-md:border-[#0B7A55] max-md:ring-[#0B7A55]/40' : 'border-border max-md:border-[#E7EFE9]'} ${isMarked ? 'bg-amber-500 text-white' : isAnswered ? 'bg-primary text-primary-foreground max-md:bg-[#0B3D2E]' : 'bg-background max-md:bg-[#F7F5EF] max-md:text-[#14201B]'}`}
                   >
                     {index + 1}
                   </button>
                 );
               })}
             </div>
-            <div className="mt-4 grid gap-2 text-xs text-muted-foreground sm:grid-cols-3" aria-label="Question status legend">
+            <div className="mt-4 grid grid-cols-2 gap-x-3 gap-y-2.5 sm:gap-2 text-[13px] sm:text-xs leading-snug text-muted-foreground max-md:text-[#5C6B63] sm:grid-cols-3" aria-label="Question status legend">
               <span className="flex items-center gap-2">
-                <span className="h-3 w-3 rounded-sm bg-primary" aria-hidden="true" />
+                <span className="h-3.5 w-3.5 sm:h-3 sm:w-3 shrink-0 rounded-sm bg-primary max-md:bg-[#0B3D2E]" aria-hidden="true" />
                 Answered
               </span>
               <span className="flex items-center gap-2">
-                <span className="h-3 w-3 rounded-sm bg-background ring-1 ring-border" aria-hidden="true" />
+                <span className="h-3.5 w-3.5 sm:h-3 sm:w-3 shrink-0 rounded-sm bg-background ring-1 ring-border max-md:bg-[#F7F5EF] max-md:ring-[#E1E8E0]" aria-hidden="true" />
                 Unanswered
               </span>
               <span className="flex items-center gap-2">
-                <span className="h-3 w-3 rounded-sm bg-amber-500" aria-hidden="true" />
+                <span className="h-3.5 w-3.5 sm:h-3 sm:w-3 shrink-0 rounded-sm bg-amber-500" aria-hidden="true" />
                 Marked for review
               </span>
             </div>
-            <div className="mt-4 space-y-1 text-xs text-muted-foreground">
+            <div className="mt-4 space-y-1.5 sm:space-y-1 text-[13px] sm:text-xs leading-relaxed text-muted-foreground max-md:text-[#5C6B63]">
               <p>{answeredCount} answered · {unansweredCount} unanswered</p>
               <p>{markedCount} marked for review</p>
             </div>
           </section>
           {attemptState.mode === 'exam' && (
-            <p className="rounded-xl border border-amber-300 bg-amber-50 p-4 text-xs leading-relaxed text-amber-900">
+            <p className="rounded-xl border border-amber-300 bg-amber-50 p-4 text-[13px] sm:text-xs leading-relaxed text-amber-900 max-md:rounded-3xl">
               Focus and visibility changes are logged for this attempt. This does not detect AI extensions.
             </p>
           )}
-          {eventWarning && <p role="status" className="text-xs text-rose-600">{eventWarning}</p>}
+          {eventWarning && <p role="status" className="text-[13px] sm:text-xs leading-relaxed text-rose-600">{eventWarning}</p>}
         </aside>
       </main>
 
-      {error && !submitDialogOpen && <p role="alert" className="fixed bottom-4 left-4 right-4 z-[60] rounded-lg bg-rose-100 p-3 text-sm text-rose-800">{error}</p>}
+      {error && !submitDialogOpen && <p role="alert" className="fixed bottom-24 sm:bottom-4 left-4 right-4 z-[60] rounded-lg bg-rose-100 p-4 sm:p-3 max-md:rounded-2xl text-[15px] sm:text-sm leading-relaxed text-rose-800">{error}</p>}
 
       <Dialog open={submitDialogOpen} onOpenChange={setSubmitDialogOpen}>
-        <DialogContent className="sm:max-w-md">
+        <DialogContent className="sm:max-w-md max-md:rounded-[24px]">
           <DialogHeader>
             <DialogTitle>Submit this exam?</DialogTitle>
             <DialogDescription>
@@ -909,7 +919,7 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
             <button
               type="button"
               onClick={() => setSubmitDialogOpen(false)}
-              className="rounded-lg border border-border px-4 py-2 text-sm font-semibold"
+              className="min-h-[52px] sm:min-h-0 w-full sm:w-auto rounded-lg border border-border px-4 py-3 sm:py-2 text-[15px] sm:text-sm font-semibold max-md:rounded-2xl max-md:border-0 max-md:bg-[#F7F5EF] max-md:text-[#14201B]"
             >
               Continue
             </button>
@@ -917,7 +927,7 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
               type="button"
               onClick={() => void submitExam()}
               disabled={submitting}
-              className="rounded-lg bg-primary px-4 py-2 text-sm font-bold text-primary-foreground disabled:opacity-50"
+              className="min-h-[52px] sm:min-h-0 w-full sm:w-auto rounded-lg bg-primary px-4 py-3 sm:py-2 text-[15px] sm:text-sm font-bold text-primary-foreground disabled:opacity-50 max-md:rounded-2xl max-md:bg-[#0B3D2E]"
             >
               {submitting ? 'Submitting…' : 'Confirm submit'}
             </button>

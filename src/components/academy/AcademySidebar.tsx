@@ -106,9 +106,14 @@ export function AcademySidebar() {
   return (
     <>
       {/* Mobile Compact Header (< lg only) */}
-      <header className="lg:hidden sticky top-0 z-30 flex h-16 items-center justify-between border-b border-[#E0E0E0]/70 bg-white/90 px-4 backdrop-blur-md">
-        <Link href="/dashboard" className="flex items-center">
-          <BrandLogo variant="light" className="h-8" />
+      <header className="lg:hidden sticky top-0 z-30 flex h-[68px] items-center justify-between border-b border-[#E0E0E0]/70 bg-white/95 px-4 backdrop-blur-md max-md:border-b-0 max-md:bg-[#0B3D2E] max-md:px-4 max-md:text-white max-md:backdrop-blur-none">
+        <Link href="/dashboard" className="flex items-center" aria-label="Master English home">
+          <span className="md:hidden">
+            <BrandLogo variant="dark" className="h-9 max-md:h-7" />
+          </span>
+          <span className="hidden md:inline-flex">
+            <BrandLogo variant="light" className="h-9" />
+          </span>
         </Link>
 
         <div className="flex items-center gap-2">
@@ -116,25 +121,34 @@ export function AcademySidebar() {
             type="button"
             onClick={() => setSearchOpen(true)}
             aria-label="Search"
-            className="flex h-9 w-9 items-center justify-center rounded-[12px] bg-[#F5F5F5] text-[#181818] cursor-pointer"
+            className="flex h-11 w-11 items-center justify-center rounded-[14px] bg-[#F5F5F5] text-[#181818] cursor-pointer max-md:rounded-full max-md:bg-white/10 max-md:text-white"
           >
-            <Search className="h-4 w-4" />
+            <Search className="h-5 w-5" />
           </button>
-          <div className="flex items-center gap-1 h-9 px-2.5 rounded-[12px] bg-[#BBF451] text-[#181818] text-xs font-semibold">
-            <Flame className="h-3.5 w-3.5" />
+          <div className="flex items-center gap-1.5 h-11 px-3 rounded-[14px] bg-[#BBF451] text-[#181818] text-sm font-semibold max-md:rounded-full max-md:bg-white/15 max-md:px-3 max-md:text-[13px] max-md:text-white max-md:whitespace-nowrap">
+            <Flame className="h-4 w-4 max-md:text-[#B8E62E]" />
             <span>
               {statsLoading ? (
-                <span className="inline-block h-3 w-5 animate-pulse rounded bg-[#D8D8D8]" aria-label="Loading streak" />
+                <span className="inline-block h-3 w-5 animate-pulse rounded bg-[#D8D8D8] max-md:bg-white/30" aria-label="Loading streak" />
               ) : (
-                `${stats.streakDays}d`
+                <span className="max-md:hidden">{`${stats.streakDays}d`}</span>
+              )}
+              {!statsLoading && (
+                <span className="hidden max-md:inline">{`${stats.streakDays} day streak`}</span>
               )}
             </span>
           </div>
           <Link
             href="/profile"
-            className="flex h-9 w-9 items-center justify-center rounded-[12px] bg-[#181818] text-white text-xs font-semibold"
+            aria-label="Profile"
+            className="flex h-11 w-11 items-center justify-center rounded-[14px] bg-[#181818] text-white text-sm font-semibold max-md:rounded-full max-md:bg-[#B8E62E] max-md:text-[#0B3D2E] max-md:font-extrabold"
           >
-            {displayInitial}
+            {avatarUrl ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={avatarUrl} alt="" className="h-full w-full rounded-full object-cover md:rounded-[14px]" />
+            ) : (
+              displayInitial
+            )}
           </Link>
         </div>
       </header>

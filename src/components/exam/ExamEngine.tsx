@@ -251,14 +251,14 @@ export function ExamEngine({ exam }: ExamEngineProps) {
   const isCurrentFlagged = flaggedIds.includes(currentQuestion.id);
 
   return (
-    <div className="min-h-screen bg-[#F5F5F5] text-[#181818] flex flex-col">
+    <div className="min-h-screen bg-[#F5F5F5] text-[#181818] max-md:text-[#14201B] flex flex-col max-md:bg-[#F7F5EF]">
       {/* Clean Sticky Exam Header */}
-      <header className="sticky top-0 z-40 w-full border-b border-[#E0E0E0]/70 bg-white/90 backdrop-blur-md px-4 sm:px-6 py-3.5">
-        <div className="w-full flex items-center justify-between gap-4">
-          <div className="flex items-center gap-4 min-w-0">
+      <header className="sticky top-0 z-40 w-full border-b border-[#E0E0E0]/70 bg-white/90 backdrop-blur-md px-4 sm:px-6 py-2.5 sm:py-3.5 max-md:border-0 max-md:bg-[#F7F5EF]/95 max-md:px-[18px] max-md:pt-4 max-md:pb-3">
+        <div className="w-full flex items-center justify-between gap-2 sm:gap-4 max-md:flex-wrap max-md:gap-y-2.5">
+          <div className="flex items-center gap-2 sm:gap-4 min-w-0">
             <Link
               href="/exams"
-              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-[12px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[13px] font-semibold text-[#181818] transition-colors shrink-0"
+              className="inline-flex min-h-[44px] min-w-[44px] sm:min-h-0 sm:min-w-0 items-center justify-center gap-1.5 px-3 py-2 rounded-[12px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-sm sm:text-[13px] font-semibold text-[#181818] max-md:text-[#14201B] transition-colors shrink-0 max-md:rounded-full max-md:bg-white max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)]"
             >
               <ArrowLeft className="h-3.5 w-3.5" />
               <span className="hidden sm:inline">Exit</span>
@@ -267,46 +267,58 @@ export function ExamEngine({ exam }: ExamEngineProps) {
               <BrandLogo variant="light" className="h-7" />
             </div>
             <div className="min-w-0">
-              <h2 className="text-[15px] font-semibold text-[#181818] truncate">
-                {exam.title}
+              <h2 className="text-[15px] font-semibold text-[#181818] max-md:text-[#14201B] truncate max-md:font-extrabold">
+                <span className="max-md:hidden">{exam.title}</span>
+                <span className="md:hidden">Model Test</span>
               </h2>
-              <p className="text-[12px] text-[#8E8E8E]">
-                Question {currentIndex + 1} of {questions.length} · {answeredCount} Answered · -{exam.negativeMarkPerWrong} penalty
+              <p className="text-[13px] sm:text-[12px] leading-snug text-[#8E8E8E] max-md:text-[12px] max-md:text-[#5C6B63] max-md:whitespace-nowrap">
+                <span className="max-md:hidden">Question {currentIndex + 1} of {questions.length} · {answeredCount} Answered · -{exam.negativeMarkPerWrong} penalty</span>
+                <span className="md:hidden">Q{currentIndex + 1}/{questions.length} · {answeredCount} answered · −{exam.negativeMarkPerWrong}</span>
               </p>
             </div>
           </div>
 
-          <div className="flex items-center gap-2.5 shrink-0">
+          <div className="flex items-center gap-2 sm:gap-2.5 shrink-0 max-md:w-full max-md:justify-between">
             <div
               className={cn(
-                'flex items-center gap-1.5 h-[40px] px-3.5 rounded-[12px] text-[13px] font-semibold font-mono',
+                'flex items-center gap-1.5 h-[44px] sm:h-[40px] px-3 sm:px-3.5 rounded-[12px] text-[13px] font-semibold font-mono max-md:rounded-full max-md:px-4',
                 secondsRemaining < 180
                   ? 'bg-rose-100 text-rose-700 animate-pulse'
-                  : 'bg-[#181818] text-white'
+                  : 'bg-[#181818] text-white max-md:bg-[#0B3D2E]'
               )}
             >
-              <Clock className={cn('h-4 w-4', secondsRemaining < 180 ? 'text-rose-600' : 'text-[#BBF451]')} />
+              <Clock className={cn('h-4 w-4', secondsRemaining < 180 ? 'text-rose-600' : 'text-[#BBF451] max-md:text-[#B8E62E]')} />
               <span>{formatTimer(secondsRemaining)}</span>
             </div>
 
             <button
               type="button"
               onClick={() => setSubmitDialogOpen(true)}
-              className="h-[40px] px-5 rounded-[12px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-[13px] font-semibold transition-colors cursor-pointer"
+              className="h-[44px] sm:h-[40px] px-4 sm:px-5 rounded-[12px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-sm sm:text-[13px] font-semibold transition-colors cursor-pointer max-md:rounded-full max-md:bg-[#B8E62E] max-md:px-3.5 max-md:text-[#0B3D2E] max-md:font-bold max-md:whitespace-nowrap"
             >
               Submit Exam
             </button>
           </div>
         </div>
+        {/* Phone app progress: answered count / total, same state as the
+            header meta. Hidden at md and up (desktop untouched). */}
+        <div className="mt-3 md:hidden" aria-hidden="true">
+          <div className="h-2 overflow-hidden rounded-full bg-[#E7EFE9]">
+            <div
+              className="h-full rounded-full bg-[#0B7A55] transition-all duration-300"
+              style={{ width: `${questions.length ? Math.round((answeredCount / questions.length) * 100) : 0}%` }}
+            />
+          </div>
+        </div>
       </header>
 
       {/* Full-Width 12-Column Exam Workspace */}
-      <div className="w-full flex-1 px-4 sm:px-6 py-6 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+      <div className="w-full flex-1 px-4 sm:px-6 pt-4 pb-28 sm:py-6 grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-start max-md:px-[18px]">
         {/* Left: Active Question Card */}
         <div className="lg:col-span-8 space-y-4">
-          <div className="rounded-[20px] bg-white p-6 sm:p-8 space-y-6">
-            <div className="flex items-center justify-between pb-4 border-b border-[#E0E0E0]/70">
-              <span className="font-mono text-[12px] uppercase tracking-wider text-[#8E8E8E]">
+          <div className="min-w-0 rounded-[20px] bg-white p-4 sm:p-8 space-y-5 sm:space-y-6 max-md:rounded-3xl max-md:p-[22px] max-md:shadow-[0_10px_28px_rgba(11,61,46,0.09)]">
+            <div className="flex items-center justify-between gap-2 pb-3 sm:pb-4 border-b border-[#E0E0E0]/70 max-md:border-[#E7EFE9]">
+              <span className="font-mono text-[13px] sm:text-[12px] uppercase tracking-wider text-[#8E8E8E] max-md:text-[#0B7A55] max-md:font-sans max-md:font-bold max-md:tracking-[0.08em]">
                 Question {currentIndex + 1} / {questions.length}
               </span>
 
@@ -314,10 +326,10 @@ export function ExamEngine({ exam }: ExamEngineProps) {
                 type="button"
                 onClick={() => toggleFlag(currentQuestion.id)}
                 className={cn(
-                  'inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-[10px] text-[12px] font-semibold transition-colors cursor-pointer',
+                  'inline-flex min-h-[44px] sm:min-h-0 shrink-0 items-center gap-1.5 px-3.5 py-2 sm:py-1.5 rounded-[10px] text-[13px] sm:text-[12px] font-semibold transition-colors cursor-pointer max-md:rounded-full',
                   isCurrentFlagged
-                    ? 'bg-[#BBF451] text-[#181818]'
-                    : 'bg-[#F5F5F5] text-[#8E8E8E] hover:text-[#181818]'
+                    ? 'bg-[#BBF451] text-[#181818] max-md:bg-[#B8E62E] max-md:text-[#0B3D2E]'
+                    : 'bg-[#F5F5F5] text-[#8E8E8E] hover:text-[#181818] max-md:bg-[#F7F5EF] max-md:text-[#5C6B63]'
                 )}
               >
                 <Flag className="h-3.5 w-3.5" />
@@ -325,7 +337,7 @@ export function ExamEngine({ exam }: ExamEngineProps) {
               </button>
             </div>
 
-            <h3 className="text-[19px] sm:text-[22px] font-semibold text-[#181818] leading-relaxed tracking-[-0.01em]">
+            <h3 className="min-w-0 break-words text-[18px] sm:text-[22px] font-semibold text-[#181818] max-md:text-[#14201B] leading-relaxed tracking-[-0.01em] max-md:text-[21px] max-md:font-bold max-md:leading-[1.45]">
               {currentQuestion.stem}
             </h3>
 
@@ -339,23 +351,23 @@ export function ExamEngine({ exam }: ExamEngineProps) {
                     key={option.id}
                     onClick={() => handleSelectOption(option.id)}
                     className={cn(
-                      'w-full flex items-center gap-3.5 px-4 py-4 rounded-[14px] text-left transition-colors cursor-pointer select-none',
+                      'min-h-[56px] sm:min-h-0 w-full flex items-center gap-3.5 px-4 py-3.5 sm:py-4 rounded-[14px] text-left transition-colors cursor-pointer select-none max-md:min-h-[60px] max-md:rounded-[19px] max-md:border-2 max-md:p-4',
                       isSelected
-                        ? 'bg-[#181818] text-white font-semibold'
-                        : 'bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[#181818]'
+                        ? 'bg-[#181818] text-white font-semibold max-md:border-[#0B7A55] max-md:bg-[#F2FAE9] max-md:text-[#14201B]'
+                        : 'bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[#181818] max-md:border-[#E7EFE9] max-md:bg-white max-md:text-[#14201B]'
                     )}
                   >
                     <span
                       className={cn(
-                        'h-8 w-8 rounded-[10px] flex items-center justify-center text-[12px] font-semibold shrink-0',
+                        'h-8 w-8 rounded-[10px] flex items-center justify-center text-[12px] font-semibold shrink-0 max-md:h-[34px] max-md:w-[34px] max-md:rounded-full max-md:text-[15px] max-md:font-extrabold',
                         isSelected
-                          ? 'bg-[#BBF451] text-[#181818]'
-                          : 'bg-white text-[#181818]'
+                          ? 'bg-[#BBF451] text-[#181818] max-md:bg-[#0B7A55] max-md:text-white'
+                          : 'bg-white text-[#181818] max-md:bg-[#EFF7E4] max-md:text-[#0B7A55]'
                       )}
                     >
                       {option.label}
                     </span>
-                    <span className="text-[15px] leading-snug">{option.text}</span>
+                    <span className="min-w-0 flex-1 break-words text-base sm:text-[15px] leading-relaxed sm:leading-snug">{option.text}</span>
                   </button>
                 );
               })}
@@ -363,12 +375,12 @@ export function ExamEngine({ exam }: ExamEngineProps) {
           </div>
 
           {/* Previous / Next Row */}
-          <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center justify-between gap-3 max-md:sticky max-md:bottom-[calc(1rem+env(safe-area-inset-bottom,0px))] max-md:z-20 max-md:rounded-[24px] max-md:bg-[#F7F5EF]/95 max-md:p-2 max-md:shadow-[0_10px_28px_rgba(11,61,46,0.14)] max-md:backdrop-blur">
             <button
               type="button"
               onClick={() => setCurrentIndex((prev) => Math.max(0, prev - 1))}
               disabled={currentIndex === 0}
-              className="inline-flex items-center gap-2 h-[46px] px-5 rounded-[14px] bg-white hover:bg-[#EAEAEA] disabled:opacity-40 text-[#181818] text-[14px] font-semibold transition-colors cursor-pointer"
+              className="inline-flex flex-1 sm:flex-none items-center justify-center gap-2 h-[52px] sm:h-[46px] px-4 sm:px-5 rounded-[14px] bg-white hover:bg-[#EAEAEA] disabled:opacity-40 text-[#181818] max-md:text-[#14201B] text-[15px] sm:text-[14px] font-semibold transition-colors cursor-pointer max-md:h-[56px] max-md:rounded-[19px] max-md:font-bold max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)]"
             >
               <ChevronLeft className="h-4 w-4" />
               <span>Previous</span>
@@ -378,39 +390,49 @@ export function ExamEngine({ exam }: ExamEngineProps) {
               type="button"
               onClick={() => setCurrentIndex((prev) => Math.min(questions.length - 1, prev + 1))}
               disabled={currentIndex === questions.length - 1}
-              className="inline-flex items-center gap-2 h-[46px] px-6 rounded-[14px] bg-[#007AFF] hover:bg-[#0061D6] disabled:opacity-40 text-white text-[14px] font-semibold transition-colors cursor-pointer"
+              className="inline-flex flex-1 sm:flex-none items-center justify-center gap-2 h-[52px] sm:h-[46px] px-4 sm:px-6 rounded-[14px] bg-[#007AFF] hover:bg-[#0061D6] disabled:opacity-40 text-white text-[15px] sm:text-[14px] font-semibold transition-colors cursor-pointer max-md:h-[56px] max-md:flex-[1.4] max-md:rounded-[19px] max-md:bg-[#0B3D2E] max-md:font-bold"
             >
               <span>Next Question</span>
               <ChevronRight className="h-4 w-4" />
             </button>
           </div>
+
+          {/* Phone only: Submit below the question, same confirmation
+              dialog as the header button. Hidden at md and up. */}
+          <button
+            type="button"
+            onClick={() => setSubmitDialogOpen(true)}
+            className="min-h-[60px] w-full rounded-[19px] bg-[#0B3D2E] text-base font-bold text-white shadow-[0_10px_24px_rgba(11,61,46,0.25)] cursor-pointer md:hidden"
+          >
+            Submit Exam
+          </button>
         </div>
 
         {/* Right: Question Palette */}
         <div className="lg:col-span-4 space-y-4">
-          <div className="rounded-[20px] bg-white p-6 space-y-5">
+          <div className="rounded-[20px] bg-white p-4 sm:p-6 space-y-4 sm:space-y-5 max-md:rounded-3xl max-md:p-[18px] max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)]">
             <div className="flex items-center justify-between">
-              <h4 className="text-[15px] font-semibold text-[#181818]">Question Palette</h4>
-              <span className="font-mono text-[12px] text-[#8E8E8E]">
+              <h4 className="text-base sm:text-[15px] font-semibold text-[#181818] max-md:text-[#14201B] max-md:font-extrabold">Question Palette</h4>
+              <span className="font-mono text-[13px] sm:text-[12px] text-[#8E8E8E] max-md:text-[#5C6B63]">
                 {answeredCount}/{questions.length}
               </span>
             </div>
 
-            <div className="grid grid-cols-2 gap-2 text-[12px] text-[#8E8E8E] pb-4 border-b border-[#E0E0E0]/70">
+            <div className="grid grid-cols-2 gap-x-3 gap-y-2.5 sm:gap-2 text-[13px] sm:text-[12px] leading-snug text-[#8E8E8E] max-md:text-[#5C6B63] pb-4 border-b border-[#E0E0E0]/70 max-md:border-[#E7EFE9]">
               <div className="flex items-center gap-2">
-                <span className="h-3 w-3 rounded-full bg-[#181818]" />
+                <span className="h-3.5 w-3.5 sm:h-3 sm:w-3 shrink-0 rounded-full bg-[#181818] max-md:bg-[#0B3D2E]" />
                 <span>Answered ({answeredCount})</span>
               </div>
               <div className="flex items-center gap-2">
-                <span className="h-3 w-3 rounded-full bg-[#BBF451]" />
+                <span className="h-3.5 w-3.5 sm:h-3 sm:w-3 shrink-0 rounded-full bg-[#BBF451] max-md:bg-[#B8E62E]" />
                 <span>Flagged ({flaggedIds.length})</span>
               </div>
               <div className="flex items-center gap-2">
-                <span className="h-3 w-3 rounded-full bg-[#F5F5F5] border border-[#E0E0E0]" />
+                <span className="h-3.5 w-3.5 sm:h-3 sm:w-3 shrink-0 rounded-full bg-[#F5F5F5] border border-[#E0E0E0] max-md:bg-[#F7F5EF] max-md:border-[#E1E8E0]" />
                 <span>Remaining ({questions.length - answeredCount})</span>
               </div>
               <div className="flex items-center gap-2">
-                <span className="h-3 w-3 rounded-full ring-2 ring-[#007AFF] bg-white" />
+                <span className="h-3.5 w-3.5 sm:h-3 sm:w-3 shrink-0 rounded-full ring-2 ring-[#007AFF] bg-white max-md:ring-[#0B7A55]" />
                 <span>Current</span>
               </div>
             </div>
@@ -421,9 +443,9 @@ export function ExamEngine({ exam }: ExamEngineProps) {
                 const isFlagged = flaggedIds.includes(q.id);
                 const isCurrent = idx === currentIndex;
 
-                let btnStyle = 'bg-[#F5F5F5] text-[#181818] hover:bg-[#EAEAEA]';
-                if (isAnswered) btnStyle = 'bg-[#181818] text-white';
-                if (isFlagged) btnStyle = 'bg-[#BBF451] text-[#181818]';
+                let btnStyle = 'bg-[#F5F5F5] text-[#181818] hover:bg-[#EAEAEA] max-md:bg-[#F7F5EF] max-md:text-[#14201B]';
+                if (isAnswered) btnStyle = 'bg-[#181818] text-white max-md:bg-[#0B3D2E]';
+                if (isFlagged) btnStyle = 'bg-[#BBF451] text-[#181818] max-md:bg-[#B8E62E] max-md:text-[#0B3D2E]';
 
                 return (
                   <button
@@ -431,9 +453,9 @@ export function ExamEngine({ exam }: ExamEngineProps) {
                     key={q.id}
                     onClick={() => setCurrentIndex(idx)}
                     className={cn(
-                      'h-10 rounded-[11px] text-[13px] font-semibold transition-all flex items-center justify-center cursor-pointer',
+                      'h-11 sm:h-10 rounded-[11px] text-sm sm:text-[13px] font-semibold transition-all flex items-center justify-center cursor-pointer max-md:rounded-[12px]',
                       btnStyle,
-                      isCurrent && 'ring-2 ring-[#007AFF] ring-offset-2'
+                      isCurrent && 'ring-2 ring-[#007AFF] ring-offset-2 max-md:ring-[#0B7A55]'
                     )}
                   >
                     {idx + 1}
@@ -447,15 +469,15 @@ export function ExamEngine({ exam }: ExamEngineProps) {
 
       {/* Confirmation Dialog */}
       <Dialog open={submitDialogOpen} onOpenChange={setSubmitDialogOpen}>
-        <DialogContent className="sm:max-w-md rounded-[20px] bg-white border-0 p-6">
+        <DialogContent className="sm:max-w-md rounded-[20px] bg-white border-0 p-5 sm:p-6 max-md:rounded-[24px]">
           <DialogHeader>
-            <DialogTitle className="flex items-center gap-2 text-[20px] font-semibold text-[#181818]">
-              <AlertCircle className="h-5 w-5 text-[#007AFF]" />
+            <DialogTitle className="flex items-center gap-2 text-[20px] font-semibold text-[#181818] max-md:text-[#14201B]">
+              <AlertCircle className="h-5 w-5 text-[#007AFF] max-md:text-[#0B7A55]" />
               <span>Finish and Submit Exam?</span>
             </DialogTitle>
-            <DialogDescription className="text-[14px] text-[#8E8E8E] pt-2">
-              You have answered <strong className="text-[#181818]">{answeredCount}</strong> of{' '}
-              <strong className="text-[#181818]">{questions.length}</strong> questions.
+            <DialogDescription className="text-[15px] sm:text-[14px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-[#5C6B63] pt-2">
+              You have answered <strong className="text-[#181818] max-md:text-[#14201B]">{answeredCount}</strong> of{' '}
+              <strong className="text-[#181818] max-md:text-[#14201B]">{questions.length}</strong> questions.
               {questions.length - answeredCount > 0 && (
                 <span className="block mt-1.5 text-rose-600 font-semibold">
                   {questions.length - answeredCount} questions remain unanswered.
@@ -468,14 +490,14 @@ export function ExamEngine({ exam }: ExamEngineProps) {
             <button
               type="button"
               onClick={() => setSubmitDialogOpen(false)}
-              className="h-[42px] px-4 rounded-[12px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[#181818] text-[13px] font-semibold cursor-pointer"
+              className="h-[52px] sm:h-[42px] w-full sm:w-auto px-4 rounded-[12px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[#181818] max-md:text-[#14201B] text-[15px] sm:text-[13px] font-semibold cursor-pointer max-md:rounded-2xl max-md:bg-[#F7F5EF]"
             >
               Continue Answering
             </button>
             <button
               type="button"
               onClick={handleSubmitExam}
-              className="h-[42px] px-5 rounded-[12px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-[13px] font-semibold cursor-pointer"
+              className="h-[52px] sm:h-[42px] w-full sm:w-auto px-5 rounded-[12px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-[15px] sm:text-[13px] font-semibold cursor-pointer max-md:rounded-2xl max-md:bg-[#0B3D2E] max-md:font-bold"
             >
               Confirm Submission
             </button>

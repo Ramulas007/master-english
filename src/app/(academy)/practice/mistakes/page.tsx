@@ -95,7 +95,7 @@ export default function MistakesPracticePage() {
 
   if (!isHydrated) {
     return (
-      <div className="max-w-[1160px] mx-auto px-6 py-12 text-center text-[14px] text-[#8E8E8E]">
+      <div className="max-w-[1160px] mx-auto px-4 sm:px-6 py-12 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63]">
         Loading your recovery list...
       </div>
     );
@@ -135,16 +135,16 @@ export default function MistakesPracticePage() {
 
     return (
       <div className="w-full px-4 sm:px-6 py-5 sm:py-6 space-y-5">
-        <div className="rounded-[20px] bg-white p-5 flex items-center justify-between gap-4">
+        <div className="rounded-[20px] bg-white max-md:rounded-3xl max-md:bg-[#0B3D2E] max-md:text-white max-md:shadow-[0_10px_28px_rgba(11,61,46,0.18)] max-md:border max-md:border-[#0B3D2E] p-4 sm:p-5 flex items-center justify-between gap-3 sm:gap-4">
           <div className="flex items-center gap-3">
-            <span className="h-10 w-10 rounded-[12px] bg-[#181818] text-[#BBF451] flex items-center justify-center">
+            <span className="h-10 w-10 rounded-[12px] bg-[#181818] max-md:bg-[#B8E62E] text-[#BBF451] max-md:text-[#0B3D2E] max-md:rounded-[14px] flex items-center justify-center">
               <RotateCcw className="h-4 w-4" />
             </span>
             <div>
-              <span className="font-mono text-[11px] uppercase tracking-wider text-[#8E8E8E]">
+              <span className="font-mono text-[12px] sm:text-[11px] uppercase tracking-wider text-[#8E8E8E] max-md:text-white/70">
                 Mistake review
               </span>
-              <h2 className="text-[17px] font-semibold text-[#181818]">
+              <h2 className="text-[18px] sm:text-[17px] font-semibold max-md:font-bold text-[#181818] max-md:text-white">
                 Question {currentIndex + 1} of {practiceList.length}
               </h2>
             </div>
@@ -156,15 +156,15 @@ export default function MistakesPracticePage() {
               setIsPracticing(false);
               void refresh();
             }}
-            className="px-4 py-2 rounded-[12px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[13px] font-semibold text-[#181818] cursor-pointer"
+            className="inline-flex min-h-11 sm:min-h-0 items-center justify-center px-4 py-2 rounded-[12px] bg-[#F5F5F5] max-md:bg-white/15 hover:bg-[#EAEAEA] max-md:hover:bg-white/25 text-[14px] sm:text-[13px] shrink-0 font-semibold max-md:font-bold text-[#181818] max-md:text-white cursor-pointer max-md:rounded-full"
           >
             End Review
           </button>
         </div>
 
-        <div className="h-2 w-full rounded-full bg-white overflow-hidden">
+        <div className="h-2 w-full rounded-full bg-white overflow-hidden max-md:bg-[#E7EFE9] max-md:h-2.5">
           <div
-            className="h-full rounded-full bg-[#181818] transition-all duration-300"
+            className="h-full rounded-full bg-[#181818] max-md:bg-[#0B3D2E] transition-all duration-300"
             style={{ width: `${progress}%` }}
           />
         </div>
@@ -185,13 +185,13 @@ export default function MistakesPracticePage() {
   return (
     <div className="w-full px-4 sm:px-6 py-5 sm:py-6 space-y-5">
       {/* Header */}
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 max-md:bg-[#0B3D2E] max-md:rounded-[28px] max-md:p-5 max-md:shadow-[0_10px_28px_rgba(11,61,46,0.18)] max-md:gap-5">
         <div className="space-y-1">
-          <h1 className="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-tight">
-            <span className="text-[#181818]">Mistake </span>
-            <span className="text-[#8E8E8E]">Recovery</span>
+          <h1 className="text-[28px] sm:text-[34px] font-semibold max-md:font-extrabold tracking-[-0.025em] leading-tight">
+            <span className="text-[#181818] max-md:text-white">Mistake </span>
+            <span className="text-[#8E8E8E] max-md:text-[#B8E62E]">Recovery</span>
           </h1>
-          <p className="text-[14px] text-[#8E8E8E]">
+          <p className="text-[15px] sm:text-[14px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-white/75">
             Questions you missed in submitted attempts. Answer one correctly and it leaves your list.
           </p>
         </div>
@@ -200,7 +200,7 @@ export default function MistakesPracticePage() {
           <button
             type="button"
             onClick={handleStartAll}
-            className="inline-flex items-center gap-2 h-[44px] px-5 rounded-[14px] bg-[#007AFF] hover:bg-[#0061D6] text-white text-[14px] font-semibold transition-colors cursor-pointer w-fit"
+            className="inline-flex items-center justify-center gap-2 h-12 sm:h-[44px] px-5 rounded-[14px] bg-[#007AFF] max-md:bg-[#B8E62E] hover:bg-[#0061D6] max-md:hover:bg-[#B8E62E] text-white max-md:text-[#0B3D2E] max-md:rounded-[16px] max-md:h-[52px] text-[15px] sm:text-[14px] font-semibold max-md:font-bold transition-colors cursor-pointer w-full sm:w-fit"
           >
             <RotateCcw className="h-4 w-4" />
             <span>Practice All ({unresolved.length})</span>
@@ -209,41 +209,41 @@ export default function MistakesPracticePage() {
       </div>
 
       {loadError && (
-        <p role="alert" className="rounded-[14px] bg-rose-50 border border-rose-200 p-3.5 text-[13px] text-rose-700 font-medium">
+        <p role="alert" className="rounded-[14px] bg-rose-50 border border-rose-200 p-4 sm:p-3.5 text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-rose-700 font-medium">
           {loadError}
         </p>
       )}
 
       {/* How recovery works — 3 real steps, not a 4-stage lifecycle */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-        <div className="rounded-[16px] bg-white p-5 space-y-1">
-          <span className="font-mono text-[11px] text-[#8E8E8E]">STEP 1</span>
-          <p className="text-[17px] font-semibold text-[#181818]">Review the rule</p>
-          <p className="text-[13px] text-[#8E8E8E]">Read why the correct answer is correct.</p>
+        <div className="rounded-[16px] bg-white max-md:rounded-[24px] max-md:shadow-[0_6px_18px_rgba(11,61,46,0.06)] max-md:border max-md:border-[#E7EFE9] p-4 sm:p-5 space-y-1">
+          <span className="font-mono text-[12px] sm:text-[11px] text-[#8E8E8E] max-md:text-[#0B7A55]">STEP 1</span>
+          <p className="text-[18px] sm:text-[17px] font-semibold max-md:font-bold text-[#181818] max-md:text-[#14201B]">Review the rule</p>
+          <p className="text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-[#5C6B63]">Read why the correct answer is correct.</p>
         </div>
-        <div className="rounded-[16px] bg-[#BBF451] p-5 space-y-1 text-[#181818]">
-          <span className="font-mono text-[11px] text-[#181818]/70">STEP 2</span>
-          <p className="text-[17px] font-semibold">Answer it correctly</p>
-          <p className="text-[13px] text-[#181818]/80">Re-test the same question — get it right to clear it.</p>
+        <div className="rounded-[16px] bg-[#BBF451] max-md:bg-[#B8E62E] p-4 sm:p-5 space-y-1 text-[#181818] max-md:text-[#0B3D2E] max-md:rounded-[24px] max-md:shadow-[0_6px_18px_rgba(11,61,46,0.06)]">
+          <span className="font-mono text-[12px] sm:text-[11px] text-[#181818]/70">STEP 2</span>
+          <p className="text-[18px] sm:text-[17px] font-semibold max-md:font-bold">Answer it correctly</p>
+          <p className="text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-[#181818]/80">Re-test the same question — get it right to clear it.</p>
         </div>
-        <div className="rounded-[16px] bg-[#181818] p-5 space-y-1 text-white">
-          <span className="font-mono text-[11px] text-[#BBF451]">STEP 3</span>
-          <p className="text-[17px] font-semibold">It leaves your list</p>
-          <p className="text-[13px] text-white/75">Cleared mistakes stay cleared unless you miss the question again.</p>
+        <div className="rounded-[16px] bg-[#181818] max-md:bg-[#0B3D2E] p-4 sm:p-5 space-y-1 text-white max-md:rounded-[24px] max-md:shadow-[0_6px_18px_rgba(11,61,46,0.06)]">
+          <span className="font-mono text-[12px] sm:text-[11px] text-[#BBF451] max-md:text-[#B8E62E]">STEP 3</span>
+          <p className="text-[18px] sm:text-[17px] font-semibold max-md:font-bold">It leaves your list</p>
+          <p className="text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-white/75">Cleared mistakes stay cleared unless you miss the question again.</p>
         </div>
       </div>
 
       {loading ? (
-        <div className="rounded-[24px] bg-white p-6 sm:p-10 text-center text-[14px] text-[#8E8E8E]">
+        <div className="rounded-[24px] bg-white max-md:rounded-3xl max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] max-md:border max-md:border-[#E7EFE9] p-5 sm:p-10 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63]">
           Loading your mistakes...
         </div>
       ) : unresolved.length === 0 ? (
-        <div className="rounded-[24px] bg-white p-6 sm:p-10 text-center space-y-3">
-          <div className="h-12 w-12 rounded-[14px] bg-[#BBF451] text-[#181818] flex items-center justify-center mx-auto">
+        <div className="rounded-[24px] bg-white max-md:rounded-3xl max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] max-md:border max-md:border-[#E7EFE9] p-5 sm:p-10 text-center space-y-3">
+          <div className="h-12 w-12 rounded-[14px] bg-[#BBF451] max-md:bg-[#B8E62E] text-[#181818] max-md:text-[#14201B] flex items-center justify-center mx-auto">
             <CheckCircle className="h-6 w-6" />
           </div>
-          <h3 className="text-[20px] font-semibold text-[#181818]">No missed questions yet</h3>
-          <p className="text-[14px] text-[#8E8E8E] max-w-md mx-auto">
+          <h3 className="text-[20px] font-semibold max-md:font-bold text-[#181818] max-md:text-[#14201B]">No missed questions yet</h3>
+          <p className="text-[15px] sm:text-[14px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-[#5C6B63] max-w-md mx-auto">
             {resolvedCount > 0
               ? `You have cleared ${resolvedCount} ${resolvedCount === 1 ? 'mistake' : 'mistakes'}. Questions you miss in submitted attempts will appear here.`
               : 'Questions you miss during practice will appear here so you can review them.'}
@@ -251,23 +251,23 @@ export default function MistakesPracticePage() {
           <div className="pt-2">
             <Link
               href="/practice"
-              className="inline-flex items-center gap-2 h-[44px] px-6 rounded-[14px] bg-[#181818] text-white text-[14px] font-semibold"
+              className="inline-flex w-full sm:w-auto items-center justify-center gap-2 h-12 sm:h-[44px] px-6 rounded-[14px] bg-[#181818] max-md:bg-[#0B3D2E] max-md:rounded-[16px] max-md:h-[52px] text-white text-[15px] sm:text-[14px] font-semibold max-md:font-bold"
             >
               <span>Practice More Questions</span>
-              <ArrowRight className="h-4 w-4 text-[#BBF451]" />
+              <ArrowRight className="h-4 w-4 text-[#BBF451] max-md:text-[#B8E62E]" />
             </Link>
           </div>
         </div>
       ) : (
         <div className="grid grid-cols-1 xl:grid-cols-12 gap-4 items-start">
           {/* Left: Recovery Pipeline */}
-          <div className="xl:col-span-8 rounded-[20px] bg-white p-6 space-y-4">
+          <div className="xl:col-span-8 rounded-[20px] bg-white max-md:rounded-3xl max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] max-md:border max-md:border-[#E7EFE9] p-4 sm:p-6 space-y-4">
             <div className="flex items-center justify-between">
               <div>
-                <span className="font-mono text-[11px] uppercase tracking-wider text-[#8E8E8E]">
+                <span className="font-mono text-[12px] sm:text-[11px] uppercase tracking-wider text-[#8E8E8E] max-md:text-[#5C6B63]">
                   Your mistakes
                 </span>
-                <h3 className="text-[18px] font-semibold text-[#181818]">
+                <h3 className="text-[19px] sm:text-[18px] font-semibold max-md:font-bold text-[#181818] max-md:text-[#14201B]">
                   {unresolved.length} {unresolved.length === 1 ? 'item' : 'items'} to review
                 </h3>
               </div>
@@ -277,25 +277,25 @@ export default function MistakesPracticePage() {
               {unresolved.map((mistake) => (
                 <div
                   key={mistake.serial}
-                  className="rounded-[16px] bg-[#F5F5F5] p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+                  className="rounded-[16px] bg-[#F5F5F5] max-md:bg-[#F7F5EF] max-md:rounded-[20px] max-md:border max-md:border-[#E7EFE9] p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
                 >
                   <div className="space-y-1.5 flex-1 min-w-0">
                     <div className="flex items-center gap-2 flex-wrap">
-                      <span className="px-2.5 py-0.5 rounded-full bg-white text-[11px] font-mono text-[#8E8E8E]">
+                      <span className="px-2.5 py-1 sm:py-0.5 rounded-full bg-white text-[12px] sm:text-[11px] font-mono text-[#8E8E8E] max-md:text-[#0B7A55] max-md:border max-md:border-[#E7EFE9]">
                         {mistake.serial}
                       </span>
                       {mistake.count > 1 && (
-                        <span className="text-[11px] font-semibold text-rose-600">
+                        <span className="text-[12px] sm:text-[11px] font-semibold max-md:font-bold text-rose-600">
                           Missed {mistake.count}×
                         </span>
                       )}
                     </div>
 
-                    <p className="text-[15px] font-semibold text-[#181818] line-clamp-2">
+                    <p className="text-[16px] sm:text-[15px] font-semibold max-md:font-bold leading-relaxed sm:leading-normal break-words text-[#181818] max-md:text-[#14201B] line-clamp-none sm:line-clamp-2">
                       {mistake.question}
                     </p>
-                    <p className="text-[12px] text-[#8E8E8E]">
-                      Topic: <span className="text-[#181818] font-medium">{mistake.topic}</span>
+                    <p className="text-[13px] sm:text-[12px] leading-relaxed sm:leading-normal break-words text-[#8E8E8E] max-md:text-[#5C6B63]">
+                      Topic: <span className="text-[#181818] max-md:text-[#14201B] font-medium">{mistake.topic}</span>
                       {' · '}Correct answer: {mistake.answerText}
                     </p>
                     {/* Why this is the answer — the same single explanation
@@ -303,14 +303,14 @@ export default function MistakesPracticePage() {
                         exists for real mistakes (ruleSummary only lives on
                         sample questions), so a row with no explanation says
                         so plainly instead of repeating the correct answer. */}
-                    <div className="rounded-[12px] bg-white p-3.5 space-y-1">
-                      <span className="text-[12px] font-semibold text-[#8E8E8E] block">
+                    <div className="rounded-[12px] bg-white max-md:rounded-[16px] max-md:shadow-[0_4px_14px_rgba(11,61,46,0.05)] p-4 sm:p-3.5 space-y-1.5 sm:space-y-1">
+                      <span className="text-[13px] sm:text-[12px] font-semibold max-md:font-bold text-[#8E8E8E] max-md:text-[#0B7A55] block">
                         Why this is the answer
                       </span>
                       {mistake.explanation ? (
-                        <p className="text-[13px] text-[#181818] leading-relaxed">{mistake.explanation}</p>
+                        <p className="text-[15px] sm:text-[13px] text-[#181818] max-md:text-[#14201B] leading-relaxed break-words">{mistake.explanation}</p>
                       ) : (
-                        <p className="text-[13px] text-[#8E8E8E] leading-relaxed">
+                        <p className="text-[15px] sm:text-[13px] text-[#8E8E8E] max-md:text-[#5C6B63] leading-relaxed break-words">
                           No explanation is written for this question yet.
                         </p>
                       )}
@@ -324,7 +324,7 @@ export default function MistakesPracticePage() {
                       setCurrentIndex(0);
                       setIsPracticing(true);
                     }}
-                    className="h-[40px] px-4 rounded-[12px] bg-[#181818] hover:bg-[#007AFF] text-white text-[13px] font-semibold transition-colors shrink-0 cursor-pointer self-start sm:self-center"
+                    className="h-11 sm:h-[40px] px-4 rounded-[12px] bg-[#181818] max-md:bg-[#0B3D2E] hover:bg-[#007AFF] max-md:hover:bg-[#0B7A55] max-md:h-12 max-md:rounded-[14px] text-white text-[14px] sm:text-[13px] font-semibold max-md:font-bold transition-colors shrink-0 cursor-pointer self-stretch sm:self-center"
                   >
                     Remediate
                   </button>
@@ -334,21 +334,21 @@ export default function MistakesPracticePage() {
           </div>
 
           {/* Right: Breakdown by Topic */}
-          <div className="xl:col-span-4 rounded-[20px] bg-white p-6 space-y-4">
-            <h3 className="text-[17px] font-semibold text-[#181818]">By Topic</h3>
+          <div className="xl:col-span-4 rounded-[20px] bg-white max-md:rounded-3xl max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] max-md:border max-md:border-[#E7EFE9] p-4 sm:p-6 space-y-4">
+            <h3 className="text-[18px] sm:text-[17px] font-semibold max-md:font-bold text-[#181818] max-md:text-[#14201B]">By Topic</h3>
 
             <div className="space-y-3">
               {Object.entries(groupedMistakes).map(([topic, questions]) => {
                 const percentage = Math.round((questions.length / unresolved.length) * 100);
                 return (
-                  <div key={topic} className="rounded-[14px] bg-[#F5F5F5] p-4 space-y-2.5">
+                  <div key={topic} className="rounded-[14px] bg-[#F5F5F5] max-md:bg-[#F7F5EF] max-md:rounded-[20px] max-md:border max-md:border-[#E7EFE9] p-4 space-y-2.5">
                     <div className="flex items-center justify-between gap-2">
-                      <span className="text-[14px] font-semibold text-[#181818]">{topic}</span>
-                      <span className="text-[12px] font-semibold text-rose-600">
+                      <span className="text-[15px] sm:text-[14px] font-semibold max-md:font-bold leading-snug break-words text-[#181818] max-md:text-[#14201B] min-w-0">{topic}</span>
+                      <span className="text-[13px] sm:text-[12px] font-semibold max-md:font-bold text-rose-600 shrink-0">
                         {questions.length} Qs
                       </span>
                     </div>
-                    <div className="h-1.5 w-full rounded-full bg-[#E0E0E0] overflow-hidden">
+                    <div className="h-1.5 w-full rounded-full bg-[#E0E0E0] overflow-hidden max-md:bg-[#E7EFE9] max-md:h-2">
                       <div
                         className="h-full rounded-full bg-rose-500"
                         style={{ width: `${percentage}%` }}
@@ -361,7 +361,7 @@ export default function MistakesPracticePage() {
                         setCurrentIndex(0);
                         setIsPracticing(true);
                       }}
-                      className="w-full h-[36px] rounded-[10px] bg-white hover:bg-[#181818] hover:text-white text-[#181818] text-[12px] font-semibold transition-colors cursor-pointer"
+                      className="w-full h-11 sm:h-[36px] rounded-[10px] bg-white max-md:rounded-[14px] hover:bg-[#181818] max-md:hover:bg-[#0B3D2E] hover:text-white text-[#181818] max-md:text-[#14201B] max-md:h-12 max-md:rounded-[14px] max-md:border max-md:border-[#E7EFE9] text-[14px] sm:text-[12px] font-semibold max-md:font-bold transition-colors cursor-pointer"
                     >
                       Practice Topic
                     </button>

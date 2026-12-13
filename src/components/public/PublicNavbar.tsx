@@ -21,9 +21,9 @@ export function PublicNavbar() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-white bg-white/80 backdrop-blur-[10px]">
-      <div className="max-w-[1360px] mx-auto flex h-[84px] items-center justify-between px-6 sm:px-10 lg:px-16">
+      <div className="max-w-[1360px] mx-auto flex h-[84px] items-center justify-between gap-3 lg:gap-0 px-5 sm:px-10 lg:px-16">
         {/* Brand Logo */}
-        <Link href="/" className="flex items-center group transition-opacity hover:opacity-90">
+        <Link href="/" className="flex min-h-[48px] md:min-h-0 min-w-0 items-center group transition-opacity hover:opacity-90">
           <BrandLogo variant="light" className="h-9" />
         </Link>
 
@@ -60,7 +60,7 @@ export function PublicNavbar() {
             <>
               <Link
                 href="/login"
-                className="text-[15px] font-medium tracking-[-0.01em] text-[#181818]/80 hover:text-[#181818] transition-colors"
+                className="inline-flex min-h-[44px] lg:min-h-0 items-center px-2 lg:px-0 -mx-2 lg:mx-0 text-[15px] font-medium tracking-[-0.01em] text-[#181818]/80 hover:text-[#181818] transition-colors"
               >
                 Log In
               </Link>
@@ -77,7 +77,7 @@ export function PublicNavbar() {
         {/* Mobile Hamburger Toggle */}
         <button
           onClick={() => setMobileMenuOpen((prev) => !prev)}
-          className="md:hidden p-2 rounded-[12px] text-[#181818] hover:bg-[#F5F5F5] cursor-pointer"
+          className="md:hidden flex h-12 w-12 shrink-0 items-center justify-center rounded-[12px] text-[#181818] hover:bg-[#F5F5F5] cursor-pointer"
           aria-label="Toggle Navigation Menu"
         >
           {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -86,14 +86,14 @@ export function PublicNavbar() {
 
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
-        <div className="md:hidden border-b border-[#E0E0E0] bg-white px-6 pt-2 pb-6 space-y-4 animate-in">
-          <nav className="space-y-1">
+        <div className="md:hidden border-b border-[#E0E0E0] bg-white px-5 sm:px-6 pt-2 pb-6 space-y-4 animate-in">
+          <nav className="space-y-1.5">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className={`block px-4 py-3 rounded-[12px] text-[15px] font-medium ${
+                className={`flex min-h-[52px] items-center px-4 py-3.5 rounded-[12px] text-[16px] font-medium ${
                   pathname === link.href
                     ? 'bg-[#F5F5F5] text-[#181818] font-semibold'
                     : 'text-[#181818]/80 hover:bg-[#F5F5F5]'
@@ -109,7 +109,7 @@ export function PublicNavbar() {
               <Link
                 href="/dashboard"
                 onClick={() => setMobileMenuOpen(false)}
-                className="inline-flex items-center justify-center h-[48px] w-full rounded-[16px] bg-[#BBF451] hover:bg-[#A6DB46] text-[#181818] text-[15px] font-semibold"
+                className="inline-flex items-center justify-center h-[52px] w-full rounded-[16px] bg-[#BBF451] hover:bg-[#A6DB46] text-[#181818] text-[16px] font-semibold"
               >
                 Enter Academy
               </Link>
@@ -118,14 +118,14 @@ export function PublicNavbar() {
                 <Link
                   href="/signup"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="inline-flex items-center justify-center h-[48px] w-full rounded-[16px] bg-[#BBF451] hover:bg-[#A6DB46] text-[#181818] text-[15px] font-semibold"
+                  className="inline-flex items-center justify-center h-[52px] w-full rounded-[16px] bg-[#BBF451] hover:bg-[#A6DB46] text-[#181818] text-[16px] font-semibold"
                 >
                   Start Learning Free
                 </Link>
                 <Link
                   href="/login"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="inline-flex items-center justify-center h-[48px] w-full rounded-[16px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[#181818] text-[15px] font-semibold"
+                  className="inline-flex items-center justify-center h-[52px] w-full rounded-[16px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[#181818] text-[16px] font-semibold"
                 >
                   Log In
                 </Link>

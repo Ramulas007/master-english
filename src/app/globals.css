@@ -156,3 +156,83 @@ select {
     font-size: 16px;
   }
 }
+
+/* ---- Mobile design pass (2026-12-13): phone widths only ----
+   Desktop (>=768px) is untouched. Larger type, 44px+ touch targets,
+   safe-area handling and Bengali-friendly wrapping for the APK/PWA
+   phone experience Abdur flagged as "same as in pc browser". */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (max-width: 767px) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  body {
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  /* Long Bengali/English words wrap inside cards instead of
+     forcing horizontal scroll or clipping. */
+  p,
+  li,
+  td,
+  th,
+  button,
+  a,
+  span {
+    overflow-wrap: break-word;
+  }
+
+  /* Every button is a comfortable thumb target on phone. Inline
+     text-links are left alone so prose doesn't gain huge gaps. */
+  button,
+  [role="button"] {
+    min-height: 44px;
+  }
+
+  input,
+  select,
+  textarea {
+    min-height: 48px;
+  }
+
+  /* Anchor jumps (e.g. homepage sections) clear the sticky header. */
+  [id] {
+    scroll-margin-top: 88px;
+  }
+}
+
+/* ---- Distinct app design (2026-12-14): phone widths only ----
+   Approved concept language for academy screens. These helpers are
+   deliberately scoped below 768px so tablet/desktop keep the web
+   design; page components also use max-md: utilities for layout. */
+@media (max-width: 767px) {
+  .app-no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .app-no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .app-card-shadow {
+    box-shadow: 0 8px 24px rgba(11, 61, 46, 0.08);
+  }
+
+  .app-card-shadow-soft {
+    box-shadow: 0 6px 18px rgba(11, 61, 46, 0.06);
+  }
+
+  .app-green-header {
+    background: #0b3d2e;
+    color: #ffffff;
+    border-radius: 0 0 32px 32px;
+  }
+}

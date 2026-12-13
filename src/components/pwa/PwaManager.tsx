@@ -115,8 +115,7 @@ export function PwaManager() {
     <div
       role="region"
       aria-label="Install Master English app"
-      className="fixed inset-x-4 bottom-24 z-50 mx-auto flex max-w-md items-center gap-3 rounded-2xl border border-[#e0e0e0] bg-white p-4 shadow-lg md:bottom-6"
-      style={{ marginBottom: 'env(safe-area-inset-bottom)' }}
+      className="fixed inset-x-4 bottom-[calc(5.25rem+env(safe-area-inset-bottom,0px))] z-50 mx-auto flex max-w-md flex-wrap items-center gap-3 rounded-2xl border border-[#e0e0e0] bg-white p-4 shadow-lg sm:flex-nowrap lg:bottom-6 max-md:bottom-[calc(7.25rem+env(safe-area-inset-bottom,0px))] max-md:rounded-[24px] max-md:border-0 max-md:shadow-[0_16px_36px_rgba(11,61,46,0.20)]"
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
@@ -124,20 +123,20 @@ export function PwaManager() {
         alt=""
         width={44}
         height={44}
-        className="h-11 w-11 shrink-0 rounded-xl border border-[#e0e0e0]"
+        className="order-1 h-11 w-11 shrink-0 rounded-xl border border-[#e0e0e0] sm:order-none"
       />
-      <div className="min-w-0 flex-1">
-        <p className="text-sm font-semibold text-[#181818]">
+      <div className="order-2 min-w-0 flex-1 sm:order-none">
+        <p className="break-words text-[15px] font-semibold leading-snug text-[#181818] sm:text-sm sm:leading-normal">
           Install Master English app
         </p>
-        <p className="text-xs leading-relaxed text-[#555555]">
+        <p className="mt-0.5 break-words text-[13px] leading-snug text-[#555555] sm:mt-0 sm:text-xs sm:leading-relaxed">
           Add it to your home screen for one-tap access to mocks and practice.
         </p>
       </div>
       <button
         type="button"
         onClick={install}
-        className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-[#bbf451] px-4 py-2 text-sm font-semibold text-[#181818] transition-colors hover:bg-[#a6db46]"
+        className="order-4 inline-flex min-h-[48px] w-full shrink-0 items-center justify-center gap-1.5 rounded-full bg-[#bbf451] px-4 py-2 text-[15px] font-semibold text-[#181818] transition-colors hover:bg-[#a6db46] sm:order-none sm:min-h-0 sm:w-auto sm:text-sm"
       >
         <Download className="h-4 w-4" aria-hidden />
         Install
@@ -146,7 +145,7 @@ export function PwaManager() {
         type="button"
         onClick={dismiss}
         aria-label="Dismiss install banner"
-        className="shrink-0 rounded-full p-1.5 text-[#8e8e8e] transition-colors hover:bg-[#f5f5f5] hover:text-[#181818]"
+        className="order-3 flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-[#8e8e8e] transition-colors hover:bg-[#f5f5f5] hover:text-[#181818] sm:order-none sm:h-auto sm:w-auto sm:p-1.5"
       >
         <X className="h-4 w-4" aria-hidden />
       </button>

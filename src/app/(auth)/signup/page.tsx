@@ -79,7 +79,7 @@ function SignupFormContent() {
     <div className="w-full max-w-[960px] rounded-[24px] bg-[#F5F5F5] p-2">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-2">
         {/* Left Dark Editorial Panel (Talkee Style) */}
-        <div className="lg:col-span-5 rounded-[16px] bg-[#181818] text-white p-7 sm:p-9 flex flex-col justify-between gap-8">
+        <div className="lg:col-span-5 rounded-[16px] bg-[#181818] text-white p-5 sm:p-9 flex flex-col justify-between gap-8">
           <div className="space-y-6">
             <span className="inline-block px-3 py-1 rounded-full bg-[#BBF451] text-[#181818] text-[13px] font-semibold">
               {selectedExam ? `Track: ${selectedExam.shortName}` : 'Free Forever Tier'}
@@ -133,7 +133,7 @@ function SignupFormContent() {
         </div>
 
         {/* Right Clean White Form Card */}
-        <div className="lg:col-span-7 rounded-[16px] bg-white p-7 sm:p-10 flex flex-col justify-between">
+        <div className="lg:col-span-7 rounded-[16px] bg-white p-5 sm:p-10 flex flex-col justify-between">
           <div className="space-y-6">
             {/* Inline Logo + Back Button right above heading */}
             <div className="flex items-center justify-between gap-3">
@@ -143,7 +143,7 @@ function SignupFormContent() {
 
               <Link
                 href="/"
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-[12px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[13px] font-semibold text-[#181818] transition-colors"
+                className="inline-flex items-center gap-1.5 min-h-11 px-3.5 py-2.5 rounded-[12px] bg-[#F5F5F5] hover:bg-[#EAEAEA] text-[13px] font-semibold text-[#181818] transition-colors"
               >
                 <ArrowLeft className="h-3.5 w-3.5" />
                 <span>Back</span>

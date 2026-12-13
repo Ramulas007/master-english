@@ -64,16 +64,16 @@ export function PracticeEngineHome({
   ];
 
   return (
-    <section className="rounded-[20px] bg-[#181818] text-white p-6 sm:p-7 space-y-5" aria-label="Practice Engine">
+    <section className="rounded-[20px] bg-[#181818] max-md:bg-[#0B3D2E] text-white p-4 sm:p-7 space-y-5 max-md:rounded-[28px] max-md:shadow-[0_10px_28px_rgba(11,61,46,0.18)] max-md:p-5" aria-label="Practice Engine">
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
         <div className="space-y-1">
-          <span className="inline-block px-3 py-1 rounded-full bg-[#BBF451] text-[#181818] text-[12px] font-semibold">
+          <span className="inline-block px-3 py-1.5 sm:py-1 rounded-full bg-[#BBF451] max-md:bg-[#B8E62E] text-[#181818] max-md:text-[#14201B] text-[13px] sm:text-[12px] font-semibold max-md:font-bold">
             Practice Engine
           </span>
-          <h2 className="text-[22px] sm:text-[26px] font-semibold tracking-[-0.02em] leading-snug">
+          <h2 className="text-[22px] sm:text-[26px] font-semibold max-md:font-bold tracking-[-0.02em] leading-snug break-words">
             Your daily loop — diagnose, drill, mock, fix
           </h2>
-          <p className="text-[13px] text-white/70">
+          <p className="text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-white/70">
             One mastery score per topic, shared across Learn, Practice and Mock. 11,053 exam-ready questions.
           </p>
         </div>
@@ -84,84 +84,84 @@ export function PracticeEngineHome({
             next to "1 Days Daily Study Streak". The challenge card now
             shows the shared streak; the server still computes the
             challenge-only streak but nothing displays it. */}
-        <div className="flex items-center gap-2 text-[13px] font-semibold shrink-0">
-          <Flame className="h-4 w-4 text-[#BBF451]" />
+        <div className="flex items-center gap-2 text-[14px] sm:text-[13px] font-semibold max-md:font-bold shrink-0 max-md:bg-white/15 max-md:rounded-full max-md:px-3.5 max-md:py-2 max-md:self-start">
+          <Flame className="h-4 w-4 text-[#BBF451] max-md:text-[#B8E62E]" />
           <span>{stats.streakDays}-day Daily Study Streak</span>
         </div>
       </div>
 
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
         {steps.map((step) => (
-          <div key={step.n} className="rounded-[14px] bg-white/[0.07] p-4">
-            <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#BBF451] text-[#181818] text-[13px] font-bold">
+          <div key={step.n} className="rounded-[14px] bg-white/[0.07] p-3.5 sm:p-4 min-w-0 max-md:rounded-[20px] max-md:bg-white/10">
+            <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#BBF451] max-md:bg-[#B8E62E] text-[#181818] max-md:text-[#14201B] text-[13px] font-bold">
               {step.n}
             </span>
-            <p className="mt-2 text-[14px] font-semibold">{step.title}</p>
-            <p className="text-[12px] text-white/60">{step.text}</p>
+            <p className="mt-2 text-[15px] sm:text-[14px] font-semibold max-md:font-bold leading-snug">{step.title}</p>
+            <p className="text-[13px] sm:text-[12px] leading-snug text-white/60">{step.text}</p>
           </div>
         ))}
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-        <div className="rounded-[16px] bg-white text-[#181818] p-5 space-y-3">
-          <div className="flex items-center gap-2 text-[13px] font-semibold">
-            <Target className="h-4 w-4 text-[#007AFF]" />
+        <div className="rounded-[16px] bg-white max-md:rounded-[24px] max-md:shadow-[0_6px_18px_rgba(11,61,46,0.06)] max-md:border max-md:border-[#E7EFE9] text-[#181818] max-md:text-[#14201B] p-4 sm:p-5 space-y-3">
+          <div className="flex items-center gap-2 text-[14px] sm:text-[13px] font-semibold max-md:font-bold">
+            <Target className="h-4 w-4 text-[#007AFF] max-md:text-[#0B7A55]" />
             <span>Continue: weakest topic</span>
           </div>
-          <p className="text-[18px] font-semibold leading-snug">{weakest?.topic ?? 'Right Form of Verb'}</p>
-          <p className="text-[13px] text-[#8E8E8E]">
+          <p className="text-[18px] font-semibold max-md:font-bold leading-snug break-words">{weakest?.topic ?? 'Right Form of Verb'}</p>
+          <p className="text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-[#5C6B63]">
             {weakestScore === null
               ? 'No practice recorded yet — start with the largest topic.'
               : `${weakestScore}% accuracy · ${weakestEntry?.answered ?? 0} answered`}
           </p>
           <Link
             href={weakest ? `/exams/mcq/create?topic=${encodeURIComponent(weakest.topic)}` : '/exams/mcq/create'}
-            className="inline-flex items-center gap-1.5 h-[40px] px-4 rounded-[12px] bg-[#181818] text-white text-[13px] font-semibold"
+            className="inline-flex w-full sm:w-auto items-center justify-center gap-1.5 h-11 sm:h-[40px] px-4 rounded-[12px] bg-[#181818] max-md:bg-[#0B3D2E] max-md:h-12 max-md:rounded-[14px] text-white text-[14px] sm:text-[13px] font-semibold max-md:font-bold"
           >
-            Drill this topic <ArrowRight className="h-3.5 w-3.5 text-[#BBF451]" />
+            Drill this topic <ArrowRight className="h-3.5 w-3.5 text-[#BBF451] max-md:text-[#B8E62E]" />
           </Link>
         </div>
 
-        <div className="rounded-[16px] bg-white text-[#181818] p-5 space-y-3">
-          <div className="flex items-center gap-2 text-[13px] font-semibold">
-            <Zap className="h-4 w-4 text-[#007AFF]" />
+        <div className="rounded-[16px] bg-white max-md:rounded-[24px] max-md:shadow-[0_6px_18px_rgba(11,61,46,0.06)] max-md:border max-md:border-[#E7EFE9] text-[#181818] max-md:text-[#14201B] p-4 sm:p-5 space-y-3">
+          <div className="flex items-center gap-2 text-[14px] sm:text-[13px] font-semibold max-md:font-bold">
+            <Zap className="h-4 w-4 text-[#007AFF] max-md:text-[#0B7A55]" />
             <span>Today&apos;s 10-question challenge</span>
           </div>
-          <p className="text-[18px] font-semibold leading-snug">
+          <p className="text-[18px] font-semibold max-md:font-bold leading-snug break-words">
             {challengeDone ? 'Done for today — well done' : '10 mixed questions · 10 minutes'}
           </p>
-          <p className="text-[13px] text-[#8E8E8E]">
+          <p className="text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-[#5C6B63]">
             {challenge.totalDone} {challenge.totalDone === 1 ? 'challenge' : 'challenges'} completed · Daily Study Streak: {stats.streakDays} {stats.streakDays === 1 ? 'day' : 'days'}
           </p>
           <Link
             href="/exams/mcq/create?preset=challenge"
-            className="inline-flex items-center gap-1.5 h-[40px] px-4 rounded-[12px] bg-[#BBF451] text-[#181818] text-[13px] font-semibold"
+            className="inline-flex w-full sm:w-auto items-center justify-center gap-1.5 h-11 sm:h-[40px] px-4 rounded-[12px] bg-[#BBF451] max-md:bg-[#B8E62E] max-md:h-12 max-md:rounded-[14px] text-[#181818] max-md:text-[#0B3D2E] text-[14px] sm:text-[13px] font-semibold max-md:font-bold"
           >
             {challengeDone ? 'Practice again' : 'Start challenge'} <ArrowRight className="h-3.5 w-3.5" />
           </Link>
         </div>
 
-        <div className="rounded-[16px] bg-white text-[#181818] p-5 space-y-3">
-          <div className="flex items-center gap-2 text-[13px] font-semibold">
-            <FileText className="h-4 w-4 text-[#007AFF]" />
+        <div className="rounded-[16px] bg-white max-md:rounded-[24px] max-md:shadow-[0_6px_18px_rgba(11,61,46,0.06)] max-md:border max-md:border-[#E7EFE9] text-[#181818] max-md:text-[#14201B] p-4 sm:p-5 space-y-3">
+          <div className="flex items-center gap-2 text-[14px] sm:text-[13px] font-semibold max-md:font-bold">
+            <FileText className="h-4 w-4 text-[#007AFF] max-md:text-[#0B7A55]" />
             <span>Next mock</span>
           </div>
-          <p className="text-[18px] font-semibold leading-snug">{nextMockDue}</p>
-          {nextMock.sub && <p className="text-[13px] text-[#8E8E8E]">{nextMock.sub}</p>}
-          <p className="text-[13px] text-[#8E8E8E] flex items-center gap-1.5">
+          <p className="text-[18px] font-semibold max-md:font-bold leading-snug break-words">{nextMockDue}</p>
+          {nextMock.sub && <p className="text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-[#5C6B63]">{nextMock.sub}</p>}
+          <p className="text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-[#5C6B63] flex items-center gap-1.5">
             <RotateCcw className="h-3.5 w-3.5" />
             {mistakesCount > 0 ? `${mistakesCount} active mistakes waiting for re-test` : 'No active mistakes — take a mock to find them'}
           </p>
           <div className="flex flex-wrap gap-2">
             <Link
               href="/exams/mcq/create?preset=diagnostic"
-              className="inline-flex items-center gap-1.5 h-[40px] px-4 rounded-[12px] bg-[#181818] text-white text-[13px] font-semibold"
+              className="inline-flex flex-1 sm:flex-none items-center justify-center gap-1.5 h-11 sm:h-[40px] px-4 rounded-[12px] bg-[#181818] max-md:bg-[#0B3D2E] max-md:h-12 max-md:rounded-[14px] text-white text-[14px] sm:text-[13px] font-semibold max-md:font-bold"
             >
-              10-min diagnostic <ArrowRight className="h-3.5 w-3.5 text-[#BBF451]" />
+              10-min diagnostic <ArrowRight className="h-3.5 w-3.5 text-[#BBF451] max-md:text-[#B8E62E]" />
             </Link>
             <Link
               href="/practice/mistakes"
-              className="inline-flex items-center gap-1.5 h-[40px] px-4 rounded-[12px] bg-[#F5F5F5] text-[#181818] text-[13px] font-semibold"
+              className="inline-flex flex-1 sm:flex-none items-center justify-center gap-1.5 h-11 sm:h-[40px] px-4 rounded-[12px] bg-[#F5F5F5] max-md:bg-[#EFF7E4] max-md:h-12 max-md:rounded-[14px] text-[#181818] max-md:text-[#14201B] text-[14px] sm:text-[13px] font-semibold max-md:font-bold"
             >
               Re-test mistakes
             </Link>
