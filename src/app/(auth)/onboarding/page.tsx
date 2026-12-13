@@ -5,9 +5,13 @@ import { useRouter, useSearchParams } from 'next/navigation';
 import {
   ArrowRight,
   ArrowLeft,
+  Check,
   CheckCircle2,
+  Loader2,
   Sparkles,
 } from 'lucide-react';
+import Link from 'next/link';
+import { BrandLogo } from '@/components/BrandLogo';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -163,16 +167,37 @@ function OnboardingContent() {
   };
 
   if (!isHydrated) {
-    return <Card className="mx-auto max-w-lg p-8 text-center text-sm text-muted-foreground">Preparing your onboarding choices...</Card>;
+    return <Card className="mx-auto max-w-lg p-8 text-center text-sm text-muted-foreground max-md:w-full max-md:bg-white max-md:rounded-3xl max-md:border-[#E7EFE9] max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] max-md:text-[#5C6B63]">Preparing your onboarding choices...</Card>;
   }
 
   return (
-    <Card className="p-6 sm:p-8 bg-card border-border shadow-sm space-y-6 max-w-lg mx-auto">
+    <Card className="p-6 sm:p-8 bg-card border-border shadow-sm space-y-6 max-w-lg mx-auto max-md:w-full max-md:bg-transparent max-md:border-0 max-md:shadow-none max-md:p-0 max-md:space-y-4">
+      {/* Phone app hero: brand + greeting + current step (desktop untouched) */}
+      <div className="md:hidden rounded-[28px] bg-[#0B3D2E] text-white p-5 shadow-[0_12px_32px_rgba(11,61,46,0.20)] space-y-4">
+        <div className="flex items-center justify-between gap-3">
+          <Link href="/" aria-label="Master English home" className="inline-flex items-center">
+            <BrandLogo variant="dark" className="h-8" />
+          </Link>
+          <span className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#B8E62E] text-[#14201B] text-[12px] font-bold">
+            Step {step} of 3
+          </span>
+        </div>
+        <div className="space-y-1">
+          <p className="text-[14px] text-white/75">Assalamu alaikum,</p>
+          {user?.name && (
+            <p className="text-[24px] font-extrabold leading-tight break-words">{user.name}</p>
+          )}
+          <p className="text-[14px] font-semibold text-[#B8E62E]">
+            {step === 1 ? 'Exam Goal' : step === 2 ? 'Study Routine' : 'Diagnostic Level'}
+          </p>
+        </div>
+      </div>
+
       {/* Step Indicator */}
       <div className="space-y-2">
-        <div className="flex items-center justify-between text-xs font-semibold text-muted-foreground">
+        <div className="flex items-center justify-between text-xs font-semibold text-muted-foreground max-md:px-1 max-md:text-[13px] max-md:text-[#5C6B63]">
           <span>Step {step} of 3</span>
-          <span className="text-primary font-bold">
+          <span className="text-primary font-bold max-md:text-[#0B7A55]">
             {step === 1 ? 'Exam Goal' : step === 2 ? 'Study Routine' : 'Diagnostic Level'}
           </span>
         </div>
@@ -182,34 +207,34 @@ function OnboardingContent() {
           aria-valuemin={1}
           aria-valuemax={3}
           aria-valuenow={step}
-          className="w-full bg-secondary h-1.5 rounded-full overflow-hidden"
+          className="w-full bg-secondary h-1.5 rounded-full overflow-hidden max-md:h-2 max-md:bg-[#E7EFE9]"
         >
           <div
-            className="bg-primary h-full transition-all duration-300"
+            className="bg-primary h-full transition-all duration-300 max-md:bg-[#0B7A55] max-md:rounded-full"
             style={{ width: `${(step / 3) * 100}%` }}
           />
         </div>
       </div>
 
       {error && (
-        <div role="alert" className="rounded-lg border border-destructive/20 bg-destructive/10 p-3 text-xs font-semibold text-destructive">
+        <div role="alert" className="rounded-lg border border-destructive/20 bg-destructive/10 p-3 text-xs font-semibold text-destructive max-md:rounded-[16px] max-md:bg-rose-50 max-md:border-rose-200 max-md:text-rose-700 max-md:p-4 max-md:text-[13px] max-md:leading-relaxed">
           {error}
         </div>
       )}
 
       {/* STEP 1: Select Target Exam */}
       {step === 1 && (
-        <div className="space-y-5 animate-in fade-in">
+        <div className="space-y-5 animate-in fade-in max-md:bg-white max-md:rounded-3xl max-md:border max-md:border-[#E7EFE9] max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] max-md:p-5">
           <div className="space-y-1">
-            <h2 className="text-xl font-black text-foreground">
+            <h2 className="text-xl font-black text-foreground max-md:text-[22px] max-md:font-extrabold max-md:leading-snug max-md:text-[#14201B]">
               What is your primary target exam?
             </h2>
-            <p className="text-xs text-muted-foreground">
+            <p className="text-xs text-muted-foreground max-md:text-[13px] max-md:leading-relaxed max-md:text-[#5C6B63]">
               We calibrate your mock timer, negative penalty, and question syllabus to this specification.
             </p>
           </div>
 
-          <div role="group" aria-label="Select your target exam" className="space-y-2.5 max-h-72 overflow-y-auto pr-1">
+          <div role="group" aria-label="Select your target exam" className="space-y-2.5 max-h-72 overflow-y-auto pr-1 max-md:max-h-[420px] max-md:space-y-3 max-md:pr-0.5 app-no-scrollbar">
             {EXAM_CATALOG.map((exam) => {
               const isSelected = selectedExamId === exam.id;
               return (
@@ -218,31 +243,32 @@ function OnboardingContent() {
                   key={exam.id}
                   aria-pressed={isSelected}
                   onClick={() => setSelectedExamId(exam.id)}
-                  className={`w-full p-3.5 rounded-xl border text-left transition-all cursor-pointer flex items-center justify-between ${
+                  className={`w-full p-3.5 rounded-xl border text-left transition-all cursor-pointer flex items-center justify-between max-md:min-h-[72px] max-md:p-4 max-md:rounded-[20px] max-md:gap-3 ${
                     isSelected
-                      ? 'border-primary bg-primary/5 shadow-xs'
-                      : 'border-border hover:border-primary/40 bg-card'
+                      ? 'border-primary bg-primary/5 shadow-xs max-md:border-[#0B7A55] max-md:bg-[#F2FAE9] max-md:shadow-[0_6px_18px_rgba(11,61,46,0.08)]'
+                      : 'border-border hover:border-primary/40 bg-card max-md:border-[#E7EFE9] max-md:bg-[#F7F5EF] max-md:hover:border-[#0B7A55]/50'
                   }`}
                 >
                   <div className="space-y-0.5">
                     <div className="flex items-center gap-2">
-                      <span className="text-sm font-bold text-foreground">
+                      <span className="text-sm font-bold text-foreground max-md:text-[15px] max-md:text-[#14201B]">
                         {exam.name}
                       </span>
-                      <Badge variant="outline" className="text-[9px] py-0 px-1 font-semibold">
+                      <Badge variant="outline" className="text-[9px] py-0 px-1 font-semibold max-md:bg-[#EFF7E4] max-md:text-[#0B7A55] max-md:border-transparent max-md:rounded-full max-md:px-2 max-md:py-0.5 max-md:text-[10px] max-md:font-bold">
                         {exam.category.toUpperCase()}
                       </Badge>
                     </div>
-                    <p className="text-[11px] text-muted-foreground">
+                    <p className="text-[11px] text-muted-foreground max-md:text-[12px] max-md:leading-relaxed max-md:text-[#5C6B63]">
                       Penalty: -{exam.negativeMarking}/err • {exam.durationMinutes} mins • {exam.totalQuestions} questions
                     </p>
                   </div>
                   <div
-                    className={`h-5 w-5 rounded-full border flex items-center justify-center ${
-                      isSelected ? 'border-primary bg-primary text-primary-foreground' : 'border-muted-foreground/40'
+                    className={`h-5 w-5 rounded-full border flex items-center justify-center shrink-0 max-md:h-7 max-md:w-7 ${
+                      isSelected ? 'border-primary bg-primary text-primary-foreground max-md:border-[#B8E62E] max-md:bg-[#B8E62E] max-md:text-[#14201B]' : 'border-muted-foreground/40 max-md:border-[#C9D8CE] max-md:bg-white'
                     }`}
                   >
-                    {isSelected && <CheckCircle2 className="h-3.5 w-3.5" />}
+                    {isSelected && <Check className="hidden max-md:block h-4 w-4 stroke-[3]" aria-hidden="true" />}
+                    {isSelected && <CheckCircle2 className="h-3.5 w-3.5 max-md:hidden" />}
                   </div>
                 </button>
               );
@@ -252,7 +278,7 @@ function OnboardingContent() {
           <Button
             type="button"
             onClick={() => setStep(2)}
-            className="w-full font-bold bg-primary hover:bg-primary/90 text-primary-foreground gap-1.5 shadow-xs"
+            className="w-full font-bold bg-primary hover:bg-primary/90 text-primary-foreground gap-1.5 shadow-xs max-md:h-[56px] max-md:rounded-[18px] max-md:bg-[#0B3D2E] max-md:hover:bg-[#0B7A55] max-md:text-[15px] max-md:shadow-[0_10px_24px_rgba(11,61,46,0.22)] max-md:disabled:opacity-50 max-md:disabled:shadow-none max-md:disabled:cursor-not-allowed"
           >
             <span>Next: Set Study Commitment</span>
             <ArrowRight className="h-4 w-4" />
@@ -262,12 +288,12 @@ function OnboardingContent() {
 
       {/* STEP 2: Study Routine & Exam Date */}
       {step === 2 && (
-        <div className="space-y-5 animate-in fade-in">
+        <div className="space-y-5 animate-in fade-in max-md:bg-white max-md:rounded-3xl max-md:border max-md:border-[#E7EFE9] max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] max-md:p-5">
           <div className="space-y-1">
-            <h2 className="text-xl font-black text-foreground">
+            <h2 className="text-xl font-black text-foreground max-md:text-[22px] max-md:font-extrabold max-md:leading-snug max-md:text-[#14201B]">
               Your Daily Study Commitment
             </h2>
-            <p className="text-xs text-muted-foreground">
+            <p className="text-xs text-muted-foreground max-md:text-[13px] max-md:leading-relaxed max-md:text-[#5C6B63]">
               How many minutes per day can you dedicate to retrieval practice?
             </p>
           </div>
@@ -284,23 +310,28 @@ function OnboardingContent() {
                 key={option.min}
                 aria-pressed={dailyMinutes === option.min}
                 onClick={() => setDailyMinutes(option.min)}
-                className={`w-full p-3.5 rounded-xl border text-center transition-all cursor-pointer ${
+                className={`max-md:relative w-full p-3.5 rounded-xl border text-center transition-all cursor-pointer max-md:min-h-[104px] max-md:p-4 max-md:rounded-[20px] ${
                   dailyMinutes === option.min
-                    ? 'border-primary bg-primary/5 font-bold shadow-xs'
-                    : 'border-border hover:border-primary/40 bg-card'
+                    ? 'border-primary bg-primary/5 font-bold shadow-xs max-md:border-[#0B7A55] max-md:bg-[#F2FAE9] max-md:shadow-[0_6px_18px_rgba(11,61,46,0.08)]'
+                    : 'border-border hover:border-primary/40 bg-card max-md:border-[#E7EFE9] max-md:bg-[#F7F5EF] max-md:hover:border-[#0B7A55]/50'
                 }`}
               >
-                <div className="text-lg font-black text-foreground">
-                  {option.min} <span className="text-xs font-normal text-muted-foreground">mins</span>
+                {dailyMinutes === option.min && (
+                  <span className="md:hidden absolute top-2.5 right-2.5 h-6 w-6 rounded-full bg-[#B8E62E] text-[#14201B] flex items-center justify-center" aria-hidden="true">
+                    <Check className="h-3.5 w-3.5 stroke-[3]" />
+                  </span>
+                )}
+                <div className="text-lg font-black text-foreground max-md:text-[22px] max-md:font-extrabold max-md:text-[#14201B]">
+                  {option.min} <span className="text-xs font-normal text-muted-foreground max-md:text-[#5C6B63]">mins</span>
                 </div>
-                <div className="text-xs font-bold text-foreground mt-0.5">{option.label}</div>
-                <div className="text-[10px] text-muted-foreground">{option.desc}</div>
+                <div className="text-xs font-bold text-foreground mt-0.5 max-md:text-[13px] max-md:text-[#14201B]">{option.label}</div>
+                <div className="text-[10px] text-muted-foreground max-md:text-[12px] max-md:text-[#5C6B63]">{option.desc}</div>
               </button>
             ))}
           </div>
 
           <div className="space-y-1.5 pt-2">
-            <label htmlFor="target-exam-date" className="text-xs font-bold text-foreground">
+            <label htmlFor="target-exam-date" className="text-xs font-bold text-foreground max-md:text-[14px] max-md:text-[#14201B]">
               Approximate Target Exam Date
             </label>
             <input
@@ -310,9 +341,9 @@ function OnboardingContent() {
               placeholder="YYYY-MM-DD"
               value={targetDate}
               onChange={(e) => handleTargetDateInput(e.target.value)}
-              className="w-full h-10 px-3 rounded-lg border border-input bg-background text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/20"
+              className="w-full h-10 px-3 rounded-lg border border-input bg-background text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/20 max-md:h-[54px] max-md:px-4 max-md:rounded-[16px] max-md:bg-[#F7F5EF] max-md:border-[#E7EFE9] max-md:text-[16px] max-md:text-[#14201B] max-md:placeholder:text-[#5C6B63]/70 max-md:focus:border-[#0B7A55] max-md:focus:bg-white max-md:focus:ring-[#0B7A55]/20"
             />
-            <p className="text-[11px] text-muted-foreground">
+            <p className="text-[11px] text-muted-foreground max-md:text-[12px] max-md:leading-relaxed max-md:text-[#5C6B63]">
               Type the date as year-month-day, for example 2026-12-14. Leave it blank if you do not know it yet.
             </p>
           </div>
@@ -322,14 +353,14 @@ function OnboardingContent() {
               type="button"
               variant="outline"
               onClick={() => setStep(1)}
-              className="font-semibold"
+              className="font-semibold max-md:h-[56px] max-md:rounded-[18px] max-md:bg-[#F7F5EF] max-md:border-[#E7EFE9] max-md:text-[#14201B] max-md:hover:bg-[#EFF7E4] max-md:hover:text-[#0B3D2E] max-md:px-5 max-md:font-bold"
             >
               <ArrowLeft className="h-4 w-4 mr-1" /> Back
             </Button>
             <Button
               type="button"
               onClick={() => setStep(3)}
-              className="flex-1 font-bold bg-primary hover:bg-primary/90 text-primary-foreground gap-1.5 shadow-xs"
+              className="flex-1 font-bold bg-primary hover:bg-primary/90 text-primary-foreground gap-1.5 shadow-xs max-md:h-[56px] max-md:rounded-[18px] max-md:bg-[#0B3D2E] max-md:hover:bg-[#0B7A55] max-md:text-[15px] max-md:shadow-[0_10px_24px_rgba(11,61,46,0.22)] max-md:disabled:opacity-50 max-md:disabled:shadow-none max-md:disabled:cursor-not-allowed max-md:whitespace-normal"
             >
               <span>Next: Self Diagnostic</span>
               <ArrowRight className="h-4 w-4" />
@@ -340,12 +371,12 @@ function OnboardingContent() {
 
       {/* STEP 3: Self-Reported Diagnostic Level */}
       {step === 3 && (
-        <div className="space-y-5 animate-in fade-in">
+        <div className="space-y-5 animate-in fade-in max-md:bg-white max-md:rounded-3xl max-md:border max-md:border-[#E7EFE9] max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] max-md:p-5">
           <div className="space-y-1">
-            <h2 className="text-xl font-black text-foreground">
+            <h2 className="text-xl font-black text-foreground max-md:text-[22px] max-md:font-extrabold max-md:leading-snug max-md:text-[#14201B]">
               Grammar & Vocabulary Baseline
             </h2>
-            <p className="text-xs text-muted-foreground">
+            <p className="text-xs text-muted-foreground max-md:text-[13px] max-md:leading-relaxed max-md:text-[#5C6B63]">
               Where do you feel your competitive English baseline currently stands?
             </p>
           </div>
@@ -375,19 +406,19 @@ function OnboardingContent() {
                   key={lvl.id}
                   aria-pressed={isSelected}
                   onClick={() => setGrammarLevel(lvl.id as 'beginner' | 'intermediate' | 'advanced')}
-                  className={`w-full p-3.5 rounded-xl border text-left transition-all cursor-pointer ${
+                  className={`w-full p-3.5 rounded-xl border text-left transition-all cursor-pointer max-md:p-4 max-md:rounded-[20px] ${
                     isSelected
-                      ? 'border-primary bg-primary/5 shadow-xs'
-                      : 'border-border hover:border-primary/40 bg-card'
+                      ? 'border-primary bg-primary/5 shadow-xs max-md:border-[#0B7A55] max-md:bg-[#F2FAE9] max-md:shadow-[0_6px_18px_rgba(11,61,46,0.08)]'
+                      : 'border-border hover:border-primary/40 bg-card max-md:border-[#E7EFE9] max-md:bg-[#F7F5EF] max-md:hover:border-[#0B7A55]/50'
                   }`}
                 >
                   <div className="flex items-center justify-between">
-                    <span className="text-sm font-bold text-foreground">
+                    <span className="text-sm font-bold text-foreground max-md:text-[15px] max-md:text-[#14201B]">
                       {lvl.title}
                     </span>
-                    {isSelected && <CheckCircle2 className="h-4 w-4 text-primary" />}
+                    {isSelected && <CheckCircle2 className="h-4 w-4 text-primary shrink-0 max-md:h-7 max-md:w-7 max-md:rounded-full max-md:bg-[#B8E62E] max-md:p-1.5 max-md:text-[#14201B]" />}
                   </div>
-                  <p className="text-xs text-muted-foreground mt-1 leading-relaxed">
+                  <p className="text-xs text-muted-foreground mt-1 leading-relaxed max-md:text-[13px] max-md:text-[#5C6B63]">
                     {lvl.desc}
                   </p>
                 </button>
@@ -400,7 +431,7 @@ function OnboardingContent() {
               type="button"
               variant="outline"
               onClick={() => setStep(2)}
-              className="font-semibold"
+              className="font-semibold max-md:h-[56px] max-md:rounded-[18px] max-md:bg-[#F7F5EF] max-md:border-[#E7EFE9] max-md:text-[#14201B] max-md:hover:bg-[#EFF7E4] max-md:hover:text-[#0B3D2E] max-md:px-5 max-md:font-bold"
             >
               <ArrowLeft className="h-4 w-4 mr-1" /> Back
             </Button>
@@ -408,9 +439,12 @@ function OnboardingContent() {
               type="button"
               onClick={handleFinishOnboarding}
               disabled={loading}
-              className="flex-1 font-black bg-primary hover:bg-primary/90 text-primary-foreground gap-1.5 shadow-xs"
+              className="flex-1 font-black bg-primary hover:bg-primary/90 text-primary-foreground gap-1.5 shadow-xs max-md:h-[56px] max-md:rounded-[18px] max-md:bg-[#0B3D2E] max-md:hover:bg-[#0B7A55] max-md:text-[15px] max-md:shadow-[0_10px_24px_rgba(11,61,46,0.22)] max-md:disabled:opacity-50 max-md:disabled:shadow-none max-md:disabled:cursor-not-allowed max-md:whitespace-normal"
             >
-              <Sparkles className="h-4 w-4" />
+              {loading ? (
+                <Loader2 className="hidden max-md:block h-5 w-5 animate-spin" aria-hidden="true" />
+              ) : null}
+              <Sparkles className={`h-4 w-4 ${loading ? 'max-md:hidden' : ''}`} />
               <span>{loading ? 'Initializing Syllabus...' : 'Launch Academy Dashboard'}</span>
             </Button>
           </div>
@@ -422,7 +456,7 @@ function OnboardingContent() {
 
 export default function OnboardingPage() {
   return (
-    <React.Suspense fallback={<div className="p-8 text-center text-sm text-muted-foreground">Loading onboarding...</div>}>
+    <React.Suspense fallback={<div className="p-8 text-center text-sm text-muted-foreground max-md:w-full max-md:bg-white max-md:rounded-3xl max-md:border max-md:border-[#E7EFE9] max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] max-md:text-[#5C6B63]">Loading onboarding...</div>}>
       <OnboardingContent />
     </React.Suspense>
   );

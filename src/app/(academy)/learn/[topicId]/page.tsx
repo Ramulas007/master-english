@@ -110,9 +110,9 @@ export default function LessonPlayerPage() {
     return (
       <div className="mx-auto max-w-2xl px-4 py-8 sm:py-10">
         <Card className="space-y-3 p-5 sm:p-6 text-center max-md:rounded-3xl max-md:border-0 max-md:bg-white max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)]">
-          <h1 className="text-[22px] sm:text-xl font-bold text-foreground">Lesson not found</h1>
-          <p className="text-[15px] sm:text-sm leading-relaxed sm:leading-normal text-muted-foreground">This topic is unavailable. Choose a lesson from the topic list.</p>
-          <Button asChild className="mx-auto min-h-11 sm:min-h-0 w-full sm:w-auto text-[15px] sm:text-sm">
+          <h1 className="text-[22px] sm:text-xl font-bold text-foreground max-md:text-[#14201B] max-md:font-extrabold">Lesson not found</h1>
+          <p className="text-[15px] sm:text-sm leading-relaxed sm:leading-normal text-muted-foreground max-md:text-[#5C6B63]">This topic is unavailable. Choose a lesson from the topic list.</p>
+          <Button asChild className="mx-auto min-h-11 sm:min-h-0 w-full sm:w-auto text-[15px] sm:text-sm max-md:min-h-[56px] max-md:rounded-2xl max-md:bg-[#0B3D2E] max-md:font-bold max-md:text-white max-md:hover:bg-[#0B3D2E]">
             <Link href="/learn">Browse all topics</Link>
           </Button>
         </Card>

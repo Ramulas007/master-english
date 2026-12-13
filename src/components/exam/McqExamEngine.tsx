@@ -205,7 +205,7 @@ function McqExamResults({
               <span className="min-w-0 break-words text-[13px] sm:text-xs font-semibold leading-relaxed text-muted-foreground max-md:text-[#5C6B63]">
                 {item.topic} · {item.serial}
               </span>
-              <span className={item.selectedIndex === item.correctIndex ? 'shrink-0 text-[13px] sm:text-xs font-bold text-emerald-600 max-md:text-[#0B7A55]' : 'shrink-0 text-[13px] sm:text-xs font-bold text-rose-600'}>
+              <span className={`shrink-0 text-[13px] sm:text-xs font-bold max-md:rounded-full max-md:px-2.5 max-md:py-1 ${item.selectedIndex === null ? 'text-rose-600 max-md:bg-amber-100 max-md:text-amber-800' : item.selectedIndex === item.correctIndex ? 'text-emerald-600 max-md:bg-[#EFF7E4] max-md:text-[#0B7A55]' : 'text-rose-600 max-md:bg-rose-100 max-md:text-rose-700'}`}>
                 {item.selectedIndex === null ? 'Unanswered' : item.selectedIndex === item.correctIndex ? 'Correct' : 'Incorrect'}
               </span>
             </summary>
@@ -268,7 +268,7 @@ function McqExamResults({
                     Submit report
                   </button>
                   {reportStatuses[item.serial] && (
-                    <span role="status" className="text-[13px] sm:text-xs leading-relaxed text-muted-foreground max-md:text-[#5C6B63]">{reportStatuses[item.serial]}</span>
+                    <span role="status" className="text-[13px] sm:text-xs leading-relaxed text-muted-foreground max-md:text-[#5C6B63] max-md:rounded-full max-md:bg-[#F7F5EF] max-md:px-3 max-md:py-1.5 max-md:font-semibold">{reportStatuses[item.serial]}</span>
                   )}
                 </div>
               </div>
@@ -316,7 +316,7 @@ function McqExamResults({
             {retesting ? 'Starting…' : `Re-test only my ${missedSerials.length} mistake${missedSerials.length === 1 ? '' : 's'}`}
           </button>
         )}
-        {reportStatuses.retake && <p role="alert" className="w-full text-sm text-rose-600">{reportStatuses.retake}</p>}
+        {reportStatuses.retake && <p role="alert" className="app-state-error w-full text-sm text-rose-600">{reportStatuses.retake}</p>}
       </div>
     </div>
   );
@@ -350,14 +350,14 @@ export function McqExamResultsPage({ attemptId }: { attemptId: string }) {
     return (
       <div className="mx-auto max-w-3xl space-y-3 px-4 py-8 sm:p-8">
         <h1 className="text-xl font-bold max-md:text-[#14201B] max-md:font-extrabold">Result unavailable</h1>
-        <p role="alert" className="text-sm text-rose-600">{error}</p>
+        <p role="alert" className="app-state-error text-sm text-rose-600">{error}</p>
         <Link href="/exams/mcq" className="inline-flex min-h-[44px] sm:min-h-0 items-center text-[15px] sm:text-sm font-semibold text-primary max-md:text-[#0B7A55]">Return to topics</Link>
       </div>
     );
   }
 
   if (!result) {
-    return <div className="mx-auto max-w-4xl px-4 py-8 sm:p-8 text-[15px] sm:text-sm text-muted-foreground max-md:text-[#5C6B63]">Loading result…</div>;
+    return <div role="status" className="app-state-loading mx-auto max-w-4xl px-4 py-8 sm:p-8 text-[15px] sm:text-sm text-muted-foreground max-md:text-[#5C6B63]">Loading result…</div>;
   }
 
   return (
@@ -656,14 +656,14 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
   }
 
   if (loading && !attemptState) {
-    return <div className="max-w-4xl mx-auto px-4 py-8 sm:p-8 text-[15px] sm:text-sm text-muted-foreground max-md:text-[#5C6B63]">Loading exam…</div>;
+    return <div role="status" className="app-state-loading max-w-4xl mx-auto px-4 py-8 sm:p-8 text-[15px] sm:text-sm text-muted-foreground max-md:text-[#5C6B63]">Loading exam…</div>;
   }
 
   if (!attemptState) {
     return (
       <div className="max-w-3xl mx-auto px-4 py-8 sm:p-8 space-y-3">
         <h1 className="text-xl font-bold max-md:text-[#14201B] max-md:font-extrabold">Exam unavailable</h1>
-        <p role="alert" className="text-sm text-rose-600">
+        <p role="alert" className="app-state-error text-sm text-rose-600">
           {error || 'This in-progress attempt may have been lost when the server restarted.'}
         </p>
         <Link href="/exams/mcq" className="inline-flex min-h-[44px] sm:min-h-0 items-center text-[15px] sm:text-sm font-semibold text-primary max-md:text-[#0B7A55]">Return to topics</Link>
@@ -676,6 +676,20 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
     ? `Elapsed ${formatTime(elapsedSeconds)}`
     : `${formatTime(remainingSeconds ?? attemptState.durationMinutes * 60)} remaining`;
   const isLearnMode = attemptState.mode === 'learn';
+  // Phone timer-low tiers, matching the model test's <180s rose state;
+  // amber under 10 minutes. Presentation only — the label is unchanged.
+  const timerSecondsLeft =
+    attemptState.durationMinutes === null
+      ? null
+      : (remainingSeconds ?? attemptState.durationMinutes * 60);
+  const timerLowClass =
+    timerSecondsLeft === null
+      ? 'max-md:bg-[#0B3D2E] max-md:text-white'
+      : timerSecondsLeft < 180
+        ? 'max-md:animate-pulse max-md:bg-rose-100 max-md:text-rose-700'
+        : timerSecondsLeft < 600
+          ? 'max-md:bg-amber-100 max-md:text-amber-800'
+          : 'max-md:bg-[#0B3D2E] max-md:text-white';
 
   return (
     <div className="min-h-[calc(100vh-7rem)] bg-background max-md:bg-[#F7F5EF] max-md:text-[#14201B]">
@@ -698,7 +712,7 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
             </p>
           </div>
           <div className="flex shrink-0 items-center gap-2 sm:gap-3">
-            <p className="font-mono text-[13px] sm:text-sm font-bold leading-snug max-md:rounded-full max-md:bg-[#0B3D2E] max-md:px-3 max-md:py-2.5 max-md:text-[12px] max-md:text-white" aria-live="polite">{timerLabel}</p>
+            <p className={`font-mono text-[13px] sm:text-sm font-bold leading-snug max-md:rounded-full max-md:px-3 max-md:py-2.5 max-md:text-[12px] ${timerLowClass}`} aria-live="polite">{timerLabel}</p>
             <button
               type="button"
               onClick={() => setSubmitDialogOpen(true)}
@@ -723,7 +737,7 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
       <main className="mx-auto grid max-w-6xl gap-4 sm:gap-5 px-4 pt-4 pb-28 sm:p-6 lg:grid-cols-[minmax(0,2fr)_minmax(16rem,1fr)] max-md:px-[18px]">
         <section className="space-y-4">
           {pageLoading ? (
-            <div className="rounded-2xl border border-border bg-card p-5 sm:p-8 text-[15px] sm:text-sm leading-relaxed text-muted-foreground max-md:text-[#5C6B63] max-md:rounded-3xl max-md:border-0 max-md:bg-white max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)]">
+            <div className="rounded-2xl border border-border bg-card p-5 sm:p-8 text-[15px] sm:text-sm leading-relaxed text-muted-foreground max-md:text-[#5C6B63] max-md:rounded-3xl max-md:border-0 max-md:bg-white max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] max-md:animate-pulse max-md:font-bold" role="status">
               Loading questions {pageStart + 1}–{pageEnd}…
             </div>
           ) : (
@@ -794,7 +808,7 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
                         {level === 'sure' ? 'Sure' : 'Guess'}
                       </button>
                     ))}
-                    <span className="leading-relaxed text-muted-foreground max-md:text-[#5C6B63]">
+                    <span className={`leading-relaxed text-muted-foreground max-md:rounded-full max-md:px-2.5 max-md:py-1 max-md:font-semibold ${answeredSeconds[qIndex] !== undefined ? 'max-md:bg-[#EFF7E4] max-md:text-[#0B7A55]' : 'max-md:bg-amber-100 max-md:text-amber-800'}`}>
                       {answeredSeconds[qIndex] !== undefined
                         ? `Answered in ${answeredSeconds[qIndex]}s`
                         : 'Not answered yet'}
@@ -804,7 +818,7 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
               );
             })
           )}
-          {saving && <p className="text-[13px] sm:text-xs text-muted-foreground max-md:text-[#5C6B63]">Saving answer…</p>}
+          {saving && <p role="status" className="text-[13px] sm:text-xs text-muted-foreground max-md:text-[#5C6B63] max-md:inline-block max-md:animate-pulse max-md:rounded-full max-md:bg-white max-md:px-4 max-md:py-2 max-md:font-bold max-md:shadow-[0_6px_18px_rgba(11,61,46,0.08)]">Saving answer…</p>}
 
           <div className={`flex items-center justify-between gap-2 sm:gap-3 ${totalPages > 1 ? 'max-md:sticky' : 'max-md:static'} max-md:bottom-[calc(1rem+env(safe-area-inset-bottom,0px))] max-md:z-20 max-md:rounded-[24px] max-md:bg-[#F7F5EF]/95 max-md:p-2 max-md:shadow-[0_10px_28px_rgba(11,61,46,0.14)] max-md:backdrop-blur`}>
             <button
@@ -898,22 +912,22 @@ export function McqExamEngine({ attemptId }: { attemptId: string }) {
               Focus and visibility changes are logged for this attempt. This does not detect AI extensions.
             </p>
           )}
-          {eventWarning && <p role="status" className="text-[13px] sm:text-xs leading-relaxed text-rose-600">{eventWarning}</p>}
+          {eventWarning && <p role="status" className="app-state-warning text-[13px] sm:text-xs leading-relaxed text-rose-600">{eventWarning}</p>}
         </aside>
       </main>
 
-      {error && !submitDialogOpen && <p role="alert" className="fixed bottom-24 sm:bottom-4 left-4 right-4 z-[60] rounded-lg bg-rose-100 p-4 sm:p-3 max-md:rounded-2xl text-[15px] sm:text-sm leading-relaxed text-rose-800">{error}</p>}
+      {error && !submitDialogOpen && <p role="alert" className="app-state-error fixed bottom-24 sm:bottom-4 left-4 right-4 z-[60] rounded-lg bg-rose-100 p-4 sm:p-3 max-md:rounded-3xl max-md:shadow-[0_12px_32px_rgba(159,18,57,0.25)] text-[15px] sm:text-sm leading-relaxed text-rose-800">{error}</p>}
 
       <Dialog open={submitDialogOpen} onOpenChange={setSubmitDialogOpen}>
-        <DialogContent className="sm:max-w-md max-md:rounded-[24px]">
+        <DialogContent className="sm:max-w-md max-md:rounded-[28px] max-md:bg-white">
           <DialogHeader>
-            <DialogTitle>Submit this exam?</DialogTitle>
-            <DialogDescription>
+            <DialogTitle className="max-md:text-[#14201B] max-md:font-extrabold">Submit this exam?</DialogTitle>
+            <DialogDescription className="max-md:text-[#5C6B63]">
               You answered {answeredCount} of {attemptState.total}; {unansweredCount} unanswered and {markedCount} marked for review.
             </DialogDescription>
           </DialogHeader>
           {error && (
-            <p role="alert" className="rounded-lg bg-rose-100 p-3 text-sm text-rose-800">{error}</p>
+            <p role="alert" className="app-state-error rounded-lg bg-rose-100 p-3 text-sm text-rose-800">{error}</p>
           )}
           <DialogFooter>
             <button

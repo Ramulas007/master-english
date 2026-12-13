@@ -111,7 +111,7 @@ export default function DashboardPage() {
     stats.answered === 0 && stats.correct === 0 && stats.submittedAttempts === 0;
   if (!isHydrated || (statsLoading && statsAreEmpty)) {
     return (
-      <div className="max-w-[1160px] mx-auto px-4 sm:px-6 py-12 text-center text-[15px] sm:text-[14px] text-[#8E8E8E]">
+      <div className="max-w-[1160px] mx-auto px-4 sm:px-6 py-12 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] app-state-loading">
         Loading your learning dashboard...
       </div>
     );

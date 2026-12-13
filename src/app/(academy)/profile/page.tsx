@@ -162,7 +162,7 @@ export default function ProfilePage() {
 
   if (!isHydrated) {
     return (
-      <div className="w-full px-4 sm:px-6 py-12 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63]">
+      <div className="w-full max-md:w-auto px-4 sm:px-6 py-12 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63] app-state-loading">
         Loading your profile...
       </div>
     );
@@ -205,7 +205,7 @@ export default function ProfilePage() {
       </div>
 
       {logoutError && (
-        <p role="alert" className="rounded-[14px] bg-rose-50 border border-rose-200 p-4 sm:p-3.5 text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-rose-700 font-medium">
+        <p role="alert" className="app-state-error rounded-[14px] bg-rose-50 border border-rose-200 p-4 sm:p-3.5 text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-rose-700 font-medium">
           {logoutError}
         </p>
       )}
@@ -287,7 +287,7 @@ export default function ProfilePage() {
             </div>
 
             {uploadError && (
-              <p className="text-[13px] sm:text-[12px] leading-relaxed sm:leading-normal text-rose-400 font-medium">{uploadError}</p>
+              <p role="alert" className="app-state-error text-[13px] sm:text-[12px] leading-relaxed sm:leading-normal text-rose-400 font-medium">{uploadError}</p>
             )}
 
             <div className="pt-4 border-t border-white/10 space-y-3 sm:space-y-2.5 text-[14px] sm:text-[13px]">
@@ -418,12 +418,12 @@ export default function ProfilePage() {
             </div>
 
             {profileError && (
-              <p role="alert" className="rounded-[12px] bg-rose-50 border border-rose-200 p-3.5 sm:p-3 text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-rose-700 font-medium">
+              <p role="alert" className="app-state-error rounded-[12px] bg-rose-50 border border-rose-200 p-3.5 sm:p-3 text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-rose-700 font-medium">
                 {profileError}
               </p>
             )}
             {profileSaved && (
-              <p role="status" className="rounded-[12px] bg-emerald-50 border border-emerald-200 p-3.5 sm:p-3 text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-emerald-700 font-medium">
+              <p role="status" className="app-state-success rounded-[12px] bg-emerald-50 border border-emerald-200 p-3.5 sm:p-3 text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-emerald-700 font-medium">
                 Saved — your name and exam date are updated.
               </p>
             )}

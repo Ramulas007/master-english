@@ -284,10 +284,12 @@ export function ExamEngine({ exam }: ExamEngineProps) {
                 'flex items-center gap-1.5 h-[44px] sm:h-[40px] px-3 sm:px-3.5 rounded-[12px] text-[13px] font-semibold font-mono max-md:rounded-full max-md:px-4',
                 secondsRemaining < 180
                   ? 'bg-rose-100 text-rose-700 animate-pulse'
-                  : 'bg-[#181818] text-white max-md:bg-[#0B3D2E]'
+                  : secondsRemaining < 600
+                    ? 'bg-[#181818] text-white max-md:bg-amber-100 max-md:text-amber-800'
+                    : 'bg-[#181818] text-white max-md:bg-[#0B3D2E]'
               )}
             >
-              <Clock className={cn('h-4 w-4', secondsRemaining < 180 ? 'text-rose-600' : 'text-[#BBF451] max-md:text-[#B8E62E]')} />
+              <Clock className={cn('h-4 w-4', secondsRemaining < 180 ? 'text-rose-600' : secondsRemaining < 600 ? 'text-[#BBF451] max-md:text-amber-700' : 'text-[#BBF451] max-md:text-[#B8E62E]')} />
               <span>{formatTimer(secondsRemaining)}</span>
             </div>
 

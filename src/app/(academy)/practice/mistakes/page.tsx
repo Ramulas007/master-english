@@ -95,7 +95,7 @@ export default function MistakesPracticePage() {
 
   if (!isHydrated) {
     return (
-      <div className="max-w-[1160px] mx-auto px-4 sm:px-6 py-12 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63]">
+      <div className="max-w-[1160px] mx-auto px-4 sm:px-6 py-12 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63] app-state-loading">
         Loading your recovery list...
       </div>
     );
@@ -209,7 +209,7 @@ export default function MistakesPracticePage() {
       </div>
 
       {loadError && (
-        <p role="alert" className="rounded-[14px] bg-rose-50 border border-rose-200 p-4 sm:p-3.5 text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-rose-700 font-medium">
+        <p role="alert" className="app-state-error rounded-[14px] bg-rose-50 border border-rose-200 p-4 sm:p-3.5 text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-rose-700 font-medium">
           {loadError}
         </p>
       )}
@@ -234,7 +234,7 @@ export default function MistakesPracticePage() {
       </div>
 
       {loading ? (
-        <div className="rounded-[24px] bg-white max-md:rounded-3xl max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] max-md:border max-md:border-[#E7EFE9] p-5 sm:p-10 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63]">
+        <div className="rounded-[24px] bg-white max-md:rounded-3xl max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] max-md:border max-md:border-[#E7EFE9] p-5 sm:p-10 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63] max-md:animate-pulse max-md:font-bold" role="status">
           Loading your mistakes...
         </div>
       ) : unresolved.length === 0 ? (

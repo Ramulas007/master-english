@@ -52,7 +52,7 @@ export function MockPresets() {
           A 25-question mock fits on one page; 50- and 100-question mocks split into pages of 30, with a Submit button below each page.
         </p>
       </div>
-      {error && <p role="alert" className="text-[15px] sm:text-sm leading-relaxed font-semibold text-rose-600">{error}</p>}
+      {error && <p role="alert" className="app-state-error text-[15px] sm:text-sm leading-relaxed font-semibold text-rose-600">{error}</p>}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
         {tracks.map((track) => (
           <div key={track} className="rounded-[16px] bg-[#F5F5F5] p-4 sm:p-5 max-md:rounded-[20px] max-md:bg-[#F7F5EF] space-y-3">

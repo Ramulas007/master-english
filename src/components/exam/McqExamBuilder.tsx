@@ -131,7 +131,7 @@ export function McqExamBuilder({
 
   if (autoStart && isStarting && !error) {
     return (
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 text-center space-y-3">
+      <div role="status" className="app-state-loading max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 text-center space-y-3">
         <p className="text-lg font-bold text-foreground max-md:text-[#14201B] max-md:font-extrabold">Starting your {count === 'all' ? '' : `${count}-question `}check…</p>
         <p className="text-[15px] sm:text-sm leading-relaxed text-muted-foreground max-md:text-[#5C6B63]">
           Picking questions from{' '}
@@ -232,7 +232,7 @@ export function McqExamBuilder({
                 </div>
               </div>
             ) : (
-              <p className="text-[13px] sm:text-xs text-muted-foreground max-md:text-[#5C6B63]">No topics selected.</p>
+              <p className="app-state-empty text-[13px] sm:text-xs text-muted-foreground max-md:text-[#5C6B63]">No topics selected.</p>
             )}
           </div>
         </div>
@@ -254,7 +254,7 @@ export function McqExamBuilder({
             </label>
           ))}
           {visibleTopics.length === 0 && (
-            <p className="text-[15px] sm:text-sm leading-relaxed text-muted-foreground max-md:text-[#5C6B63] sm:col-span-2 lg:col-span-3">
+            <p className="app-state-empty text-[15px] sm:text-sm leading-relaxed text-muted-foreground max-md:text-[#5C6B63] sm:col-span-2 lg:col-span-3">
               No topics match “{topicQuery}”.
             </p>
           )}
@@ -324,7 +324,7 @@ export function McqExamBuilder({
         </label>
       </section>
 
-      {error && <p role="alert" className="text-[15px] sm:text-sm leading-relaxed font-semibold text-rose-600">{error}</p>}
+      {error && <p role="alert" className="app-state-error text-[15px] sm:text-sm leading-relaxed font-semibold text-rose-600">{error}</p>}
       <button
         type="submit"
         disabled={isStarting || selectedTopics.length === 0}

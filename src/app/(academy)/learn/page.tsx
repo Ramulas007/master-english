@@ -41,7 +41,7 @@ export default function LearnIndexPage() {
 
   if (!isHydrated) {
     return (
-      <div className="max-w-[1160px] mx-auto px-4 sm:px-6 py-12 text-center text-[15px] sm:text-[14px] text-[#8E8E8E]">
+      <div className="max-w-[1160px] mx-auto px-4 sm:px-6 py-12 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] app-state-loading">
         Loading topic progress...
       </div>
     );
@@ -134,7 +134,7 @@ export default function LearnIndexPage() {
       </div>
 
       {demoAccount && (
-        <div className="rounded-[14px] max-md:rounded-3xl bg-white max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] px-4 py-3.5 sm:py-3 text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-[#8E8E8E] flex items-center gap-2">
+        <div className="rounded-[14px] max-md:rounded-3xl bg-white max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] px-4 py-3.5 sm:py-3 text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:text-[#5C6B63] flex items-center gap-2">
           <span className="px-2.5 sm:px-2 py-1 sm:py-0.5 rounded-full bg-[#BBF451] max-md:bg-[#B8E62E] text-[#181818] text-[12px] sm:text-[11px] font-semibold shrink-0">
             Demo
           </span>
@@ -143,7 +143,7 @@ export default function LearnIndexPage() {
       )}
 
       {filteredSubjects.length === 0 && (
-        <p className="rounded-[14px] max-md:rounded-3xl bg-white max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] p-5 sm:p-6 text-[15px] sm:text-[14px] leading-relaxed sm:leading-normal text-[#8E8E8E]">
+        <p className="rounded-[14px] max-md:rounded-3xl bg-white max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)] p-5 sm:p-6 text-[15px] sm:text-[14px] leading-relaxed sm:leading-normal text-[#8E8E8E] max-md:font-semibold max-md:text-[#5C6B63]">
           No topics match your search and filter. Try a different exam or search term.
         </p>
       )}

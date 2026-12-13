@@ -145,7 +145,7 @@ function PracticeContent() {
             })}
           </div>
           {visibleTopics.length === 0 && (
-            <p className="text-[14px] sm:text-[13px] text-[#8E8E8E] max-md:text-[#5C6B63]">No topics match that search.</p>
+            <p className="app-state-empty text-[14px] sm:text-[13px] text-[#8E8E8E] max-md:text-[#5C6B63]">No topics match that search.</p>
           )}
         </div>
 
@@ -202,7 +202,7 @@ export default function PracticePage() {
   return (
     <React.Suspense
       fallback={
-        <div className="max-w-[1160px] mx-auto p-5 sm:p-10 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63]">
+        <div className="max-w-[1160px] mx-auto p-5 sm:p-10 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63] app-state-loading">
           Loading practice lab...
         </div>
       }

@@ -200,7 +200,7 @@ export function VocabularyClusters({
             </article>
           ))}
         </div>
-        {savedNote && <p role="status" className="text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal font-semibold max-md:font-bold text-emerald-700">{savedNote}</p>}
+        {savedNote && <p role="status" className="app-state-success text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal font-semibold max-md:font-bold text-emerald-700">{savedNote}</p>}
 
         {quiz && (
           <div className="rounded-[16px] border border-[#007AFF]/30 bg-[#007AFF]/5 p-4 sm:p-5 space-y-3 max-md:rounded-[24px] max-md:border-2 max-md:border-[#B8E62E] max-md:bg-[#F2FAE9]" aria-live="polite">
@@ -232,7 +232,7 @@ export function VocabularyClusters({
               })}
             </div>
             {picked && (
-              <p className="text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal break-words text-[#181818]/85">
+              <p className={`text-[14px] sm:text-[13px] leading-relaxed sm:leading-normal break-words text-[#181818]/85 max-md:rounded-2xl max-md:p-3.5 max-md:font-semibold ${picked === quiz.correct ? 'max-md:bg-[#EFF7E4] max-md:text-[#0B3D2E]' : 'max-md:bg-rose-50 max-md:text-rose-800'}`}>
                 {picked === quiz.correct
                   ? `Correct — ${quiz.word.word}: ${quiz.word.meaningBn}.`
                   : `Not quite — the answer is ${quiz.correct}. ${quiz.word.word}: ${quiz.word.meaningBn}. It has been saved to your deck for review.`}

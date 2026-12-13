@@ -77,7 +77,7 @@ export function McqTopicBrowser({
           </Link>
         ))}
         {filteredTopics.length === 0 && (
-          <p className="text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63]">No topics match your search.</p>
+          <p className="app-state-empty text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63]">No topics match your search.</p>
         )}
       </div>
     </div>

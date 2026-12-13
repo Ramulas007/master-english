@@ -188,7 +188,7 @@ export function AcademyHeader() {
                         <span>Log Out</span>
                       </button>
                       {logoutError && (
-                        <p role="alert" className="px-2.5 pb-2 text-xs text-destructive">
+                        <p role="alert" className="px-2.5 pb-2 text-xs text-destructive max-md:mx-1 max-md:mb-1 max-md:rounded-xl max-md:bg-rose-50 max-md:p-2.5 max-md:font-semibold max-md:text-rose-700">
                           {logoutError}
                         </p>
                       )}

@@ -60,7 +60,7 @@ export default function ProgressPage() {
     stats.answered === 0 && stats.correct === 0 && stats.submittedAttempts === 0;
   if (!isHydrated || (statsLoading && statsAreEmpty)) {
     return (
-      <div className="max-w-[1160px] mx-auto px-4 sm:px-6 py-12 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63]">
+      <div className="max-w-[1160px] mx-auto px-4 sm:px-6 py-12 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63] app-state-loading">
         Loading your progress...
       </div>
     );
@@ -128,7 +128,7 @@ export default function ProgressPage() {
 
           <div className="space-y-4">
             {masteryByCategory.length === 0 ? (
-              <p className="text-[15px] sm:text-[14px] leading-relaxed sm:leading-normal break-words text-[#8E8E8E] max-md:text-[#5C6B63]">
+              <p className="app-state-empty text-[15px] sm:text-[14px] leading-relaxed sm:leading-normal break-words text-[#8E8E8E] max-md:text-[#5C6B63]">
                 No topic mastery recorded yet. Start a lesson, then answer its practice questions.
               </p>
             ) : (
@@ -208,7 +208,7 @@ export default function ProgressPage() {
         </div>
 
         {stats.recentAttempts.length === 0 ? (
-          <p className="text-[15px] sm:text-[14px] leading-relaxed sm:leading-normal break-words text-[#8E8E8E] max-md:text-[#5C6B63]">
+          <p className="app-state-empty text-[15px] sm:text-[14px] leading-relaxed sm:leading-normal break-words text-[#8E8E8E] max-md:text-[#5C6B63]">
             No submitted attempts yet. Finish a mock or practice set and it will appear here.
           </p>
         ) : (

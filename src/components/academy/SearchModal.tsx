@@ -74,7 +74,7 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
         </DialogHeader>
 
         {/* Search Input Bar */}
-        <div className="flex min-h-16 items-center px-4 py-3 border-b border-border bg-card max-md:border-[#E7EFE9] max-md:bg-white sm:min-h-0 sm:py-3.5">
+        <div className="flex min-h-16 items-center px-4 py-3 border-b border-border bg-card max-md:border-[#E7EFE9] max-md:bg-white max-md:gap-2 max-md:pr-14 sm:min-h-0 sm:py-3.5">
           <Search className="h-5 w-5 text-muted-foreground mr-3 shrink-0" />
           <input
             type="text"
@@ -82,7 +82,7 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
             placeholder="Search lessons, vocabulary, questions, or exams..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            className="min-h-11 w-full bg-transparent text-base focus:outline-none placeholder:text-muted-foreground text-foreground sm:min-h-0 sm:text-sm"
+            className="min-h-11 w-full min-w-0 bg-transparent text-base focus:outline-none placeholder:text-muted-foreground text-foreground sm:min-h-0 sm:text-sm"
             autoFocus
           />
           {query && (
@@ -90,7 +90,7 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
               type="button"
               aria-label="Clear search"
               onClick={() => setQuery('')}
-              className="min-h-11 shrink-0 text-[13px] text-muted-foreground hover:text-foreground font-semibold px-3 py-2 rounded-xl bg-secondary cursor-pointer sm:min-h-0 sm:text-xs sm:font-medium sm:px-1.5 sm:py-0.5 sm:rounded"
+              className="min-h-11 shrink-0 text-[13px] text-muted-foreground hover:text-foreground font-semibold px-3 py-2 rounded-xl bg-secondary cursor-pointer sm:min-h-0 sm:text-xs sm:font-medium sm:px-1.5 sm:py-0.5 sm:rounded max-md:rounded-full max-md:bg-[#F7F5EF] max-md:font-bold max-md:text-[#14201B]"
             >
               Clear
             </button>
@@ -100,33 +100,33 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
         {/* Search Results Display */}
         <div className="max-h-[calc(92dvh-4.5rem)] overflow-y-auto p-4 space-y-5 bg-background max-md:bg-[#F7F5EF] sm:max-h-[60vh]">
           {!trimmed ? (
-            <div className="py-8 text-center text-muted-foreground">
-              <p className="text-sm font-medium">Type a grammar rule, vocabulary word, or concept</p>
+            <div className="py-8 text-center text-muted-foreground max-md:rounded-3xl max-md:bg-white max-md:px-5 max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)]">
+              <p className="text-sm font-medium max-md:text-[15px] max-md:font-bold max-md:text-[#14201B]">Type a grammar rule, vocabulary word, or concept</p>
               <div className="flex flex-wrap items-center justify-center gap-2 mt-3">
-                <span className="text-[11px] px-2 py-1 rounded-md bg-secondary text-secondary-foreground font-semibold">
+                <span className="text-[11px] px-2 py-1 rounded-md bg-secondary text-secondary-foreground font-semibold max-md:rounded-full max-md:bg-[#EFF7E4] max-md:px-3 max-md:py-1.5 max-md:text-[12px] max-md:font-bold max-md:text-[#0B3D2E]">
                   Prepositions
                 </span>
-                <span className="text-[11px] px-2 py-1 rounded-md bg-secondary text-secondary-foreground font-semibold">
+                <span className="text-[11px] px-2 py-1 rounded-md bg-secondary text-secondary-foreground font-semibold max-md:rounded-full max-md:bg-[#EFF7E4] max-md:px-3 max-md:py-1.5 max-md:text-[12px] max-md:font-bold max-md:text-[#0B3D2E]">
                   Subject-Verb
                 </span>
-                <span className="text-[11px] px-2 py-1 rounded-md bg-secondary text-secondary-foreground font-semibold">
+                <span className="text-[11px] px-2 py-1 rounded-md bg-secondary text-secondary-foreground font-semibold max-md:rounded-full max-md:bg-[#EFF7E4] max-md:px-3 max-md:py-1.5 max-md:text-[12px] max-md:font-bold max-md:text-[#0B3D2E]">
                   Conditionals
                 </span>
-                <span className="text-[11px] px-2 py-1 rounded-md bg-secondary text-secondary-foreground font-semibold">
+                <span className="text-[11px] px-2 py-1 rounded-md bg-secondary text-secondary-foreground font-semibold max-md:rounded-full max-md:bg-[#EFF7E4] max-md:px-3 max-md:py-1.5 max-md:text-[12px] max-md:font-bold max-md:text-[#0B3D2E]">
                   Ephemeral
                 </span>
               </div>
             </div>
           ) : totalResults === 0 ? (
-            <div className="py-8 text-center text-muted-foreground">
-              <p className="text-sm font-semibold text-foreground">No matching items found</p>
-              <p className="text-xs mt-1">Try a different grammatical term or vocabulary word</p>
+            <div className="py-8 text-center text-muted-foreground max-md:rounded-3xl max-md:bg-white max-md:px-5 max-md:shadow-[0_8px_24px_rgba(11,61,46,0.08)]">
+              <p className="text-sm font-semibold text-foreground max-md:text-[16px] max-md:font-extrabold max-md:text-[#14201B]">No matching items found</p>
+              <p className="text-xs mt-1 max-md:text-[14px] max-md:leading-relaxed max-md:text-[#5C6B63]">Try a different grammatical term or vocabulary word</p>
             </div>
           ) : (
             <>
               {matchingTopics.length > 0 && (
                 <div className="space-y-2">
-                  <span className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block">
+                  <span className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block max-md:text-[#0B7A55] max-md:tracking-[0.08em]">
                     Topics & Lessons ({matchingTopics.length})
                   </span>
                   <div className="space-y-1">
@@ -156,7 +156,7 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
 
               {matchingQuestions.length > 0 && (
                 <div className="space-y-2">
-                  <span className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block">
+                  <span className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block max-md:text-[#0B7A55] max-md:tracking-[0.08em]">
                     Practice Questions ({matchingQuestions.length})
                   </span>
                   <div className="space-y-1">
@@ -186,7 +186,7 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
 
               {matchingVocab.length > 0 && (
                 <div className="space-y-2">
-                  <span className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block">
+                  <span className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block max-md:text-[#0B7A55] max-md:tracking-[0.08em]">
                     Vocabulary Items ({matchingVocab.length})
                   </span>
                   <div className="space-y-1">
@@ -216,7 +216,7 @@ export function SearchModal({ open, onOpenChange }: SearchModalProps) {
 
               {showExamResult && (
                 <div className="space-y-2">
-                  <span className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block">
+                  <span className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block max-md:text-[#0B7A55] max-md:tracking-[0.08em]">
                     Exams
                   </span>
                   <button

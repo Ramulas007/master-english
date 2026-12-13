@@ -106,7 +106,7 @@ function VocabularyContent() {
 
   if (!isHydrated) {
     return (
-      <div className="max-w-[1160px] mx-auto px-4 sm:px-6 py-12 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63]">
+      <div className="max-w-[1160px] mx-auto px-4 sm:px-6 py-12 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63] app-state-loading">
         Loading your vocabulary list...
       </div>
     );
@@ -196,6 +196,14 @@ function VocabularyContent() {
           ))}
         </div>
       </div>
+
+      {/* Flashcards with no matching word used to render blank space
+          on phone; presentational empty state only (md:hidden). */}
+      {activeTab === 'flashcards' && !currentFlashcard && (
+        <div className="app-state-empty text-center text-[15px] leading-relaxed md:hidden">
+          No flashcards match your search and filters. Clear the search or pick another difficulty.
+        </div>
+      )}
 
       {/* FLASHCARD MODE */}
       {activeTab === 'flashcards' && currentFlashcard && (
@@ -340,7 +348,7 @@ export default function VocabularyPage() {
   return (
     <React.Suspense
       fallback={
-        <div className="max-w-[1160px] mx-auto p-5 sm:p-10 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63]">
+        <div className="max-w-[1160px] mx-auto p-5 sm:p-10 text-center text-[15px] sm:text-[14px] text-[#8E8E8E] max-md:text-[#5C6B63] app-state-loading">
           Loading vocabulary hub...
         </div>
       }

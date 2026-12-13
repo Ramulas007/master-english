@@ -240,7 +240,7 @@ export function ExamResultSummary({ attempt, questions, onRetake }: ExamResultSu
                   <span className="min-w-0 break-words text-[13px] sm:text-xs font-semibold leading-relaxed text-muted-foreground max-md:text-[#5C6B63]">
                     Q{index + 1} · {displayTopicName(question.topicId)}
                   </span>
-                  <span className={isCorrect ? 'shrink-0 text-[13px] sm:text-xs font-bold text-emerald-600 max-md:text-[#0B7A55]' : 'shrink-0 text-[13px] sm:text-xs font-bold text-rose-600'}>
+                  <span className={`shrink-0 text-[13px] sm:text-xs font-bold max-md:rounded-full max-md:px-2.5 max-md:py-1 ${selectedId === undefined ? 'text-rose-600 max-md:bg-amber-100 max-md:text-amber-800' : isCorrect ? 'text-emerald-600 max-md:bg-[#EFF7E4] max-md:text-[#0B7A55]' : 'text-rose-600 max-md:bg-rose-100 max-md:text-rose-700'}`}>
                     {selectedId === undefined ? 'Unanswered' : isCorrect ? 'Correct' : 'Incorrect'}
                   </span>
                 </summary>

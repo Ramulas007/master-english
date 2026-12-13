@@ -235,4 +235,59 @@ select {
     color: #ffffff;
     border-radius: 0 0 32px 32px;
   }
+
+  /* Shared phone state surfaces (2026-12-14 states audit): one app
+     language for loading / empty / error / success / warning blocks
+     that were plain grey or rose text. Scoped below 768px like the
+     rest of the app design; desktop keeps the web presentation. */
+  .app-state-loading {
+    margin: 1rem;
+    background: #ffffff;
+    border: 1px solid #e7efe9;
+    border-radius: 24px;
+    box-shadow: 0 8px 24px rgba(11, 61, 46, 0.08);
+    color: #5c6b63;
+    font-weight: 700;
+  }
+
+  .app-state-empty {
+    background: #f7f5ef;
+    border: 1px solid #e7efe9;
+    border-radius: 20px;
+    color: #5c6b63;
+    font-weight: 600;
+    padding: 1rem 1.125rem;
+  }
+
+  .app-state-error {
+    background: #fff1f2;
+    border: 1px solid #fecdd3;
+    border-radius: 20px;
+    color: #9f1239;
+    font-weight: 600;
+    padding: 1rem 1.125rem;
+  }
+
+  .app-state-success {
+    background: #eff7e4;
+    border: 1px solid #d9ebc8;
+    border-radius: 20px;
+    color: #0b3d2e;
+    font-weight: 700;
+    padding: 1rem 1.125rem;
+  }
+
+  .app-state-warning {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 20px;
+    color: #92400e;
+    font-weight: 600;
+    padding: 1rem 1.125rem;
+  }
+
+  /* Focus ring in the app accent instead of web blue. */
+  *:focus-visible {
+    outline-color: #0b7a55;
+  }
 }
